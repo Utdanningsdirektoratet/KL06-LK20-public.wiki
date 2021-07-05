@@ -1,0 +1,1 @@
+# Hva er greia med KL06, LK06 og LK20?
