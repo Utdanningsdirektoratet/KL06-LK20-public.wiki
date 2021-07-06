@@ -1,12 +1,12 @@
-<a name="grep"></a>
-# Grep 
+<a name="laereplan_lk20"></a>
+# Læreplan (LK20), egenskaper og tilhørende typer (og deres egenskaper) 
 
-###### Versjon: 2019/06
-###### Status: Tidlig fase (eksperimentell)
+###### Versjon: v201906
+###### Status: Under arbeid
 
 ## Innholdsfortegnelse
 1.	[Modeller](#modeller)  
-	* 	1.1. [Læreplan](#laereplan) 
+	* 	1.1. [Læreplan &#40;LK20&#41;](#laereplan_lk20) 
 		*	1.1.1. [Om faget](#lpomfagetkapittel)  
 		* 	1.1.2. [Kompetansemål](#lpkompetansemaalkapittel)
 		*  	1.1.3. [Vurdering](#lpvurderingkapittel)
@@ -33,13 +33,13 @@
 <a name="modeller"></a>
 ## 1. Modeller
 
-<a name="laereplan"></a>
-### 1.1. Læreplan
+<a name="laereplan_lk20"></a>
+### 1.1. Læreplan (LK20)
 
 ###### Beskrivelse
 Læreplaner for fag beskriver fagenes innhold og mål og utvikles i tråd med overordnet del.
 
-Læreplaner for fag innholder tre deler:
+Læreplaner for fag inneholder tre hoveddeler:
 
 *	<a href="#lpomfagetkapittel">om faget</a>
 * 	<a href="#lpkompetansemaalkapittel">kompetansemål</a>
