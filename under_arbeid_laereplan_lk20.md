@@ -1,8 +1,8 @@
 <a name="laereplan_lk20"></a>
-# Læreplan (LK20), egenskaper og tilhørende typer (og deres egenskaper) 
+# Læreplan (LK20), attributter og tilhørende typer (og deres egenskaper) 
 
 ###### Versjon: v201906
-###### Status: Under arbeid
+###### Status for dette dokumentet: Under arbeid
 
 ## Innholdsfortegnelse
 1.	[Modeller](#modeller)  
@@ -32,7 +32,8 @@
 
 <a name="modeller"></a>
 ## 1. Modeller
-
+Læreplan (både LK06 og LK20) er en av de mest sentrale elementene i Grep. Nedenfor har vi forsøkt å illustrere dette ved en graf som viser typen læreplan (LK20) i kontekst av tilhørende typer (kjerneelementer, grunnleggende ferdigheter, kompetansemålsett, kompetansemål og verb), men også hvordan læreplan-delen av Grep er koblet mot den administrative delen av Grep via kompetansemålsett og opplæringsfag (som er veien å gå for f.eks. finne tilhørende fagkoder, tilbudsstrukturen m.m..
+![Illustrasjon: Grep som grafer (forenklet)](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/Grep_som_grafer.png)
 <a name="laereplan_lk20"></a>
 ### 1.1. Læreplan (LK20)
 
@@ -41,9 +42,9 @@ Læreplaner for fag beskriver fagenes innhold og mål og utvikles i tråd med ov
 
 Læreplaner for fag inneholder tre hoveddeler:
 
-*	<a href="#lpomfagetkapittel">om faget</a>
-* 	<a href="#lpkompetansemaalkapittel">kompetansemål</a>
-*  <a href="#lpvurderingkapittel">vurdering</a>
+* <a href="#lpomfagetkapittel">om faget</a>
+* <a href="#lpkompetansemaalkapittel">kompetansemål</a>
+* <a href="#lpvurderingkapittel">vurdering</a>
 
 ###### Attributter
 
