@@ -69,12 +69,6 @@ Læreplaner for fag inneholder tre hoveddeler:
 
 <tr><td>sist-endret</td><td><a href="#tidsstempel">Tidsstempel</td><td>Angir når det sist ble gjort endringer i datagrunnlaget til læreplan.</td><td>1</td></tr>
 
-<tr><td><a href="#lpomfagetkapittel">om-faget-kapittel</a></td><td>Objekt</td><td>Korte beskrivelser av fagets relevans, fagets kjerneelementer og korte fagspesifikke tekster om verdier og prinsipper i overordnet del, tverrfaglige temaer og grunnleggende ferdigheter.</td><td>1</td></tr>
-
-<tr><td><a href="#lpkompetansemaalkapittel">kompetansemaal-kapittel</a></td><td>Objekt</td><td>Kompetansemålene i faget beskriver hva eleven eller lærlingen skal mestre etter endt opplæring på bestemte årstrinn.</td><td>1</td></tr>
-
-<tr><td><a href="#lpvurderingkapittel">vurdering-kapittel</a></td><td>Objekt</td><td>Sluttvurderingen omfatter trinn for standpunktvurdering, vurderingsuttrykk og eventuell eksamensordning for elever og fag- eller svenneprøve for lærlinger. Sluttvurderingen uttrykker også vurderingsuttrykk og eksamensordning for privatister i fag i videregående opplæring.</td><td>1</td></tr>
-
 <tr><td>fastsettelsesinformasjon</td><td>Objekt</td><td>Fastsettelsesinformasjonen omfatter tidspunktet for fastsettelsen av læreplanen, språkversjonert tekst som beskriver hvem som har fastsatt den, samt hvilket språk læreplanen er fastsatt på.</td><td>1</td></tr>
 
 <tr><td>fagtype</td><td>Array</td><td>Angir hvilke(n) <a href="https://data.udir.no/kl06/v201906/fagtyper">fagtype</a> læreplanen er. For læreplaner for gjennomgående fag (både grunnskole og videregående), vil det angis to fagtyper: fagtype_grunnskolefag og fagtype_fellesfag)</td><td>1..*</td></tr>
@@ -83,6 +77,8 @@ Læreplaner for fag inneholder tre hoveddeler:
 
 <tr><td>opplaeringsnivaa</td><td>Array</td><td>Array av <a href="https://data.udir.no/kl06/v201906/opplaeringsnivaa">opplæringsnivåer</a> læreplanen gjelder for. For læreplaner for gjennomgående fag (både grunnskole og videregående), vil det angis to opplæringsnivåer: opplaeringsnivaa_grunnskole og opplaeringsnivaa_videregaaende.</td><td>1..*</td></tr>
 
+<tr><td>ordforklaringer</td><td>Array</td><td>Array av tilhørende orforklaringer</td><td>1..*</td></tr>
+
 <tr><td>gyldighetsperiode</td><td>Objekt</td><td>Objekt med språkversjonerte verdier for overskriften &quot;gjelder fra&quot; og &quot;gjelder til&quot; og med dato (<a href="#tidsstempel">tidsstempel</a>) for respektive.</td><td>1</td></tr>
 
 <tr><td>erstatter</td><td>Array</td><td>Referanse til læreplan(er) denne erstatter.</td><td>1..*</td></tr>
@@ -90,6 +86,18 @@ Læreplaner for fag inneholder tre hoveddeler:
 <tr><td>erstattes-av</td><td>Array</td><td>Referanse til læreplan(er) som erstatter denne.</td><td>1..*</td></tr>
 
 <tr><td>siste-eksamen</td><td><a href="#tidsstempel">Tidsstempel</a></td><td>Egenskap for læreplan for å angi siste mulige dato det kan tas eksamen.</td><td>0..1</td></tr>
+
+<tr><td>merkelapper</td><td>Array</td><td>Array av referanser til merkelapper.</td><td>1..*</td></tr>
+
+<tr><td><a href="#lpomfagetkapittel">om-faget-kapittel</a></td><td>Objekt</td><td>Korte beskrivelser av fagets relevans, fagets kjerneelementer og korte fagspesifikke tekster om verdier og prinsipper i overordnet del, tverrfaglige temaer og grunnleggende ferdigheter.</td><td>1</td></tr>
+
+<tr><td><a href="#lpkompetansemaalkapittel">kompetansemaal-kapittel</a></td><td>Objekt</td><td>Kompetansemålene i faget beskriver hva eleven eller lærlingen skal mestre etter endt opplæring på bestemte årstrinn.</td><td>1</td></tr>
+
+<tr><td><a href="#lpvurderingkapittel">vurdering-kapittel</a></td><td>Objekt</td><td>Sluttvurderingen omfatter trinn for standpunktvurdering, vurderingsuttrykk og eventuell eksamensordning for elever og fag- eller svenneprøve for lærlinger. Sluttvurderingen uttrykker også vurderingsuttrykk og eksamensordning for privatister i fag i videregående opplæring.</td><td>1</td></tr>
+
+<tr><td><a href="#lpvurderingsordninger-kapittel">vurderingsordninger-kapittel</a></td><td>Objekt</td><td>Sluttvurderingen omfatter trinn for standpunktvurdering, vurderingsuttrykk og eventuell eksamensordning for elever og fag- eller svenneprøve for lærlinger. Sluttvurderingen uttrykker også vurderingsuttrykk og eksamensordning for privatister i fag i videregående opplæring.</td><td>1</td></tr>
+
+<tr><td>tilleggsopplysninger</td><td>Array</td><td>Array av språkversjonert tekst for tilleggsopplysninger.</td><td>1..*</td></tr>
 </table>
 
 <a name="lpomfagetkapittel"></a>
