@@ -214,6 +214,7 @@ Korte beskrivelser av fagets relevans, verdier og prinsipper (disse opptrer som 
 <tr><td><a href="#lptverrfagligetema">tverrfaglige-tema</a></td><td>Array</td><td>Beskriver og refererer til hvilke av de tre temaene <i>folkehelse og livsmestring</i>, <i>demokrati og medborgerskap</i> og <i>bærekraftig utvikling</i> som er aktuelle i faget.</td><td>0..*</td></tr>
 </table>
 
+[//]: # (This may be the most platform independent comment)
 <a name="lptverrfagligetema"></a>
 ##### 1.1.1.3.1. Tverrfaglige temaer
 
