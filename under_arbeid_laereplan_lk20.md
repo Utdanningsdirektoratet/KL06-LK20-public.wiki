@@ -61,7 +61,7 @@ Læreplaner for fag inneholder tre hoveddeler:
 
 <tr><td>tittel</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Tittel på læreplan.</td><td>1..*</td></tr>
 
-<tr><td>kortform</td><td>Array av kortform av tittel på læreplan.</td><td>1..*</td></tr>
+<tr><td>tittel</td><td>Array</td><td>Array av kortform av tittel på læreplan.</td><td>1..*</td></tr>
 
 <tr><td>grep-type</td><td>URI</td><td>Angir typen til fagfornyet læreplan (LK20 og LK20S).</td><td>1</td></tr>
 
