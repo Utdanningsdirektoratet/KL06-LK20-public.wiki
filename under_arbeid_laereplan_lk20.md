@@ -33,12 +33,13 @@
 <a name="modeller"></a>
 ## 1. Modeller
 **laereplan_lk20**<br>
-Læreplan (både LK06 og LK20) er en av de mest sentrale elementene i Grep. Nedenfor har vi forsøkt å illustrere dette ved en graf som viser typen læreplan (LK20) i kontekst av tilhørende typer (kjerneelementer, grunnleggende ferdigheter, kompetansemålsett, kompetansemål og verb), men også hvordan læreplan-delen av Grep er koblet mot den administrative delen av Grep via kompetansemålsett og opplæringsfag (som er veien å gå for f.eks. finne tilhørende fagkoder, tilbudsstrukturen m.m..
+Læreplan (både LK06 og LK20) er en av de mest sentrale elementene i Grep. Nedenfor har vi forsøkt å illustrere dette ved en graf som viser typen læreplan (LK20) i kontekst av tilhørende typer (kjerneelementer, grunnleggende ferdigheter, kompetansemålsett, kompetansemål og verb), men også hvordan læreplan-delen av Grep er koblet mot den administrative delen av Grep via kompetansemålsett og opplæringsfag (som er veien å gå for f.eks. finne tilhørende fagkoder, tilbudsstrukturen m.m..<br>
 ![Illustrasjon: Grep som grafer (forenklet)](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/Grep_som_grafer.png)<br>
 Legg merke til at kompetansemålene i laereplan_lk20 ligger rett under kompetansemålsettene, i motsetning til under det som i laereplan (LK06) ble kalt hovedområder. Se LK06-modellen nedenfor. I LK20 sorteres kompetansemålene direkte under kompetansemålsettet. I tillegg er det referanser til de tre typer elementene under "om faget"; kjerneelementer, tverrfaglige temaer og grunnleggende ferdigheter. Husk at et kompetansemål kan være koblet til alt fra ingen til ett eller flere av disse tre typene av gangen. For eksepel kan ett kompetansemål være koblet til to kjerneelementer, ingen tverrfaglige temaer og alle grunnleggende ferdigheter.
 
 **laereplan (LK06)** (til sammenligning)<br>
-Modellen for laereplan (LK06) var litt annerledes, og beskrives forenklet i illustrasjonen nedenfor. Legg spesielt merke til at disse har et ekstra nivå, "HO" (hovedomraade) som fungerte som en beholder for kompetansemålene i en gitt læreplan, mens i laereplan_lk20 ligger kompetansemålene direkte under kompetansemålsettet. 
+Modellen for laereplan (LK06) var litt annerledes, og beskrives forenklet i illustrasjonen nedenfor. Legg spesielt merke til at disse har et ekstra nivå, "HO" (hovedomraade) som fungerte som en beholder for kompetansemålene i en gitt læreplan, mens i laereplan_lk20 ligger kompetansemålene direkte under kompetansemålsettet.<br>
+![Illustrasjon: Læreplan LK06 og øvrig Grep som grafer (forenklet)](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/LK06-graf.png)<br>
 <a name="laereplan_lk20"></a>
 ### 1.1. Læreplan (LK20)
 
