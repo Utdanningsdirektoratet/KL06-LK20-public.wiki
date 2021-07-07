@@ -46,7 +46,7 @@ Læreplaner for fag inneholder tre hoveddeler:
 * <a href="#lpkompetansemaalkapittel">kompetansemål</a>
 * <a href="#lpvurderingkapittel">vurdering</a>
 
-###### Attributter
+###### Attributter, laereplan_lk20
 
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
@@ -107,7 +107,7 @@ Læreplaner for fag inneholder tre hoveddeler:
 
 Korte beskrivelser av fagets relevans, verdier og prinsipper (disse opptrer som hvert sitt avsnitt i teksten under overskriften &quot;Fagets relevans og sentrale verdier&quot;), fagets kjerneelementer, samt tverrfaglige temaer og grunnleggende ferdigheter &mdash; alle under kapittelet &quot;Om faget&quot;. 
 
-###### Attributter
+###### Attributter, om-faget-kapittel
 
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
@@ -130,7 +130,7 @@ Korte beskrivelser av fagets relevans, verdier og prinsipper (disse opptrer som 
 <a name="lpfagetsrelevansogverdier"></a>
 ##### 1.1.1.1. Fagets relevans og verdier
 
-###### Attributter
+###### Attributter, fagets-relevans-og-verdier
 
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
@@ -148,7 +148,7 @@ Korte beskrivelser av fagets relevans, verdier og prinsipper (disse opptrer som 
 <a name="lpfagetsrelevans"></a>
 ##### 1.1.1.1.1. Fagets relevans
 
-###### Attributter
+###### Attributter, fagets-relevans
 
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
@@ -161,7 +161,7 @@ Korte beskrivelser av fagets relevans, verdier og prinsipper (disse opptrer som 
 <a name="lpverdierogprinsipper"></a>
 ##### 1.1.1.1.2. Verdier og prinsipper
 
-###### Attributter
+###### Attributter, verdier-og-prinsipper
 
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
@@ -174,7 +174,7 @@ Korte beskrivelser av fagets relevans, verdier og prinsipper (disse opptrer som 
 <a name="lpkjerneelementerifaget"></a>
 ##### 1.1.1.2. Kjerneelementer i faget
 
-###### Attributter
+###### Attributter, kjerneelementer-i-faget
 
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
@@ -187,7 +187,7 @@ Korte beskrivelser av fagets relevans, verdier og prinsipper (disse opptrer som 
 <a name="lpkjerneelementer"></a>
 ##### 1.1.1.2.1. Kjerneelementer
 
-###### Attributter
+###### Attributter, kjerneelementer
 
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
@@ -204,7 +204,7 @@ Korte beskrivelser av fagets relevans, verdier og prinsipper (disse opptrer som 
 <a name="lptverrfagligetemaerifaget"></a>
 ##### 1.1.1.3. Tverrfaglige temaer i faget
 
-###### Attributter
+###### Attributter, tverrfaglige-temaer-i-faget
 
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
@@ -215,9 +215,9 @@ Korte beskrivelser av fagets relevans, verdier og prinsipper (disse opptrer som 
 </table>
 
 <a name="lptverrfagligetema"></a>
-##### 1.1.1.3.1. Tverrfaglige tema
+##### 1.1.1.3.1. Tverrfaglige temaer
 
-###### Attributter
+###### Attributter, tverrfaglige-temaer
 
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
@@ -234,7 +234,7 @@ Korte beskrivelser av fagets relevans, verdier og prinsipper (disse opptrer som 
 <a name="lpgrunnleggendeferdigheterifaget"></a>
 ##### 1.1.1.4. Grunnleggende ferdigheter i faget
 
-###### Attributter
+###### Attributter, grunnleggende-ferdigheter-i-faget
 
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
@@ -247,7 +247,7 @@ Korte beskrivelser av fagets relevans, verdier og prinsipper (disse opptrer som 
 <a name="lpgrunnleggendeferdigheter"></a>
 ##### 1.1.1.4.1. Grunnleggende ferdigheter
 
-###### Attributter
+###### Attributter, grunnleggende-ferdigheter
 
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
@@ -268,7 +268,7 @@ Korte beskrivelser av fagets relevans, verdier og prinsipper (disse opptrer som 
 
 Kompetansemålene i faget beskriver hva eleven eller lærlingen skal mestre etter endt opplæring på bestemte årstrinn.
 
-###### Attributter
+###### Attributter, kompetansemaal-kapittel
 
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
@@ -285,7 +285,7 @@ Kompetansemålene i faget beskriver hva eleven eller lærlingen skal mestre ette
 
 Sett med kompetansemål gruppert etter bestemte årstrinn.
 
-###### Attributter
+###### Attributter, kompetansemaalsett
 
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
