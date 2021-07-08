@@ -23,12 +23,6 @@
 	*	2.4. [Forskriftstekst](#forskriftstekst)
 	* 	2.5. [Referanse](#referanse)
 	*  	2.6. [Gyldighet](#gyldighet)
-3. [Eksempler](#eksempler)
-	*	3.1. [Læreplan](#lpeksempel)
-		*	3.1.1. [Fellesfag](#lpeksempelfellesfag)
-		* 	3.1.2. ...
-	*	3.2. [Kjerneelement](#kjerneelement)
-	* 	3.3. ...  
 
 <a name="modeller"></a>
 ## 1. Modeller
@@ -111,7 +105,7 @@ Læreplaner for fag inneholder tre hoveddeler:
 
 ###### Beskrivelse 
 
-Korte beskrivelser av fagets relevans, verdier og prinsipper (disse opptrer som hvert sitt avsnitt i teksten under overskriften &quot;Fagets relevans og sentrale verdier&quot;), fagets kjerneelementer, samt tverrfaglige temaer og grunnleggende ferdigheter &mdash; alle under kapittelet &quot;Om faget&quot;. 
+Korte beskrivelser av fagets relevans, verdier og prinsipper (disse opptrer som hvert sitt avsnitt i teksten under overskriften &quot;Fagets relevans og sentrale verdier&quot;), kjerneelementer, samt tverrfaglige temaer og grunnleggende ferdigheter &mdash; alle under kapittelet &quot;Om faget&quot;. 
 
 ###### Attributter, om-faget-kapittel
 
@@ -202,7 +196,7 @@ Korte beskrivelser av fagets relevans, verdier og prinsipper (disse opptrer som 
 
 <tr><td>beskrivelse</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Beskrivelse av kjerneelement.</td><td>1..*</td></tr>
 
-<tr><td>forklaring</td><td>Array av <a href="#spraakversjonerttekst">Språkversjonert tekst</a></td><td>Forklarer tankene bak læreplangruppens valg og prioriteringer for kjerneelement.</td><td>0..*</td></tr>
+<tr><td>forklaring</td><td>Array av <a href="#spraakversjonerttekst">Språkversjonert tekst</a></td><td>Forklarer tankene bak læreplangruppens valg og prioriteringer for kjerneelementet.</td><td>0..*</td></tr>
 
 <tr><td>referanse</td><td><a href="#referanse">Referanse</a> til <a href="#kjerneelement">Kjerneelement</a></td><td>Referanse til kjerneelement.</td><td>1</td></tr>
 </table>
@@ -777,48 +771,3 @@ Det boolske attributtet (når det er satt til "true") angir at objektet det fore
 ```
 
 <a name="eksempler"></a>
-## 3. Eksempler
-
-<a name="lpeksempel"></a>
-### 3.1. Læreplan
-
-#### 3.1.1. Fellesfag
-
-```
-{
-	"id": "3c03c709-4934-4012-9353-c14bfa8ff651",
-	"kode": "MAT1-05",
-	"uri": "http://test-psi.udir.no/kl06/MAT1-05",
-	"url-data": "http://test-data.udir.no/kl06/MAT1-05",
-	"tittel": {
-		"tekst": [
-			{
-				"spraak": "default",
-				"verdi": "Matematikk fellesfag"
-			}
-		],
-		"forskrift": true
-	},
-	"grep-type": "http://test-psi.udir.no/ontologi/kl06/laereplan_lk20",
-	"status": "http://test-data.udir.no/kl06/status_publisert",
-	"sist-endret": "2018-09-09T10:26:39.1179111",
-	"om-faget-kapittel": {},
-	"kompetansemaal-kapittel": {},
-	"vurdering-kapittel": {},
-	"fastsettelsesinformasjon": {},
-	"fagtype": {},
-	"tilgjengelige-spraak": [],
-	"opplaeringsnivaa": [],
-	"gyldighetsperiode": {},
-	"erstatter": [],
-	"erstattes-av": [],
-	"siste-eksamen": ""
-}
-```
-
-### 3.2. Kjerneelement
-
-```
-{
-}
-```
