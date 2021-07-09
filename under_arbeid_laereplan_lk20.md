@@ -38,7 +38,7 @@ Modellen for laereplan (LK06) var litt annerledes, og beskrives forenklet i illu
 ### 1.1. Læreplan (LK20)
 
 ###### Beskrivelse
-Læreplaner for fag beskriver fagenes innhold og mål og utvikles i tråd med overordnet del.
+Læreplan for fag er et element som uttrykker den samlede kompetansen en elev, lærling eller lærekandidat skal ha etter endt opplæring på et gitt nivå/trinn i ett eller flere fag.
 
 Læreplaner for fag inneholder tre hoveddeler:
 
@@ -77,17 +77,17 @@ Læreplaner for fag inneholder tre hoveddeler:
 
 <tr><td>opplaeringsnivaa</td><td>Array</td><td>Array av <a href="https://data.udir.no/kl06/v201906/opplaeringsnivaa">opplæringsnivåer</a> læreplanen gjelder for. For læreplaner for gjennomgående fag (både grunnskole og videregående), vil det angis to opplæringsnivåer: opplaeringsnivaa_grunnskole og opplaeringsnivaa_videregaaende.</td><td>1..*</td></tr>
 
-<tr><td>ordforklaringer</td><td>Array</td><td>Array av tilhørende orforklaringer</td><td>1..*</td></tr>
+<tr><td>ordforklaringer</td><td>Array</td><td>Array av tilhørende orforklaringer</td><td>0..*</td></tr>
 
 <tr><td>gyldighetsperiode</td><td>Objekt</td><td>Objekt med språkversjonerte verdier for overskriften &quot;gjelder fra&quot; og &quot;gjelder til&quot; og med dato (<a href="#tidsstempel">tidsstempel</a>) for respektive.</td><td>1</td></tr>
 
-<tr><td>erstatter</td><td>Array</td><td>Referanse til læreplan(er) denne erstatter.</td><td>1..*</td></tr>
+<tr><td>erstatter</td><td>Array</td><td>Referanse til læreplan(er) denne erstatter.</td><td>0..*</td></tr>
 
-<tr><td>erstattes-av</td><td>Array</td><td>Referanse til læreplan(er) som erstatter denne.</td><td>1..*</td></tr>
+<tr><td>erstattes-av</td><td>Array</td><td>Referanse til læreplan(er) som erstatter denne.</td><td>0..*</td></tr>
 
 <tr><td>siste-eksamen</td><td><a href="#tidsstempel">Tidsstempel</a></td><td>Egenskap for læreplan for å angi siste mulige dato det kan tas eksamen.</td><td>0..1</td></tr>
 
-<tr><td>merkelapper</td><td>Array</td><td>Array av referanser til merkelapper.</td><td>1..*</td></tr>
+<tr><td>merkelapper</td><td>Array</td><td>Array av referanser til merkelapper.</td><td>0..*</td></tr>
 
 <tr><td><a href="#lpomfagetkapittel">om-faget-kapittel</a></td><td>Objekt</td><td>Korte beskrivelser av fagets relevans, fagets kjerneelementer og korte fagspesifikke tekster om verdier og prinsipper i overordnet del, tverrfaglige temaer og grunnleggende ferdigheter.</td><td>1</td></tr>
 
@@ -97,14 +97,13 @@ Læreplaner for fag inneholder tre hoveddeler:
 
 <tr><td><a href="#lpvurderingsordninger-kapittel">vurderingsordninger-kapittel</a></td><td>Objekt</td><td>Sluttvurderingen omfatter trinn for standpunktvurdering, vurderingsuttrykk og eventuell eksamensordning for elever og fag- eller svenneprøve for lærlinger. Sluttvurderingen uttrykker også vurderingsuttrykk og eksamensordning for privatister i fag i videregående opplæring.</td><td>1</td></tr>
 
-<tr><td>tilleggsopplysninger</td><td>Array</td><td>Array av språkversjonert tekst for tilleggsopplysninger.</td><td>1..*</td></tr>
+<tr><td>tilleggsopplysninger</td><td>Array</td><td>Array av språkversjonert tekst for tilleggsopplysninger.</td><td>0..*</td></tr>
 </table>
 
 <a name="lpomfagetkapittel"></a>
 #### 1.1.1. Om faget-kapittel
 
 ###### Beskrivelse 
-
 Korte beskrivelser av fagets relevans, verdier og prinsipper (disse opptrer som hvert sitt avsnitt i teksten under overskriften &quot;Fagets relevans og sentrale verdier&quot;), kjerneelementer, samt tverrfaglige temaer og grunnleggende ferdigheter &mdash; alle under kapittelet &quot;Om faget&quot;. 
 
 ###### Attributter, om-faget-kapittel
@@ -114,11 +113,7 @@ Korte beskrivelser av fagets relevans, verdier og prinsipper (disse opptrer som 
 
 <tr><td>overskrift</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Overskriftstekst til kapittelet <i>Om faget</i>.</td><td>1..*</td></tr>
 
-<tr><td><a href="#lpfagetsrelevansogverdier">fagets-relevans-og-verdier</a></td><td>Objekt</td><td>Består av avsnittene &quot;fagets-relevans&quot; og &quot;fverdier-og-prinsipper&quot; (se de to neste nedenfor).</td><td>1</td></tr>
-
-<tr><td><a href="#lpfagetsrelevans">fagets-relevans</a></td><td>Objekt</td><td>Beskriver på hvilke måter faget er relevant for den enkelte eleven eller lærlingen, og på hvilke måter faget er relevant i et bredt samfunns- og arbeidslivsperspektiv.</td><td>1</td></tr>
-
-<tr><td><a href="#lpverdiogprinsipper">verdier-og-prinsipper</a></td><td>Objekt</td><td>Beskriver hvordan verdier og prinsipper i overordnet del er synliggjort i faget.</td><td>1</td></tr>
+<tr><td><a href="#lpfagetsrelevansogverdier">fagets-relevans-og-verdier</a></td><td>Objekt</td><td>Består av avsnittene &quot;fagets-relevans&quot; og &quot;fverdier-og-prinsipper&quot;.</td><td>1</td></tr>
 
 <tr><td><a href="#lpkjerneelementerifaget">kjerneelementer-i-faget</a></td><td>Objekt</td><td>Beskriver de mest sentrale begrepene, kunnskapsområdene, tenkemåtene, metodene og uttrykksformene i faget.</td><td>1</td></tr>
 
@@ -203,7 +198,8 @@ Korte beskrivelser av fagets relevans, verdier og prinsipper (disse opptrer som 
 
 <a name="lptverrfagligetemaerifaget"></a>
 ##### 1.1.1.3. Tverrfaglige temaer i faget
-
+Tverrfaglige temaer er ordnet på følgende måte i læreplandokumentet:<br>
+Først et overskrifts-objekt for kapittelet i læreplanteksten, deretter et array av tekstobjekter for hvert tverrfaglig tema som forekommer i læreplanen. Hvert av disse tekstobjektene har hver sine referanser til respektive forekomster av den "globale" typen 'tverrfaglig_tema_lk20' (grep-type). Med andre ord – tekstobjektet i læreplanen handler om hvordan det aktuelle tverrfaglige temaet er løst i denne læreplanen, og peker videre til den generelle forekmsten av typen 'tverrfaglig_tema_lk20' (se <a href="https://data.udir.no/kl06/v201906/tverrfaglige-temaer-lk20">liste over forekomster</a>) som kan brukes av alle læreplaner som referanse. Dette er løst på samme måte for <a href="#lpgrunnleggendeferdigheterifaget">Grunnleggende ferdigheter</a>.
 ###### Attributter, tverrfaglige-temaer-i-faget
 
 <table>
@@ -211,10 +207,10 @@ Korte beskrivelser av fagets relevans, verdier og prinsipper (disse opptrer som 
 
 <tr><td>overskrift</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Overskriftstekst til seksjonen <i>Tverrfaglige temaer i faget.</i></td><td>1..*</td></tr>
 
-<tr><td><a href="#lptverrfagligetema">tverrfaglige-tema</a></td><td>Array</td><td>Beskriver og refererer til hvilke av de tre temaene <i>folkehelse og livsmestring</i>, <i>demokrati og medborgerskap</i> og <i>bærekraftig utvikling</i> som er aktuelle i faget.</td><td>0..*</td></tr>
+<tr><td><a href="#lptverrfagligetemaer">tverrfaglige-temaer</a></td><td>Array</td><td>Beskriver og refererer til hvilke av de tre tverrfaglige temaene <i>folkehelse og livsmestring</i>, <i>demokrati og medborgerskap</i> og <i>bærekraftig utvikling</i> som er aktuelle i faget.</td><td>0..*</td></tr>
 </table>
-
-<a name="lptverrfagligetema"></a>
+<comment>
+<a name="lptverrfagligetemaer"></a>
 ##### 1.1.1.3.1. Tverrfaglige temaer
 
 ###### Attributter, tverrfaglige-temaer
@@ -266,7 +262,7 @@ Korte beskrivelser av fagets relevans, verdier og prinsipper (disse opptrer som 
 
 ###### Beskrivelse 
 
-Kompetansemålene i faget beskriver hva eleven eller lærlingen skal mestre etter endt opplæring på bestemte årstrinn.
+Kompetansemålene i faget beskriver hvilken kompetanse en elev eller lærling skal ha oppnådd etter endt opplæring på et gitt nivå eller trinn.
 
 ###### Attributter, kompetansemaal-kapittel
 
