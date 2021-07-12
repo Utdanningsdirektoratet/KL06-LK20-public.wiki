@@ -297,34 +297,8 @@ Uttrykker hva elevene/lærlingene samlet sett skal vurderes etter. Utformes for 
 
 </table>
 
-<a name="lpetterfag"></a>
-##### 1.1.2.1.3. Etter fag
-
-###### Beskrivelse 
-
-...
-
-###### Attributter
-
-<table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
-
-<tr><td>kode</td><td>String</td><td>Lokalt unik identifikator for fag.</td><td>1</td></tr>
-
-<tr><td>uri</td><td>URI</td><td>Unik URL-basert identifikator for fag.</td><td>1</td></tr>
-
-<tr><td>url-data</td><td>URI</td><td>Unik URL-basert lenke til detaljert informasjon om fag.</td><td>1</td></tr>
-
-<tr><td>tittel</td><td>Array av <a href="#spraakversjonerttekst">Språkversjonert tekst</a></td><td>Tittel på fag.</td><td>1..*</td></tr>
-
-<tr><td>status</td><td>URI</td><td>Angir om fag er "publisert" (er gjeldende/gyldig) eller "utgått"..</td><td>1</td></tr>
-
-<tr><td>gyldighet</td><td><a href="#gyldighet">Gyldighet</a></td><td>...</td><td>1</td></tr>
-
-</table>
-
-<a name="lpvurderingkapittel"></a>
-#### 1.1.3. Vurdering kapittel
+<a name="lpvurderingsordningkapittel"></a>
+#### 1.1.3. Vurderingsordning-kapittel
 
 ###### Beskrivelse 
 
