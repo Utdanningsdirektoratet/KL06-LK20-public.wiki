@@ -21,7 +21,7 @@
 	* 	2.2. [Tidsstempel](#tidsstempel)
 	* 	2.3. [Språkversjonert tekst](#spraakversjonerttekst)
 	*	2.4. [Forskriftstekst](#forskriftstekst)
-	* 	2.5. [Referanse](#referanse)
+	* 	2.5. <a href="#referanse">Referanse]</a>
 	*  	2.6. [Gyldighet](#gyldighet)
 
 <a name="modeller"></a>
@@ -199,7 +199,7 @@ Korte beskrivelser av fagets relevans, verdier og prinsipper (disse opptrer som 
 <a name="lptverrfagligetemaerifaget"></a>
 ##### 1.1.1.3. Tverrfaglige temaer i faget
 Tverrfaglige temaer er ordnet på følgende måte i læreplandokumentet:<br>
-Først et overskrifts-objekt for kapittelet i læreplanteksten, deretter et array av tekstobjekter for hvert tverrfaglig tema som forekommer i læreplanen. Hvert av disse tekstobjektene har hver sine referanser til respektive forekomster av den "globale" typen 'tverrfaglig_tema_lk20' (grep-type). Med andre ord – tekstobjektet i læreplanen handler om hvordan det aktuelle tverrfaglige temaet er løst i denne læreplanen, og peker videre til den generelle forekmsten av typen 'tverrfaglig_tema_lk20' (se <a href="https://data.udir.no/kl06/v201906/tverrfaglige-temaer-lk20">liste over forekomster</a>) som kan brukes av alle læreplaner som referanse. Dette er løst på samme måte for <a href="#lpgrunnleggendeferdigheterifaget">Grunnleggende ferdigheter</a>.
+Først et overskriftsobjekt for kapittelet i læreplanteksten, deretter et array av tekstobjekter for hvert tverrfaglig tema som forekommer i læreplanen. Hvert av disse tekstobjektene har hver sine referanser til respektive forekomster av den "globale" typen 'tverrfaglig_tema_lk20' (grep-type). Med andre ord – tekstobjektet i læreplanen handler om hvordan det aktuelle tverrfaglige temaet er løst i denne læreplanen, og peker videre til den generelle forekmsten av typen 'tverrfaglig_tema_lk20' (se <a href="https://data.udir.no/kl06/v201906/tverrfaglige-temaer-lk20">liste over forekomster</a>) som kan brukes av alle læreplaner som referanse. Dette er løst på samme måte for <a href="#lpgrunnleggendeferdigheterifaget">Grunnleggende ferdigheter</a>.
 ###### Attributter, tverrfaglige-temaer-i-faget
 
 <table>
@@ -229,7 +229,8 @@ Først et overskrifts-objekt for kapittelet i læreplanteksten, deretter et arra
 
 <a name="lpgrunnleggendeferdigheterifaget"></a>
 ##### 1.1.1.4. Grunnleggende ferdigheter i faget
-
+Grunnleggende ferdigheter er ordnet på følgende måte i læreplandokumentet:<br>
+Først et overskriftsobjekt for kapittelet i læreplanteksten, deretter et array av tekstobjekter for hver grunnleggende ferdighet som forekommer i læreplanen. Hvert av disse tekstobjektene har hver sine referanser til respektive forekomster av den "globale" typen 'grunnleggende_ferdighet_lk20' (grep-type). Med andre ord – tekstobjektet i læreplanen handler om hvordan den aktuelle grunnleggende ferdigheten er løst i denne læreplanen, og peker videre til den generelle forekmsten av typen 'grunnleggende_ferdighet_lk20' (se <a href="https://data.udir.no/kl06/v201906/grunnleggende-ferdigheter-lk20">liste over forekomster</a>) som kan brukes av alle læreplaner som referanse. Dette er løst på samme måte for <a href="#lptverrfagligetemaer">Tverrfaglige temaer</a>.
 ###### Attributter, grunnleggende-ferdigheter-i-faget
 
 <table>
@@ -276,10 +277,8 @@ Kompetansemålene i faget beskriver hvilken kompetanse en elev eller lærling sk
 
 <a name="lpkompetansemaalsett"></a>
 ##### 1.1.2.1. Kompetansemålsett
-
 ###### Beskrivelse 
-
-Sett med kompetansemål gruppert etter bestemte årstrinn.
+Kompetansemålsett er et sett med kompetansemål som gjelder for et angitt sett med årstrinn eller nivå.
 
 ###### Attributter, kompetansemaalsett
 
