@@ -246,3 +246,24 @@ Beskriver hva eleven eller lærlingen skal mestre etter endt opplæring på best
 <tr><td>gyldighet</td><td><a href="#gyldighet">Gyldighet</a></td><td>...</td><td>1</td></tr>
 
 </table>
+
+
+<a name="lpfagspesifikkomtaleomvurdering"></a>
+##### 1.1.2.1.2. Fagspesifikk omtale om vurdering
+
+###### Beskrivelse 
+
+Uttrykker hva elevene/lærlingene samlet sett skal vurderes etter. Utformes for hvert trinn det er angitt kompetansemål for.
+
+###### Attributter
+
+<table>
+<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
+
+<tr><td>overskrift</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Overskriftstekst til <i>Fagspesifikk omtale om vurdering.</i></td><td>1..*</td></tr>
+
+<tr><td>beskrivelse</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>...</td><td>1..*</td></tr>
+
+<tr><td>forklaring</td><td>Array av <a href="#spraakversjonerttekst">Språkversjonert tekst</a></td><td>...</td><td>0..*</td></tr>
+
+</table>
