@@ -262,11 +262,9 @@ Først et overskriftsobjekt for kapittelet i læreplanteksten, deretter et array
 #### 1.1.2. Kompetansemål kapittel
 
 ###### Beskrivelse 
-
 Kompetansemålene i faget beskriver hvilken kompetanse en elev eller lærling skal ha oppnådd etter endt opplæring på et gitt nivå eller trinn.
 
 ###### Attributter, kompetansemaal-kapittel
-
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
 
@@ -276,85 +274,51 @@ Kompetansemålene i faget beskriver hvilken kompetanse en elev eller lærling sk
 </table>
 
 <a name="lpvurderingsordningkapittel"></a>
-#### 1.1.3. Vurderingsordning-kapittel
-
+#### 1.1.3.a Vurderingsordning-kapittel
 ###### Beskrivelse 
+Denne delen kommer ut i dataene på to ulike måter, men med prinipielt samme innhold. Den første varianten (denne) er den opprinnelige, mens den andre er beskrevet nedenfor (se [1.1.3.b Vurderingsordninger-kapittel](#lpvurderingsordningerkapittel)). Grunnen til at vi har to varianter, er at like etter at vi gikk ut med de første publiserte læreplanene i LK20, fikk vi pålegg om å dele opp teksten med overskrifter som støtter tilgjengelighetskrav. For ikke å bryte kontrakten i v201906, har vi derfor valgt å heller legge ut begge variantene. Den versjonen som støtter tilgjengelighetskrav er altså 1.1.3.b som er beskrevet nedenfor.
+
+Beskrivelse-objektet i vurderingsordning-kapittelet består av et språkversjonert array av forskriftstekst. Innholdet i "tekst": kan potensielt være delt opp i følgende fire &lt;p&gt;-avsnitt som handler om
+- standpunktvurdering
+- eksamen for elever
+- eksamen for privatister
+- sluttvurdering
+
 
 Sluttvurderingen omfatter trinn for standpunktvurdering, vurderingsuttrykk og eventuell eksamensordning for elever og fag- eller svenneprøve for lærlinger. Sluttvurderingen uttrykker også vurderingsuttrykk og eksamensordning for privatister i fag i videregående opplæring.
 
-**Læreplangruppene skal vurdere og komme med anbefalinger om sluttvurdering i faget innenfor rammene av dagens sluttvurderingsordninger.**
-
-###### Attributter
+**Vurderingsordningene er under revidering, og vi vil digitalisere  dette ytterligere (mer data-sentrisk og mindre prosa) når struktur og innhold er fastsatt**<br>
+Se også mer om vurdering under [Fagkoder](type_fagkode.md).
+###### Attributter, vurderingsordning-kapittel
 
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
 </table>
 
-<a name="kjerneelement"></a>
-### 1.2. Kjerneelement
 
-###### Beskrivelse
-...
+<a name="lpvurderingsordningerkapittel"></a>
+#### 1.1.3.a Vurderingsordninger-kapittel
+###### Beskrivelse 
+Denne delen kommer ut i dataene på to ulike måter, men med prinipielt samme innhold. Den nye varianten (denne) er bekrevet nedenfor, mens den opprinnelige er beskrevet i forrige avsnitt (se [1.1.3.a Vurderingsordning-kapittel](#lpvurderingsordningkapittel)). Grunnen til at vi har to varianter, er at like etter at vi gikk ut med de første publiserte læreplanene i LK20, fikk vi pålegg om å dele opp teksten med overskrifter som støtter tilgjengelighetskrav. For ikke å bryte kontrakten i v201906, har vi derfor valgt å heller legge ut begge variantene. Den versjonen som støtter tilgjengelighetskrav er altså denne som er beskrevet nedenfor.
 
-###### Attributter
+Beskrivelsen kan potensielt være delt opp i følgende fire språkversjonerte objekter (med hver sin overskrift og beskrivelse), der "overskrift" kan være:
+- Standpunktvurdering
+- Eksamen for elever
+- Eksamen for privatister
+- Sluttvurdering
+
+Sluttvurderingen omfatter trinn for standpunktvurdering, vurderingsuttrykk og eventuell eksamensordning for elever og fag- eller svenneprøve for lærlinger. Sluttvurderingen uttrykker også vurderingsuttrykk og eksamensordning for privatister i fag i videregående opplæring.
+###### Attributter, vurderingsordninger-kapittel
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
 </table>
 
-<a name="tverrfagligtema"></a>
-### 1.3. Tverrfaglig tema
+**Vurderingsordningene er under revidering, og vi vil digitalisere  dette ytterligere (mer data-sentrisk og mindre prosa) når struktur og innhold er fastsatt**<br>
+Se også mer om vurdering under [Fagkoder](type_fagkode.md).
 
-###### Beskrivelse
-...
 
-###### Attributter
-<table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
-</table>
 
-<a name="grunnleggendeferdighet"></a>
-### 1.4. Grunnleggende ferdighet
 
-###### Beskrivelse
-...
-
-###### Attributter
-<table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
-</table>
-
-<a name="kompetansemaalsett"></a>
-### 1.5. Kompetansemålsett
-
-###### Beskrivelse
-...
-
-###### Attributter
-<table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
-</table>
-
-<a name="kompetansemaal"></a>
-### 1.6. Kompetansemål
-
-###### Beskrivelse
-...
-
-###### Attributter
-<table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
-</table>
-
-<a name="verb"></a>
-### 1.7. Verb
-
-###### Beskrivelse
-...
-
-###### Attributter
-<table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
-</table>
 
 <a name="spesielledatatyperogregler"></a>
 ## 2. Spesielle datatyper, fellesklasser og regler
