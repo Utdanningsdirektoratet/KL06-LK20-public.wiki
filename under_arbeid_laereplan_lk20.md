@@ -19,10 +19,10 @@
 2. [Spesielle datatyper, fellesklasser og regler](#spesielledatatyperogregler)
 	*	2.1. [Språkkoder](#spraakkoder)
 	* 	2.2. [Tidsstempel](#tidsstempel)
-	* 	2.3. [Språkversjonert tekst](#spraakversjonerttekst)
-	*	2.4. [Forskriftstekst](#forskriftstekst)
-	* 	2.5. <a href="#referanse">Referanse]</a>
-	*  	2.6. [Gyldighet](#gyldighet)
+	* 	2.3. <a href="#spraakversjonerttekst">Språkversjonert tekst</a>
+	*	2.4. <a href="#forskriftstekst">Forskriftstekst</a>
+	* 	2.5. <a href="#referanse">Referanse</a>
+	*  	2.6. <a href="#gyldighet">Gyldighet</a>
 
 <a name="modeller"></a>
 ## 1. Modeller
