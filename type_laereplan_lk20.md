@@ -328,9 +328,9 @@ Sluttvurderingen omfatter trinn for standpunktvurdering, vurderingsuttrykk og ev
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
 
-<tr><td>overskrift</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Overskriftstekst til den aktuelle vurderingsordningen i kapittelet <i>Vurderingsordning</i>.</i></td><td>1..*</td></tr>
+<tr><td>overskrift</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Overskriftstekst til den aktuelle vurderingsordningen i kapittelet <i>Vurderingsordning</i>.</td><td>1..*</td></tr>
 
-<tr><td>beskrivelse</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Beskrivelse av den aktuelle vurderingsordningen.
+<tr><td>beskrivelse</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Beskrivelse av den aktuelle vurderingsordningen.</td><td>1..*</td></tr>
 </table>
 **Vurderingsordningene er under revidering, og vi vil digitalisere  dette ytterligere (mer data-sentrisk og mindre prosa) når struktur og innhold er fastsatt.**<br><br>
 Se også mer om vurdering under [Fagkoder](type_fagkode.md).
