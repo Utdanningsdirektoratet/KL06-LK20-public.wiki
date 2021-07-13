@@ -332,7 +332,7 @@ Sluttvurderingen omfatter trinn for standpunktvurdering, vurderingsuttrykk og ev
 
 <tr><td>beskrivelse</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Beskrivelse av den aktuelle vurderingsordningen.</td><td>1..*</td></tr>
 </table>
-**Vurderingsordningene er under revidering, og vi vil digitalisere  dette ytterligere (mer data-sentrisk og mindre prosa) når struktur og innhold er fastsatt.**<br><br>
+**Vurderingsordningene er under revidering, og vi vil digitalisere  dette ytterligere (mer data-sentrisk og mindre prosa) når struktur og innhold er fastsatt.** <br><br>
 Se også mer om vurdering under [Fagkoder](type_fagkode.md).
 
 
