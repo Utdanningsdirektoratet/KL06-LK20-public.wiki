@@ -270,13 +270,13 @@ Kompetansemålene i faget beskriver hvilken kompetanse en elev eller lærling sk
 
 <tr><td>overskrift</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Overskriftstekst til kapittelet <i>Kompetansemål</i>.</i></td><td>1..*</td></tr>
 
-<tr><td><a href="#lpkompetansemaalsett">kompetansemaalsett</a></td><td>Array av [referanser](#referanse)</td><td>sett med kompetansemål som gjelder for et angitt sett med årstrinn eller nivå</i></td><td>1..*</td></tr>
+<tr><td><a href="type_kompetansemaalsett_lk20">kompetansemaalsett</a></td><td>Array av <a href="#referanse">referanser</td><td>Sett med kompetansemål som gjelder for et angitt sett med årstrinn eller nivå</i></td><td>1..*</td></tr>
 </table>
 
 <a name="lpvurderingsordningkapittel"></a>
 #### 1.1.3.a Vurderingsordning-kapittel
 ###### Beskrivelse 
-Denne delen kommer ut i dataene på to ulike måter, men med prinsipielt samme innhold. Den første varianten (denne) er den opprinnelige, mens den andre er beskrevet nedenfor (se [1.1.3.b Vurderingsordninger-kapittel](#lpvurderingsordningerkapittel)). Grunnen til at vi har to varianter, er at like etter at vi gikk ut med de første publiserte læreplanene i LK20, fikk vi pålegg om å dele opp teksten med overskrifter som støtter tilgjengelighetskrav. For ikke å bryte kontrakten i v201906, har vi derfor valgt å heller legge ut begge variantene. Den versjonen som støtter tilgjengelighetskrav er altså 1.1.3.b som er beskrevet nedenfor.
+Denne delen kommer ut i dataene på to ulike måter, men med prinsipielt samme meningsinnhold. Den første varianten (denne) er den opprinnelige, mens den andre er beskrevet nedenfor (se [1.1.3.b Vurderingsordninger-kapittel](#lpvurderingsordningerkapittel)). Grunnen til at vi har to varianter, er at like etter at vi gikk ut med de første publiserte læreplanene i LK20, fikk vi pålegg om å dele opp teksten med overskrifter som støtter tilgjengelighetskrav. For ikke å bryte kontrakten i v201906, har vi derfor valgt å heller legge ut begge variantene. Den versjonen som støtter tilgjengelighetskrav er altså 1.1.3.b som er beskrevet nedenfor.
 
 Beskrivelse-objektet i vurderingsordning-kapittelet består av et språkversjonert array av forskriftstekst. Innholdet i "tekst": kan potensielt være delt opp i følgende fire &lt;p&gt;-avsnitt som handler om
 - standpunktvurdering
@@ -293,13 +293,17 @@ Se også mer om vurdering under [Fagkoder](type_fagkode.md).
 
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
+
+<tr><td>overskrift</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Overskriftstekst til kapittelet <i>Virderingsordning</i>.</i></td><td>1..*</td></tr>
+
+<tr><td>beskrivelse</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Beskrivelse av vurderingsordninger for de ulike målgruppene for faget.</td><td>1..*</td></tr>
 </table>
 
 
 <a name="lpvurderingsordningerkapittel"></a>
 #### 1.1.3.b Vurderingsordninger-kapittel
 ###### Beskrivelse 
-Denne delen kommer ut i dataene på to ulike måter, men med prisnipielt samme innhold. Den nye varianten (denne) er bekrevet nedenfor, mens den opprinnelige er beskrevet i forrige avsnitt (se [1.1.3.a Vurderingsordning-kapittel](#lpvurderingsordningkapittel)). Grunnen til at vi har to varianter, er at like etter at vi gikk ut med de første publiserte læreplanene i LK20, fikk vi pålegg om å dele opp teksten med overskrifter som støtter tilgjengelighetskrav. For ikke å bryte kontrakten i v201906, har vi derfor valgt å heller legge ut begge variantene. Den versjonen som støtter tilgjengelighetskrav er altså denne som er beskrevet nedenfor.
+Denne delen kommer ut i dataene på to ulike måter, men med prisnipielt samme meningsinnhold. Den nye varianten (denne) er bekrevet nedenfor, mens den opprinnelige er beskrevet i forrige avsnitt (se [1.1.3.a Vurderingsordning-kapittel](#lpvurderingsordningkapittel)). Grunnen til at vi har to varianter, er at like etter at vi gikk ut med de første publiserte læreplanene i LK20, fikk vi pålegg om å dele opp teksten med overskrifter som støtter tilgjengelighetskrav. For ikke å bryte kontrakten i v201906, har vi derfor valgt å heller legge ut begge variantene. Den versjonen som støtter tilgjengelighetskrav er altså denne som er beskrevet nedenfor.
 
 Beskrivelsen kan potensielt være delt opp i følgende fire språkversjonerte objekter (med hver sin overskrift og beskrivelse), der "overskrift" kan være:
 - Standpunktvurdering
@@ -311,8 +315,23 @@ Sluttvurderingen omfatter trinn for standpunktvurdering, vurderingsuttrykk og ev
 ###### Attributter, vurderingsordninger-kapittel
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
+
+<tr><td>overskrift</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Overskriftstekst til kapittelet <i>Vurderingsordning</i>.</i></td><td>1..*</td></tr>
+
+<tr><td>vurderingsordninger</td><td>Array av Vurderingsordninger (objekter)</a></td><td>Objektene i arrayet detaljeres videre i neste tabell (se <a href="#attributter-vurderingsordninger">Vurderingsordninger</a>)</td><td>1..*</td></tr>
 </table>
 
+
+<a name="lpvurderingsordninger"></a>
+#### 1.1.3.b.1 Vurderingsordninger
+###### Attributter, vurderingsordninger-kapittel
+<table>
+<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
+
+<tr><td>overskrift</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Overskriftstekst til den aktuelle vurderingsordningen i kapittelet <i>Vurderingsordning</i>.</i></td><td>1..*</td></tr>
+
+<tr><td>beskrivelse</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Beskrivelse av den aktuelle vurderingsordningen.
+</table>
 **Vurderingsordningene er under revidering, og vi vil digitalisere  dette ytterligere (mer data-sentrisk og mindre prosa) når struktur og innhold er fastsatt.**<br><br>
 Se også mer om vurdering under [Fagkoder](type_fagkode.md).
 
