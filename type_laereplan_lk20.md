@@ -318,7 +318,7 @@ Sluttvurderingen omfatter trinn for standpunktvurdering, vurderingsuttrykk og ev
 
 <tr><td>overskrift</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Overskriftstekst til kapittelet <i>Vurderingsordning</i>.</i></td><td>1..*</td></tr>
 
-<tr><td>vurderingsordninger</td><td>Array av Vurderingsordninger (objekter)</a></td><td>Objektene i arrayet detaljeres videre i neste tabell (se <a href="#attributter-vurderingsordninger">Vurderingsordninger</a>)</td><td>1..*</td></tr>
+<tr><td>vurderingsordninger</td><td>Array av <a href="#lpvurderingsordninger">Vurderingsordninger</a> (objekter)</a></td><td>Objektene i arrayet detaljeres videre i neste tabell.</td><td>1..*</td></tr>
 </table>
 
 
