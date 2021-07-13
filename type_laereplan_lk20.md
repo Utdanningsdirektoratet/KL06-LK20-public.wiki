@@ -324,7 +324,7 @@ Sluttvurderingen omfatter trinn for standpunktvurdering, vurderingsuttrykk og ev
 
 <a name="lpvurderingsordninger"></a>
 #### 1.1.3.b.1 Vurderingsordninger
-###### Attributter, vurderingsordninger-kapittel
+###### Attributter, vurderingsordninger
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
 
