@@ -284,7 +284,6 @@ Beskrivelse-objektet i vurderingsordning-kapittelet består av et språkversjone
 - eksamen for privatister
 - sluttvurdering
 
-
 Sluttvurderingen omfatter trinn for standpunktvurdering, vurderingsuttrykk og eventuell eksamensordning for elever og fag- eller svenneprøve for lærlinger. Sluttvurderingen uttrykker også vurderingsuttrykk og eksamensordning for privatister i fag i videregående opplæring.
 
 **Vurderingsordningene er under revidering, og vi vil digitalisere  dette ytterligere (mer data-sentrisk og mindre prosa) når struktur og innhold er fastsatt.**<br><br>
@@ -312,6 +311,7 @@ Beskrivelsen kan potensielt være delt opp i følgende fire språkversjonerte ob
 - Sluttvurdering
 
 Sluttvurderingen omfatter trinn for standpunktvurdering, vurderingsuttrykk og eventuell eksamensordning for elever og fag- eller svenneprøve for lærlinger. Sluttvurderingen uttrykker også vurderingsuttrykk og eksamensordning for privatister i fag i videregående opplæring.
+
 ###### Attributter, vurderingsordninger-kapittel
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
@@ -333,7 +333,14 @@ Sluttvurderingen omfatter trinn for standpunktvurdering, vurderingsuttrykk og ev
 <tr><td>beskrivelse</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Beskrivelse av den aktuelle vurderingsordningen.</td><td>1..*</td></tr>
 </table>
 
-**Vurderingsordningene er under revidering, og vi vil digitalisere  dette ytterligere (mer data-sentrisk og mindre prosa) når struktur og innhold er fastsatt.** <br><br>
+I "skrivende stund" er det ikke alle læreplaner som ennå har tatt i bruk denne varianten (variant b). I de tilfellene bør du bruke variant a. Men der variant b foreligger, anbefaler vi at du bruker denne, siden variant a ikke vedlikeholdes etter at variant b er tatt i bruk. 
+
+Vurderingsordningene er under revidering, og vi vil digitalisere  dette ytterligere (mer data-sentrisk og mindre prosa) når struktur og innhold er fastsatt.
+
+Ved en senere versjon av Grep-APIet, vil vi fase ut variant a og vi vil sannsynligvis beholde variant b, med de tilleggene som er resultatet av revisjonen av vurderingsordningene (om vi ikke må skrive om hele vurderings-kapittelet). Derfor – i de læreplanene der både variant a og variant b foreligger, anbefaler vi å bruke variant b.
+
+Ved RDF/SPARQL-bruk av dette kapittelet, er det foreløpig slik at vi kun eksponerer variant a. Vi har valgt å ikke gjøre noe med dette før vi får en mer digital versjon av vurderingsordningene. I RDF/SPARQL og annen datasentrisk bruk av Grep, er ikke prosa like viktig siden meningsinnholdet av denne delen er bedre uttrykt via data fra det administrative kodeverket (fagkoder, opplæringsfag, programområder som er relatert til læreplanen).
+
 Se også mer om vurdering under [Fagkoder](type_fagkode.md).
 
 
