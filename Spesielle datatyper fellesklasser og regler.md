@@ -1,0 +1,143 @@
+<a name="spesielledatatyperogregler"></a>
+## 2. Spesielle datatyper, fellesklasser og regler
+
+<a name="spraakkoder"></a>
+### 2.1. Språkkoder
+
+###### Beskrivelse
+Språkkoder er i henhold til ISO 639-2 og ISO 639-3, alfa-3-kode (tre bokstaver). 
+
+<a name="tidsstempel"></a>
+### 2.2. Tidsstempel
+
+###### Beskrivelse
+
+Tidsstempel er i henhold til ISO 8601 ("yyyy-mm-ddThh:mm:ss[.mmmmmmm]").
+
+<a name="spraakversjonerttekst"></a>
+### 2.3. Språkversjonert tekst
+
+###### Beskrivelse
+Språkversjonert tekst.
+
+###### Attributter
+<table>
+<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
+
+<tr><td>spraak</td><td>URI/String</td><td>...</td><td>1</td></tr>
+
+<tr><td>verdi</td><td>String</td><td>...</td><td>1</td></tr>
+</table>
+
+###### Eksempel
+```
+{
+	"spraak": "default",
+	"verdi": "Læreplan i matematikk fellesfag"
+}.
+{
+	"spraak": "http://data.udir.no/kl06/nob",
+	"verdi": "Læreplan i matematikk fellesfag"
+}
+```
+
+<a name="forskriftstekst"></a>
+### 2.4. Forskriftstekst
+
+###### Beskrivelse
+Språkversjonert forskriftstekst.<br>
+Det boolske attributtet (når det er satt til "true") angir at objektet det forekommer i har status som forskrift. Læreplanene i Kunnskapsløftet KL06 og LK20, samt LK06S og LK20S (samisk) har status som forskrift til Opplæringsloven. De tekstobjektene som ikke har denne merkingen, er ikke en del av forskriften, men er redaksjonell hjelp og støtte til å forså læreplanen. Disse har ikke merking med boolsk "false" – vi merker kun de objektene med boolsk "true".
+
+###### Attributter
+<table>
+<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
+
+<tr><td>tekst</td><td>Array av <a href="#spraakversjonerttekst">Språkversjonert tekst</a></td><td>...</td><td>1..*</td></tr>
+
+<tr><td>forskrift</td><td>Boolean</td><td>...</td><td>1</td></tr>
+</table>
+
+###### Eksempel
+```
+{
+	"tekst": [
+		{
+			"spraak": "default",
+			"verdi": "Læreplan i matematikk fellesfag"
+		},
+		{
+			"spraak": "http://data.udir.no/kl06/nob",
+			"verdi": "Læreplan i matematikk fellesfag"
+		}
+	],
+	"forskrift": true
+}
+```
+
+<a name="referanse"></a>
+### 2.5. Referanse
+
+###### Beskrivelse
+...
+
+###### Attributter
+<table>
+<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
+
+<tr><td>kode</td><td>String</td><td>Lokalt unik identifikator</td><td>1</td></tr>
+
+<tr><td>uri</td><td>URI</td><td>Unik URL-basert identifikator</td><td>1</td></tr>
+
+<tr><td>url-data</td><td>URI</td><td>Unik URL-basert lenke til detaljert informasjon</td><td>1</td></tr>
+
+<tr><td>tittel</td><td>Array av <a href="#spraakversjonerttekst">Språkversjonert tekst</a>/String</td><td>Tittel</td><td>1..*</td></tr>
+</table>
+
+###### Eksempel
+```
+{
+	"kode": "K1",
+	"uri": "http://test-psi.udir.no/kl06/K1",
+	"url-data": "http://test-data.udir.no/kl06/K1",
+	"tittel": [
+		{
+			"spraak": "default",
+			"verdi": "ordne og sortere gjenstandar ut frå ulike eigenskapar og diskutere om dette kan gjerast på fleire måtar"
+		},
+		{
+			"spraak": "http://test-data.udir.no/kl06/nob",
+			"verdi": "ordne og sortere gjenstandar ut frå ulike eigenskapar og diskutere om dette kan gjerast på fleire måtar"
+		}
+	]
+}
+
+{
+	"kode": "KE2",
+	"uri": "http://test-psi.udir.no/kl06/KE2",
+	"url-data": "http://test-data.udir.no/kl06/KE2",
+	"tittel": "Utforsking og problemløsing"
+}
+```
+
+<a name="gyldighet"></a>
+### 2.6. Gyldighet
+
+###### Beskrivelse
+... 
+
+###### Attributter
+<table>
+<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
+
+<tr><td>gyldig-fra</td><td><a href="#tidsstempel">Tidsstempel</a></td><td>...</td><td>1</td></tr>
+
+<tr><td>gyldig-til</td><td><a href="#tidsstempel">Tidsstempel</a></td><td>...</td><td>0..1</td></tr>
+</table>
+
+###### Eksempel
+```
+{
+	"gyldig-fra": "2015-08-01T00:00:00",
+	"gyldig-til": "2018-08-01T00:00:00"
+}
+```
