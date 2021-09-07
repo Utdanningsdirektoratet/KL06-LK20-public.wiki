@@ -18,9 +18,14 @@ _Skrive mer om {filter} og {format}_
 ## Lenke til Swagger-løsningen:
 - http://data.udir.no/kl06/swagger/v201906
 
-## GET requests:
+## GET-requests:
+> **Beskrivelse:**
+> - _Det som er skrevet i_ {krøllparanteser} _erstattes med en forekomst av det som nevnes der, inkludert krøllparantesen i seg selv._
+> - _{version} er versjonen du ønsker retur fra. Siste versjon er p.t. "201906"_
+> - _Det innskutte kulepunktet under hvert kulepunkt nevner vi forventet/lovlig verdi for {type}, f.eks "programomraade" eller "fagkode"._ 
+> - _{kode} er kode for en forekomst av typen som er lagt inn i {type}, f.eks. "NOR1211" hvis typen er "fagkode"_
 
-- {type}: kode for forekomst av typen som er lagt inn i {type}
+### Liste over GET-requests:
 - /kl06/v{version}/{type}/{kode}
    - type: _alle typer_
 - /kl06/v{version}/{type}/{kode}.{format}
