@@ -8,4 +8,4 @@ Vi har også en tilsvarende [wiki for RDF/SPARQL](https://github.com/Utdanningsd
 
 > Todo:
 > - _Lage custom høyremeny_
-> - _Flytte siden "spørsmål og svar" hit_
+> - _Flytte siden "[spørsmål og svar](https://www.udir.no/om-udir/data/kl06-grep/oss/)" hit_
