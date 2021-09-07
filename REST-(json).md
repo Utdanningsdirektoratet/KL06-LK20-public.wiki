@@ -3,7 +3,7 @@
 > - https://data.udir.no/kl06/v201906/laereplaner-lk20 for de nye planene (som gjelder fra 1.8.2020), og 
 > - https://data.udir.no/kl06/v201906/laereplaner for de som er av LK06-typen (de som var gyldig i perioden mellom 1.8.2006 og 31.07.2020).
 >
-> Se også listen over typer som kan listes nedenfor.
+> Se også [[liste-over-alle-typene-i-Grep]] for å finne alle tilgjengelige typer i Grep som du kan liste.
 
 For deg som har brukt, eller kjenner APIet vårt før "fagfornyelsen" kom, anbefaler vi å starte med den lille artikkelen _[[Hva er nytt med v201906]]_.
 
