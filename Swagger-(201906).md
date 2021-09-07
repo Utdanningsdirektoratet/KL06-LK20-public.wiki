@@ -10,6 +10,8 @@ Legg merke til forskjellen på forventet {type} i en URL-request, og "grep-type"
 
 Verdi for {type} i GET-requestene nedenfor, er grep-typen i plural form, f.eks "fagkoder". En forespørsel etter f.eks. /kl06/v201906/fagkoder, returnerer et array av alle fagkoder i Grep, men den samme forespørselen etterfulgt av f.eks. /NOR1211, gjør altså et oppslag på den gitte forekomsten av grep-typen "fagkode".
 
+Se også [[liste-over-alle-typene-i-Grep]]
+
 > _TODO:_
 _Skrive mer om {filter} og {format}_
 
