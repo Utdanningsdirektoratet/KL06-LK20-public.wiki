@@ -1,0 +1,47 @@
+> **Tips om læreplaner:**
+> Ta utgangspunkt i 
+> - https://data.udir.no/kl06/v201906/laereplaner-lk20 for de nye planene (som gjelder fra 1.8.2020), og 
+> - https://data.udir.no/kl06/v201906/laereplaner for de som er av LK06-typen (de som var gyldig i perioden mellom 1.8.2006 og 31.07.2020).
+>
+> Se også listen over typer som kan listes nedenfor.
+
+For deg som har brukt, eller kjenner APIet vårt før "fagfornyelsen" kom, anbefaler vi å starte med den lille artikkelen _[[Hva er nytt med v201906]]_.
+
+# Lister og oppslag av forekomster
+Lister er fine for å få tak i referanser til alle forekomster av de typene objekter vi tilbyr i Grep. Da kan du traversere videre for å få ut all informasjon som er tilgjengelig for en gitt forekomst i lista.
+
+**Listene har følgende URL-syntaks:**<br>
+`https://data.udir.no/kl06/v{versjon}/{type}`, for eksempel https://data.udir.no/kl06/v201906/fagkoder
+
+**Forekomst av en gitt type har følgende URL-syntaks:**<br>
+`https://data.udir.no/kl06/v{versjon}/{type}/{kode}`, for eksempel https://data.udir.no/kl06/v201906/fagkoder/NOR1204
+ 
+Legg merke til forskjellen på forventet {type} i en URL-request, og "grep-type" som er en attributt som finnes i alle forekomster.
+- **NOR1204** forekommer i arrayet http://data.udir.no/kl06/v201906/fagkoder (plur.)
+- **NOR1204** er av "grep-type": "http://psi.udir.no/ontologi/kl06/fagkode" (sing.)
+
+Verdi for {type} i GET-requestene for lister er "grep-typen" i plural form, f.eks "fagkoder". En forespørsel etter f.eks. /kl06/v201906/fagkoder, returnerer et array av alle fagkoder i Grep, men den samme forespørselen etterfulgt av f.eks. /NOR1204, gjør altså et oppslag på den gitte forekomsten av grep-typen "fagkode", som altså ligger i arrayet "fagkoder".
+
+Se også [[liste-over-alle-typene-i-Grep]] for å finne alle tilgjengelige typer i Grep som du kan liste.
+
+## Traversere videre fra lister:
+De dataene du får i json-objektene i arrayet er kun ment for referanser for videre traversering, og her er attributtet "url-data" veien for videre traversering.
+
+### Først litt om identifikatorer
+REST-API-ene våre viser ikke tydelig hva som er primær- eller fremmednøkler. Men alle elementene i Grep har fire ulike identifikatorer som kan brukes (og historisk har vært brukt) til ulike formål/settinger - og da som idetifikatorer (og kan dermed brukes som primærnøkler):
+
+Ta for eksempel fagkoden https://data.udir.no/kl06/v201906/fagkoder/NOR1204:
+- "id": "uuid:76ca56d2-6bcd-47ff-9d89-3d3f873df136" (UUID, globalt unik)
+- "kode": "NOR1204" (unik kode i Grep-sammenheng)
+- "uri": "http://psi.udir.no/kl06/NOR1204" (globalt unik, URL-basert identifikator, brukt i ontologi-sammenheng (resolver foreløpig ikke, men vi har planer for det))
+- "url-data": "https://data.udir.no/kl06/v201906/fagkoder/NOR1204" (globalt unik, URL-basert identifikator, brukt for oppslag (og traversering) av data som elementet har)
+
+I en REST-kontekst, anbefaler vi egenskapen "url-data". På den måten er det enklere å få tak i innholdet bak referansen, samtidig som den kan brukes som en identifikator. Vær likevel obs på at "url-data" er versjonsensitiv (se /v201906/ i stien). Vil du ha en permanent URL, bruk heller "uri" - men da er det en lengre vei for å slå opp dataene (på sikt vil det være mulig å slå opp "uri" for derfra å gå videre til "url-data"-verdien til et URI-oppslag).
+
+|`i` | For brukere av [SPARQL-tjenesten vår](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki), er det "uri" som er nøkkelen for videre traversering/spørring, ikke "url-data"|
+|-|:-|
+
+|`i` |For de som bruker koder fra Grep i arbeid med metadatatagging av læringsressurser etter [standarden NS4180](https://github.com/Utdanningsdirektoratet/ns4180), anbefaler vi å bruke "uri"-verdier, nettopp fordi de er (ikke permalenker, men) "permaidentifikatorer". Som nevnt over, har vi planer om også å få disse til å resolve.|
+|-|:-|
+
+ 
