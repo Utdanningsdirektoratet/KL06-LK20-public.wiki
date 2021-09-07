@@ -7,5 +7,5 @@ Vi har også en tilsvarende [wiki for RDF/SPARQL](https://github.com/Utdanningsd
 
 
 > Todo:
-> - _Lage custom høremeny_
+> - _Lage custom høyremeny_
 > - _Flytte siden "spørsmål og svar" hit_
