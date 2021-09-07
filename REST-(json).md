@@ -22,12 +22,12 @@ Legg merke til forskjellen på forventet {type} i en URL-request, og "grep-type"
 
 Verdi for {type} i GET-requestene for lister er "grep-typen" i plural form, f.eks "fagkoder". En forespørsel etter f.eks. /kl06/v201906/fagkoder, returnerer et array av alle fagkoder i Grep, men den samme forespørselen etterfulgt av f.eks. /NOR1204, gjør altså et oppslag på den gitte forekomsten av grep-typen "fagkode", som altså ligger i arrayet "fagkoder".
 
-Se også [[liste-over-alle-typene-i-Grep]] for å finne alle tilgjengelige typer i Grep som du kan liste.
-
 ## Traversere videre fra lister:
 De dataene du får i json-objektene i arrayet er kun ment for referanser for videre traversering, og her er attributtet "url-data" veien for videre traversering.
 
-### Først litt om identifikatorer
+Se [[liste-over-alle-typene-i-Grep]] for å finne alle tilgjengelige typer i Grep som du kan liste.
+
+### Litt om identifikatorer
 REST-API-ene våre viser ikke tydelig hva som er primær- eller fremmednøkler. Men alle elementene i Grep har fire ulike identifikatorer som kan brukes (og historisk har vært brukt) til ulike formål/settinger - og da som idetifikatorer (og kan dermed brukes som primærnøkler):
 
 Ta for eksempel fagkoden https://data.udir.no/kl06/v201906/fagkoder/NOR1204:
