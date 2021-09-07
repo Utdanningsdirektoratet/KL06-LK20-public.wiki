@@ -1,4 +1,3 @@
-# Hva er nytt med v201906?
 - **Vi har alltid med både versjon og type i URL:**<br>
 `data.udir.no/kl06/<versjon>/<type>/<kode>`<br>(eksempel: http://data.udir.no/kl06/v201906/laereplaner-lk20/NOR01-06)
 - **Vi har fått egne LK20-typer:**<br>
