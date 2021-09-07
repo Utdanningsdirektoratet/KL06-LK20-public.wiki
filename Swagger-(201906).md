@@ -18,8 +18,8 @@ _Skrive mer om {filter} og {format}_
 ## Lenke til Swagger-løsningen:
 - http://data.udir.no/kl06/swagger/v201906
 
-## Beskrivelse av GET requests
-### Felles for alle
+## GET requests:
+
 - {type}: kode for forekomst av typen som er lagt inn i {type}
 - /kl06/v{version}/{type}/{kode}
    - type: _alle typer_
