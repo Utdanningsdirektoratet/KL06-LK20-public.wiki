@@ -1,12 +1,9 @@
 - [[Home]]
-- [[Hva er nytt med v201906]]
-   - [[Om forrige versjon (v201802)]]
-- [[API]]
-   - [[REST (json)]]
-   - [[Swagger (201906)]]
-   - _[SPARQL-API](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#endepunkt-for-maskiner) (i egen SPARQL-wiki)_
+- [[Hva er nytt med v201906]]<br>- [[Om forrige versjon (v201802)]]
+- [[Videreutvikling]]
+- [[API]]<br>- [[REST (json)]]<br>- [[Swagger (201906)]]<br>- _[SPARQL-API](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#endepunkt-for-maskiner) (i egen SPARQL-wiki)_
 - [[Liste over alle typene i Grep]]
 - [[Mer i dybden]]
 - [[Ofte stilte spørsmål]]
 
-- [[Ta kontakt med oss]]<br>- på [e-post](mailto:teknisk.grep@udir.no) og<br>- [Slack](https://join.slack.com/t/data-udir-no-kl06/shared_invite/zt-6i746mfa-9UZ66SuquKrFYEvWvK~0Eg)
+- [[Ta kontakt med oss]]<br>- [e-post](mailto:teknisk.grep@udir.no)<br>- [Slack](https://join.slack.com/t/data-udir-no-kl06/shared_invite/zt-6i746mfa-9UZ66SuquKrFYEvWvK~0Eg)
