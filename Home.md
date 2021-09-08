@@ -25,5 +25,4 @@ I tida framover vil vi mellom alle oppgavene forsøke å samle og flytte [dokume
 
 
 > Todo:
-> - _Lage custom høyremeny_
 > - _Flytte siden "[spørsmål og svar](https://www.udir.no/om-udir/data/kl06-grep/oss/)" hit_
