@@ -1,4 +1,4 @@
-# Cheat list for Swagger-løsningen vår
+# Cheat sheet for Swagger-løsningen vår
 
 > Denne artikkelen er under arbeid. Foreslå gjerne endringer og forbedringer
 
