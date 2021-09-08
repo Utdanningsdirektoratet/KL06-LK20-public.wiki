@@ -1,4 +1,4 @@
-- [[Home]]
+- [[Home]] (forsiden)
 - [[Hva er nytt med v201906]]<br>- [[Om forrige versjon (v201802)]]
 - [[Videreutvikling]]
 - [[API]]<br>- [[REST (json)]]<br>- [[Swagger (201906)]]<br>- _[SPARQL-API](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#endepunkt-for-maskiner) (i egen SPARQL-wiki)_
