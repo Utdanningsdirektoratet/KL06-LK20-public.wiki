@@ -1,0 +1,4 @@
+- [[Spesielle datatyper fellesklasser og regler]]
+- [[type_laereplan_lk20]]
+- [[type_kompetansemaalsett_lk20]]
+- [[type_flere_typer_mellomlagring]]
