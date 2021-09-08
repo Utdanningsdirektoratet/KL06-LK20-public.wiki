@@ -4,7 +4,7 @@ Grep er den nasjonale databasen for fag, læreplaner og opplæringstilbud i grun
 > Grep er ikke et eget nettsted, men en database som nettjenester og andre kan hente data fra, og presentere videre for sluttbrukere. Eksempler på dette er [direktoratets egne presentasjon av innholdet](https://www.udir.no/laring-og-trivsel/lareplanverket/), og [vilbli.no](https://www.vilbli.no), som er en ekstern tjeneste. På den måten er vi vår egen datakonsument på linje med hvem som helst av våre eksterne brukere.
 
 ## Dokumentasjonen er fordelt på to github-wikier
-- **Denne** som handler om det vi ofte refererer til som "det vanlige APIet"
+- **[Denne]()** som handler om det vi ofte refererer til som "det vanlige APIet"
 - **[SPARQL](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki)** som egentlig handler om de samme dataene som i REST, men her som RDF/SPARQL (semantisk graf-søk)
 Vi har valgt å skille disse to siden de representerer to ganske forskjellige måter å behandle dataene på.
 
