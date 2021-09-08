@@ -2,4 +2,4 @@
 - [teknisk.grep@udir.no](mailto:teknisk.grep@udir.no)
 ## Slack
 Høsten 2018 inviterte vi brukerne (datakonsumentene) våre til et møte der vi informerte om endringene API-et vårt i forbindelse med fagfornyelsen. Dette kunngjorde vi via Twitter-kanalen vår, siden vi ikke fører noe kartotek over brukerne våre. I dette møtet (som ble holdt 30.11.2018) ble vi enige om at vi skulle opprette en Slack-kanal der vi kunne holde kontakt underveis. Her er formålet at vi informerer og svarer på spørsmål fra brukerne våre, og at spørsmål og svar kan bli til felles nytte. Kanalen har også en egen bolk med [#varslinger](https://data-udir-no-kl06.slack.com/archives/CEK0XT708) der vi varsler om endringer og hendelser.
-- [Slack (invitasjonslenke)](https://join.slack.com/t/data-udir-no-kl06/shared_invite/zt-6i746mfa-9UZ66SuquKrFYEvWvK~0Eg)
+- [Slack](https://join.slack.com/t/data-udir-no-kl06/shared_invite/zt-6i746mfa-9UZ66SuquKrFYEvWvK~0Eg) (invitasjonslenke)
