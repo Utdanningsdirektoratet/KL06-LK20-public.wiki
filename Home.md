@@ -15,14 +15,3 @@ I tillegg er du velkommen til å bruke [den åpne Slack-kanalen vår](https://jo
 Denne versjonen inkluderer både de gamle læreplanene i LK06 og de nye som kom med LK20 (også kalt fagfornyelsen), samt øvrig kodeverk for både LK06 og LK20. For den forrige versjonen som kun har LK06-innhold, se [dokumentasjonen om v201802](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Om-forrige-versjon-(v201802)).
 
 > [[KL06, LK06 og LK20 – hva er greia???]]
-
-## 
-
-**2021-07-05:**<br>
-I tida framover vil vi mellom alle oppgavene forsøke å samle og flytte [dokumentasjonen til Greps åpne REST-API](https://www.udir.no/om-udir/data/kl06-grep/) til denne wikien. Vi bygger først opp litt volum før vi organiserer innholdet i en oversiktlig "custom sidebar" i høyremenyen, samt lager en oversikt á la "Start her". Vi kunngjør med  trompeter og basuner når vi føler oss klare 
-
-
-
-
-> Todo:
-> - _Flytte siden "[spørsmål og svar](https://www.udir.no/om-udir/data/kl06-grep/oss/)" hit_
