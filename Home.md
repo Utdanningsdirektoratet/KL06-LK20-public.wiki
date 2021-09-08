@@ -5,7 +5,8 @@
 
 ## Dokumentasjonen er fordelt på to github-wikier
 - **[Denne]()** som handler om det vi ofte refererer til som "det vanlige APIet"
-- **[SPARQL](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki)** som egentlig handler om de samme dataene som i REST, men her som RDF/SPARQL (semantisk graf-søk)
+- **[SPARQL](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki)** som handler om de samme dataene som i REST, men her som RDF/SPARQL (semantisk graf-søk).
+
 Vi har valgt å skille disse to siden de representerer to ganske forskjellige måter å behandle dataene på.
 
 I tillegg er du velkommen til å bruke [den åpne Slack-kanalen vår](https://join.slack.com/t/data-udir-no-kl06/shared_invite/zt-6i746mfa-9UZ66SuquKrFYEvWvK~0Eg). Her kan du følge med på varslinger, samt stille spørsmål.
