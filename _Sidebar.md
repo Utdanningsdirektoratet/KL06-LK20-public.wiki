@@ -9,6 +9,4 @@
 - [[Mer i dybden]]
 - [[Ofte stilte spørsmål]]
 
-- [[Ta kontakt med oss]]
-   - [e-post](mailto:teknisk.grep@udir.no)
-   - [Slack](https://join.slack.com/t/data-udir-no-kl06/shared_invite/zt-6i746mfa-9UZ66SuquKrFYEvWvK~0Eg)
+- [[Ta kontakt med oss]]<br>- på [e-post](mailto:teknisk.grep@udir.no) og<br>- [Slack](https://join.slack.com/t/data-udir-no-kl06/shared_invite/zt-6i746mfa-9UZ66SuquKrFYEvWvK~0Eg)
