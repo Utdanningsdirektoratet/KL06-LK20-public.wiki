@@ -3,7 +3,7 @@
 - [[Videreutvikling]]
 - **[[API]]**<br>- [[REST (json)]]<br>- [[Swagger (201906)]]<br>- _[SPARQL-API](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#endepunkt-for-maskiner) (i egen SPARQL-wiki)_
 - [[Liste over alle typene i Grep]]
-- [[Mer i dybden]]
+- [[Mer i dybden]] (på utvalgte temaer)
 - [[Ofte stilte spørsmål]]
 
 - [[Ta kontakt med oss]]<br>- [e-post](mailto:teknisk.grep@udir.no)<br>- [Slack](https://join.slack.com/t/data-udir-no-kl06/shared_invite/zt-6i746mfa-9UZ66SuquKrFYEvWvK~0Eg)
