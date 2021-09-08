@@ -5,5 +5,5 @@
    - [[REST (json)]]
    - [[Swagger (201906)]]
    - _[SPARQL-API](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#endepunkt-for-maskiner) (i egen SPARQL-wiki)_
-- [[liste over alle typene i Grep]]
+- [[Liste over alle typene i Grep]]
 - [[Mer i dybden]]
