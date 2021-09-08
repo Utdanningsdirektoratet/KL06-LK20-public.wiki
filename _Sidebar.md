@@ -6,9 +6,4 @@
    - [[Swagger (201906)]]
    - _[SPARQL-API](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#endepunkt-for-maskiner) (i egen SPARQL-wiki)_
 - [[liste over alle typene i Grep]]
-
 - [[Mer i dybden]]
-   - [[Spesielle datatyper fellesklasser og regler]]
-   - [[type_laereplan_lk20]]
-   - [[type_kompetansemaalsett_lk20]]
-   - [[type_flere_typer_mellomlagring]]
