@@ -4,7 +4,7 @@ Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke di
 
 - [[Dump av json og json-ld]] (påbegynt)
 - [[URI-oppslag]] (påbegynt)
-- [[Ontologi/Terminologi med definisjoner]]
+- [[Ontologi/Terminologi med definisjoner]] (under planlegging)
 - [[Mapping av kompetansemål mellom gammel og ny laereplan_lk20]] (før revisjon av LK20-planer)
 
 
