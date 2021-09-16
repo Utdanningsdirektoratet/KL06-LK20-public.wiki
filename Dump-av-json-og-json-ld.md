@@ -1,4 +1,6 @@
-> <strong>Vår referanse:</strong> GREPF-1250<br><strong>Status:</strong> Under arbeid (ikke satt i produksjon)
+> <strong>Vår referanse:</strong> GREPF-1250<br>
+> <strong>Status:</strong> Under arbeid (ikke satt i produksjon)<br>
+> <strong>NB:</strong> Beskrivelsene nedenfor kan avvike fra den endelige løsningen
 
 ## Brukerhistorie
 Som ekstern bruker ønsker jeg å kunne laste ned dump av hele Grep slik det tilbys gjennom API for å unngå traversering over nett når jeg uansett ønsker hele datasettet.
