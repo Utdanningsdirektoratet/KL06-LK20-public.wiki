@@ -1,4 +1,7 @@
-> <strong>Vår referanse:</strong> GREPF-984<br><strong>Status:</strong> Under arbeid (ikke satt i produksjon)
+Denne siden er en del av [[Videreutvikling]]
+> <strong>Vår referanse:</strong> GREPF-984<br>
+> <strong>Status:</strong> Under arbeid (ikke satt i produksjon)<br>
+> <strong>NB:</strong> Beskrivelsene nedenfor kan avvike fra den endelige løsningen
 
 ## Brukerhistorie
 Som ekstern bruker ønsker jeg å svar på url'er av typen `https://psi.udir.no/kl06/<kode>` som er verdier som ligger i attributtet `uri:` i API'et. Før v201906, var dette tilgjengelig (se faksimile nedenfor).<br>
