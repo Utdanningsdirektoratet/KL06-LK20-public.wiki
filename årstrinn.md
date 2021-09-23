@@ -7,7 +7,7 @@ Utdanningsnivå som angir progresjon i det 13-årige utdanningsløpet
   - **url-data** etter formen: "https:\/\/data.udir.no/kl06/v201906/aarstrinn/\<en gitt "kode"\>"
   - **uri** etter formen: "http:\/\/psi.udir.no/kl06/\<en gitt "kode"\>
 
-__Merk at du kan bruke verdiene til både "url-data" og "uri" som globalt unike identifikatorer, ikke bare "id". Vi anbefaler uri, siden den er _versjonsagnostisk_.
+Merk at du kan bruke verdiene til både "url-data" og "uri" som globalt unike identifikatorer, ikke bare "id". Vi anbefaler uri, siden den er _versjonsagnostisk_.
 
 ### Verdt å merke seg:
 - liten forbokstav
