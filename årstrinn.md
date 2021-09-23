@@ -1,6 +1,8 @@
 > Denne siden er en del av [[Ordliste]]
-## Definisjon:
-Utdanningsnivå som angir progresjon i det 13-årige utdanningsløpet
+## Definisjon | Definition
+-  @nob: _Utdanningsnivå som angir progresjon i det 13-årige utdanningsløpet_
+- @eng: "year-level": _Educational level indicating progression for the the thirteen years of primary and secondary education_
+
 ### "aarstrinn" i Grep
 - "aarstrinn" er en egen type (grep-type) i datamodellen vår med URIen: "http://psi.udir.no/ontologi/kl06/aarstrinn"
 - liste over årstrinn: https://data.udir.no/kl06/v201906/aarstrinn
