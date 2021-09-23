@@ -4,3 +4,5 @@ Vi beholder likevel koden som en forekomst av et felles vokabular, i tilfeller d
 paraplybetegnelse på opplæringen som skjer etter det tredje året i VGO.
 
 Vi har flere tilfeller av slike metadata som vi ikke bruker selv (og som ikke er koblet opp mot resten), men som det likevel er naturlig at det er Grep som er autorativ kilde for. Ett eksempel er grep-typen "[[karakter|http://data.udir.no/kl06/v201906/karakterer]]". Denne brukes av skoleadministrative systemer som et felles vokabular for karakterer (med verdier som "FRITATT", "FEM", "BESTÅTT MEGET GODT", "IKKE VURDERINGSGRUNNLAG" osv.
+
+> Se også ordlisteartikkelen "[[Årstrinn]]"
