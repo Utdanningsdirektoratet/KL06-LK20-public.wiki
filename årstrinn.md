@@ -11,7 +11,7 @@ Merk at du kan bruke verdiene til både "url-data" og "uri" som globalt unike id
 
 ### Verdt å merke seg:
 - liten forbokstav
-  - vg1, vg2 og vg3 skal skrives med liten forbokstav (se https://www.sprakradet.no/sprakhjelp/Skriveregler/Stor_eller_liten_forbokstav/ der forkortelsene for årstrinnene i videgående opplæring er nevnt). Vi (og vi tror hele sektoren vår) har skrevet dette feil i helt siden 2006, men vi har nå valgt å følge Språkrådets anbefaling. Stor forbokstav kan forekomme i historiske dokumenter fra Udir, men kodeverket i Grep er endret til å følge anbefalingen. Se egenskapen "kortform" for et gitt årstrinn (f.eks https://data.udir.no/kl06/v201906/aarstrinn/vg3)
+  - Forkortelsene/kortformene "vg1", "vg2" og "vg3" skal skrives med liten forbokstav (se https://www.sprakradet.no/sprakhjelp/Skriveregler/Stor_eller_liten_forbokstav/ der forkortelsene for årstrinnene i videgående opplæring er nevnt). Vi (og vi tror hele sektoren vår) har skrevet dette feil i helt siden 2006, men vi har nå valgt å følge Språkrådets anbefaling. Stor forbokstav kan forekomme i historiske dokumenter fra Udir, men kodeverket i Grep er endret til å følge anbefalingen. Se egenskapen "kortform" for et gitt årstrinn (f.eks https://data.udir.no/kl06/v201906/aarstrinn/vg3)
 - Merk at årstrinn er et nivå i utdanningen, slik det er nevnt i definisjonen over, og at det ikke nødvendigvis angir hvilket år en elev/lærling/lærekandidat er i utdanningsløpet. Det viktigste eksempelet er vg3 som kan tas over flere år. Men det er fortsatt vg3.
 
 #### Spesielt om grunnskolen
