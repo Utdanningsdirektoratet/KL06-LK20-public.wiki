@@ -1,3 +1,4 @@
+- [[Om bruken av vg4 som årstrinn]]
 - [[Spesielle datatyper fellesklasser og regler]]
 - [[type_laereplan_lk20]]
 - [[type_kompetansemaalsett_lk20]]
