@@ -1,2 +1,8 @@
 > <strong>NB:</strong> Denne artikkelen er under arbeid
 
+16\. desember 2020, publiserte vi koden "[[vg4|https://data.udir.no/kl06/v201906/aarstrinn/aarstrinn_vg4]]" som en forekomst av [[grep-typen "aarstrinn"|https://data.udir.no/kl06/v201906/aarstrinn/]], siden det lå an til at denne skulle brukes i tilknytning til tilbudsstrukturen. Men i et brev fra Kunnskapsdepartementet (KD) sommeren 2021, kom KD fram til at de likevel ikke ønsket dette. Dette, blant annet for å ikke skape et inntrykk av at vg4 er et eget nivå over vg3, og for å tydeliggjøre at det er forskjell på nivå og antall år i utdanningen. I følge KD skal altså vg4 ikke brukes som uttrykk knyttet til gjeldende tilbudsstruktur. Koden vil derfor ikke bli benyttet av oss i Grep, knyttet til den offisielle tilbudsstrukturen for videregående opplæring.
+
+Vi beholder likevel koden som en forekomst av et felles vokabular, i tilfeller der andre systemer ønsker en praktisk 
+paraplybetegnelse på opplæringen som skjer etter det tredje året i VGO.
+
+Vi har flere tilfeller av slike metadata som vi ikke bruker selv (og som ikke er koblet opp mot resten), men som det likevel er naturlig at det er Grep som er autorativ kilde for. Ett eksempel er grep-typen "[[karakter|http://data.udir.no/kl06/v201906/karakterer]]". Denne brukes av skoleadministrative systemer som et felles vokabular for karakterer (med verdier som "FRITATT", "FEM", "BESTÅTT MEGET GODT", "IKKE VURDERINGSGRUNNLAG" osv.
