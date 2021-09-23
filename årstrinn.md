@@ -15,7 +15,7 @@ Merk at du kan bruke verdiene til både "url-data" og "uri" som globalt unike id
 - Merk at årstrinn er et nivå i utdanningen, slik det er nevnt i definisjonen over, og at det ikke nødvendigvis angir hvilket år en elev/lærling/lærekandidat er i utdanningsløpet. Det viktigste eksempelet er vg3 som kan tas over flere år. Men det er fortsatt vg3.
 
 #### Spesielt om grunnskolen
-- Du vil ikke finne begreper som "barneskole" (med "småskoletrinn", "mellomtrinn") og "ungdomstrinn" i det formelle kodeverket fra Grep.
+Du vil ikke finne begreper som "barneskole" (med "småskoletrinn", "mellomtrinn") og "ungdomstrinn" i det formelle kodeverket fra Grep.
 
 #### Spesielt for yrkesfagene
 I yrkesfagene omtaler man gjerne strukturen for et flerårig vg3 med betegnelsen 2+2 og 3+2 osv. Dette kan forklares slik: <br>[antall år i skole]+[antall år i bedrift]<br>
