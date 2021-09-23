@@ -1,5 +1,3 @@
-> <strong>NB:</strong> Denne artikkelen er under arbeid
-
 16\. desember 2020, publiserte vi koden "[[vg4|https://data.udir.no/kl06/v201906/aarstrinn/aarstrinn_vg4]]" som en forekomst av [[grep-typen "aarstrinn"|https://data.udir.no/kl06/v201906/aarstrinn/]], siden det lå an til at denne skulle brukes i tilknytning til tilbudsstrukturen. Men i et brev fra Kunnskapsdepartementet (KD) sommeren 2021, kom KD fram til at de likevel ikke ønsket dette. Dette, blant annet for å ikke skape et inntrykk av at vg4 er et eget nivå over vg3, og for å tydeliggjøre at det er forskjell på nivå og antall år i utdanningen. I følge KD skal altså vg4 ikke brukes som uttrykk knyttet til gjeldende tilbudsstruktur. Koden vil derfor ikke bli benyttet av oss i Grep, knyttet til den offisielle tilbudsstrukturen for videregående opplæring.
 
 Vi beholder likevel koden som en forekomst av et felles vokabular, i tilfeller der andre systemer ønsker en praktisk 
