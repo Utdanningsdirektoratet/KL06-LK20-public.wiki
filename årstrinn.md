@@ -1,3 +1,4 @@
+> Denne siden er en del av [[Ordliste]]
 ## Definisjon:
 Utdanningsnivå som angir progresjon i det 13-årige utdanningsløpet
 ### "aarstrinn" i Grep
