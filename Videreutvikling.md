@@ -4,7 +4,7 @@ Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke di
 
 - [[Dump av json og json-ld]] (påbegynt)
 - [[URI-oppslag]] (påbegynt)
-- [[Ontologi/Terminologi med definisjoner]] (under fundering/planlegging - mulig vi går for [SKOS](https://data.norge.no/specification/skos-ap-no-begrep/))
+- [[Ontologi/Terminologi med definisjoner]] (under fundering/planlegging. Fullt mulig vi går for [SKOS](https://data.norge.no/specification/skos-ap-no-begrep/))
 - [[Mapping av kompetansemål mellom gammel og ny laereplan_lk20]] (før første tilfelle av revisjon av LK20-planer)
 
 
