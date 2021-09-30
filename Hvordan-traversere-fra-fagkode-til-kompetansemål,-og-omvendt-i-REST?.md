@@ -18,7 +18,7 @@ Se kapittelet [Litt om identifikatorer](https://github.com/Utdanningsdirektorate
 Hvis du bruker Swagger, har du f.eks en "Request URL" som ser slik ut:
 https://prod-grep4-rest.azurewebsites.net/v201906/opplaeringsfag
 eller hvis du slår opp direkte i https://data.udir.no/kl06/v201906/opplaeringsfag,
-får du opp et array av (i dette tilfellet) 'opplaeringsfag'. Men dette arrayet inneholder ikke alt som de enkelte opplæringsfagene har. Du må slå opp de enkelte for å se alle dataene/egenskapene.
+får du opp et array av (i dette tilfellet) 'opplaeringsfag'. Men dette arrayet inneholder ikke alt som de enkelte [[opplæringsfagene|Opplæringsfag]] har. Du må slå opp de enkelte for å se alle dataene/egenskapene.
 
 Hvis du slår opp en av forekomstene du fikk i "Request URL", f.eks. https://data.udir.no/kl06/v201906/opplaeringsfag/NOR1Z44, vil du se at den har egenskapen 'fagkode-referanser'.
 
