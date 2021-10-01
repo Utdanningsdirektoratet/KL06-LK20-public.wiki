@@ -7,6 +7,10 @@
 -  @nob: "kompetansemaalsett_lk20": _Et sett med kompetansemål som gjelder for et angitt sett med trinn eller nivå_
 - @eng: "competence_aim_set_lk20": _A set of competence aims that applies to a specified set of steps or levels_
 
+## Koder for kompetansemålsett
+- Mønster for LK06: KMS<løpenummer>, f.eks. KMS123 (KMS er her forkortelse for kompetansemålsett)
+- Mønster for LK20: KV<løpenummer>, f.eks. KV1 (KV er her forkortelse for kapittelet "Kompetansemål og vurdering" i læreplanen)
+
 ### "kompetansemaalsett" eller "kompetansemaalsett_lk20 i Grep
 - "kompetansemaalsett" er en egen type (grep-type) i datamodellen vår med URIen: "http://psi.udir.no/ontologi/kl06/kompetansemaalsett" (i LK06-læreplaner)
 - "kompetansemaalsett_lk20" er en egen type (grep-type) i datamodellen vår med URIen: "http://psi.udir.no/ontologi/kl06/kompetansemaalsett_lk20" (i LK20-læreplaner)
@@ -22,7 +26,7 @@ Legg spesielt merke til forskjellen i definisjonen til henholdsvis LK06- og LK20
 
 I praktiske anvendelser er det likevel mange av våre datakonsumenter som strukturerer [[kompetansemaal_lk20]] under de nye elementene som laereplan_lk20 har; [[kjerneelement_lk20]], [[tverrfaglig_tema_lk20]] og [[grunnleggende_ferdighet_lk20]].
 
-Kompetansemålsett er ikke et offisielt begrep i Kunnskapsløftet, men et konsept vi i Grep-teamet har oppfunnet/konstruert for å kunne bruke det som et strukturelt "lim" i datamodellen. Kort sagt limer det sammen læreplan-sfæren med det administrative kodeverket, slikt som tilbudsstrukturen (utdanningsprogram og programområder), fagkoder og vitnemålsmerknader. Denne limefunksjonen har kompetansemålsett sammen med [[opplaeringsfag]].
+Kompetansemålsett er ikke et offisielt begrep i Kunnskapsløftet, men et konsept vi i Grep-teamet har oppfunnet/konstruert for å kunne bruke det som et strukturelt "lim" i datamodellen. Kort sagt limer det sammen læreplan-sfæren med det administrative kodeverket, slikt som tilbudsstrukturen (utdanningsprogram og programområder), fagkoder og vitnemålsmerknader. Denne limefunksjonen har kompetansemålsett sammen med [[opplaeringsfag|opplæringsfag]].
 
 #### 
 
