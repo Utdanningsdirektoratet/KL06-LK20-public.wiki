@@ -12,6 +12,11 @@
 
 Merk at du kan bruke verdiene til både "url-data" og "uri" som globalt unike identifikatorer, ikke bare "id". Vi anbefaler "uri", siden den er _versjonsagnostisk_.
 
+## Koder for opplæringsfag:
+- Mønster: ABCnZnn der ABC som regel er de tre første posisjonene (stamkoden) for tilhørende læreplankode, og n er et tall, f.eks. NOR1Z42
+- Brukes både i LK06- og LK20-sammenheng
+- Kodene kalles ofte internt for Z-koder på grunn av bokstaven Z i 5.-posisjonen i koden. De gjelder for "kompetansemålZett" (se definisjonen over). Litt gøy må vi i få ha det også ;-)
+
 ### Verdt å merke seg:
 Opplæringsfag er ikke et offisielt begrep i Kunnskapsløftet, men et konsept vi i Grep-teamet har oppfunnet/konstruert for å kunne bruke det som et strukturelt "lim" i datamodellen. Kort sagt limer det sammen læreplan-sfæren med det administrative kodeverket, slikt som tilbudsstrukturen (utdanningsprogram og programområder), fagkoder og vitnemålsmerknader. Denne limefunksjonen har opplæringsfag sammen med [[kompetansemålsett]].
 
