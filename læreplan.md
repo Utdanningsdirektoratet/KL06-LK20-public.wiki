@@ -28,9 +28,12 @@
 
 Merk at du kan bruke verdiene til både "url-data" og "uri" som globalt unike identifikatorer, ikke bare "id". Vi anbefaler "uri", siden den er _versjonsagnostisk_.
 
-### Verdt å merke seg:
+### Verdt å merke seg for læreplan:
 > under utvikling
-#### 
+
+#### Moddellendring fra LK06 til LK20
+Forenklet modell for LK06-planer:
+![](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/laereplangraf_lk06.png)
 
 
 ### Artikler som omtaler læreplan:
