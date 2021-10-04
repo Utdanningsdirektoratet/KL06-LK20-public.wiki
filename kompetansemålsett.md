@@ -22,7 +22,7 @@
 Merk at du kan bruke verdiene til både "url-data" og "uri" som globalt unike identifikatorer, ikke bare "id". Vi anbefaler "uri", siden den er _versjonsagnostisk_.
 
 ### Verdt å merke seg:
-Legg spesielt merke til forskjellen i definisjonen til henholdsvis LK06- og LK20-varianten av konseptet kompetansemålsett. Det avslører litt av forskjellen på modelleringen av læreplanstrukturen i de to revisjonene. I LK06 lå ikke kompetansemålene direkte under kompetansemålsett, men under ulike [[hovedområder|hovedomraade]] (se illustrasjon nedenfor). I LK20 er kompetansemaalsett_lk20 plassert rett under en [[læreplan_lk20]], og hovedområde er i LK20 fjernet fra modellen totalt.
+Legg spesielt merke til forskjellen i definisjonen til henholdsvis LK06- og LK20-varianten av konseptet kompetansemålsett. Det avslører litt av forskjellen på modelleringen av læreplanstrukturen i de to revisjonene. I LK06 lå ikke kompetansemålene direkte under kompetansemålsett, men under ulike [[hovedområder|hovedomraade]]. I LK20 er kompetansemaalsett_lk20 plassert rett under en [[læreplan_lk20]], og hovedområde er i LK20 fjernet fra modellen totalt.
 
 I praktiske anvendelser er det likevel mange av våre datakonsumenter som strukturerer [[kompetansemaal_lk20]] under de nye elementene som laereplan_lk20 har; [[kjerneelement_lk20]], [[tverrfaglig_tema_lk20]] og [[grunnleggende_ferdighet_lk20]]. Kjerneelement er nok det elementet som ligner mest på hovedområdene i LK06, og flere bruker disse som et strukturerende element. Vær da obs på at det ikke er et en-til-en-forhold mellom kompetansemål og kjerneelement. Ett kompetansemål kan være tilknyttet flere kjerneelementer i samme læreplan.
 
