@@ -1,6 +1,6 @@
 Denne siden er en del av [[Videreutvikling]]
 > <strong>Vår referanse:</strong> GREPF-1250<br>
-> <strong>Status:</strong> (Prodsettes 2021-10-06, men filer kan lastes ned etter påfølgende natt)
+> <strong>Status:</strong> (Prodsettes 2021-10-06 mellom 07:30 og 08:00, men filer kan først lastes ned etter påfølgende natt)
 
 ## Brukerhistorie
 Som ekstern bruker ønsker jeg å kunne laste ned dump av hele Grep slik det tilbys gjennom API for å unngå traversering over nett når jeg uansett ønsker hele datasettet.
