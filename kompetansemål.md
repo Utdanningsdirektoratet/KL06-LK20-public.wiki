@@ -24,7 +24,7 @@ Merk at du kan bruke verdiene til både "url-data" og "uri" som globalt unike id
 
 ### Verdt å merke seg for kompetansemål:
 - I LK06 finnes det flere forekomster av "gjenbruk" av kompetansemål mellom læreplaner (ikke bare mellom revisjoner, men også mellom ulike fag). I de tilfellene betyr det at det er snakk om nøyaktig den samme kompetansen. Du kunne også finne likelydende kompetansemål, men med forskjellig kode. Da er det ikke lenger den samme kompetansen det er snakk om. Konteksten kan gi et hint om forskjellen – for eksempel vil likelydende kompetansemål som handler om sikkerhet i et yrkesfag, variere fra kontekst til kontekst.
-- I LK20 er det ikke "gjenbruk" av kompetansemål – heller ikke mellom revisjoner. Vi jobber med en løsning for mapping av kompetansemål mellom revisjoner for å forenkle overgangen fra gammel til ny læreplan (se [[Videreutvikling]]
+- I LK20 er det ikke "gjenbruk" av kompetansemål – heller ikke mellom revisjoner. Vi jobber med en løsning for mapping av kompetansemål mellom revisjoner for å forenkle overgangen fra gammel til ny læreplan (se [[Videreutvikling]])
 
 #### Moddellendring fra LK06 til LK20
 **Forenklet modell for LK06-planer:**<br>
