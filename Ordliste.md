@@ -3,12 +3,12 @@
 > (p) = Property / egenskap / attributt for en type
 
 - [[forskrift]] (p)
-- [[grunnleggende ferdighet]] (c]
-- [[hovedområde]] (c]
-- [[kjerneelement]] (c]
-- [[kompetansemål]] (c]
-- [[kompetansemålsett]] (c]
-- [[læreplan]] (c]
-- [[opplæringsfag]] (c]
-- [[tverrfaglig tema]] (c]
-- [[årstrinn]] (c]
+- [[grunnleggende ferdighet]] (c)
+- [[hovedområde]] (c)
+- [[kjerneelement]] (c)
+- [[kompetansemål]] (c)
+- [[kompetansemålsett]] (c)
+- [[læreplan]] (c)
+- [[opplæringsfag]] (c)
+- [[tverrfaglig tema]] (c)
+- [[årstrinn]] (c)
