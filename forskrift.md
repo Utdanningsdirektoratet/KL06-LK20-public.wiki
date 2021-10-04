@@ -6,3 +6,5 @@ Læreplanene i Kunnskapsløftet (både LK06 og LK20) har status som forskrift i 
 ### Eksempel:
 - I læreplanen [NOR01-06](https://data.udir.no/kl06/v201906/laereplaner-lk20/NOR01-06), Norsk, vil du se at alle objekter som har med tverrfaglige temaer å gjøre, har "forskrift": true
 - I kompetansemålet [KM1260](https://data.udir.no/kl06/v201906/kompetansemaal-lk20/KM1260) har selve kompetansemålteksten status som forskrift, men ingen av de tilknyttede elementene (kjerneelementer, tverrfaglige temaer, eller grunnleggende ferdigheter). Disse koblingene er lagt til som støtte til læreplanen.
+
+Se også [[#Forskriftstekst|Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst]]
