@@ -29,5 +29,5 @@ Merk at du kan bruke verdiene til både "url-data" og "uri" som globalt unike id
 Modellen nedenfor viser konteksten til grunnleggende ferdihgeter.
 <br>![Modell LK20](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/laereplangraf_lk20.png)<br>
 
-### Artikler som omtaler tverrfaglige temaer:
+### Artikler som omtaler grunnleggende ferdigheter:
 - [[Vil alle læreplaner ha kompetansemål knyttet opp til alle 5 grunnleggende ferdigheter eller de tre tverrfaglige temaene?]] (fra [[Ofte stilte spørsmål]])
