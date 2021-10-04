@@ -32,4 +32,5 @@ Kompetansemålsett er ikke et offisielt begrep i Kunnskapsløftet, men et konsep
 
 
 ### Artikler som omtaler kompetansemålsett:
--  [[Hvordan traversere fra fagkode til kompetansemål, og omvendt i REST?]] (fra [[Ofte stilte spørsmål]])
+- [[Hvordan traversere fra fagkode til kompetansemål, og omvendt i REST?]] (fra [[Ofte stilte spørsmål]])
+- [[type_kompetansemaalsett_lk20]] (fra [[Mer i dybden]])
