@@ -14,7 +14,7 @@
 - "grunnleggende_ferdighet_lk20" er en egen type (grep-type) i datamodellen vår med URIen: "http://psi.udir.no/ontologi/kl06/grunnleggende_ferdighet_lk20" (i LK20-læreplaner)
 - liste over grunnleggende ferdigheter: https://data.udir.no/kl06/v201906/grunnleggende-ferdigheter-lk20
 - forekomster av grep-typen "grunnleggende_ferdighet_lk20" finner du som 
-  - **url-data** etter formen: "https:\/\/data.udir.no/kl06/v201906/grunnleggende_ferdighet_lk20/\<en gitt "kode"\>"
+  - **url-data** etter formen: "https:\/\/data.udir.no/kl06/v201906/grunnleggende-ferdigheter-lk20/\<en gitt "kode"\>"
   - **uri** etter formen: "http:\/\/psi.udir.no/kl06/\<en gitt "kode"\> (uavhengig av revisjon) 
 
 Merk at du kan bruke verdiene til både "url-data" og "uri" som globalt unike identifikatorer, ikke bare "id". Vi anbefaler "uri", siden den er _versjonsagnostisk_.
