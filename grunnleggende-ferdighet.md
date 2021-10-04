@@ -1,6 +1,7 @@
 > Denne siden er en del av [[Ordliste]]
 
 ## Definisjon | Definition
+- NB: Definisjonene nedenfor må trolig skrives noe "rundere" etter at praksis er endret fra at de enkelte grunnleggende ferdighetene i læreplanene, kun skal forekomme  der de er ansett som mest aktuelle for faget (dette gjelder særlig i grunnskole- og fellesfag). Vi kommer tilbake med endelig definisjon, etter at vi har satt i gang et mer omfattende terminologi-arbeid.
 -  @nob: "grunnleggende_ferdighet_lk20": _Type element som beskriver hver av de fem ferdighetene lesing, skriving, regning, muntlige ferdigheter og digitale ferdigheter (forekommer i de enkelte læreplanene der de er ansett som mest aktuelle for faget, og har der sin egen fagspesifikke beskrivelse)_
 - @eng: "basic_skill_lk20": _Type elements that describe each of the five skills of reading, writing, numeracy, oral skills and digital skills (appear in the individual curricula where they are considered most relevant to the subject, and have their own subject-specific description)_
 
