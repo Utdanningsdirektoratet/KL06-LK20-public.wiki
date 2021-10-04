@@ -1,6 +1,7 @@
 > Denne siden er under utvikling. Vi utvider etter hvert som vi får behov for å forklare begreper i andre artikler. Kom gjerne med forslag!<br>
 > (c) = Class / type / grep-type<br>
-> (p) = Property / egenskap / attributt for en type
+> (p) = Property / egenskap / attributt for en type<br>
+> uten lenke = påtenkt artikkel (på vei)
 
 - fagkode (c)
 - fagmerknad (se merknad)
