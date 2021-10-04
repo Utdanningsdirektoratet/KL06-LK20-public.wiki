@@ -39,4 +39,4 @@ Forenklet modell for LK20-planer:<br>
 ![Modell LK20](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/laereplangraf_lk20.png)<br>
 
 ### Artikler som omtaler læreplan:
--  [[]] <!-- (fra [[Ofte stilte spørsmål]]) -->
+-  [[type_laereplan_lk20]] (fra [[Mer i dybden]])
