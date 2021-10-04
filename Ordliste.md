@@ -2,21 +2,21 @@
 > (c) = Class / type / grep-type<br>
 > (p) = Property / egenskap / attributt for en type
 
-- [[fagkode]] (c)
-- fagmerknad (se [[merknad]])
+- fagkode (c)
+- fagmerknad (se merknad)
 - [[forskrift]] (p)
 - [[grunnleggende ferdighet]] (c)
-- [[hovedområde]] (c)
+- hovedområde (c)
 - [[kjerneelement]] (c)
 - [[kompetansemål]] (c)
 - [[kompetansemålsett]] (c)
 - [[Kunnskapsløftet]]
 - [[læreplan]] (c)
-- [[merknad]] (c)
+- merknad (c)
 - [[opplæringsfag]] (c)
-- [[programområde]] (c)
+- programområde (c)
 - [[tilbudsstruktur]]
 - [[tverrfaglig tema]] (c)
-- [[utdanningsprogram]] (c)
-- vitnemålsmerknad (se [[merknad]])
+- utdanningsprogram (c)
+- vitnemålsmerknad (se merknad)
 - [[årstrinn]] (c)
