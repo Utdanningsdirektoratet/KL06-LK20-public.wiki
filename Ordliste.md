@@ -1,4 +1,4 @@
-> Denne siden er under utvikling (og bare så vidt påbegynt). Vi utvider etter hvert som vi får behov for å forklare begreper i andre artikler. Kom gjerne med forslag!<br>
+> Denne siden er under utvikling. Vi utvider etter hvert som vi får behov for å forklare begreper i andre artikler. Kom gjerne med forslag!<br>
 > (c) = Class / type / grep-type<br>
 > (p) = Property / egenskap / attributt for en type
 
@@ -8,6 +8,7 @@
 - [[kjerneelement]] (c)
 - [[kompetansemål]] (c)
 - [[kompetansemålsett]] (c)
+- [[Kunnskapsløftet]]
 - [[læreplan]] (c)
 - [[opplæringsfag]] (c)
 - [[tverrfaglig tema]] (c)
