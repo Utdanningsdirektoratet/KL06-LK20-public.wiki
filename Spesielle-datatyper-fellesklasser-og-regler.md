@@ -46,7 +46,8 @@ Språkversjonert tekst.
 
 ###### Beskrivelse
 Språkversjonert forskriftstekst.<br>
-Det boolske attributtet (når det er satt til "true") angir at objektet det forekommer i har status som forskrift. Læreplanene i Kunnskapsløftet KL06 og LK20, samt LK06S og LK20S (samisk) har status som forskrift til Opplæringsloven. De tekstobjektene som ikke har denne merkingen, er ikke en del av forskriften, men er redaksjonell hjelp og støtte til å forså læreplanen. Disse har ikke merking med boolsk "false" – vi merker kun de objektene med boolsk "true".
+Det boolske attributtet (når det er satt til "true") angir at objektet det forekommer i har status som forskrift. Læreplanene i Kunnskapsløftet KL06 og LK20, samt LK06S og LK20S (samisk) har status som forskrift til Opplæringsloven. De tekstobjektene som ikke har denne merkingen, er ikke en del av forskriften, men er redaksjonell hjelp og støtte til å forså læreplanen. Disse har ikke merking med boolsk "false" – vi merker kun de objektene med boolsk "true".<br>
+Se også "[[Forskrift]]" fra [[Ordliste]].
 
 ###### Attributter
 <table>
