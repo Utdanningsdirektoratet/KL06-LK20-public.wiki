@@ -26,7 +26,7 @@ Merk at du kan bruke verdiene til både "url-data" og "uri" som globalt unike id
 - I LK20 kan kompetansemål kobles til de ulike grunnleggende ferdighetene gjennom kompetansemålets attributt "tilknyttede-grunnleggende-ferdigheter". Denne koblingen er ikke en del av [[forskriften|forskrift]], men er lagt til som en støtte til læreplanen.
 
 #### Forenklet modell for LK20-planer:
-Modellen nedenfor viser konteksten til grunnleggende ferdihgeter.
+Modellen nedenfor viser konteksten til grunnleggende ferdihgeter i læreplanen.
 <br>![Modell LK20](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/laereplangraf_lk20.png)<br>
 
 ### Artikler som omtaler grunnleggende ferdigheter:
