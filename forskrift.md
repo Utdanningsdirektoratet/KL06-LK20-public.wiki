@@ -1,0 +1,8 @@
+> Denne siden er en del av [[Ordliste]]
+
+## Bruken av "forskrift" som egenskap i Grep
+Læreplanene i Kunnskapsløftet (både LK06 og LK20) har status som forskrift i Norge. I LK20-planer har vi fått inn nye elementer, kjerneelementer, tverrfaglige temaer, og grunnleggende ferdigheter, som når du leser dem løpende i teksten også har status som forskrift, men når de er henvist til i koblinger fra kompetansemål, ikke har den denne statusen. Derfor har vi synliggjort dette ved å sette inn en boolsk egenskap der hvor objektet har status som forskrift.
+
+### Eksempel:
+- I læreplanen [NOR01-06](https://data.udir.no/kl06/v201906/laereplaner-lk20/NOR01-06), Norsk, vil du se at alle objekter som har med tverrfaglige temaer å gjøre, har "forskrift": true
+- I kompetansemålet [KM1260](https://data.udir.no/kl06/v201906/kompetansemaal-lk20/KM1260) har selve kompetansemålteksten status som forskrift, men ingen av de tilknyttede elementene (kjerneelementer, tverrfaglige temaer, eller grunnleggende ferdigheter). Disse koblingene er lagt til som støtte til læreplanen.
