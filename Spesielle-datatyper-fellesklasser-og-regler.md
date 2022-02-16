@@ -85,6 +85,8 @@ Se også "[[Forskrift]]" fra [[Ordliste]].
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
 
+<tr><td>id</td><td>UUID eller URI</td><td>Globalt unik identifikator</td><td>1</td></tr>
+
 <tr><td>kode</td><td>String</td><td>Lokalt unik identifikator</td><td>1</td></tr>
 
 <tr><td>uri</td><td>URI</td><td>Unik URL-basert identifikator</td><td>1</td></tr>
