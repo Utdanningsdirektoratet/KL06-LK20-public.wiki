@@ -27,11 +27,11 @@ Element som fungerer som identifikator for et fag eller del av et fag, for presi
 <tr><td>sist-endret</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td><td>Angir når det sist ble gjort endringer i datagrunnlaget til fagkode</td><td>1</td></tr>
 
 <tr><td>merkelapper</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td><td>
-Referanse(r) til objekter (av typen <a href="../wiki/type_merkelapp">merkelapp</a>) som tilknytter fagkoden en semantisk knagg/tag til markerings- og filtreringsformål. Se liste over mulige <a href="https://data.udir.no/kl06/v201906/merkelapper">merkelapper</a>.</td><td>0..*</td></tr>
+Referanse(r) til objekter (av typen [[merkelapp|type_merkelapp]]) som tilknytter fagkoden en semantisk knagg/tag til markerings- og filtreringsformål. Se liste over mulige <a href="https://data.udir.no/kl06/v201906/merkelapper">merkelapper</a>.</td><td>0..*</td></tr>
 
 <tr><td><a href="#vurderingsordning">vurderingsordning</a></td><td>Array</td><td>Array av objekter (for hhv. elev og privatist) som samler informasjon om vurderingsordning.</td><td>0..*</td></tr>
 
-<tr><td>opplaeringsfag</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td><td>Referanse til objekter (av grep-typen <a href="../wiki/type_opplaeringsfag">opplaeringsfag</a>) som angir hva en gruppe elever/lærlinger/privatister skal undervises i (fungerer som bro mellom fagkode og læreplan)</td><td>0..*</td></tr>
+<tr><td>opplaeringsfag</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td><td>Referanse til objekter (av grep-typen [[opplaeringsfag|type_opplaeringsfag]]) som angir hva en gruppe elever/lærlinger/privatister skal undervises i (fungerer som bro mellom fagkode og læreplan)</td><td>0..*</td></tr>
 
 <tr><td>benyttes-sammen-med</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td><td>Egenskap for fagkode for å angi andre fagkoder denne hører sammen med (i samme opplæringsfag)</td><td>0..*</td></tr>
 
@@ -63,11 +63,11 @@ Referanse(r) til objekter (av typen <a href="../wiki/type_merkelapp">merkelapp</
 
 <tr><td>iso-639-2-kode</td><td>URI</td><td>Egenskap for fagkoder for "språkfag" for å angi hvilket språk faget handler om etter formen http://psi.oasis-open.org/iso/639#[kode]</td><td>0..1</td></tr>
 
-<tr><td>fagtype</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td><td>Referanse til objekter (av grep-typen <a href="../wiki/type_fagtype">fagtype</a>) som angir hvilke(n) type(r) fag denne fagkoden hører til.<br>Definisjon fagtype:<br>"Gruppering av fag etter <a href="https://sokeresultat.udir.no/?query=udir-1"><i>Rundskriv Udir-1-[et gitt årstall]</a></i>".<br>
+<tr><td>fagtype</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td><td>Referanse til objekter (av grep-typen [[fagtype|type_fagtype]]) som angir hvilke(n) type(r) fag denne fagkoden hører til.<br>Definisjon fagtype:<br>"Gruppering av fag etter <a href="https://sokeresultat.udir.no/?query=udir-1"><i>Rundskriv Udir-1-[et gitt årstall]</a></i>".<br>
 (se også <a href="https://data.udir.no/kl06/v201906/fagtyper">liste over fagtyper</a>)
 </td><td>0..*</td></tr>
 
-<tr><td>opplaeringsnivaa</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td><td>Referanse(r) til objekter (av grep-typen <a href="../wiki/type_opplaeringsnivaa">opplaeringsnivaa</a>) som angir hvilke(t) opplæringsnivå fagkoden gjelder for.<br>
+<tr><td>opplaeringsnivaa</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td><td>Referanse(r) til objekter (av grep-typen opplaeringsnivaa|type_opplaeringsnivaa]]) som angir hvilke(t) opplæringsnivå fagkoden gjelder for.<br>
 (<a href="https://data.udir.no/kl06/v201906/opplaeringsnivaa">liste over opplæringsnivå</a>)
 </td><td>0..*</td></tr>
 
@@ -133,7 +133,7 @@ Egenskap for fagkode for å angi første semester det kan tas eksamen
 
 <tr><td>uri</a></td><td>URI</td><td>Unik URL-basert identifikator for aktuelt semester</td><td>1</td></tr>
 
-<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen "<a href="../wiki/type_semester">semester</a>" (se <a href="https://data.udir.no/kl06/v201906/semester">liste</a>) </td><td>1</td></tr>
+<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen "[[semester|type_semester]]" (se <a href="https://data.udir.no/kl06/v201906/semester">liste</a>) </td><td>1</td></tr>
 </table>
 
 
@@ -148,7 +148,7 @@ Egenskap for fagkode for å angi siste semester det kan tas eksamen
 
 <tr><td>uri</a></td><td>URI</td><td>Unik URL-basert identifikator for aktuelt semester</td><td>1</td></tr>
 
-<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen "<a href="../wiki/type_semester">semester</a>" (se <a href="https://data.udir.no/kl06/v201906/semester">liste</a>) </td><td>1</td></tr>
+<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen ""[[semester|type_semester]]"" (se <a href="https://data.udir.no/kl06/v201906/semester">liste</a>) </td><td>1</td></tr>
 </table>
 
 
@@ -208,7 +208,7 @@ Egenskap for fagkode for å angi første semester det kan gis undervisning
 
 <tr><td>uri</a></td><td>URI</td><td>Unik URL-basert identifikator for aktuelt semester</td><td>1</td></tr>
 
-<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen "<a href="../wiki/type_semester">semester</a>" (se <a href="https://data.udir.no/kl06/v201906/semester">liste</a>) </td><td>1</td></tr>
+<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen ""[[semester|type_semester]]"" (se <a href="https://data.udir.no/kl06/v201906/semester">liste</a>) </td><td>1</td></tr>
 </table>
 
 
@@ -223,7 +223,7 @@ Egenskap for fagkode for å angi siste semester det kan gis undervisning
 
 <tr><td>uri</a></td><td>URI</td><td>Unik URL-basert identifikator for aktuelt semester</td><td>1</td></tr>
 
-<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen "<a href="../wiki/type_semester">semester</a>" (se <a href="https://data.udir.no/kl06/v201906/semester">liste</a>) </td><td>1</td></tr>
+<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen ""[[semester|type_semester]]"" (se <a href="https://data.udir.no/kl06/v201906/semester">liste</a>) </td><td>1</td></tr>
 </table>
 
 
@@ -241,7 +241,7 @@ Egenskap for fagkode for å angi om sensuren er administrert sentralt eller loka
 <tr><td>uri</a></td><td>URI</td><td>Unik URL-basert identifikator for aktuell sensur.<br>Enten "http://psi.udir.no/kl06/sensur_lokal" eller "http://psi.udir.no/kl06/sensur_sentral"
 </td><td>1</td></tr>
 
-<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen "<a href="../wiki/type_sensur">sensur</a>" (ingen liste)</td><td>1</td></tr>
+<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen "[[sensur|type_sensur]]" (ingen liste)</td><td>1</td></tr>
 </table>
 
 <a name="oppgave"></a>
@@ -256,5 +256,5 @@ Egenskap for fagkode for å angi om eksamen er sentralt gitt, eller lokalt gitt
 <tr><td>uri</a></td><td>URI</td><td>Unik URL-basert identifikator for aktuell oppgave.<br>Enten "http://psi.udir.no/kl06/oppgave_lokal" eller "http://psi.udir.no/kl06/oppgave_sentral"
 </td><td>1</td></tr>
 
-<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen "<a href="../wiki/type_oppgave">oppgave</a>" (ingen liste)</td><td>1</td></tr>
+<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen "[[oppgave|type_oppgave]]" (ingen liste)</td><td>1</td></tr>
 </table>
