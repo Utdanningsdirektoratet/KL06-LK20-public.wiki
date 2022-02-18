@@ -43,7 +43,7 @@ Referanse(r) til objekter (av typen <a href="../wiki/type_merkelapp">merkelapp</
 
 <tr><td>omfang-vitnemaal</td><td>Int</td><td>Egenskap for fagkode for å angi hvor mange timer (60 min.-enheter) som blir påført vitnemålet</td><td>1</td></tr>
 
-<tr><td><p style="color:red">&#127988 omfang-til-naa</p></td><td><p style="color:red">Int</p></td><td><p style="color:red">Egenskap som ikke lenger er i bruk, men finnes for noen tidligere fagkoder. Denne ble bruk til å angi hvor mange timer (60 min.-enheter) eleven hittil har oppnådd ved avbrutt flerårig fag. I dag gjelder fagkoder for ett årstrinn av gangen, og vi bruker heller "omfang-totalt" og "omfang-vitnemaal" til å uttrykke det samme.</p></td><td><p style="color:red">1</p></td></tr>
+<tr><td><p style="color:red">&#128721 omfang-til-naa</p></td><td><p style="color:red">Int</p></td><td><p style="color:red">Egenskap som ikke lenger er i bruk, men finnes for noen tidligere fagkoder. Denne ble bruk til å angi hvor mange timer (60 min.-enheter) eleven hittil har oppnådd ved avbrutt flerårig fag. I dag gjelder fagkoder for ett årstrinn av gangen, og vi bruker heller "omfang-totalt" og "omfang-vitnemaal" til å uttrykke det samme.</p></td><td><p style="color:red">1</p></td></tr>
 
 <tr><td><a href="#naar-kan-man-ta-eksamen">naar-kan-man-ta-eksamen</a></td><td>Objekt</td><td>Egenskap for fagkode for å angi første og eventuelt siste mulige semester det kan tas eksamen</td><td>0..1</td></tr>
 
