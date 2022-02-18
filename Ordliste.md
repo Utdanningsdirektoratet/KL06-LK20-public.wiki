@@ -3,7 +3,7 @@
 > (p) = Property / egenskap / attributt for en type<br>
 > uten lenke = påtenkt artikkel (på vei)
 
-- fagkode (c)
+- [[fagkode|type_fagkode]] (c)
 - fagmerknad (se merknad)
 - [[forskrift]] (p)
 - [[grunnleggende ferdighet]] (c)
