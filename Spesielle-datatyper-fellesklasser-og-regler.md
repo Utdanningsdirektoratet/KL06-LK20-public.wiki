@@ -1,3 +1,6 @@
+Denne siden er en del av [[Mer i dybden]]
+NB: Under arbied
+
 <a name="spesielledatatyperogregler"></a>
 ## 2. Spesielle datatyper, fellesklasser og regler
 
@@ -91,7 +94,7 @@ Se også "[[Forskrift]]" fra [[Ordliste]].
 
 <tr><td>uri</td><td>URI</td><td>Unik URL-basert identifikator</td><td>1</td></tr>
 
-<tr><td>url-data</td><td>URI</td><td>Unik URL-basert lenke til detaljert informasjon</td><td>1</td></tr>
+<tr><td>url-data</td><td>URI</td><td>Unik URL-basert lenke til detaljert informasjon om objektet det refereres til</td><td>1</td></tr>
 
 <tr><td>tittel</td><td>Array av <a href="#spraakversjonerttekst">Språkversjonert tekst</a>/String</td><td>Tittel</td><td>1..*</td></tr>
 </table>
