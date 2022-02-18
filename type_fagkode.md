@@ -148,7 +148,7 @@ Egenskap for fagkode for å angi siste semester det kan tas eksamen
 
 <tr><td>uri</a></td><td>URI</td><td>Unik URL-basert identifikator for aktuelt semester</td><td>1</td></tr>
 
-<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen ""[[semester|type_semester]]"" (se <a href="https://data.udir.no/kl06/v201906/semester">liste</a>) </td><td>1</td></tr>
+<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen "[[semester|type_semester]]" (se <a href="https://data.udir.no/kl06/v201906/semester">liste</a>) </td><td>1</td></tr>
 </table>
 
 
@@ -208,7 +208,7 @@ Egenskap for fagkode for å angi første semester det kan gis undervisning
 
 <tr><td>uri</a></td><td>URI</td><td>Unik URL-basert identifikator for aktuelt semester</td><td>1</td></tr>
 
-<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen ""[[semester|type_semester]]"" (se <a href="https://data.udir.no/kl06/v201906/semester">liste</a>) </td><td>1</td></tr>
+<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen "[[semester|type_semester]]" (se <a href="https://data.udir.no/kl06/v201906/semester">liste</a>) </td><td>1</td></tr>
 </table>
 
 
@@ -223,7 +223,7 @@ Egenskap for fagkode for å angi siste semester det kan gis undervisning
 
 <tr><td>uri</a></td><td>URI</td><td>Unik URL-basert identifikator for aktuelt semester</td><td>1</td></tr>
 
-<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen ""[[semester|type_semester]]"" (se <a href="https://data.udir.no/kl06/v201906/semester">liste</a>) </td><td>1</td></tr>
+<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen "[[semester|type_semester]]" (se <a href="https://data.udir.no/kl06/v201906/semester">liste</a>) </td><td>1</td></tr>
 </table>
 
 
