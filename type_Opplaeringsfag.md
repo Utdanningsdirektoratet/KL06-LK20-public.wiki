@@ -1,5 +1,5 @@
 Denne siden er en del av [[Mer i dybden]]
-
+&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
 <a name="opplaeringsfag"></a>
 ##### 1. opplaeringsfag
 ###### Beskrivelse 
@@ -44,4 +44,4 @@ Referanse(r) til objekter (av typen [[refType|type_refType]]). Se liste over all
 Det er denne egenskapen som skaper en bro mellom administrativt kodeverk (som f.eks. [[fagkoder|type_fagkode]] og [[tilbudsstruktur]]) med innholdet i opplæringen (læreplan-sfæren) for spesifikke målgrupper (som angis i kompetansemålsett) og nivå/trinn (som angis i fagkoder).</td><td>0..1</td></tr>
 
 </table>
-&#128679; &#128679; &#128679; Denne artikkelenn er under arbeid, og mer kommer under her...  &#128679; &#128679; &#128679;
+&#128679; &#128679; &#128679; Denne artikkelen er under arbeid, og mer kommer under her...  &#128679; &#128679; &#128679;
