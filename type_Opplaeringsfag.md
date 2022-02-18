@@ -1,5 +1,5 @@
 Denne siden er en del av [[Mer i dybden]]
-&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
+<br>&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
 <a name="opplaeringsfag"></a>
 ##### 1. opplaeringsfag
 ###### Beskrivelse 
