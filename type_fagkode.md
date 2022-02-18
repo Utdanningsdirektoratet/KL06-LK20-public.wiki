@@ -1,3 +1,5 @@
+Denne siden er en del av [[Mer i dybden]]
+
 <a name="fagkode"></a>
 ##### 1. Fagkode
 ###### Beskrivelse 
