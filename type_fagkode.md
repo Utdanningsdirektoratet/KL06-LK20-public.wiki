@@ -191,10 +191,10 @@ I RDF/SPARQL er objektene nedenfor forflatet/sammenslått slik:
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
 <tr><td><a href="#naar-gis-det-undervisning-foerste-semester">
-foerste-semester</a></td><td>Referanse og beskrivelse på første semester det kan gis undervisning</td><td>0..1</td></tr>
+foerste-semester</a></td><td>Referanse til objekt</td><td>Referanse og beskrivelse på første semester det kan gis undervisning</td><td>0..1</td></tr>
 
 <tr><td><a href="#naar-gis-det-undervisning-siste-semester">
-siste-semester</a></td><td>Referanse og beskrivelse på siste semester det kan gis undervisning</td><td>0..1</td></tr>
+siste-semester</a></td><td>Referanse til objekt</td><td>Referanse og beskrivelse på siste semester det kan gis undervisning</td><td>0..1</td></tr>
 </table>
 
 <a name="naar-gis-det-undervisning-foerste-semester"></a>
