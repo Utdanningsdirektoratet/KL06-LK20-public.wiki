@@ -7,6 +7,7 @@
   - [[type_laereplan_lk20]]
   - [[type_merkelapp]]
   - [[type_opplaeringsfag]]
+  - [[type_opplaeringsnivaa]]
 
 
 - [[Spesielle datatyper fellesklasser og regler]]
