@@ -9,6 +9,7 @@
 - forekomster av grep-typen "opplaeringsfag" finner du som 
   - **url-data** etter formen: "https:\/\/data.udir.no/kl06/v201906/opplaeringsfag/\<en gitt "kode"\>"
   - **uri** etter formen: "http:\/\/psi.udir.no/kl06/\<en gitt "kode"\>
+  - Se [[REST-dokumentasjon av opplæringsfag (json)|type_opplaeringsfag]] for beskrivelse av denne grep-typens egenskaper/properties
 
 Merk at du kan bruke verdiene til både "url-data" og "uri" som globalt unike identifikatorer, ikke bare "id". Vi anbefaler "uri", siden den er _versjonsagnostisk_.
 
@@ -24,4 +25,5 @@ Opplæringsfag er ikke et offisielt begrep i Kunnskapsløftet, men et konsept vi
 
 
 ### Artikler som omtaler opplæringsfag:
+-  [[REST-dokumentasjon av opplæringsfag (json)|type_opplaeringsfag]]
 -  [[Hvordan traversere fra fagkode til kompetansemål, og omvendt i REST?]] (fra [[Ofte stilte spørsmål]])
