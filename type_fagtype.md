@@ -78,9 +78,9 @@ Grep-type som brukes til gruppering av fag etter <a href="https://sokeresultat.u
     <td>Angir hvor i rekken elementet skal listes sammen med de andre fagtypene</td>
     <td>1</td>
 </tr>
-</tr>
-<tr><td>kortform</td>
-    <td>td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
+<tr>
+    <td>kortform</td>
+    <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
     <td>Kortform av tittel</td>
     <td>0..1</td>
 </tr>
