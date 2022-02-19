@@ -2,6 +2,7 @@
 (under arbeid)
 - Grep-typer
   - [[type_fagkode]]
+  - [[type_fagtype]]
   - [[type_kompetansemaalsett_lk20]]
   - [[type_laereplan_lk20]]
   - [[type_merkelapp]]
