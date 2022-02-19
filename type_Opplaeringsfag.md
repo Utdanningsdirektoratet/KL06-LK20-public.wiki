@@ -136,7 +136,7 @@ Referanse(r) til objekter (av typen [[refType|type_refType]]). Se liste over all
 ## 1.1 laereplan-referanse
 ###### Beskrivelse 
 Referanse til objekt(er) som kobler opplæringsfaget til læreplanens kompetansemålsett for å angi målgruppen for opplæringen.<br>
-Det er denne egenskapen som skaper en bro mellom administrativt kodeverk (som f.eks. [[fagkoder|type_fagkode]] og [[tilbudsstruktur]]) med innholdet i opplæringen (læreplan-sfæren) for spesifikke målgrupper (som angis i kompetansemålsett) og nivå/trinn (som angis i fagkoder).
+Det er denne egenskapen som skaper en bro mellom administrativt kodeverk (som f.eks. [[fagkoder|type_fagkode]] og [[tilbudsstruktur]]) og innholdet i opplæringen (læreplan-sfæren) for spesifikke målgrupper (som angis i kompetansemålsett) og nivå/trinn (som angis i fagkoder).
 
 ###### Attributter, laereplan-referanse
 
