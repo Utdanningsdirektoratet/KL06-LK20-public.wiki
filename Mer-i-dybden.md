@@ -2,8 +2,11 @@
 (under arbeid)
 - Grep-typer
   - [[type_fagkode]]
-  - [[type_laereplan_lk20]]
   - [[type_kompetansemaalsett_lk20]]
+  - [[type_laereplan_lk20]]
+  - [[type_merkelapp]]
+  - [[type_opplaeringsfag]]
+
 
 - [[Spesielle datatyper fellesklasser og regler]]
 
