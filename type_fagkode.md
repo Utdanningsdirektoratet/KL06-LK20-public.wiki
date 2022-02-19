@@ -67,7 +67,7 @@ Referanse(r) til objekter (av typen [[merkelapp|type_merkelapp]]) som tilknytter
 (se også <a href="https://data.udir.no/kl06/v201906/fagtyper">liste over fagtyper</a>)
 </td><td>0..*</td></tr>
 
-<tr><td>opplaeringsnivaa</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td><td>Referanse(r) til objekter (av grep-typen opplaeringsnivaa|type_opplaeringsnivaa]]) som angir hvilke(t) opplæringsnivå fagkoden gjelder for.<br>
+<tr><td>opplaeringsnivaa</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td><td>Referanse(r) til objekter (av grep-typen [[opplaeringsnivaa|type_opplaeringsnivaa]]) som angir hvilke(t) opplæringsnivå fagkoden gjelder for.<br>
 (<a href="https://data.udir.no/kl06/v201906/opplaeringsnivaa">liste over opplæringsnivå</a>)
 </td><td>0..*</td></tr>
 
