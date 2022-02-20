@@ -26,6 +26,12 @@ Element som sammen med de andre i samme læreplan, uttrykker hva som er det vikt
     <td>1</td>
 </tr>
 <tr>
+    <td>uri</td>
+    <td>URI</td>
+    <td>Globalt unik URL-basert identifikator for kjerneelementet</td>
+    <td>1</td>
+</tr>
+<tr>
     <td>id</td>
     <td>UUID</td>
     <td>Globalt unik identifikator for kjerneelementet</td>
