@@ -3,14 +3,14 @@
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[kompetansemålsett]]
 
-<a name="lpkompetansemaalsett"></a>
+<a name="kompetansemaalsett_lk20"></a>
 # 1. kompetansemaalsett_lk20
 ###### Beskrivelse 
 Et sett med kompetansemål, som gjelder for et angitt trinn eller nivå etter Kunnskapsløftet LK20 (fagfornyelsen)).
 
 Se også [[kompetansemaalsett|type_kompetansemaalsett]] (LK06).
-###### Attributter, kompetansemaalsett
 
+###### Attributter, kompetansemaalsett_lk20
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
 
