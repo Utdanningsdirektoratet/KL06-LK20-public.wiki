@@ -6,8 +6,9 @@
 <a name="lpkompetansemaalsett"></a>
 # 1. kompetansemaalsett_lk20
 ###### Beskrivelse 
-Kompetansemålsett er et sett med kompetansemål som gjelder for et angitt sett med årstrinn eller nivå.
+Et sett med kompetansemål, som gjelder for et angitt trinn eller nivå etter Kunnskapsløftet LK20 (fagfornyelsen)).
 
+Se også [[kompetansemaalsett|type_kompetansemaalsett]]
 ###### Attributter, kompetansemaalsett
 
 <table>
