@@ -17,7 +17,7 @@ og videre språkversjonert tittel, og til slutt et knippe annen vital informasjo
 - gyldig-fra (for de typene som har denne egenskapen) og
 - gyldig-til (for de typene som har denne egenskapen)
 
-For å få fram alle dataene til en forekomst, må du følge/slå opp/traversere URLen til verdien til egenskapen 'url-data' hvis du bruker det vanlige REST APIet, eller 'uri' for de som bruker [RDF/SPARQL](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki).
+For å få fram alle dataene til en forekomst, må du følge/slå opp/traversere URLen til verdien til egenskapen 'url-data' hvis du bruker det vanlige REST APIet. For de som bruker [RDF/SPARQL](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki), bruk 'uri' til det samme formålet.
 
 ## Her er tabell over alle grep-typene:
 (røde lenker = artikkelenen er ikke skrevet ennå)
