@@ -1,7 +1,7 @@
 > - Denne siden er en del av 
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
-> - Se også ordliste-oppslag på [[kompetansemaalsett]]
+> - Se også ordliste-oppslag på [[kompetansemålsett]]
 
 <!-- <br>&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
 -->
