@@ -4,7 +4,7 @@
 > - Se også ordliste-oppslag på [[kompetansemålsett]]
 
 <a name="lpkompetansemaalsett"></a>
-# 1 kompetansemaalsett_lk20
+# 1. kompetansemaalsett_lk20
 ###### Beskrivelse 
 Kompetansemålsett er et sett med kompetansemål som gjelder for et angitt sett med årstrinn eller nivå.
 
