@@ -8,7 +8,7 @@
 ###### Beskrivelse 
 Grep-type som brukes som egenskap for læreplan, fagtype og fag- og vitnemålsmerknader for å angi hvilke(t) opplæringsfag de gjelder for.
 
-[[Liste over opplæringsnivå]|https://data.udir.no/kl06/v201906/opplaeringsnivaa]:
+<a href="https://data.udir.no/kl06/v201906/opplaeringsnivaa">Liste over opplæringsnivå</a>:
 - Grunnskole
 - Videregående opplæring
 
