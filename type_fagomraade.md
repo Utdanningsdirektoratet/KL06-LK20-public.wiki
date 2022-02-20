@@ -1,0 +1,71 @@
+> - Denne siden er en del av 
+>    - [[Mer i dybden]]
+>    - [[Liste over alle typene i Grep]]
+> - Se også ordliste-oppslag på [[fagområde]]
+
+<a name="fagomraade"></a>
+# 1. fagomraade
+###### Beskrivelse 
+Gruppering av opplæringsfag i faglige innholdskategorier under fagketegorier (se [[fagkategori|type_fagkategori]]) for statistisk bruk.
+
+Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/fagomraader">json-array</a>.
+
+###### Attributter, fagkategori
+
+<table>
+<tr><th>Attributt</th>
+    <th>Type</th>
+    <th>Beskrivelse</th>
+    <th>Multiplisistet</th>
+</tr>
+
+<tr><td>id</td>
+    <td>UUID</td>
+    <td>Globalt unik identifikator for fagområdet</td>
+    <td>1</td>
+</tr>
+</tr>
+<tr><td>kode</td>
+    <td>String</td>
+    <td>Lokalt unik identifikator for fagområdet</td>
+    <td>1</td>
+</tr>
+</tr>
+<tr><td>url-data</td>
+    <td>URI</td>
+    <td>Unik URL-basert lenke til detaljert informasjon om fagområdet</td>
+    <td>1</td>
+</tr>
+</tr>
+<tr><td>tittel</td>
+    <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
+    <td>fagområdets tittel</td>
+    <td>1..*</td>
+</tr>
+</tr>
+<tr><td>grep-type</td>
+    <td>URI</td>
+    <td>Angir typen til "fagomraade"</td>
+    <td>1</td>
+</tr>
+</tr>
+<tr>
+    <td>status</td>
+    <td>URI</td>
+    <td>Angir om fagområdet er "publisert" (er gjeldende/gyldig) eller "utgått"</td>
+    <td>1</td>
+</tr>
+</tr>
+<tr><td>sist-endret</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
+    <td>Angir når det sist ble gjort endringer i datagrunnlaget til fagområdet</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>fagkategori</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
+    <td>Referanse til objekter (av grep-typen [[fagkategori|type_fagkategori]]) som hierarkisk angir overordnet fagkategori</td>
+    <td>0..*</td>
+</tr>
+
+</table>
