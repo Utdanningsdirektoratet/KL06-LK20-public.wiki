@@ -1,0 +1,125 @@
+> - Denne siden er en del av 
+>    - [[Mer i dybden]]
+>    - [[Liste over alle typene i Grep]]
+> - Se også ordliste-oppslag på [[kompetansemål]]
+
+<!-- <br>&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
+-->
+
+<a name="kompetansemaal_lk20"></a>
+# 1. kompetansemaal_lk20
+###### Beskrivelse 
+Element (for læreplaner i LK20) som angir en delmengde av den kompetanse en elev/lærling/praksiskandidat/deltaker skal ha oppnådd etter endt opplæring på et gitt nivå/trinn.
+
+###### Attributter, kompetansemaal
+
+<table>
+<tr><th>Attributt</th>
+    <th>Type</th>
+    <th>Beskrivelse</th>
+    <th>Multiplisistet</th>
+</tr>
+<tr>
+    <td>rekkefoelge</td>
+    <td>Int</td>
+    <td>Egenskap som angir hvor i rekken av andre kompetansemål i samme kompetansemålsett dette skal listes</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>tilknyttede-tverrfaglige-temaer</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
+    <td>Referanse til objekt(er) (av typen [[tverrfaglige_temaer_lk20|type_tverrfaglige_temaer_lk20]]) for å angi hvilke(n) tverrfaglige tema(er) kompetansemålet kan ses i lys av. Referanseobjektene tar også (eventuelt) med egenskapen 'forklaring' som er en pedagosik forklaring til koblingen. Det tverrfaglige temaet kan ha en egen forklaring til selve elementet<br>
+    <strong>NB:</strong><br>Ikke en del av forskrift, men en pedagogisk lesehjelp, utviklet av læreplanforfatterne eller de som forvalter læreplanen.</td>
+    <td>0..*</td>
+</tr>
+<tr>
+    <td>tilknyttede-kjerneelementer</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
+    <td>Referanse til objekt(er) (av typen [[kjerneelementer_lk20|type_kjerneelementer_lk20]]) for å angi hvilke(t) kjerneelement(er) kompetansemålet kan ses i lys av.Referanseobjektene tar også (eventuelt) med egenskapen 'forklaring' som er en pedagosik forklaring til koblingen. Det tverrfaglige temaet kan ha en egen forklaring til selve elementet<br>
+    <strong>NB:</strong><br>Ikke en del av forskrift, men en pedagogisk lesehjelp, utviklet av læreplanforfatterne eller de som forvalter læreplanen.</td>
+    <td>0..*</td>
+</tr>
+<tr>
+    <td>tilknyttede-verb</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
+    <td>Referanse til objekt(er) (av typen [[verb_lk20|type_verb_lk20]]) for å angi hvilke(t) verb kompetansemålet kan ses i lys av.<br>
+    <strong>NB:</strong><br>Ikke en del av forskrift, men en pedagogisk lesehjelp, utviklet av læreplanforfatterne eller de som forvalter læreplanen.</td>
+    <td>0..*</td>
+</tr>
+<tr>
+    <td>bygger-paa</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
+    <td>Referanse til objekt(er) (av typen [[kompetansemaal_lk20|type_kompetansemaal_lk20]]) for å angi vise progresjon mellom kompetansemål (i annet (tidligere) kompetansemålsett, enten i samme læreplan, eller en annen læreplan i et tidligere trinn).<br>
+    <strong>NB:</strong><br>Ikke en del av forskrift, men en pedagogisk lesehjelp, utviklet av læreplanforfatterne eller de som forvalter læreplanen.</td>
+    <td>0..*</td>
+</tr>
+<tr>
+    <td>samme-som</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
+    <td>Foreløpig ikke i bruk. Vi avventer løsning for bruk av denne i forbindelse med revisjon av læreplaner</td>
+    <td>0..*</td>
+</tr>
+<tr>
+    <td>tilhoerer-kompetansemaalsett</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Referanseobjekt</a></td>
+    <td>Referanse til ett objekt (av typen [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]]) for å angi hvilket kompetansemålsett kompetansemålet tilhører</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>tilhoerer-laereplan</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Referanseobjekt</a></td>
+    <td>Referanse til ett objekt (av typen [[laereplan_lk20|type_laereplan_lk20]]) for å angi hvilken læreplan kompetansemålet tilhører</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>id</td>
+    <td>UUID</td>
+    <td>Globalt unik identifikator for kompetansemålet</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>kode</td>
+    <td>String</td>
+    <td>Lokalt unik identifikator for kompetansemålet</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>uri</td>
+    <td>URI</td>
+    <td>Globalt unik URL-basert identifikator for kompetansemålet</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>url-data</td>
+    <td>URI</td>
+    <td>Unik URL-basert lenke til detaljert informasjon om kompetansemålet</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>tittel</td>
+    <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">språkversjonert forskriftstekst</a></td>
+    <td>Tittel på kompetansemålet</td><td>1..*</td></tr>
+<tr>
+<tr>
+    <td>grep-type</td>
+    <td>URI</td>
+    <td>Angir typen til "kompetansemaal"</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>forklaring</td>
+    <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
+    <td>Pedagogisk tekst til kompetansemålet som ikke er en del av forskriften, men skrevet av læreplanforfatterne eller de som forvalter læreplanen</td><td>0..*</td></tr>
+<tr>
+    <td>status</td>
+    <td>URI</td>
+    <td>Angir om kompetansemålet er "publisert" (er gjeldende/gyldig) eller "utgått"</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>sist-endret</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
+    <td>Angir når det sist ble gjort endringer i datagrunnlaget til kompetansemålet</td>
+    <td>1</td>
+</tr>
+</table>
