@@ -197,6 +197,13 @@ For å få fram alle dataene til en forekomst, må du følge/slå opp/traversere
     </td>
 </tr>
 <tr>
+    <td>[[tidligere-navn|type_tidligere-navn]]</td>
+    <td><a href="https://data.udir.no/kl06/v201906/tidligere-navn">tidligere-navn</a></td>
+    <td>
+    [[tidligere-navn]]
+    </td>
+</tr>
+<tr>
     <td>[[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]]</td>
     <td><a href="https://data.udir.no/kl06/v201906/[tverrfaglige-temaer-lk20">tverrfaglige-temaer-lk20</a></td>
     <td>
