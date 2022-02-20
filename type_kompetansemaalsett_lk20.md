@@ -8,7 +8,7 @@
 ###### Beskrivelse 
 Et sett med kompetansemål, som gjelder for et angitt trinn eller nivå etter Kunnskapsløftet LK20 (fagfornyelsen)).
 
-Se også [[kompetansemaalsett|type_kompetansemaalsett]]
+Se også [[kompetansemaalsett|type_kompetansemaalsett]] (LK06).
 ###### Attributter, kompetansemaalsett
 
 <table>
