@@ -4,7 +4,7 @@
 > - Se også ordliste-oppslag på [[fagkode]]
 
 <a name="fagkode"></a>
-##### 1. Fagkode
+# 1. fagkode
 ###### Beskrivelse 
 Element som fungerer som identifikator for et fag eller del av et fag, for presist å kunne angi opplæring, eksamensgjennomføring, vurdering og dokumentasjon, for eksempel MAT0011 "Matematikk 10.årstrinn, muntlig".
 
