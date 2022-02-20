@@ -1,11 +1,7 @@
 > - Denne siden er en del av 
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
-<!--
-> - Se også ordliste-oppslag på [[opplærignsnivå]]
--->
-<!-- <br>&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
--->
+> - Se også ordliste-oppslag på [[opplæringsnivå]]
 
 <a name="opplaeringsnivaa"></a>
 # 1. opplaeringsnivaa
