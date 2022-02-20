@@ -79,7 +79,7 @@ Referanse(r) til objekter (av typen [[merkelapp|type_merkelapp]]) som tilknytter
 </table>
 
 <a name="vurderingsordning"></a>
-##### 1.1. Vurderingsordning
+## 1.1. vurderingsordning
 
 ###### Beskrivelse 
 Beskriver vurdering for elev og/eller privatist.<br>
@@ -107,7 +107,7 @@ Vi har bare to målgrupper/kandidat-typer i dag; elev og privatist. For fagkoder
 </table>
 
 <a name="naar-kan-man-ta-eksamen"></a>
-##### 1.2. naar-kan-man-ta-eksamen
+## 1.2. naar-kan-man-ta-eksamen
 
 ###### Beskrivelse 
 Egenskap for fagkode for å angi første og eventuelt siste mulige semester det kan tas eksamen. <br>
@@ -126,7 +126,7 @@ foerste-semester</a></td><td>Referanse til objekt</td><td>Referanse og beskrivel
 </table>
 
 <a name="naar-kan-man-ta-eksamen-foerste-semester"></a>
-###### 1.2.1 foerste-semester
+### 1.2.1 foerste-semester
 ###### Beskrivelse 
 Egenskap for fagkode for å angi første semester det kan tas eksamen
 ###### Attributter, foerste-semester
@@ -141,7 +141,7 @@ Egenskap for fagkode for å angi første semester det kan tas eksamen
 
 
 <a name="naar-kan-man-ta-eksamen-siste-semester"></a>
-###### 1.2.2 siste-semester
+### 1.2.2 siste-semester
 ###### Beskrivelse 
 Egenskap for fagkode for å angi siste semester det kan tas eksamen
 ###### Attributter, siste-semester
@@ -155,34 +155,8 @@ Egenskap for fagkode for å angi siste semester det kan tas eksamen
 </table>
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <a name="naar-gis-det-undervisning"></a>
-##### 1.3. naar-gis-det-undervisning
+## 1.3. naar-gis-det-undervisning
 
 ###### Beskrivelse 
 Egenskap for fagkode for å angi første og eventuelt siste semester det kan gis undervisning.<br>
@@ -201,7 +175,7 @@ siste-semester</a></td><td>Referanse til objekt</td><td>Referanse og beskrivelse
 </table>
 
 <a name="naar-gis-det-undervisning-foerste-semester"></a>
-###### 1.3.1 foerste-semester
+### 1.3.1 foerste-semester
 ###### Beskrivelse 
 Egenskap for fagkode for å angi første semester det kan gis undervisning
 ###### Attributter, foerste-semester
@@ -216,7 +190,7 @@ Egenskap for fagkode for å angi første semester det kan gis undervisning
 
 
 <a name="naar-gis-det-undervisning-siste-semester"></a>
-###### 1.3.2 siste-semester
+### 1.3.2 siste-semester
 ###### Beskrivelse 
 Egenskap for fagkode for å angi siste semester det kan gis undervisning
 ###### Attributter, siste-semester
@@ -233,7 +207,7 @@ Egenskap for fagkode for å angi siste semester det kan gis undervisning
 
 
 <a name="sensur"></a>
-##### 1.4 sensur
+## 1.4 sensur
 ###### Beskrivelse 
 Egenskap for fagkode for å angi om sensuren er administrert sentralt eller lokalt
 ###### Attributter, sensur
@@ -248,7 +222,7 @@ Egenskap for fagkode for å angi om sensuren er administrert sentralt eller loka
 </table>
 
 <a name="oppgave"></a>
-##### 1.5 oppgave
+## 1.5 oppgave
 ###### Beskrivelse 
 Egenskap for fagkode for å angi om eksamen er sentralt gitt, eller lokalt gitt
 ###### Attributter, sensur
