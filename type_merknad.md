@@ -1,6 +1,7 @@
 > - Denne siden er en del av 
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
+> - Se også ordliste-oppslag på [[merknad]]
 <!-- 
 > - Se også ordliste-oppslag på [[merknad]]
 -->
