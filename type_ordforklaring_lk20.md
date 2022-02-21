@@ -1,0 +1,88 @@
+> - Denne siden er en del av 
+>    - [[Mer i dybden]]
+>    - [[Liste over alle typene i Grep]]
+> - Se også ordliste-oppslag på [[ordforklaring]]
+
+<!-- <br>&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
+-->
+
+<a name="ordforklaring_lk20"></a>
+# 1. ordforklaring_lk20
+###### Beskrivelse 
+Grep-type som brukes til å forklare ord som forekommer i læreplanens tesktelementer. Disse forklaringene har ikke forskriftsstatus, men er en pedagogisk tekst, skrevet av læreplanforfatterne eller de som forvalter læreplanen.
+
+###### Attributter, ordforklaring_lk20
+
+<table>
+<tr><th>Attributt</th>
+    <th>Type</th>
+    <th>Beskrivelse</th>
+    <th>Multiplisistet</th>
+</tr>
+<tr>
+    <td>beskrivelse</td>
+    <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
+    <td>Forklaringsteksten, språkversjonert</td>
+    <td>1..*</td>
+</tr>
+<tr>
+    <td>id</td>
+    <td>UUID</td>
+    <td>Globalt unik identifikator for xxx</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>kode</td>
+    <td>String</td>
+    <td>Lokalt unik identifikator for xxx</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>uri</td>
+    <td>URI</td>
+    <td>Globalt unik URL-basert identifikator for xxx</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>url-data</td>
+    <td>URI</td>
+    <td>Unik URL-basert lenke til detaljert informasjon om xxx</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>tittel</td>
+    <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
+    <td>Ordet eller frasen som som er forklart i 'beskrivelse', språkversjonert</td>
+    <td>1..*</td>
+</tr>
+<tr>
+    <td>grep-type</td>
+    <td>URI</td>
+    <td>Angir typen til "ordforklaring_lk20"</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>status</td>
+    <td>URI</td>
+    <td>Angir om ordforklaringen er "publisert" (er gjeldende/gyldig) eller "utgått"</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>sist-endret</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
+    <td>Angir når det sist ble gjort endringer i datagrunnlaget til ordforklaringen</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>tilhoerer-laereplan</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Referanseobjekt</a></td>
+    <td>Referanse til objekt (av typen [[laereplan_lk20|type_laereplan_lk20]]) som angir hvilken læreplan som ordforklaringen blir brukt</td>
+    <td>0..*</td>
+</tr>
+<tr>
+    <td>rekkefoelge</td>
+    <td>Int</td>
+    <td>Angir plass i rekken hvis ordforklaringer for læreplanen skal forekomme i en liste</td>
+    <td>1</td>
+</tr>
+</table>
