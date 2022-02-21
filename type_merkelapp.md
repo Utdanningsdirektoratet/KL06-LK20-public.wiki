@@ -10,7 +10,7 @@
 <a name="merkelapp"></a>
 # 1. Merkelapp
 ###### Beskrivelse 
-Grep-type som brukes som egenskaper objekter av grep-typene læreplan (både LK06 og LK20), fagkode og opplæringsfag som tilknytter objektene en semantisk knagg/tag til markerings- og filtreringsformål. Se liste over mulige <a href="https://data.udir.no/kl06/v201906/merkelapper">merkelapper</a>.
+Grep-type som brukes som egenskaper for objekter av grep-typene læreplan (både LK06 og LK20), fagkode og opplæringsfag som tilknytter objektene en semantisk knagg/tag til markerings- og filtreringsformål. Se liste over mulige <a href="https://data.udir.no/kl06/v201906/merkelapper">merkelapper</a>.
 
 ###### Attributter, merkelapp
 
