@@ -103,7 +103,7 @@ Vi har bare to målgrupper/kandidat-typer i dag; elev og privatist. For fagkoder
 
 <tr><td>halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO</td><td>Boolean</td><td>Egenskap for vurderingsordning uten standpunktvurdering for å angi om halvårsvurdering benyttes ved inntak til høyere trinn i videregående skole (<a href="http://vigo.no">vigo.no</a>)</td><td>1</td></tr>
 
-<tr><td>hoeyeste-nivaa</td><td>Boolean</td><td>Egenskap for vurderingsordning for å angi om den representerer høyeste nivå</td><td>1</td></tr>
+<tr><td><a name="hoeyeste-nivaa"></a>hoeyeste-nivaa</td><td>Boolean</td><td>Egenskap for vurderingsordning for å angi om den representerer høyeste nivå</td><td>1</td></tr>
 </table>
 
 <a name="naar-kan-man-ta-eksamen"></a>
