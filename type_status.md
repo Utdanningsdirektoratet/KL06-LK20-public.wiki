@@ -9,7 +9,7 @@
 <a name="status"></a>
 # 1. status
 ###### Beskrivelse 
-Egenskap for alle typer elementer for å angi om det enten er "publisert" (er gjeldende/gyldig) eller "utgått". <a href="https://data.udir.no/kl06/v201906/status/">Se liste over forekomster av semester</a>.
+Egenskap for mange typer elementer for å angi om det enten er "publisert" (er gjeldende/gyldig) eller "utgått". <a href="https://data.udir.no/kl06/v201906/status/">Se liste over forekomster av semester</a>.
 
 ###### Attributter, status
 
