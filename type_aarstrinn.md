@@ -7,7 +7,7 @@
 -->
 
 <a name="aarstrinn"></a>
-# 1. semester
+# 1. aarstrinn
 ###### Beskrivelse 
 Utdanningsnivå som angir progresjon for det 13-årige utdanningsløpet. <a href="https://data.udir.no/kl06/v201906/aarstrinn/">Se liste over forekomster av årstrinn</a>.
 
