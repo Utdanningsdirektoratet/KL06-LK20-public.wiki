@@ -70,7 +70,7 @@ Tidsperiode som viser til et konkret skolesemester i et gitt skoleår, f.eks. v�
 <tr>
     <td>rekkefoelge</td>
     <td>Int</td>
-    <td>Angir plass i rekkefølgen når elementet lsites sammen med andre av samme type</td>
+    <td>Angir plass i rekkefølgen når elementet listes sammen med andre av samme type</td>
     <td>1</td>
 </tr>
 </table>
