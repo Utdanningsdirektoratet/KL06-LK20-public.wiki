@@ -125,6 +125,47 @@ Se også "[[Forskrift]]" fra [[Ordliste]].
 }
 ```
 
+
+<a name="juksereferanse"></a>
+#### 2.5.1 Referansevariant uten egentlig type
+
+###### Beskrivelse
+Noen referanser ligner på referanser i avsnittet over ved at de har egenkapene ```uri``` og ```grep-type```, men mangler ```ulr-data```. Disse kjennestegnes også ved at de mangler [[uri-oppslag]]. I stedet er det som ville vært forventet som verdien til foekomsten av typen, erstattet med et språkversjonert tekstobjekt (array med objekter med egenskapene ```spraak``` og ```verdi```). Se eksempelet nedenfor.
+
+###### Attributter
+<table>
+<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
+
+<tr><td>tittel</td><td>Array av <a href="#spraakversjonerttekst">Språkversjonert tekst</a>/String</td><td>beskrivelse</td><td>1..*</td></tr>
+
+<tr><td>uri</td><td>URI</td><td>Unik URL-basert identifikator</td><td>1</td></tr>
+
+<tr><td>grep-type</a></td><td>URI</td><td>Angir en URI til grep-type</td><td>1</td></tr>
+
+
+</table>
+
+###### Eksempel fra programomraade, programomraade-type
+```
+"programomraade-type": {
+	"beskrivelse": [
+		{
+			"spraak": "nob",
+			"verdi": "Bedrift(Lærling)"
+		},
+		{	"spraak": "default",
+			"verdi": "Bedrift(Lærling)"
+		}
+	],
+	"uri": "http://psi.udir.no/kl06/programomraadetype_bedrift",
+	"grep-type": "http://psi.udir.no/ontologi/kl06/programomraadetype"
+},
+```
+
+
+
+
+
 <a name="gyldighet"></a>
 ### 2.6. Gyldighet
 
