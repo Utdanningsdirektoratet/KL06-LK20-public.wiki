@@ -9,7 +9,7 @@
 <a name="utdanningsprogram"></a>
 # 1. utdanningsprogram
 ###### Beskrivelse 
-Fastsatt pakke av fag, med et gitt samlet årstimetall, og som tas under et utdanningsprogram.
+Utdanningsløp i videregående utdanning som fører fram til studie- og eller yrkeskompetanse/fag- eller svennebrev jf. Rundskriv Udir-1-[et gitt årstall].
 
 ###### Attributter, utdanningsprogram
 
