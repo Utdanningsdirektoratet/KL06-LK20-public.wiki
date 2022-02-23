@@ -187,13 +187,15 @@ Fastsatt pakke av fag, med et gitt samlet årstimetall, og som tas under et utda
 <tr>
     <td>opplaeringstid</td>
     <td>String</td>
-    <td>Egenskap for programområde for å angi hvor mange år av læretiden lærlingen er under opplæring, evt. hvor mange år en opplæring i skole er for en elev</td>
+    <td>Egenskap for programområde for å angi hvor mange år av læretiden lærlingen er under opplæring, evt. hvor mange år en opplæring i skole er for en elev.<br>
+    Se <a href="https://sparql-data.udir.no/sparql?name=&infer=true&sameAs=true&query=PREFIX%20u%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fontologi%2Fkl06%2F%3E%0APREFIX%20d%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fkl06%2F%3E%0Aselect%20distinct%20%3Fo%20where%20%7B%20%0A%20%20%20%20%3Fs%20u%3Aopplaeringstid%20%3Fo%20.%0A%7D">sparql-spørring med tilgjengelige verdier</a></td>
     <td>0..1</td>
 </tr>
 <tr>
     <td>verdiskapingstid</td>
     <td>String</td>
-    <td>Egenskap for programområde for å angi hvor mange år av læretiden lærlingen skaper produkter eller tjenester som bedriften kan selge eller tilby sine kunder eller brukere.</td>
+    <td>Egenskap for programområde for å angi hvor mange år av læretiden lærlingen skaper produkter eller tjenester som bedriften kan selge eller tilby sine kunder eller brukere.<br>
+    Se <a href="https://sparql-data.udir.no/sparql?name=&infer=true&sameAs=true&query=PREFIX%20u%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fontologi%2Fkl06%2F%3E%0APREFIX%20d%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fkl06%2F%3E%0Aselect%20distinct%20%3Fo%20where%20%7B%20%0A%20%20%20%20%3Fs%20u%3Averdiskapingstid%20%3Fo%20.%0A%7D">sparql-spørring med tilgjengelige verdier</a></td>
     <td>0..1</td>
 </tr>
 
