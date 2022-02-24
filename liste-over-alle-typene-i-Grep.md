@@ -205,7 +205,7 @@ For å få fram alle dataene til en forekomst, må du følge/slå opp/traversere
 </tr>
 <tr>
     <td>[[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]]</td>
-    <td><a href="https://data.udir.no/kl06/v201906/[tverrfaglige-temaer-lk20">tverrfaglige-temaer-lk20</a></td>
+    <td><a href="https://data.udir.no/kl06/v201906/tverrfaglige-temaer-lk20">tverrfaglige-temaer-lk20</a></td>
     <td>
     [[tverrfaglige temaer]]
     </td>
