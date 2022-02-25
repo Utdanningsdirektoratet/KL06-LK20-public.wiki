@@ -1,5 +1,8 @@
-Denne siden er en del av [[Mer i dybden]]
-NB: Under arbied
+> Denne siden er en del av [[Mer i dybden]]
+> 
+Her har vi samlet det vi har kalt spesielle datatyper, fellesklasser og regler for å kunne effektivisere REST-dokumentasjonen som du finner listet opp i venstre kolonne på siden _[[Liste over alle typene i Grep]]_, slik at vi ikke trenger å gjenta dette over alt. Vi tenker dette også forenkler lesingen av dokumentene. 
+
+Hvis du har forslag til en enda bedre måte å organisere denne dokumentasjonen på, er vi takknemlig om du [[tar kontakt med oss|Ta kontakt med oss]].
 
 <a name="spesielledatatyperogregler"></a>
 ## 2. Spesielle datatyper, fellesklasser og regler
