@@ -1,6 +1,8 @@
 # Liste over alle typene i Grep
 Nedenfor har vi listet opp alle typene (klassene) i Greps datamodell (se tabellen nedenfor). Når du slår opp en forekomst av en type, for eksempel https://data.udir.no/kl06v201906/laereplaner-lk20/NOR01-06, vil du se at den har en egenskap som heter "grep-type" med verdien  "http://psi.udir.no/ontologi/kl06/laereplan_lk20" (legg merke til at verdien her er en URI (identifikator) og ikke en URL (locator) foreløpig. Vi har en oppgave på at disse URIene skal kunne resolve, men vi har ingen dato for når vi kan levere dette).
 
+I vestre kolonne i tabellen neenfor finner du liste over REST-dokumentasjon av alle grep-typene. Disse dokumentene er organisert slik at vi har beskrevet alle attributtene i en tabell med attributtbeskrivelse, inkludert informasjon om multiplisitet. Der REST-objektene har underobjekter, har vi beskrevet disse i egne tabeller under hovedtabellen, men for det vi har kalt spesielle datatyper, fellesklasser og regler, lenker vi til en [[egen side for dette|Spesielle datatyper fellesklasser og regler]]. Vi tenker dette forenkler lesingen av dokumentene, men om du har forslag til en enda bedre måte å organisere denne dokumentasjonen på, er vi takknemlig om du [[tar kontakt med oss|Ta kontakt med oss]].
+
 ## Liste over forekomster av grep-typene
 I den midtre kolonnen i tabellen nedenfor har vi også lenket opp alle typene med lenke til liste over forekomster av den aktuelle typen. URLene er etter formen `https://data.udir.no/kl06/v201906/[plural av navnet på grep-typen]`. En gitt forekomst av en type vil da få URL etter formen `https://data.udir.no/kl06/v201906/[plural av navnet på grep-typen]/[koden til forekomsten]`, f.eks.: https://data.udir.no/kl06/v201906/laereplaner-lk20/NOR01-06.
 
