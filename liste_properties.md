@@ -1,5 +1,26 @@
+> Dette er en side under oppbygging. Planen er å gi en oversikt over properties, felles for REST ot RDF/SPARQL.
 
-Spørring for "Property for type
+
+Denne lista bygger på en (ganske tung) sparql-spørring som returnerer tilgjengelige egenskaper som er brukt av det vi har kalt grep-typer i Greps sparql-løsning. Målet er å lage en full oversikt, slik at det er lett å se både likheter og forskjeller på hvordan typer og egenskaper for typene er uttrykt mellom REST(json) og RDF/SPARQL.
+
+Til nå har vi bare laget lista. Det som gjenstår, er å gå igjennom egenskap for egenskap og sammenligne RDF vs REST.<br>
+Her er spørringen vi har tatt som utgangspunkt:
+ ```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+select distinct ?prop (concat(group_concat(distinct ?type;separator='= ')) as ?grepType) where { 
+    ?s u:grep-type ?type ;
+        ?prop ?o2
+    MINUS { ?s u:grep-type ?o ;
+                ?prop ?o2 ;
+            FILTER REGEX(str(?prop), "gyldighet", "i") # Se artikkel i SPARQL-wikien om forflatning (stikkord, "gyldighet")
+    }
+} 
+GROUP BY ?prop 
+ORDER BY ?prop
+```
+For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki">SPARQL-wikien vår</a>.
+
+# Liste over properties/egenskaper i Grep
 
 |Properties|For grep-type(r), kommaseparert |Merknad|
 |:----|:----|:----|
