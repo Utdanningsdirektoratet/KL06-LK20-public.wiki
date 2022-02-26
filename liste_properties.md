@@ -1,5 +1,6 @@
 > Denne siden er under oppbygging. Planen er å gi en oversikt over properties, felles for REST og RDF/SPARQL.
-
+>
+> Se også [[liste over alle typene i Grep|liste-over-alle-typene-i-Grep]]
 
 Denne lista bygger på en (ganske tung) sparql-spørring som returnerer tilgjengelige egenskaper som er brukt av det vi har kalt grep-typer i Greps sparql-løsning. Målet er å lage en full oversikt, slik at det er lett å se både likheter og forskjeller på hvordan typer og egenskaper for typene er uttrykt mellom løsningene våre for REST(json) og RDF/SPARQL.
 
