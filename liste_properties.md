@@ -26,7 +26,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     <tr>
         <th>Properties</th>
         <th>For grep-type(r), kommaseparert</th>
-        <th>[[merknad|type_merknad]]</th>
+        <th>merknad</th>
     </tr>
     <tr>
         <td>aarstimer</td>
@@ -75,7 +75,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>bygger-paa-fag</td>
-        <td>[[opplaeringsfag,|type_opplaeringsfag]], fagkode</td>
+        <td>[[opplaeringsfag|type_opplaeringsfag]], [[fagkode|type_fagkode]]</td>
         <td></td>
     </tr>
     <tr>
@@ -90,12 +90,12 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>erstatter</td>
-        <td>[[laereplan|type_laereplan]], [[opplaeringsfag,|type_opplaeringsfag]], [[fagkode|type_fagkode]], [[laereplan_lk20|type_laereplan_lk20]], [[programomraade|type_programomraade]], [[utdanningsprogram|type_utdanningsprogram]]</td>
+        <td>[[laereplan|type_laereplan]], [[opplaeringsfag|type_opplaeringsfag]], [[fagkode|type_fagkode]], [[laereplan_lk20|type_laereplan_lk20]], [[programomraade|type_programomraade]], [[utdanningsprogram|type_utdanningsprogram]]</td>
         <td></td>
     </tr>
     <tr>
         <td>erstattes-av</td>
-        <td>[[laereplan|type_laereplan]], [[programomraade|type_programomraade]], [[opplaeringsfag,|type_opplaeringsfag]], [[fagkode|type_fagkode]], [[utdanningsprogram|type_utdanningsprogram]]</td>
+        <td>[[laereplan|type_laereplan]], [[programomraade|type_programomraade]], [[opplaeringsfag|type_opplaeringsfag]], [[fagkode|type_fagkode]], [[utdanningsprogram|type_utdanningsprogram]]</td>
         <td></td>
     </tr>
     <tr>
@@ -105,7 +105,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>etter-fag</td>
-        <td>[[kompetansemaalsett|type_kompetansemaalsett]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20</td>
+        <td>[[kompetansemaalsett|type_kompetansemaalsett]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]]</td>
         <td></td>
     </tr>
     <tr>
@@ -119,7 +119,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
         <td></td>
     </tr>
     <tr>
-        <td>[[fagkode|type_fagkode]]-referanser</td>
+        <td>fagkode-referanser</td>
         <td>[[opplaeringsfag|type_opplaeringsfag]]</td>
         <td></td>
     </tr>
@@ -130,22 +130,22 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>fagtype</td>
-        <td>[[fagkode|type_fagkode]], [[laereplan|type_laereplan]], [[opplaeringsfag,|type_opplaeringsfag]], laereplan_lk20</td>
+        <td>[[fagkode|type_fagkode]], [[laereplan|type_laereplan]], [[opplaeringsfag|type_opplaeringsfag]], [[laereplan_lk20|type_laereplan_lk20]]</td>
         <td></td>
     </tr>
     <tr>
         <td>fastsatt-dato</td>
-        <td>[[laereplan|type_laereplan]], laereplan_lk20</td>
+        <td>[[laereplan|type_laereplan]], [[laereplan_lk20|type_laereplan_lk20]]</td>
         <td></td>
     </tr>
     <tr>
         <td>fastsatt-spraak</td>
-        <td>[[laereplan|type_laereplan]], laereplan_lk20</td>
+        <td>[[laereplan|type_laereplan]], [[laereplan_lk20|type_laereplan_lk20]]</td>
         <td></td>
     </tr>
     <tr>
         <td>fastsettelsestekst</td>
-        <td>[[laereplan|type_laereplan]], laereplan_lk20</td>
+        <td>[[laereplan|type_laereplan]], [[laereplan_lk20|type_laereplan_lk20]]</td>
         <td></td>
     </tr>
     <tr>
@@ -160,7 +160,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>forklaring</td>
-        <td>[[kjerneelement_lk20|type_kjerneelement_lk20]], kompetansemaal_lk20</td>
+        <td>[[kjerneelement_lk20|type_kjerneelement_lk20]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]]</td>
         <td></td>
     </tr>
     <tr>
@@ -180,7 +180,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>grep-type</td>
-        <td>[[fagkode|type_fagkode]], [[fagtype,|type_fagtype]], [[merkelapp|type_merkelapp]], [[opplaeringsnivaa|type_opplaeringsnivaa]], [[aarstrinn|type_aarstrinn]], [[laereplan|type_laereplan]], [[spraak|type_spraak]], [[kompetansemaalsett|type_kompetansemaalsett]], [[programfag|type_programfag]], [[opplaeringsfag,|type_opplaeringsfag]], [[programomraade|type_programomraade]], [[hovedomraade|type_hovedomraade]], [[laereplan_lk20|type_laereplan_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[fagomraade|type_fagomraade]], [[utdanningsprogram|type_utdanningsprogram], [[merknad|type_merknad]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[karakter|type_karakter]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[verb_lk20|type_verb_lk20]], [[status|type_status]], [[ordforklaring_lk20|type_ordforklaring_lk20]],</td>
+        <td>[[fagkode|type_fagkode]], [[fagtype,|type_fagtype]], [[merkelapp|type_merkelapp]], [[opplaeringsnivaa|type_opplaeringsnivaa]], [[aarstrinn|type_aarstrinn]], [[laereplan|type_laereplan]], [[spraak|type_spraak]], [[kompetansemaalsett|type_kompetansemaalsett]], [[programfag|type_programfag]], [[opplaeringsfag|type_opplaeringsfag]], [[programomraade|type_programomraade]], [[hovedomraade|type_hovedomraade]], [[laereplan_lk20|type_laereplan_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[fagomraade|type_fagomraade]], [[utdanningsprogram|type_utdanningsprogram]], [[merknad|type_merknad]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[karakter|type_karakter]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[verb_lk20|type_verb_lk20]], [[status|type_status]], [[ordforklaring_lk20|type_ordforklaring_lk20]],</td>
         <td></td>
     </tr>
     <tr>
@@ -255,7 +255,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>id</td>
-        <td>[[fagkode|type_fagkode]], [[fagtype,|type_fagtype]], [[merkelapp|type_merkelapp]], [[opplaeringsnivaa|type_opplaeringsnivaa]], [[aarstrinn|type_aarstrinn]], [[laereplan|type_laereplan]], [[spraak|type_spraak]], [[kompetansemaalsett|type_kompetansemaalsett]], [[programfag|type_programfag]], [[opplaeringsfag,|type_opplaeringsfag]], [[programomraade|type_programomraade]], [[hovedomraade|type_hovedomraade]], [[laereplan_lk20|type_laereplan_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[fagomraade|type_fagomraade]], [[utdanningsprogram|type_utdanningsprogram], [[merknad|type_merknad]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[karakter|type_karakter]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[verb_lk20|type_verb_lk20]], [[status|type_status]], [[ordforklaring_lk20|type_ordforklaring_lk20]],</td>
+        <td>[[fagkode|type_fagkode]], [[fagtype,|type_fagtype]], [[merkelapp|type_merkelapp]], [[opplaeringsnivaa|type_opplaeringsnivaa]], [[aarstrinn|type_aarstrinn]], [[laereplan|type_laereplan]], [[spraak|type_spraak]], [[kompetansemaalsett|type_kompetansemaalsett]], [[programfag|type_programfag]], [[opplaeringsfag|type_opplaeringsfag]], [[programomraade|type_programomraade]], [[hovedomraade|type_hovedomraade]], [[laereplan_lk20|type_laereplan_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[fagomraade|type_fagomraade]], [[utdanningsprogram|type_utdanningsprogram]], [[merknad|type_merknad]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[karakter|type_karakter]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[verb_lk20|type_verb_lk20]], [[status|type_status]], [[ordforklaring_lk20|type_ordforklaring_lk20]],</td>
         <td></td>
     </tr>
     <tr>
@@ -285,12 +285,12 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>kode</td>
-        <td>[[fagkode|type_fagkode]], [[fagtype,|type_fagtype]], [[merkelapp|type_merkelapp]], [[opplaeringsnivaa|type_opplaeringsnivaa]], [[aarstrinn|type_aarstrinn]], [[laereplan|type_laereplan]], [[spraak|type_spraak]], [[kompetansemaalsett|type_kompetansemaalsett]], [[programfag|type_programfag]], [[opplaeringsfag,|type_opplaeringsfag]], [[programomraade|type_programomraade]], [[hovedomraade|type_hovedomraade]], [[laereplan_lk20|type_laereplan_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[fagomraade|type_fagomraade]], [[utdanningsprogram|type_utdanningsprogram], [[merknad|type_merknad]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[karakter|type_karakter]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[verb_lk20|type_verb_lk20]], [[status|type_status]], [[ordforklaring_lk20|type_ordforklaring_lk20]],</td>
+        <td>[[fagkode|type_fagkode]], [[fagtype,|type_fagtype]], [[merkelapp|type_merkelapp]], [[opplaeringsnivaa|type_opplaeringsnivaa]], [[aarstrinn|type_aarstrinn]], [[laereplan|type_laereplan]], [[spraak|type_spraak]], [[kompetansemaalsett|type_kompetansemaalsett]], [[programfag|type_programfag]], [[opplaeringsfag|type_opplaeringsfag]], [[programomraade|type_programomraade]], [[hovedomraade|type_hovedomraade]], [[laereplan_lk20|type_laereplan_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[fagomraade|type_fagomraade]], [[utdanningsprogram|type_utdanningsprogram]], [[merknad|type_merknad]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[karakter|type_karakter]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[verb_lk20|type_verb_lk20]], [[status|type_status]], [[ordforklaring_lk20|type_ordforklaring_lk20]],</td>
         <td></td>
     </tr>
     <tr>
         <td>kompetansemaal</td>
-        <td>[[kompetansemaalsett|type_kompetansemaalsett]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20</td>
+        <td>[[kompetansemaalsett|type_kompetansemaalsett]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]]</td>
         <td></td>
     </tr>
     <tr>
@@ -300,12 +300,12 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>kompetansemaalsett</td>
-        <td>[[laereplan|type_laereplan]], laereplan_lk20</td>
+        <td>[[laereplan|type_laereplan]], [[laereplan_lk20|type_laereplan_lk20]]</td>
         <td></td>
     </tr>
     <tr>
         <td>kortform</td>
-        <td>[[fagkode|type_fagkode]], [[fagtype,|type_fagtype]], [[aarstrinn|type_aarstrinn]], [[opplaeringsfag,|type_opplaeringsfag]], [[programomraade|type_programomraade]], [[laereplan_lk20|type_laereplan_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[utdanningsprogram|type_utdanningsprogram], [[merknad|type_merknad]], [[karakter|type_karakter]]</td>
+        <td>[[fagkode|type_fagkode]], [[fagtype,|type_fagtype]], [[aarstrinn|type_aarstrinn]], [[opplaeringsfag|type_opplaeringsfag]], [[programomraade|type_programomraade]], [[laereplan_lk20|type_laereplan_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[utdanningsprogram|type_utdanningsprogram]], [[merknad|type_merknad]], [[karakter|type_karakter]]</td>
         <td></td>
     </tr>
     <tr>
@@ -335,7 +335,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>merkelapper</td>
-        <td>[[fagkode|type_fagkode]], [[laereplan|type_laereplan]], [[opplaeringsfag,|type_opplaeringsfag]], [[programomraade|type_programomraade]], laereplan_lk20</td>
+        <td>[[fagkode|type_fagkode]], [[laereplan|type_laereplan]], [[opplaeringsfag|type_opplaeringsfag]], [[programomraade|type_programomraade]], [[laereplan_lk20|type_laereplan_lk20]]</td>
         <td></td>
     </tr>
     <tr>
@@ -394,13 +394,13 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
         <td></td>
     </tr>
     <tr>
-        <td>[[opplaeringsfag|type_opplaeringsfag]]</td>
+        <td>opplaeringsfag</td>
         <td>[[fagkode|type_fagkode]]</td>
         <td></td>
     </tr>
     <tr>
         <td>opplaeringsnivaa</td>
-        <td>[[fagkode|type_fagkode]], [[fagtype,|type_fagtype]], [[laereplan|type_laereplan]], [[opplaeringsfag,|type_opplaeringsfag]], [[laereplan_lk20|type_laereplan_lk20]], [[merknad|type_merknad]]</td>
+        <td>[[fagkode|type_fagkode]], [[fagtype,|type_fagtype]], [[laereplan|type_laereplan]], [[opplaeringsfag|type_opplaeringsfag]], [[laereplan_lk20|type_laereplan_lk20]], [[merknad|type_merknad]]</td>
         <td></td>
     </tr>
     <tr>
@@ -420,7 +420,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>programfag</td>
-        <td>[[laereplan|type_laereplan]], kompetansemaalsett</td>
+        <td>[[laereplan|type_laereplan]], [[kompetansemaalsett|type_kompetansemaalsett]]</td>
         <td></td>
     </tr>
     <tr>
@@ -455,7 +455,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>sist-endret</td>
-        <td>[[fagkode|type_fagkode]], [[laereplan|type_laereplan]], [[opplaeringsfag,|type_opplaeringsfag]], [[programomraade|type_programomraade]], [[laereplan_lk20|type_laereplan_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[fagomraade|type_fagomraade]], [[utdanningsprogram|type_utdanningsprogram], [[merknad|type_merknad]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[verb_lk20|type_verb_lk20]], [[ordforklaring_lk20|type_ordforklaring_lk20]],</td>
+        <td>[[fagkode|type_fagkode]], [[laereplan|type_laereplan]], [[opplaeringsfag|type_opplaeringsfag]], [[programomraade|type_programomraade]], [[laereplan_lk20|type_laereplan_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[fagomraade|type_fagomraade]], [[utdanningsprogram|type_utdanningsprogram]], [[merknad|type_merknad]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[verb_lk20|type_verb_lk20]], [[ordforklaring_lk20|type_ordforklaring_lk20]],</td>
         <td></td>
     </tr>
     <tr>
@@ -480,12 +480,12 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>standpunktvurdering</td>
-        <td>[[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20</td>
+        <td>[[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]]</td>
         <td></td>
     </tr>
     <tr>
         <td>status</td>
-        <td>[[fagkode|type_fagkode]], [[fagtype,|type_fagtype]], [[opplaeringsnivaa|type_opplaeringsnivaa]], [[aarstrinn|type_aarstrinn]], [[laereplan|type_laereplan]], [[spraak|type_spraak]], [[opplaeringsfag,|type_opplaeringsfag]], [[programomraade|type_programomraade]], [[laereplan_lk20|type_laereplan_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[fagomraade|type_fagomraade]], [[utdanningsprogram|type_utdanningsprogram], [[merknad|type_merknad]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[verb_lk20|type_verb_lk20]], [[ordforklaring_lk20|type_ordforklaring_lk20]],</td>
+        <td>[[fagkode|type_fagkode]], [[fagtype,|type_fagtype]], [[opplaeringsnivaa|type_opplaeringsnivaa]], [[aarstrinn|type_aarstrinn]], [[laereplan|type_laereplan]], [[spraak|type_spraak]], [[opplaeringsfag|type_opplaeringsfag]], [[programomraade|type_programomraade]], [[laereplan_lk20|type_laereplan_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[fagomraade|type_fagomraade]], [[utdanningsprogram|type_utdanningsprogram]], [[merknad|type_merknad]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[verb_lk20|type_verb_lk20]], [[ordforklaring_lk20|type_ordforklaring_lk20]],</td>
         <td></td>
     </tr>
     <tr>
@@ -495,7 +495,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>tilgjengelige-spraak</td>
-        <td>[[laereplan|type_laereplan]], laereplan_lk20</td>
+        <td>[[laereplan|type_laereplan]], [[laereplan_lk20|type_laereplan_lk20]]</td>
         <td></td>
     </tr>
     <tr>
@@ -505,7 +505,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>tilhoerer-kompetansemaalsett</td>
-        <td>[[kompetansemaal|type_kompetansemaal]], kompetansemaal_lk20</td>
+        <td>[[kompetansemaal|type_kompetansemaal]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]]</td>
         <td></td>
     </tr>
     <tr>
@@ -550,7 +550,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>tilleggsopplysninger</td>
-        <td>[[fagkode|type_fagkode]], [[laereplan|type_laereplan]], [[programomraade|type_programomraade]], [[opplaeringsfag,|type_opplaeringsfag]], [[laereplan_lk20|type_laereplan_lk20]], [[utdanningsprogram|type_utdanningsprogram]]</td>
+        <td>[[fagkode|type_fagkode]], [[laereplan|type_laereplan]], [[programomraade|type_programomraade]], [[opplaeringsfag|type_opplaeringsfag]], [[laereplan_lk20|type_laereplan_lk20]], [[utdanningsprogram|type_utdanningsprogram]]</td>
         <td></td>
     </tr>
     <tr>
@@ -560,7 +560,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>tittel</td>
-        <td>[[fagkode|type_fagkode]], [[fagtype,|type_fagtype]], [[merkelapp|type_merkelapp]], [[opplaeringsnivaa|type_opplaeringsnivaa]], [[aarstrinn|type_aarstrinn]], [[laereplan|type_laereplan]], [[spraak|type_spraak]], [[kompetansemaalsett|type_kompetansemaalsett]], [[programfag|type_programfag]], [[opplaeringsfag,|type_opplaeringsfag]], [[programomraade|type_programomraade]], [[hovedomraade|type_hovedomraade]], [[laereplan_lk20|type_laereplan_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[fagomraade|type_fagomraade]], [[utdanningsprogram|type_utdanningsprogram], [[merknad|type_merknad]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[karakter|type_karakter]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[verb_lk20|type_verb_lk20]], [[status|type_status]], [[ordforklaring_lk20|type_ordforklaring_lk20]],</td>
+        <td>[[fagkode|type_fagkode]], [[fagtype,|type_fagtype]], [[merkelapp|type_merkelapp]], [[opplaeringsnivaa|type_opplaeringsnivaa]], [[aarstrinn|type_aarstrinn]], [[laereplan|type_laereplan]], [[spraak|type_spraak]], [[kompetansemaalsett|type_kompetansemaalsett]], [[programfag|type_programfag]], [[opplaeringsfag|type_opplaeringsfag]], [[programomraade|type_programomraade]], [[hovedomraade|type_hovedomraade]], [[laereplan_lk20|type_laereplan_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[fagomraade|type_fagomraade]], [[utdanningsprogram|type_utdanningsprogram]], [[merknad|type_merknad]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[karakter|type_karakter]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[verb_lk20|type_verb_lk20]], [[status|type_status]], [[ordforklaring_lk20|type_ordforklaring_lk20]],</td>
         <td></td>
     </tr>
     <tr>
@@ -575,22 +575,22 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>underliggende-hovedomraader</td>
-        <td>[[programfag|type_programfag]], hovedomraade</td>
+        <td>[[programfag|type_programfag]], [[hovedomraade|type_hovedomraade]]</td>
         <td></td>
     </tr>
     <tr>
         <td>underveisvurdering</td>
-        <td>[[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20</td>
+        <td>[[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]]</td>
         <td></td>
     </tr>
     <tr>
         <td>uri</td>
-        <td>[[fagkode|type_fagkode]], [[fagtype,|type_fagtype]], [[merkelapp|type_merkelapp]], [[opplaeringsnivaa|type_opplaeringsnivaa]], [[aarstrinn|type_aarstrinn]], [[laereplan|type_laereplan]], [[spraak|type_spraak]], [[kompetansemaalsett|type_kompetansemaalsett]], [[programfag|type_programfag]], [[opplaeringsfag,|type_opplaeringsfag]], [[programomraade|type_programomraade]], [[hovedomraade|type_hovedomraade]], [[laereplan_lk20|type_laereplan_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[fagomraade|type_fagomraade]], [[utdanningsprogram|type_utdanningsprogram], [[merknad|type_merknad]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[karakter|type_karakter]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[verb_lk20|type_verb_lk20]], [[status|type_status]], [[ordforklaring_lk20|type_ordforklaring_lk20]],</td>
+        <td>[[fagkode|type_fagkode]], [[fagtype,|type_fagtype]], [[merkelapp|type_merkelapp]], [[opplaeringsnivaa|type_opplaeringsnivaa]], [[aarstrinn|type_aarstrinn]], [[laereplan|type_laereplan]], [[spraak|type_spraak]], [[kompetansemaalsett|type_kompetansemaalsett]], [[programfag|type_programfag]], [[opplaeringsfag|type_opplaeringsfag]], [[programomraade|type_programomraade]], [[hovedomraade|type_hovedomraade]], [[laereplan_lk20|type_laereplan_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[fagomraade|type_fagomraade]], [[utdanningsprogram|type_utdanningsprogram]], [[merknad|type_merknad]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[karakter|type_karakter]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[verb_lk20|type_verb_lk20]], [[status|type_status]], [[ordforklaring_lk20|type_ordforklaring_lk20]],</td>
         <td></td>
     </tr>
     <tr>
         <td>url-data</td>
-        <td>[[fagkode|type_fagkode]], [[fagtype,|type_fagtype]], [[merkelapp|type_merkelapp]], [[opplaeringsnivaa|type_opplaeringsnivaa]], [[aarstrinn|type_aarstrinn]], [[laereplan|type_laereplan]], [[spraak|type_spraak]], [[kompetansemaalsett|type_kompetansemaalsett]], [[programfag|type_programfag]], [[opplaeringsfag,|type_opplaeringsfag]], [[programomraade|type_programomraade]], [[hovedomraade|type_hovedomraade]], [[laereplan_lk20|type_laereplan_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[fagomraade|type_fagomraade]], [[utdanningsprogram|type_utdanningsprogram], [[merknad|type_merknad]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[karakter|type_karakter]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[verb_lk20|type_verb_lk20]], [[status|type_status]], [[ordforklaring_lk20|type_ordforklaring_lk20]],</td>
+        <td>[[fagkode|type_fagkode]], [[fagtype,|type_fagtype]], [[merkelapp|type_merkelapp]], [[opplaeringsnivaa|type_opplaeringsnivaa]], [[aarstrinn|type_aarstrinn]], [[laereplan|type_laereplan]], [[spraak|type_spraak]], [[kompetansemaalsett|type_kompetansemaalsett]], [[programfag|type_programfag]], [[opplaeringsfag|type_opplaeringsfag]], [[programomraade|type_programomraade]], [[hovedomraade|type_hovedomraade]], [[laereplan_lk20|type_laereplan_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[fagomraade|type_fagomraade]], [[utdanningsprogram|type_utdanningsprogram]], [[merknad|type_merknad]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[karakter|type_karakter]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[verb_lk20|type_verb_lk20]], [[status|type_status]], [[ordforklaring_lk20|type_ordforklaring_lk20]],</td>
         <td></td>
     </tr>
     <tr>
@@ -700,7 +700,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>http://www.w3.org/1999/02/22-rdf-syntax-ns#type</td>
-        <td>[[fagkode|type_fagkode]], [[fagtype,|type_fagtype]], [[merkelapp|type_merkelapp]], [[opplaeringsnivaa|type_opplaeringsnivaa]], [[aarstrinn|type_aarstrinn]], [[laereplan|type_laereplan]], [[spraak|type_spraak]], [[kompetansemaalsett|type_kompetansemaalsett]], [[programfag|type_programfag]], [[opplaeringsfag,|type_opplaeringsfag]], [[programomraade|type_programomraade]], [[hovedomraade|type_hovedomraade]], [[laereplan_lk20|type_laereplan_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[fagomraade|type_fagomraade]], [[utdanningsprogram|type_utdanningsprogram], [[merknad|type_merknad]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[karakter|type_karakter]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[verb_lk20|type_verb_lk20]], [[status|type_status]], [[ordforklaring_lk20|type_ordforklaring_lk20]],</td>
+        <td>[[fagkode|type_fagkode]], [[fagtype,|type_fagtype]], [[merkelapp|type_merkelapp]], [[opplaeringsnivaa|type_opplaeringsnivaa]], [[aarstrinn|type_aarstrinn]], [[laereplan|type_laereplan]], [[spraak|type_spraak]], [[kompetansemaalsett|type_kompetansemaalsett]], [[programfag|type_programfag]], [[opplaeringsfag|type_opplaeringsfag]], [[programomraade|type_programomraade]], [[hovedomraade|type_hovedomraade]], [[laereplan_lk20|type_laereplan_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[fagomraade|type_fagomraade]], [[utdanningsprogram|type_utdanningsprogram]], [[merknad|type_merknad]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[karakter|type_karakter]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[verb_lk20|type_verb_lk20]], [[status|type_status]], [[ordforklaring_lk20|type_ordforklaring_lk20]],</td>
         <td></td>
     </tr>
 </table>
