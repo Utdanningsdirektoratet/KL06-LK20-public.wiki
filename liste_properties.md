@@ -140,7 +140,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
 |utdanningsprogram-referanse|programomraade| |
 |verdier-og-prinsipper|laereplan_lk20| |
 |verdiskapingstid|programomraade| |
-|vurdering|laereplan|vurdering-kapittel objekt med overskrift og tekst og greier (Str)|
+|vurdering|laereplan|TODO: skrive om vurdering-kapittel = objekt med overskrift og tekst osv... (Str)|
 |vurderingsordning|laereplan_lk20| |
 |vurderingsordning-eksamensform-paa-vitnemaalet-elev|fagkode| |
 |vurderingsordning-eksamensform-paa-vitnemaalet-privatist|fagkode| |
