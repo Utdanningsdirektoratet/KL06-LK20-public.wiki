@@ -7,7 +7,7 @@ Til nå har vi bare laget lista. Det som gjenstår, er å gå igjennom egenskap 
 Her er spørringen vi har tatt som utgangspunkt:
  ```sparql
 PREFIX u: <http://psi.udir.no/ontologi/kl06/>
-select distinct ?prop (concat(group_concat(distinct ?type;separator='= ')) as ?grepType) where { 
+select distinct ?prop (concat(group_concat(distinct ?type;separator=', ')) as ?grepType) where { 
     ?s u:grep-type ?type ;
         ?prop ?o2
     MINUS { ?s u:grep-type ?o ;
