@@ -616,6 +616,11 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     <tr>
         <td>vurderingsordning</td>
         <td>[[laereplan_lk20|type_laereplan_lk20]]</td>
+        <td>Se egen artikkel [[om vurderingsordning er løst i REST og RDF|om vurderingsordning i REST og RDF]]</td>
+    </tr>
+    <tr>
+        <td>elevtype (rest)</td>
+        <td>[[fagkode|type_fagkode]]</td>
         <td></td>
     </tr>
     <tr>
