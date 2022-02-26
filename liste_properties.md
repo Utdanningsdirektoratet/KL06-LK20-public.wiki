@@ -370,7 +370,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>numerisk-verdi</td>
-        <td>aarstrinn</td>
+        <td>[[aarstrinn|type_aarstrinn]]</td>
         <td></td>
     </tr>
     <tr>
