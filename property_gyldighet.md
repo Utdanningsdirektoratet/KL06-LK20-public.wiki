@@ -1,11 +1,21 @@
 > Dette er en kladd
 
-gyldighet (med gyldig-fra-til)
-- fagtype (kobl til opplaeringsnivaa), null
-- fagomraade (kobl til fagkategori), null
-- hovedomraade (k underliggende-hovedomraader), null
-- kjerneelement_lk20 (k tilhoerer-laereplan), null
-- kompetansemaal (self (null) + tilhoerende-kompetansemaalsett, null
+# Egenskapene "gyldighet" og "gyldighetsperiode"
+
+Liste over grep-typer som har egenskapen gyldighet, med punktliste over egenskaper (json-objekter) der gyldighet er med (og om gyldig-fra/til har verdien "null" eller om datoer er fylt ut
+
+### gyldighet (med gyldig-fra/til)
+- fagtype
+   - opplaeringsnivaa, null
+- fagomraade
+   - fagkategori, null
+- hovedomraade
+   - underliggende-hovedomraader, null
+- kjerneelement_lk20
+   - tilhoerer-laereplan, null
+- kompetansemaal
+   - "self" TODO: forklar
+   - tilhoerende-kompetansemaalsett, null
 - kompetansemaal_lk20
    - tilknyttede-kjerneelementer/referanse, null
    - tilknyttede-grunnleggende-ferdigheter, null
@@ -85,7 +95,7 @@ gyldighet (med gyldig-fra-til)
    - tilhoerer-laereplan, null
 
 
-gyldighetsperiode (med gf/t)
+### gyldighetsperiode (med gf/t)
    - laereplan
    - laereplan_lk20
    - merknad
