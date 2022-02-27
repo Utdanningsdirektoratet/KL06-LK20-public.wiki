@@ -28,9 +28,8 @@ GROUP BY ?prop
 ORDER BY ?prop
 ```
 For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki">SPARQL-wikien vår</a>.
-
-<img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> = tilgjengelig via json<br>
-<img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"> = tilgjengelig via json-ld
+- <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> = tilgjengelig via json
+-  <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"> = tilgjengelig via json-ld
 ### Tabell med egenskaper, brukt av grep-typer
 
 <table>
@@ -627,7 +626,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     <tr>
         <td>vurderingsordning</td>
         <td>[[laereplan_lk20|type_laereplan_lk20]]</td>
-        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24">Se egen artikkel [[om hvordan vurderingsordning er løst i REST og RDF|om vurderingsordning i REST og RDF]]</td>
+        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"><br>Se egen artikkel [[om hvordan vurderingsordning er løst i REST og RDF|om vurderingsordning i REST og RDF]]</td>
     </tr>
     <tr>
         <td>elevtype</td>
@@ -721,3 +720,6 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
 </table>
 (antall <u style="text-decoration:underline dotted"><span title="27.02.2022">p.t</span></u>: 136)
+
+<br><br>
+> TODO: Få fram gyldighetsinformasjon (med gyldig-fra og gyldig-til), og forskjellen på hvordan dette løses i json og json-ld
