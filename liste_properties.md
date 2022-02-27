@@ -234,13 +234,18 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
     <tr>
+        <td>gyldighet</td>
+        <td>[[fagkode|type_fagkode]], [[laereplan|type_laereplan]], [[laereplan_lk20|type_laereplan_lk20]], [[merknad|type_merknad]]<br>Liste over typer kan være mangelfull for json. Todo: sjekke over json</td>
+        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"><br></td>
+    </tr>
+    <tr>
         <td>gyldig-fra</td>
-        <td>[[fagkode|type_fagkode]], [[laereplan|type_laereplan]], [[laereplan_lk20|type_laereplan_lk20]], [[merknad|type_merknad]]</td>
+        <td>[[fagkode|type_fagkode]], [[laereplan|type_laereplan]], [[laereplan_lk20|type_laereplan_lk20]], [[merknad|type_merknad]]<br>Liste over typer kan være mangelfull for json. Todo: sjekke over json</td>
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
     <tr>
         <td>gyldig-til</td>
-        <td>[[laereplan|type_laereplan]], [[fagkode|type_fagkode]], [[merknad|type_merknad]]</td>
+        <td>[[fagkode|type_fagkode]], [[laereplan|type_laereplan]], [[merknad|type_merknad]] (laereplan_lk20: ingen forekomster ennå)<br>Liste over typer kan være mangelfull for json. Todo: sjekke over json</td>
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
     <tr>
@@ -754,7 +759,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
 </table>
-(antall <u style="text-decoration:underline dotted"><span title="27.02.2022">p.t</span></u>: 143)
+(antall <u style="text-decoration:underline dotted"><span title="27.02.2022">p.t</span></u>: 144)
 
 <br><br>
 > TODO: Få fram gyldighetsinformasjon (med gyldig-fra og gyldig-til), og forskjellen på hvordan dette løses i json og json-ld
