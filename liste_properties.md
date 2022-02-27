@@ -234,7 +234,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
     <tr>
-        <td>gyldighet</td>
+        <td>[[gyldighet|property_gyldighet]]</td>
         <td>[[fagkode|type_fagkode]], [[laereplan|type_laereplan]], [[laereplan_lk20|type_laereplan_lk20]], [[merknad|type_merknad]]<br>Liste over typer kan være mangelfull for json. Todo: [[sjekke over json|property_gyldighet]]</td>
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"><br></td>
     </tr>
