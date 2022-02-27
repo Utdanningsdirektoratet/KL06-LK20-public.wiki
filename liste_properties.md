@@ -634,6 +634,11 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"></td>
     </tr>
     <tr>
+        <td>eksamensform-paa-vitnemaalet</td>
+        <td>[[fagkode|type_fagkode]]</td>
+        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"></td>
+    </tr>
+    <tr>
         <td>vurderingsordning-eksamensform-paa-vitnemaalet-elev</td>
         <td>[[fagkode|type_fagkode]]</td>
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
@@ -643,6 +648,11 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
         <td>[[fagkode|type_fagkode]]</td>
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
+    <tr>
+        <td>halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO</td>
+        <td>[[fagkode|type_fagkode]]</td>
+        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"></td>
+    </tr>    
     <tr>
         <td>vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-elev</td>
         <td>[[fagkode|type_fagkode]]</td>
@@ -654,6 +664,11 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
     <tr>
+        <td>hoeyeste-nivaa</td>
+        <td>[[fagkode|type_fagkode]]</td>
+        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"></td>
+    </tr>    
+    <tr>
         <td>vurderingsordning-hoeyeste-nivaa-elev</td>
         <td>[[fagkode|type_fagkode]]</td>
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
@@ -662,6 +677,11 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
         <td>vurderingsordning-hoeyeste-nivaa-privatist</td>
         <td>[[fagkode|type_fagkode]]</td>
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
+    </tr>
+    <tr>
+        <td>standpunktvurdering</td>
+        <td>[[fagkode|type_fagkode]]</td>
+        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"></td>
     </tr>
     <tr>
         <td>vurderingsordning-standpunktvurdering-elev</td>
@@ -674,6 +694,11 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
     <tr>
+        <td>trekkordning</td>
+        <td>[[fagkode|type_fagkode]]</td>
+        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"></td>
+    </tr>
+    <tr>
         <td>vurderingsordning-trekkordning-elev</td>
         <td>[[fagkode|type_fagkode]]</td>
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
@@ -684,6 +709,11 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
     <tr>
+        <td>type-eksamensordning</td>
+        <td>[[fagkode|type_fagkode]]</td>
+        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"></td>
+    </tr>
+    <tr>
         <td>vurderingsordning-type-eksamensordning-elev</td>
         <td>[[fagkode|type_fagkode]]</td>
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
@@ -692,6 +722,11 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
         <td>vurderingsordning-type-eksamensordning-privatist</td>
         <td>[[fagkode|type_fagkode]]</td>
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
+    </tr>
+    <tr>
+        <td>vurderingsuttrykk</td>
+        <td>[[fagkode|type_fagkode]]</td>
+        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"></td>
     </tr>
     <tr>
         <td>vurderingsordning-vurderingsuttrykk-elev</td>
@@ -719,7 +754,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
 </table>
-(antall <u style="text-decoration:underline dotted"><span title="27.02.2022">p.t</span></u>: 136)
+(antall <u style="text-decoration:underline dotted"><span title="27.02.2022">p.t</span></u>: 143)
 
 <br><br>
 > TODO: Få fram gyldighetsinformasjon (med gyldig-fra og gyldig-til), og forskjellen på hvordan dette løses i json og json-ld
