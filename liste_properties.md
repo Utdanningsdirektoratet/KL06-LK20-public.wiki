@@ -2,7 +2,8 @@
 >
 > Se også [[liste over alle typene i Grep|liste-over-alle-typene-i-Grep]]
 
-Denne lista bygger på en (ganske tung) sparql-spørring som returnerer tilgjengelige egenskaper som er brukt av det vi har kalt grep-typer i Greps sparql-løsning. Målet er å lage en full oversikt, slik at det er lett å se både likheter og forskjeller på hvordan typer og egenskaper for typene er uttrykt mellom løsningene våre for REST(json) og RDF/SPARQL.
+# Liste over properties/egenskaper i Grep
+Denne lista bygger på en (ganske tung (15 sek.)) sparql-spørring som returnerer tilgjengelige egenskaper som er brukt av det vi har kalt grep-typer i Greps sparql-løsning. Målet er å lage en full oversikt, slik at det er lett å se både likheter og forskjeller på hvordan typer og egenskaper for typene er uttrykt mellom løsningene våre for REST(json) og RDF/SPARQL.
 
 Til nå har vi bare laget lista. Det som gjenstår, er å gå igjennom egenskap for egenskap og sammenligne RDF vs REST.<br>
 Her er spørringen vi har tatt som utgangspunkt:
@@ -21,13 +22,13 @@ ORDER BY ?prop
 ```
 For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki">SPARQL-wikien vår</a>.
 
-# Liste over properties/egenskaper i Grep
 
-<table>
+
+<table style="width:100%">
     <tr>
-        <th>Properties</th>
-        <th>For grep-type(r), kommaseparert</th>
-        <th>merknad</th>
+        <th style="width:33.3%">Egenskaper/properties</th>
+        <th style="width:33.3%">Brukt av grep-type(r), kommaseparert</th>
+        <th style="width:33.3%">merknad</th>
     </tr>
     <tr>
         <td>aarstimer</td>
