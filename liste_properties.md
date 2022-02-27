@@ -620,7 +620,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     <tr>
         <td>vurdering</td>
         <td>[[laereplan|type_laereplan]]</td>
-        <td>TODO: skrive om vurdering-kapittel = objekt med overskrift og tekst osv... (Str)</td>
+        <td></td>
     </tr>
     <tr>
         <td>vurderingsordning</td>
