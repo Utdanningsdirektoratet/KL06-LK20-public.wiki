@@ -3,16 +3,23 @@
 > Se også [[liste over alle typene i Grep|liste-over-alle-typene-i-Grep]]
 
 # Liste over properties/egenskaper i Grep
-Denne lista bygger på en (ganske tung (15 sek.)) sparql-spørring som returnerer tilgjengelige egenskaper som er brukt av det vi har kalt grep-typer i Greps sparql-løsning. Målet er å lage en full oversikt, slik at det er lett å se både likheter og forskjeller på hvordan typer og egenskaper for typene er uttrykt mellom løsningene våre for REST(json) og RDF/SPARQL.
+Denne lista bygger på <a href="https://sparql-beta-data.udir.no/sparql?name=&infer=true&sameAs=true&query=PREFIX%20u%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fontologi%2Fkl06%2F%3E%0Aselect%20distinct%20%3Fprop%20(concat(group_concat(distinct%20%3Ftype%3Bseparator%3D'%2C%20'))%20as%20%3FgrepType)%20where%20%7B%20%0A%20%20%20%20%3Fs%20u%3Agrep-type%20%3Ftype%20%3B%0A%20%20%20%20%20%20%20%20%3Fprop%20%3Fo2%0A%20%20%20%20MINUS%20%7B%20%3Fs%20u%3Agrep-type%20%3Ftype%20%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Fprop%20%3Fo2%20%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20FILTER%20REGEX(str(%3Fprop)%2C%20%22gyldighet%22%2C%20%22i%22)%20%23%20Se%20artikkel%20i%20SPARQL-wikien%20om%20forflatning%20(stikkord%2C%20%22gyldighet%22)%0A%20%20%20%20%7D%0A%7D%20%0AGROUP%20BY%20%3Fprop%20%0AORDER%20BY%20%3Fprop">en ganske tung sparql-spørring (mellom 9 og 15 sek. i beta-miljøet)</a> som returnerer tilgjengelige egenskaper som er brukt av det vi har kalt <u style="text-decoration:underline dotted"><span title="grep-type blir i RDF/SPARQL-sammenheng en lokal delmengde av 
+rdf:type (http://www.w3.org/1999/02/22-rdf-syntax-ns#type). 
+Med andre ord – grep-typer er også rdf:type">grep-typer</span></u> i Greps sparql-løsning. 
 
-Til nå har vi bare laget lista. Det som gjenstår, er å gå igjennom egenskap for egenskap og sammenligne RDF vs REST.<br>
+Målet er å lage en full oversikt, slik at 
+1. denne lista kan brukes som et oppslagsverk for egenskaper
+2. det er lett å se både likheter og forskjeller på hvordan typer og egenskaper for typene er uttrykt mellom løsningene våre for REST(json) og RDF/SPARQL.
+
+Til nå har vi bare laget lista. Det som gjenstår, er å gå igjennom egenskap for egenskap og lage små oppslagssider for hver egenskap, og markere om egenskapen kan brukes i REST og/eller RDF.
+
 Her er spørringen vi har tatt som utgangspunkt:
  ```sparql
 PREFIX u: <http://psi.udir.no/ontologi/kl06/>
 select distinct ?prop (concat(group_concat(distinct ?type;separator=', ')) as ?grepType) where { 
     ?s u:grep-type ?type ;
         ?prop ?o2
-    MINUS { ?s u:grep-type ?o ;
+    MINUS { ?s u:grep-type ?type ;
                 ?prop ?o2 ;
             FILTER REGEX(str(?prop), "gyldighet", "i") # Se artikkel i SPARQL-wikien om forflatning (stikkord, "gyldighet")
     }
@@ -22,9 +29,9 @@ ORDER BY ?prop
 ```
 For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki">SPARQL-wikien vår</a>.
 
+### Tabell med egenskaper, brukt av grep-typer
 
-
-<table style="width:100%">
+<table>
     <tr>
         <th style="width:33.3%">Egenskaper/properties</th>
         <th style="width:33.3%">Brukt av grep-type(r), kommaseparert</th>
@@ -711,3 +718,4 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
         <td></td>
     </tr>
 </table>
+(antall <u style="text-decoration:underline dotted"><span title="27.02.2022">p.t</span></u>: 136)
