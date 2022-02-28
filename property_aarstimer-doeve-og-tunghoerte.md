@@ -8,13 +8,13 @@
 - @eng: "school-year-hours-deaf-and-hard-of-hearing": _Attribute for "programomraade" (program area) to specify how many hours (60 min-units) allocated for one school year for the deaf and hard-of-hearing_
 
 <a name="eksempel_json"></a>
-###### Eksempel, json:
+##### Eksempel, json:
 ```json
 {...
 "aarstimer-doeve-og-tunghoerte": "804",
 ```
-###### URI for aarstimer-doeve-og-tunghoertei json-ld/RDF/SPARQL
+##### URI for aarstimer-doeve-og-tunghoerte i json-ld/RDF/SPARQL
 https://psi.udir.no/ontologi/kl06/aarstimer-doeve-og-tunghoerte
 
-###### Datatype for verdier
+##### Datatype for verdier
 String
