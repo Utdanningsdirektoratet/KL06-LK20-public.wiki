@@ -13,6 +13,7 @@ Målet er å lage en full oversikt, slik at
 
 Til nå har vi bare laget lista. Det som gjenstår, er å gå igjennom egenskap for egenskap og lage små oppslagssider for hver egenskap, og markere om egenskapen kan brukes i REST og/eller RDF.
 
+<!--
 Her er spørringen vi har tatt som utgangspunkt:
  ```sparql
 PREFIX u: <http://psi.udir.no/ontologi/kl06/>
@@ -28,6 +29,7 @@ GROUP BY ?prop
 ORDER BY ?prop
 ```
 For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki">SPARQL-wikien vår</a>.
+-->
 - <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> = tilgjengelig via json
 -  <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"> = tilgjengelig via json-ld
 ### Tabell med egenskaper, brukt av grep-typer
@@ -765,6 +767,3 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
 </table>
 (antall <u style="text-decoration:underline dotted"><span title="27.02.2022">p.t</span></u>: 145)
-
-<br><br>
-> TODO: Få fram gyldighetsinformasjon (med gyldig-fra og gyldig-til), og forskjellen på hvordan dette løses i json og json-ld
