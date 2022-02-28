@@ -1,7 +1,7 @@
 > Denne siden er en del av [[Liste over properties/egenskaper i Grep|liste_properties]]
 
 # ~~"omfang-til-naa"~~ | 
-## Utgår ved neste versjon (expiring / obsoleting)
+## Utgår ved neste versjon (obsoleting)
 
 ### Definisjon, "omfang-til-naa" | Definition, "based-on"
 -  @nob: ~~"omfang-til-naa": _Egenskap for fagkode for å angi hvor mange timer (60 min.-enheter) som eleven hittil har oppnådd ved avbrutt flerårig fag_~~
