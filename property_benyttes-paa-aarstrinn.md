@@ -3,7 +3,7 @@
 
 # "benyttes-paa-aarstrinn"
 
-## Definisjon, "benyttes-paa-aarstrinn" | Definition, "school-year-hours"
+## Definisjon, "benyttes-paa-aarstrinn" | Definition, "taught-in-year-levels"
 -  @nob: "benyttes-paa-aarstrinn": _Egenskap for kompetansemålsett for å angi hvilke(t) årstrinn det benyttes på_
 - @eng: "taught-in-year-levels": _Property for "kompetansemaalsett" (competence aim set) to specify which "aarstrinn" (year level(s)) it is used for_
 
