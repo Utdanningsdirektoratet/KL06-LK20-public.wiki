@@ -1,9 +1,9 @@
 # Oversikt over dokumentasjon som går i dybden
-(under arbeid)
+> under arbeid
 - Grep-typer
   - Se [[liste over alle typene i Grep]]
   - se også [[liste over egenskaper/attributter/properties brukt i Grep|liste_properties]]
 - [[Spesielle datatyper fellesklasser og regler]]
 
 - [[Om bruken av vg4 som årstrinn]]
-  - [[og by yhe way – vg4 skrives med liten forbokstav|https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/årstrinn#verdt-å-merke-seg]]
+  - [[og by yhe way – vg4 skrives med liten forbokstav|https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/årstrinn#verdt-å-merke-seg]]es med liten forbokstav|https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/årstrinn#verdt-å-merke-seg]]
