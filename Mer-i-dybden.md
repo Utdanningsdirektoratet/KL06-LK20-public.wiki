@@ -1,7 +1,8 @@
 # Oversikt over dokumentasjon som går i dybden
 (under arbeid)
 - Grep-typer
-  - Se [[Liste over alle typene i Grep]]
+  - Se [[liste over alle typene i Grep]]
+  - se også [[liste over egenskaper/attributter/properties brukt i Grep|liste_properties]]
 - [[Spesielle datatyper fellesklasser og regler]]
 
 - [[Om bruken av vg4 som årstrinn]]
