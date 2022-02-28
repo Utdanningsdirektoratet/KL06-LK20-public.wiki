@@ -1,4 +1,4 @@
-> Denne siden er en del av [[Liste over properties/egenskaper i Grep|liste_properties]]
+> Denne siden er en del av [[Ordliste]] og [[Liste over properties/egenskaper i Grep|liste_properties]]
 ## Definisjon, gyldighet og gyldighetsperiode | Definition, validity period
 -  @nob: "gyldighet"/"gyldighetsperiode": _Attributt for flere typer og elementer i typer for å angi når elementet er gyldig_
 - @eng: "validity"/"validity-period": _Attribute for several classes and elements in classes to specify the period the element is valid_
@@ -17,9 +17,9 @@
 ### "gyldighet" (med undeliggende objekter, "gyldig-fra"/"gyldig-til")
 Liste over grep-typer som har egenskapen gyldighet, med punktliste over egenskaper (json-objekter) der gyldighet er med (og om gyldig-fra/til har verdien "null" eller om datoer er fylt ut.
 
-Dette med at datoer ikke alltid er fylt ut og har vedien "null", betyr ikke at referansen, koblingen eller objektet ikke er gyldig. Bruk heller attributtet "[[status|proprty_status]]" til å fastslå gyldighet.
+Dette med at datoer ikke alltid er fylt ut og har vedien "null", betyr ikke at referansen, koblingen eller objektet ikke er gyldig. Bruk heller attributtet "[[status|property_status]]" til å fastslå gyldighet.
 
-I de tilfellene der gyldig-fra har en dato-verdi, gir datoen mening. I flere tilfeller har "gyldig-fra" en dato, samtidig med at "gyldig-til" vedien er "null". Det betyr bare at gyldig-fra-dato er satt, mens vi ikke ennå har informasjon om når elementet eller koblingen opphører å være gyldig. Også her er det viktig å se dette i kombinasjon med involverte elementers "[[status|proprty_status]]"-attributter.
+I de tilfellene der gyldig-fra har en dato-verdi, gir datoen mening. I flere tilfeller har "gyldig-fra" en dato, samtidig med at "gyldig-til" vedien er "null". Det betyr bare at gyldig-fra-dato er satt, mens vi ikke ennå har informasjon om når elementet eller koblingen opphører å være gyldig. Også her er det viktig å se dette i kombinasjon med involverte elementers "[[status|property_status]]"-attributter.
 
 <a name="gyldighet_eksempel_json"></a>
 #### Eksempel, json
