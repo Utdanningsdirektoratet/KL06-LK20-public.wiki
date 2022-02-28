@@ -1,4 +1,4 @@
-> Denne siden er en del av [[Ordliste]] og [[Liste over properties/egenskaper i Grep|liste_properties]]
+> Denne siden er en del av [[Liste over properties/egenskaper i Grep|liste_properties]]
 ## Definisjon, gyldighet og gyldighetsperiode | Definition, validity period
 -  @nob: "gyldighet"/"gyldighetsperiode": _Attributt for flere typer og elementer i typer for å angi når elementet er gyldig_
 - @eng: "validity"/"validity-period": _Attribute for several classes and elements in classes to specify the period the element is valid_
