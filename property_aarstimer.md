@@ -8,13 +8,13 @@
 - @eng: "school-year-hours": _Attribute for "programomraade" (program area) to specify how many hours (60 min-units) allocated for one school year._
 
 <a name="eksempel_json"></a>
-###### Eksempel, json:
+##### Eksempel, json:
 ```json
 {...
 "aarstimer": "842",
 ```
-###### URI for aarstimer i json-ld/RDF/SPARQL
+##### URI for aarstimer i json-ld/RDF/SPARQL
 https://psi.udir.no/ontologi/kl06/aarstimer
 
-###### Datatype for verdier
+##### Datatype for verdier
 String
