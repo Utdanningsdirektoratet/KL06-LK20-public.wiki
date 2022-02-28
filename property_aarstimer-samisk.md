@@ -1,5 +1,5 @@
 > Denne siden er en del av [[Liste over properties/egenskaper i Grep|liste_properties]]<br>
-> Se også [[aarstimer|property_aarstimer]], [[aarstimer-doeve-og-tunghoerte|property_aarstimer-doeve-og-tunghoerte]] og [[aarstimer-formgivningsfag|property_formgivningsfag]]
+> Se også [[aarstimer|property_aarstimer]], [[aarstimer-doeve-og-tunghoerte|property_aarstimer-doeve-og-tunghoerte]] og [[aarstimer-formgivningsfag|property_aarstimer-formgivningsfag]]
 
 # "aarstimer-samisk"
 
