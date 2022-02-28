@@ -235,7 +235,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>[[gyldighet|property_gyldighet]]</td>
-        <td>[[fagkode|type_fagkode]], [[laereplan|type_laereplan]], [[laereplan_lk20|type_laereplan_lk20]], [[merknad|type_merknad]]<br>Liste over typer kan være mangelfull for json. Todo: [[sjekke over json|property_gyldighet]]</td>
+        <td>[[fagtype|type_fagtype]], [[fagomraade|type_fagomraade]], [[hovedomraade|type_hovedomraade]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[kompetansemaal|type_kompetansemaal]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[kompetansemaalsett|type_kompetansemaalsett]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[laereplan|type_laereplan]], [[laereplan_lk20|type_laereplan_lk20]], [[merkelapp|type_merkelapp]], [[merknad|type_merknad]], [[opplaeringsfag|type_opplaeringsfag]], [[ordforklaring_lk20|type_ordforklaring_lk20]], [[programfag|type_programfag]], [[programomraade|type_programomraade]], [[tidligere-navn|type_tidligere-navn]], [[utdanningsprogram|type_utdanningsprogram]], [[verb_lk20|type_verb_lk20]]</td>
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"><br></td>
     </tr>
     <tr>
