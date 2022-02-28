@@ -638,8 +638,8 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td>vurderingsordning</td>
-        <td>[[laereplan_lk20|type_laereplan_lk20]]</td>
-        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"><br>Se egen artikkel [[om hvordan vurderingsordning er løst i REST og RDF|om vurderingsordning i REST og RDF]]</td>
+        <td>json: [[laereplan_lk20|type_laereplan_lk20]], [[fagkode|type_fagkode]]<br>json-ld: [[laereplan_lk20|type_laereplan_lk20]]</td>
+        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"><br>Se egen artikkel [[om hvordan vurderingsordning (for fagkode) er løst i REST og RDF|om vurderingsordning i REST og RDF]]</td>
     </tr>
     <tr>
         <td>elevtype</td>
