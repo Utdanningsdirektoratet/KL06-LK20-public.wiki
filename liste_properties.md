@@ -42,27 +42,27 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
         <th style="width:33.3%">merknad</th>
     </tr>
     <tr>
-        <td>aarstimer</td>
+        <td>[[aarstimer|property_aarstimer]]</td>
         <td>[[programomraade|type_programomraade]]</td>
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
     <tr>
-        <td>aarstimer-doeve-og-tunghoerte</td>
+        <td>[[aarstimer-doeve-og-tunghoerte|property_aarstimer-doeve-og-tunghoerte]]</td>
         <td>[[programomraade|type_programomraade]]</td>
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
     <tr>
-        <td>aarstimer-formgivningsfag</td>
+        <td>[[aarstimer-formgivningsfag|property_aarstimer-formgivningsfag]]</td>
         <td>[[programomraade|type_programomraade]]</td>
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
     <tr>
-        <td>aarstimer-samisk</td>
+        <td>[[aarstimer-samisk|property_aarstimer-samisk]]</td>
         <td>[[programomraade|type_programomraade]]</td>
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
     <tr>
-        <td>aarstrinn</td>
+        <td>[[aarstrinn|property_aarstrinn]]</td>
         <td>[[programomraade|type_programomraade]]</td>
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
