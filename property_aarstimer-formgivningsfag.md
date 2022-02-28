@@ -13,7 +13,7 @@
 {...
 "aarstimer-formgivningsfag": "982",
 ```
-###### URI for aarstimer-doeve-og-tunghoertei json-ld/RDF/SPARQL
+###### URI for aarstimer-formgivningsfag i json-ld/RDF/SPARQL
 https://psi.udir.no/ontologi/kl06/aarstimer-formgivningsfag
 
 ###### Datatype for verdier
