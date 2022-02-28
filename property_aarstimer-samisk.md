@@ -8,13 +8,13 @@
 - @eng: "school-year-hours-sami": _Attribute for "programomraade" (program area) to specify how many hours (60 min-units) allocated for one school year for students who follow the Knowledge Promotion - Sami_
 
 <a name="eksempel_json"></a>
-###### Eksempel, json:
+##### Eksempel, json:
 ```json
 {...
 "aarstimer-samisk": "822",
 ```
-###### URI for aarstimer-samisk i json-ld/RDF/SPARQL
+##### URI for aarstimer-samisk i json-ld/RDF/SPARQL
 https://psi.udir.no/ontologi/kl06/aarstimer-samisk
 
-###### Datatype for verdier
+##### Datatype for verdier
 String
