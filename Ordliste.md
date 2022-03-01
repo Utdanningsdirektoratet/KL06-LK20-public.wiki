@@ -20,4 +20,5 @@
 - [[tverrfaglig tema]] ([[c|type_tverrfaglig_tema_lk20]])
 - [[utdanningsprogram]] ([[c|type_utdanningsprogram]])
 - vitnemålsmerknad (se [[merknad]])
+- [[årstimer]]
 - [[årstrinn]] ([[c|type_aarstrinn]])
