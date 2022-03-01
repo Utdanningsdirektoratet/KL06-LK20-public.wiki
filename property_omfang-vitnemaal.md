@@ -16,9 +16,9 @@ Fag/opplæring som avsluttes/avbrytes/pauses før de er ferdige, skal fortsatt d
 
 <a name="eksempel_json"></a>
 ##### Eksempel, json:
-Eksempelet nedenfor er hentet fra fagkoden <a href="https://data.udir.no/kl06/v201906/fagkoder/AAORS01">AAORS01</a>.
+Eksempelet nedenfor er hentet fra fagkoden <a href="https://data.udir.no/kl06/v201906/fagkoder/ADI2001">ADI2001</a>.
 ```json
-"omfang-vitnemaal": "280",
+"omfang-vitnemaal": "253",
 ```
 ##### URI for "omfang-vitnemaal"</del> som attributt i json-ld/RDF/SPARQL
 https://psi.udir.no/ontologi/kl06/omfang-til-naa
