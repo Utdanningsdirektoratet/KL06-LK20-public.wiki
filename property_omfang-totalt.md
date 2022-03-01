@@ -16,7 +16,7 @@ Eksempelet nedenfor er hentet fra fagkoden <a href="https://data.udir.no/kl06/v2
 "omfang-totalt": "253",
 ```
 ##### URI for "omfang-totalt"</del> som attributt i json-ld/RDF/SPARQL
-https://psi.udir.no/ontologi/kl06/omfang-til-naa
+https://psi.udir.no/ontologi/kl06/omfang-totalt
 
 ##### Datatype for verdier
 String
