@@ -9,7 +9,7 @@
 ### Presisering av definisjonen for "omfang-vitnemaal"
 Omfang-vitnemål er omfanget som benyttes på dokumentasjon (ikke bare vitnemål), og tilsvarer ett år for ettårige fag, og akkumulert for flerårige fag. 
 
-Fag/opplæring som avsluttes/avbrytes/pauses før de er ferdige, skal fortsatt dokumenteres av ulike årsaker og da trengs timetallet til dokumentasjon. Vi har tidligere forsøkt et eget felt for dette ("<del>[[omfang-til-naa|property_omfang-til-naa]]</del>"), men her styres vi litt av hva de gamle systemene i sektor takler av felt, så det endte med at vi måtte fortsette å benytte "omfang-vitnemaal" også for dette formålet.
+Fag/opplæring som avsluttes/avbrytes/pauses før de er ferdige, skal fortsatt dokumenteres av ulike årsaker og da trengs timetallet til dokumentasjon. Vi har tidligere forsøkt et eget felt for dette ("<del>[[omfang-til-naa|property_omfang-til-naa]]</del>"), men her styres vi litt av hva de gamle systemene i sektor takler av felt, så det har endt med at vi har vært tvunget til å fortsette å benytte "omfang-vitnemaal" også for dette formålet.
 
 ##### Egenskap for:
 - fagkode
