@@ -2,7 +2,7 @@
 
 # "omfang-totalt"
 
-### Definisjon, "omfang-totalt" | Definition, "extent-diploma"
+### Definisjon, "omfang-totalt" | Definition, "extent-total"
 -  @nob: "omfang-totalt": _Egenskap for fagkode for å angi hvor mange årstimer (60 min.-enheter) den er tildelt for et helt undervisningsår_
 - @eng: "extent-total": _Attribute for "fagkode" (subject code) to specify how many hours (units of 60 minutes) it is allocated for an entire school year_
 
@@ -15,7 +15,7 @@ Eksempelet nedenfor er hentet fra fagkoden <a href="https://data.udir.no/kl06/v2
 ```json
 "omfang-totalt": "253",
 ```
-##### URI for "omfang-vitnemaal"</del> som attributt i json-ld/RDF/SPARQL
+##### URI for "omfang-totalt"</del> som attributt i json-ld/RDF/SPARQL
 https://psi.udir.no/ontologi/kl06/omfang-til-naa
 
 ##### Datatype for verdier
