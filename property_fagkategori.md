@@ -3,13 +3,16 @@
 # "fagkategori"
 
 ### Definisjon, "fagkategori" | Definition, "subject-category"
--  @nob: "fagkategori": _Overordnet gruppering av opplæringsfag i faglige innholdskategorier for statistisk bruk"_
+<!-- -  @nob: "fagkategori": _Overordnet gruppering av opplæringsfag i faglige innholdskategorier for statistisk bruk"_
 - @eng: "subject-category": _Parent grouping of "opplaeringsfag" (teaching subjects) in academic content categories for statistical purposes_
+-->
+-  @nob: "fagkategori": _Egenskap for fagomraade for å angi hierarkisk overordnet faglig innholdskategori (for statistisk bruk)"_
+- @eng: "subject-category": _Attribute for "fagomraade" (subject area) to specify a hierarchically parent academic content category (for statistical purposes)_
 
 ##### Egenskap for:
 - fagomraade
 
-#### Eksempel på fagkategori som hierarkisk har fagområder under seg
+##### Eksempel på fagkategori som hierarkisk har fagområder under seg
 - **FKAT500, Realfag**
    - FOMR501, Biologi
    - FOMR502, Fysikk
@@ -20,7 +23,8 @@
    - FOMR507, Naturfag
    - FOMR508, Teknologi og forskningslære
 
-Koblingen til selve opplærignsfaget slik det er beskrevet i definisjonen ovenfor, skjer via opplærignsfagets [[fagomraade-referanser|property_fagomraade-referanser]]. Fagkategoriens kobling til de underliggende fagområdene skjer via fagområdets "fagkategori"-attributt (altså dette). Se json-eksempelet nedenfor.
+Altså – fagområdet FOMR501, Biologi har egenskapen "fagkategori" som peker på fagkategorien FKAT500, Realfag. Se også json-eksempelet nedenfor.
+
 
 <a name="eksempel_json"></a>
 ##### Eksempel, json:
@@ -33,7 +37,7 @@ Eksempelet nedenfor er hentet fra fagområdet <a href="https://data.udir.no/kl06
         "spraak": "nno",
         "verdi": "Biologi"
     },
-...
+,,,
 "fagkategori": [
     {
         "kode": "FKAT500",
