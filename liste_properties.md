@@ -398,7 +398,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
     </tr>
     <tr>
         <td><a name="om-faget-kapittel"></a><>[[om-faget-kapittel|property_om-faget-kapittel]]</td>
-        <td>[[laereplan|type_laereplan]]</td>
+        <td>[[laereplan_lk20|type_laereplan_lk20]]</td>
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"></td>
     </tr>
     <tr>
