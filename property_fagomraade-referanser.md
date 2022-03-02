@@ -6,6 +6,8 @@
 -  @nob: "fagomraade-referanser": _Egenskap for "opplaeringsfag" for å angi faglige innholdskategorier til statistisk bruk_
 - @eng: "subject-area-references": _Attribute for "opplaeringsfag" (teaching subjects) for specifying academic content categories for statistical purposes_
 
+> Se også attributtet for grep-typen [[fagomraade|type_fagomraade]], "[[fagkategori|property_fagkategori]]"
+
 <!-- 
 -  @nob: "fagomraade-referanser": _Overordnet gruppering av opplæringsfag i faglige innholdskategorier for statistisk bruk"_
 - @eng: "subject-category": _Parent grouping of "opplaeringsfag" (teaching subjects) in academic content categories for statistical purposes_
