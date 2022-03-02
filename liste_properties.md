@@ -397,6 +397,11 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
     <tr>
+        <td><a name="om-faget-kapittel"></a><>[[om-faget-kapittel|property_om-faget-kapittel]]</td>
+        <td>[[laereplan|type_laereplan]]</td>
+        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"></td>
+    </tr>
+    <tr>
         <td><a name="omfang-til-naa"></a><del>[[omfang-til-naa|property_omfang-til-naa]]</del> (utgår/obsoleting)</td>
         <td>[[fagkode|type_fagkode]]</td>
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
@@ -767,4 +772,4 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
 </table>
-(antall <u style="text-decoration:underline dotted"><span title="27.02.2022">p.t</span></u>: 145)
+(antall <u style="text-decoration:underline dotted"><span title="27.02.2022">p.t</span></u>: 146)
