@@ -52,3 +52,28 @@ https://psi.udir.no/ontologi/kl06/for-aarstrinn
 
 ##### Datatype for verdier
 Array av objekter av typen [[aarstrinn|type_aarstrinn]]
+
+.
+<!---
+##### Litt research: (kjør i beta)
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+PREFIX st: <https://beta-grep4-rest.azurewebsites.net/kl06/v201906/status/status_>
+PREFIX d: <http://psi.udir.no/kl06/>
+select distinct ?s ?ofTittel (COUNT(DISTINCT ?o ) AS ?ant)  where { 
+ ?s a u:opplaeringsfag ;
+    u:status st:publisert ;
+    u:tittel ?ofTittel ;
+    u:for-aarstrinn ?o  .
+    FILTER (lang(?ofTittel) = "default")
+#    MINUS {?s u:for-aarstrinn []}
+}
+GROUP BY ?s ?ofTittel
+ORDER BY DESC(?ant) ?s
+# Tot oppl.fag: 2157; publiserte: 1667
+# av 1667 publ., antall for-aarstrinn 1666
+# 308 oppl.fag har flere enn ett "for-aarstrinn"
+```
+
+
+-->
