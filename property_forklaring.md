@@ -9,6 +9,7 @@
 ##### Egenskap for:
 - kjerneelement_lk20
 - kompetansemaal_lk20
+
 (...i praksis, for Grep støtter forklaring for flere typer elementer. Vi oppdaterer denne lista etter hvert som flere anvendelser kommer ut)
 
 <a name="eksempel_json"></a>
