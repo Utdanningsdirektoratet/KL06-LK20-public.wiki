@@ -1,7 +1,5 @@
 > Denne siden er en del av [[Liste over properties/egenskaper i Grep|liste_properties]]
 
-Pedagogisk tekst som ikke er en del av forskrifsteksten, men skrevet av læreplanforfatterne eller de som forvalter læreplanen
-
 # "fortsetter-opplaering-i-samme-kompetansemaalsett-som"
 
 ### Definisjon, "fortsetter-opplaering-i-samme-kompetansemaalsett-som-kapittel" | Definition, "continuing-training-in-same-competence-aim-set-as"
