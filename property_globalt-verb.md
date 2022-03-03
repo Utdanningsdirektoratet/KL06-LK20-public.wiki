@@ -3,8 +3,11 @@
 # "globalt-verb"
 
 ### Definisjon, "globalt-verb-kapittel" | Definition, "global-verb"
--  @nob: "globalt-verb": _Egenskap for kompetansemaal_lk20 for å angi om verbet gjelder for alle kompetansemål i LK20 (hvis ikke, gjelder det kun for tilhørende (denne) læreplan)_
-- @eng: "global-verb": _Property for competence aims in lk20 to indicate whether the verb applies to all competence goals in LK20 (if not, it only applies to the associated (this) curriculum)_
+-  @nob: "globalt-verb": _Egenskap for kompetansemaal_lk20 for å angi om verbet gjelder for alle kompetansemål i LK20 (hvis ikke, gjelder det kun for tilhørende læreplan)_
+- @eng: "global-verb": _Property for competence aims in lk20 to indicate whether the verb applies to all competence goals in LK20 (if not, it only applies to the associated curriculum)_
+
+##### NB:
+Hvis "true", er det ingen kobling til læreplaner (verbet kan brukes av alle). Hvis "false", har du en kobling, og da til kun én læreplan.
 
 ##### Egenskap for:
 - verb_lk20
