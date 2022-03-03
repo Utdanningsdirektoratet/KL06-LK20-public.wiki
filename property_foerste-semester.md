@@ -13,7 +13,7 @@
 
 <a name="eksempel_json"></a>
 ##### Eksempel, json:
-Eksempelet nedenfor er hentet fra læreplanen <a href="https://data.udir.no/kl06/v201906/laereplaner-lk20/MAT01-05">MAT01-05</a>.
+Eksempelet nedenfor er hentet fra utdanningsprogrammet <a href="https://data.udir.no/kl06/v201906/utdanningsprogram/SS">SS</a>.
 ```json
 "foerste-semester": {
     "beskrivelse": [
