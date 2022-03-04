@@ -177,7 +177,7 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
     <tr>
-        <td>[[formaal-kapittel|property_formaal]] (REST/json)<br>[[formaal|property_formaal]] (json.-ls/RDF/SPARQL)</td>
+        <td>[[formaal|property_formaal]]</td>
         <td>[[laereplan|type_laereplan]]</td>
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
@@ -202,39 +202,44 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
     <tr>
-        <td>[[grunnleggende-ferdigheter-digitale|property_grunnleggende-ferdigheter-digitale]]</td>
+        <td>[[grunnleggende-ferdigheter-kapittel|property_grunnleggende-ferdigheter-kapittel]]</td>
         <td>[[laereplan|type_laereplan]]</td>
-        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
+        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"></td>
     </tr>
     <tr>
-        <td>[[grunnleggende-ferdigheter-fritekst|property_grunnleggende-ferdigheter-fritekst]]</td>
+        <td>grunnleggende-ferdigheter-digitale, se [[grunnleggende-ferdigheter-kapittel|property_grunnleggende-ferdigheter-kapittel]]</td>
         <td>[[laereplan|type_laereplan]]</td>
-        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
+        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
     <tr>
-        <td>[[grunnleggende-ferdigheter-innledning|property_grunnleggende-ferdigheter-innledning]]</td>
+        <td>grunnleggende-ferdigheter-fritekst, se [[grunnleggende-ferdigheter-kapittel|property_grunnleggende-ferdigheter-kapittel]]</td>
         <td>[[laereplan|type_laereplan]]</td>
-        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
+        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
     <tr>
-        <td>[[grunnleggende-ferdigheter-lese|property_grunnleggende-ferdigheter-lese]]</td>
+        <td>grunnleggende-ferdigheter-innledning, se [[grunnleggende-ferdigheter-kapittel|property_grunnleggende-ferdigheter-kapittel]]</td>
         <td>[[laereplan|type_laereplan]]</td>
-        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
+        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
     <tr>
-        <td>[[grunnleggende-ferdigheter-muntlig|property_grunnleggende-ferdigheter-muntlig]]</td>
+        <td>grunnleggende-ferdigheter-lese, se [[grunnleggende-ferdigheter-kapittel|property_grunnleggende-ferdigheter-kapittel]]</td>
         <td>[[laereplan|type_laereplan]]</td>
-        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
+        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
     <tr>
-        <td>[[grunnleggende-ferdigheter-regne|property_grunnleggende-ferdigheter-regne]]</td>
+        <td>grunnleggende-ferdigheter-muntlig, se [[grunnleggende-ferdigheter-kapittel|property_grunnleggende-ferdigheter-kapittel]]</td>
         <td>[[laereplan|type_laereplan]]</td>
-        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
+        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
     <tr>
-        <td>[[grunnleggende-ferdigheter-skriftlig|property_grunnleggende-ferdigheter-skriftli]]</td>
+        <td>grunnleggende-ferdigheter-regne, se [[grunnleggende-ferdigheter-kapittel|property_grunnleggende-ferdigheter-kapittel]]</td>
         <td>[[laereplan|type_laereplan]]</td>
-        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
+        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
+    </tr>
+    <tr>
+        <td>grunnleggende-ferdigheter-skriftlig, se [[grunnleggende-ferdigheter-kapittel|property_grunnleggende-ferdigheter-kapittel]]</td>
+        <td>[[laereplan|type_laereplan]]</td>
+        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
     <tr>
         <td>[[gyldighet|property_gyldighet]]</td>
