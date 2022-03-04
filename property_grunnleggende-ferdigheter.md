@@ -122,7 +122,7 @@ Eksempelet nedenfor er hentet fra læreplanen <a href="https://data.udir.no/kl06
 ##### URI for "grunnleggende-ferdigheter" som attributt i json-ld/RDF/SPARQL
 https://psi.udir.no/ontologi/kl06/grunnleggende-ferdigheter
 
-I json-ld/rdf/sparql, tar vi ikke med overskrifter, kun egenskapen "grunnleggende-ferdigheter" med referanser. Vi liker å si at dette er en mer datasentrisk tilnærming :sunglasses: 
+I json-ld/rdf/sparql, tar vi ikke med kapitteloverskrifter, kun egenskapen "grunnleggende-ferdigheter" med referanser. Vi liker å si at dette er en mer datasentrisk tilnærming :sunglasses: 
 
 ##### Datatype for verdier
 Objekter med objekter i objekter
