@@ -2,7 +2,7 @@
 
 # "grep-type"
 
-### Definisjon, "grep-type-kapittel" | Definition, "grep-type"
+### Definisjon, "grep-type" | Definition, "grep-type"
 -  @nob: "grep-type": _Egenskap for alle elementer for å angi hvilken type element det er i datamodellen til Grep_
 - @eng: "grep-type": _Attribute for all elements to specify what type the element is in Greps's data model_
 
