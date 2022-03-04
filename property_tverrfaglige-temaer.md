@@ -5,7 +5,7 @@ På denne siden har vi slått sammen egenskapene "tverrfaglige-temaer-i-faget" (
 
 Når du leser en læreplan som dokument, er tverrfaglige temaer en del av kapittelet "Om faget". Vi kan si at dette kapittlet er læreplanens materialisering av "Overordnet del", som er ett av grunnlagsdokumentene for <a href="https://www.udir.no/laring-og-trivsel/lareplanverket/">Læreplanverket</a> (Kunnskapsløftet).
 
-### Definisjon, "tverrfaglige-temaer" | Definition, "basic-skills"
+### Definisjon, "tverrfaglige-temaer" | Definition, "cross-curriculum-priorities"
 -  @nob: "tverrfaglige-temaer": _Egenskap for laereplan_lk20 for å angi og beskrive hvilke(n) tverrfaglige tema(er) som er mest aktuelle for læreplanen_
 - @eng: "cross-curriculum-priorities": _Attribute for laereplan_lk20 to indicate and describe which cross-curriculum-priorities are most relevant for the curriculum_
 
@@ -87,7 +87,7 @@ I json-ld/rdf/sparql, tar vi ikke med kapitteloverskrifter, kun egenskapen "tver
 ##### Datatype for verdier
 Objekter med objekter i objekter
 
-##### Verdt å merke seg om "tverrfaglige-temaer"
+### Verdt å merke seg om "tverrfaglige-temaer"
 Hvis du ønsker å lese mer om grunnleggende ferdihgeter, kan du finne mer om dette på https://www.udir.no/laring-og-trivsel/lareplanverket/stotte/hva-er-tverrfaglige-temaer/.
 
 ### Et par sparql-spørringer om tverrfaglige temaer:
