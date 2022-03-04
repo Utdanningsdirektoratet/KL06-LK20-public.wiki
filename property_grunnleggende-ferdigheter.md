@@ -130,7 +130,7 @@ Objekter med objekter i objekter
 ##### Verdt å merke seg om "grunnleggende-ferdigheter"
 Hvis du ønsker å lese mer om grunnleggende ferdihgeter, kan du finne mer om dette på https://www.udir.no/laring-og-trivsel/rammeverk/rammeverk-for-grunnleggende-ferdigheter/. Her beskrives dette mer i detalj, og har også med mer detaljert informason om <a href="https://www.udir.no/globalassets/filer/laring-trivsel/arbeid-med-lareplaner/matriser-rammeverk-grunnleggende-ferdigheter2017.pdf">nivåbeskrivelser, uttrykt som matriser</a> (lenke til pdf).
 ###### "Fun fackt"
-Internt i Udir, bruker vi forkortelsen "GRF" for "grunnleggende ferdigheter".
+Internt i Udir, bruker mange forkortelsen "GRF" for "grunnleggende ferdigheter".
 
 ..
 <!-- 
