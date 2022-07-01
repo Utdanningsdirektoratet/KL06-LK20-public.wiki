@@ -2,7 +2,7 @@ Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke di
 
 #### Kommende:
 - [[Tidligere navn på utdanningsprogram, programområder og merknader (og evt. senere utvidelser/anvendelser)]]
-- [[Mapping av kompetansemål mellom gammel og ny laereplan_lk20]] (før første tilfelle av revisjon av LK20-planer)
+- [[Mapping av læreplaninnhold mellom gammel og ny laereplan_lk20]] (før første tilfelle av revisjon av LK20-planer)
 - [[Ontologi/Terminologi med definisjoner]] (under fundering/planlegging. Fullt mulig vi går for [SKOS](https://data.norge.no/specification/skos-ap-no-begrep/))
 
 #### Ferdige:
