@@ -1,0 +1,242 @@
+> Se også [[liste over egenskaper for alle grep-typer|liste_properties]] (side under arbeid)
+# Liste over alle typene i Grep
+Below we have listed all the types (classes) in Grep's data model (see the table below). When you look up an instance of a type, for example https://data.udir.no/kl06v201906/laereplaner-lk20/NOR01-06, you will see that it has a property called "grep-type" with the value "http://psi.udir.no/ontologi/kl06/laereplan_lk20" (note that this value is an URI (identifier) and not an URL (locator) yet. We have a task on the TODO list for these URIs to be able to resolve.
+
+In the left column of the table below, you will find a list of REST documentation of all grep types. These documents are organized so that we have described all the attributes in a table with attribute description, including information about multiplicity. Where the REST objects have sub-objects, we have described these in separate tables under the main table, but for what we have called special data types, common classes and rules, we link to a [[separate page for this|Spesielle datatyper fellesklasser og regler]]. We think this simplifies the reading of these documents, but if you have suggestions for an even better way to organize this documentation, we are grateful if you [[contact us|Ta kontakt med oss]].
+
+## List of occurrences of the grep-types
+In the middle column of the table below, we have also linked up all the types with a link to a list of occurrences of the relevant type. The URLs are by shape `https://data.udir.no/kl06/v201906/[plural of the name of the grep-type]`. A given instance of a type will then have the URL by shape `https://data.udir.no/kl06/v201906/[plural of the name of the grep-type]/[the code of the instance]`, e.g.: https://data.udir.no/kl06/v201906/laereplaner-lk20/NOR01-06.
+
+One thing that may be worth noting is that the array of a type shows only some of the properties of each type - not all. In essence, the identifying properties are displayed first
+- id
+- kode (code)
+- uri
+- url-data
+
+and further language versioned title, and finally a bunch of other vital information that may be worth sorting on in searches, such as 
+- grep-type
+- status
+- sist-endret (eng: changed date)
+- gyldig-fra (eng: valid from date) og
+- gyldig-til (valid to date)
+
+To get all the data of an instance, you must follow / look up / traverse the URL of the value of the 'url-data' property if you use the standard REST API. For those who use [RDF/SPARQL](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHome), use 'uri' for the same purpose.
+
+## Here is a table of all grep types:
+(red links = article not written yet)
+
+---
+TODO: Translate the rest of the article (which truely becomes a chore ;-)
+
+---
+<table>
+<tr>
+<th>Grep-type (with link to the REST documentation)</th>
+    <th>URL to list of occurrences of type (json-array)<br>"type" in plural</th>
+    <th>Glossary lookup (Norw. only)</th>
+</tr>
+<tr><td>[[fagkategori|type_fagkategori]] | subject-category</td>
+    <td><a href="https://data.udir.no/kl06/v201906/fagkategorier">fagkategorier</a>
+    </td>
+    <td>
+    [[fagkategori]]
+    </td>
+</tr>
+<tr>
+    <td>[[fagkode|type_fagkode]] | subject-code</td>
+    <td><a href="https://data.udir.no/kl06/v201906/fagkoder">fagkoder</a></td>
+    <td>
+    [[fagkode]] 
+    </td>
+</tr>
+<tr>
+    <td>[[fagomraade|type_fagomraade]] | subject-area</td>
+    <td><a href="https://data.udir.no/kl06/v201906/fagomraader">fagomraader</a></td>
+    <td>
+    [[fagomraade]]
+    </td>
+</tr>
+<tr>
+    <td>[[fagtype|type_fagtype]] | subject-type</td>
+    <td><a href="https://data.udir.no/kl06/v201906/fagtyper">fagtyper<a></td>
+    <td>
+    [[fagtype]]
+    </td>
+</tr>
+<tr>
+    <td>[[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]] | basic_skilss_lk20</td>
+    <td><a href="https://data.udir.no/kl06/v201906/grunnleggende-ferdigheter-lk20">grunnleggende-ferdigheter-lk20</a></td>
+    <td>
+    [[grunnleggende ferdigheter]]
+    </td>
+</tr>
+<tr>
+    <td>[[hovedomraade|type_hovedomraade]] | main-area (LK06 only)</td>
+    <td><a href="https://data.udir.no/kl06/v201906/hovedomraader">hovedomraader</a> (gjelder kun LK06-læreplaner)</td>
+    <td>
+    [[hovedomraade]]
+    </td>
+</tr>
+<tr>
+    <td>[[karakter|type_karakter]] | mark</td>
+    <td><a href="https://data.udir.no/kl06/v201906/karakterer">karakterer</a></td>
+    <td>
+    [[karakter]]
+    </td>
+</tr>
+<tr>
+    <td>[[kjerneelement_lk20|type_kjerneelement_lk20]] core-element_lk20</td>
+    <td><a href="https://data.udir.no/kl06/v201906/kjerneelementer-lk20">kjerneelementer-lk20</a></td>
+    <td>
+    [[kjerneelement]]
+    </td>
+</tr>
+<tr>
+    <td>[[kompetansemaal|type_kompetansemaal]] | competence-aim</td>
+    <td><a href="https://data.udir.no/kl06/v201906/kompetansemaal">kompetansemaal</a></td>
+    <td>
+    [[kompetansemål]]
+    </td>
+</tr>
+<tr>
+    <td>[[kompetansemaal_lk20|type_kompetansemaal_lk20]] | competence-aim_lk20</td>
+    <td><a href="https://data.udir.no/kl06/v201906/kompetansemaal-lk20">kompetansemaal-lk20</a></td>
+    <td>
+    [[kompetansemål]]
+    </td>
+</tr>
+<tr>
+    <td>[[kompetansemaalsett|type_kompetansemaalsett]] | competence-aim-set</td>
+    <td><a href="https://data.udir.no/kl06/v201906/kompetansemaalsett">kompetansemaalsett</a></td>
+    <td>
+    [[kompetansemålsett]]
+    </td>
+</tr>
+<tr>
+    <td>[[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]] | competence-aim-set_lk20</td>
+    <td><a href="https://data.udir.no/kl06/v201906/kompetansemaalsett-lk20">kompetansemaalsett-lk20</a></td>
+    <td>
+    [[kompetansemålsett]]
+    </td>
+</tr>
+<tr>
+    <td>[[laereplan|type_laereplan]] | curriculum</td>
+    <td><a href="https://data.udir.no/kl06/v201906/laereplaner">laereplaner</a></td>
+    <td>
+    [[læreplan]]
+    </td>
+</tr>
+<tr>
+    <td>[[laereplan_lk20|type_laereplan_lk20]] | curriculum_lk20</td>
+    <td><a href="https://data.udir.no/kl06/v201906/laereplaner-lk20">laereplaner-lk20</a></td>
+    <td>
+    [[læreplan]]
+    </td>
+</tr>
+<tr>
+    <td>[[merkelapp|type_merkelapp]] tag</td>
+    <td><a href="https://data.udir.no/kl06/v201906/merkelapper">merkelapper</a></td>
+    <td>
+    [[merkelapp]]
+    </td>
+</tr>
+<tr>
+    <td>[[merknad|type_merknad]] | note</td>
+    <td><a href="https://data.udir.no/kl06/v201906/merknader">merknader</a></td>
+    <td>
+    [[merknad]]
+    </td>
+</tr>
+<tr>
+    <td>[[opplaeringsfag|type_opplaeringsfag]] | teaching-subject</td>
+    <td><a href="https://data.udir.no/kl06/v201906/opplaeringsfag">opplaeringsfag</a></td>
+    <td>
+    [[opplæringsfag]]
+    </td>
+</tr>
+<tr>
+    <td>[[opplaeringsnivaa|type_opplaeringsnivaa]] | teaching-level</td>
+    <td><a href="https://data.udir.no/kl06/v201906/opplaeringsnivaa">opplaeringsnivaa</a></td>
+    <td>
+    [[opplæringsnivå]]
+    </td>
+</tr>
+<tr>
+    <td>[[ordforklaring_lk20|type_ordforklaring_lk20]] | explanation</td>
+    <td><a href="https://data.udir.no/kl06/v201906/ordforklaringer-lk20">ordforklaringer-lk20</a></td>
+    <td>
+    [[ordforklaring]]
+    </td>
+</tr>
+<tr>
+    <td>[[programfag|type_programfag]] | programme-subject</td>
+    <td><a href="https://data.udir.no/kl06/v201906/programfag">programfag</a> (gjelder kun LK06-læreplaner)</td>
+    <td>
+    [[programfag]]
+    </td>
+</tr>
+<tr>
+    <td>[[programomraade|type_programomraade]] programme-area</td>
+    <td><a href="https://data.udir.no/kl06/v201906/programomraader">programomraader</a></td>
+    <td>
+    [[programområder]]
+    </td>
+</tr>
+<tr>
+    <td>[[semester|type_semester]] | semester</td>
+    <td><a href="https://data.udir.no/kl06/v201906/semester">semester</a></td>
+    <td>
+    [[semester]]
+    </td>
+</tr>
+<tr>
+    <td>[[spraak|type_spraak]] | language</td>
+    <td><a href="https://data.udir.no/kl06/v201906/spraak">spraak</a></td>
+    <td>
+    [[språk]]
+    </td>
+</tr>
+<tr>
+    <td>[[status|type_status]] | status</td>
+    <td><a href="https://data.udir.no/kl06/v201906/status">status</a></td>
+    <td>
+    [[status]]
+    </td>
+</tr>
+<tr>
+    <td>[[tidligere-navn|type_tidligere-navn]] | former-name</td>
+    <td><a href="https://data.udir.no/kl06/v201906/tidligere-navn">tidligere-navn</a></td>
+    <td>
+    [[tidligere navn]]
+    </td>
+</tr>
+<tr>
+    <td>[[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]] | cross_curriculum_priorities_lk20</td>
+    <td><a href="https://data.udir.no/kl06/v201906/tverrfaglige-temaer-lk20">tverrfaglige-temaer-lk20</a></td>
+    <td>
+    [[tverrfaglige temaer]]
+    </td>
+</tr>
+<tr>
+    <td>[[utdanningsprogram|type_utdanningsprogram]] | |education-programme</td>
+    <td><a href="https://data.udir.no/kl06/v201906/utdanningsprogram">utdanningsprogram</a></td>
+    <td>
+    [[utdanningsprogram]]
+    </td>
+</tr>
+<tr>
+    <td>[[verb_lk20|type_verb_lk20]] | verb_lk20</td>
+    <td><a href="https://data.udir.no/kl06/v201906/verb-lk20">verb-lk20</a></td>
+    <td>
+    [[verb]]
+    </td>
+</tr>
+<tr>
+    <td>[[aarstrinn|type_aarstrinn]] | year-level</td>
+    <td><a href="https://data.udir.no/kl06/v201906/aarstrinn">aarstrinn</a></td>
+    <td>
+    [[årstrinn]]
+    </td>
+</tr>
+
+</table>
