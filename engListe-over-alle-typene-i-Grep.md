@@ -26,7 +26,7 @@ To get all the data of an instance, you must follow / look up / traverse the URL
 (red links = article not written yet)
 
 ---
-TODO: Translate the rest of the article (which truely becomes a chore ;-)
+TODO: translate the text behind the links in the first and third columns of the table below, which truely becomes a time consuming chore ;-)
 
 ---
 <table>
