@@ -1,5 +1,5 @@
 > Se også [[liste over egenskaper for alle grep-typer|liste_properties]] (side under arbeid)
-# Liste over alle typene i Grep
+# List of all types in Grep
 Below we have listed all the types (classes) in Grep's data model (see the table below). When you look up an instance of a type, for example https://data.udir.no/kl06v201906/laereplaner-lk20/NOR01-06, you will see that it has a property called "grep-type" with the value "http://psi.udir.no/ontologi/kl06/laereplan_lk20" (note that this value is an URI (identifier) and not an URL (locator) yet. We have a task on the TODO list for these URIs to be able to resolve.
 
 In the left column of the table below, you will find a list of REST documentation of all grep types. These documents are organized so that we have described all the attributes in a table with attribute description, including information about multiplicity. Where the REST objects have sub-objects, we have described these in separate tables under the main table, but for what we have called special data types, common classes and rules, we link to a [[separate page for this|Spesielle datatyper fellesklasser og regler]]. We think this simplifies the reading of these documents, but if you have suggestions for an even better way to organize this documentation, we are grateful if you [[contact us|Ta kontakt med oss]].
