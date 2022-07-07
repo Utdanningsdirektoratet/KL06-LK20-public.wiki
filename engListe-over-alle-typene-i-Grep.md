@@ -134,7 +134,7 @@ TODO: translate the text behind the links in the first and third columns of the 
     </td>
 </tr>
 <tr>
-    <td>[[merkelapp|type_merkelapp]] tag</td>
+    <td>[[merkelapp|type_merkelapp]] | tag</td>
     <td><a href="https://data.udir.no/kl06/v201906/merkelapper">merkelapper</a></td>
     <td>
     [[merkelapp]]
