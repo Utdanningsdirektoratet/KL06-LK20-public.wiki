@@ -38,7 +38,7 @@ Instances of this grep-type: See <a href="https://data.udir.no/kl06/v201906/fagk
 </tr>
 </tr>
 <tr><td>tittel | title<sup>@eng</sup></td>
-    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a><sup>@nob</sup></td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a><sup>@nob</sup></td>
     <td>Title of the subject category</td>
     <td>1..*</td>
 </tr>
@@ -56,7 +56,7 @@ Instances of this grep-type: See <a href="https://data.udir.no/kl06/v201906/fagk
 </tr>
 </tr>
 <tr><td>sist-endret (last-modified<sup>@eng</sup>)</td>
-    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a><sup>@nob</sup></td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Timestamp</a><sup>@nob</sup></td>
     <td>Indicates when last changes were made to the data base for the subject category</td>
     <td>1</td>
 </tr>
