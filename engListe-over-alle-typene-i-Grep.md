@@ -176,7 +176,7 @@ TODO: translate the text behind the links in the first and third columns of the 
     </td>
 </tr>
 <tr>
-    <td>[[programomraade|type_programomraade]] programme-area</td>
+    <td>[[programomraade|type_programomraade]] | programme-area</td>
     <td><a href="https://data.udir.no/kl06/v201906/programomraader">programomraader</a></td>
     <td>
     [[programområder]]
@@ -218,7 +218,7 @@ TODO: translate the text behind the links in the first and third columns of the 
     </td>
 </tr>
 <tr>
-    <td>[[utdanningsprogram|type_utdanningsprogram]] | |education-programme</td>
+    <td>[[utdanningsprogram|type_utdanningsprogram]] | education-programme</td>
     <td><a href="https://data.udir.no/kl06/v201906/utdanningsprogram">utdanningsprogram</a></td>
     <td>
     [[utdanningsprogram]]
