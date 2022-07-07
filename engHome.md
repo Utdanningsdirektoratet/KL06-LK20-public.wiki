@@ -20,4 +20,4 @@ This version includes both the old curricula in LK06 and the new ones that came 
 
 
 ## A good place to start
-A good place to start is to get an overview of all the classes / types in Grep's computer model, and a description of these. This can be found on the page [List of all classes in Grep](Eng-liste-over-alle-typene-i-Grep.
+A good place to start is to get an overview of all the classes / types in Grep's computer model, and a description of these. This can be found on the page [List of all classes in Grep](Eng-liste-over-alle-typene-i-Grep).
