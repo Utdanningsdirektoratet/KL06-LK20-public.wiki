@@ -7,7 +7,7 @@ In the left column of the table below, you will find a list of REST documentatio
 ## Array of instances of the different Grep types:
 In the middle column of the table below, we've linked up all the types with a link to a list of occurrences of the relevant type. The URLs are by shape `https://data.udir.no/kl06/v201906/[plural of the name of the grep-type]`. A given instance of a type will then have the URL by shape `https://data.udir.no/kl06/v201906/[plural of the name of the grep-type]/[the code of the instance]`, e.g.: https://data.udir.no/kl06/v201906/laereplaner-lk20/NOR01-06.
 
-Note that these array links shows only some of the properties of each type – not all. In essence, the identifying properties displayed first
+Note that these array links shows only some of the properties of each type – not all. In essence, just the identifying properties displayed first
 - id
 - kode (code)
 - uri
