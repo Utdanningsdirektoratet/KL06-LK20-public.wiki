@@ -1,4 +1,4 @@
-> Sea also [[list of properties for all Grep-types|liste_properties]]<br>
+> Sea also [[list of properties for all Grep-types|liste_properties]]<sup>@nob</sup><br><br>
 > **This page is under construction**
 <br>
 # List of all types / classes in Grep
