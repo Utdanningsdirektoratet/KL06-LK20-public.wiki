@@ -60,7 +60,7 @@ To get all the data of an instance, you have to follow / look up / traverse the 
     </td>
 </tr>
 <tr>
-    <td>[[fagomraade|type_fagomraade]]<sup>@nob</sup> | subject-area</td>
+    <td>[[fagomraade|eng_type_fagomraade]]<sup>@eng</sup> | subject-area</td>
     <td><a href="https://data.udir.no/kl06/v201906/fagomraader">fagomraader</a></td>
     <td>
     [[fagomraade]]
