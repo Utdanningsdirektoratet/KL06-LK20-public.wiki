@@ -196,6 +196,12 @@ Reference(s) to objects (of type [[merkelapp|type_merkelapp]]) that associate th
     <td>Abbreviation of "tittel" (title<sup>@eng</sup>)</td>
     <td>1</td>
 </tr>
+<tr>
+    <td>sist-endret (last-modified<sup>@eng</sup>)</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Timestamp</a><sup>@nob</sup></td>
+    <td>Indicates when last changes were made to the data base for the subject category</td>
+    <td>1</td>
+</tr>
 
 </table>
 
