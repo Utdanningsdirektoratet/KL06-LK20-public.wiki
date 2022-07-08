@@ -79,7 +79,7 @@ To get all the data of an instance, you have to follow / look up / traverse the 
 </tr>
 <tr>
     <td>[[hovedomraade|type_hovedomraade]]<sup>@nob</sup> | main-area (LK06 only)</td>
-    <td><a href="https://data.udir.no/kl06/v201906/hovedomraader">hovedomraader</a> (gjelder kun LK06-læreplaner)</td>
+    <td><a href="https://data.udir.no/kl06/v201906/hovedomraader">hovedomraader</a> (LK06 only)</td>
     <td>
     [[hovedomraade]]
     </td>
@@ -176,8 +176,8 @@ To get all the data of an instance, you have to follow / look up / traverse the 
     </td>
 </tr>
 <tr>
-    <td>[[programfag|type_programfag]]<sup>@nob</sup> | programme-subject</td>
-    <td><a href="https://data.udir.no/kl06/v201906/programfag">programfag</a> (gjelder kun LK06-læreplaner)</td>
+    <td>[[programfag|type_programfag]]<sup>@nob</sup> | programme-subject (LK06 only)</td>
+    <td><a href="https://data.udir.no/kl06/v201906/programfag">programfag</a> (LK06 only)</td>
     <td>
     [[programfag]]
     </td>
