@@ -7,20 +7,20 @@ In the left column of the table below, you will find a list of REST documentatio
 ## Array of instances of the different Grep types:
 In the middle column of the table below, we've linked up all the types with a link to a list of occurrences of the relevant type. The URLs are by shape `https://data.udir.no/kl06/v201906/[plural of the name of the grep-type]`. A given instance of a type will then have the URL by shape `https://data.udir.no/kl06/v201906/[plural of the name of the grep-type]/[the code of the instance]`, e.g.: https://data.udir.no/kl06/v201906/laereplaner-lk20/NOR01-06.
 
-Note that these array links shows only some of the properties of each type – not all. In essence, just the identifying properties displayed first
+Note that these array links shows only some of the properties of each type – not all. In essence, just the identifying properties displayed first:
 - id
 - kode (code)
 - uri
 - url-data
 
-and further language versioned title, and finally a bunch of other vital information that may be worth sorting on in searches, such as 
+...and further language versioned title, and finally a bunch of other vital information that may be worth sorting when in "array mode", such as 
 - grep-type
 - status
 - sist-endret (last modified<sup>@eng</sup>)
 - gyldig-fra (valid from<sup>@eng</sup>) and
 - gyldig-til (valid until (date)<sup>@eng</sup>)
 
-To get all the data of an instance, you must follow / look up / traverse the URL of the value of the 'url-data' property if you use the standard REST API. For those who use [RDF/SPARQL](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHome), use 'uri' for the same purpose.
+To get all the data of an instance, you have to follow / look up / traverse the URL of the value of the 'url-data' property if you use the standard REST API. For those who use [RDF/SPARQL](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHome), use 'uri' for the same purpose.
 
 ## Table of the Grep types / classes:
 
