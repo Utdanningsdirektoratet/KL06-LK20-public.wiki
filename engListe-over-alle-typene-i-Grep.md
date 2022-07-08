@@ -4,7 +4,7 @@ Below we have listed all the types (classes) in Grep's data model (see the table
 
 In the left column of the table below, you will find a list of REST documentation of all grep types. These documents are organized so that we have described all the attributes in a table with attribute description, including information about multiplicity. Where the REST objects have sub-objects, we have described these in separate tables under the main table, but for what we have called special data types, common classes and rules, we link to a [[separate page for this|Spesielle datatyper fellesklasser og regler]]. We think this simplifies the reading of these documents, but if you have suggestions for an even better way to organize this documentation, we are grateful if you [[contact us|Ta kontakt med oss]].
 
-## List of occurrences of the grep-types
+## Array of instances of the different Grep types:
 In the middle column of the table below, we have also linked up all the types with a link to a list of occurrences of the relevant type. The URLs are by shape `https://data.udir.no/kl06/v201906/[plural of the name of the grep-type]`. A given instance of a type will then have the URL by shape `https://data.udir.no/kl06/v201906/[plural of the name of the grep-type]/[the code of the instance]`, e.g.: https://data.udir.no/kl06/v201906/laereplaner-lk20/NOR01-06.
 
 One thing that may be worth noting is that the array of a type shows only some of the properties of each type - not all. In essence, the identifying properties are displayed first
