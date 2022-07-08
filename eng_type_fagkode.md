@@ -121,7 +121,7 @@ Reference(s) to objects (of type [[merkelapp|type_merkelapp]]) that associate th
 </tr>
 
 <tr>
-    <td><a href="#naar-gis-det-undervisning">naar-gis-det-undervisning (when-the-teaching-is-or-was-administered<sup>@eng</sup>)</a></td>
+    <td><a href="#naar-gis-det-undervisning">naar-gis-det-undervisning (when-the-teaching-is-or-was-administered<sup>@eng</sup>)</a>(when-the-teaching-is-or-was-administered<sup>@eng</sup>)</td>
     <td>Object</td>
     <td>Subject code property to indicate first and possibly last possible semester teaching can be administered</td>
     <td>0..1</td>
