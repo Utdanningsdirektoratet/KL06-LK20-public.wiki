@@ -61,7 +61,7 @@ Reference(s) to objects (of type [[merkelapp|type_merkelapp]]) that associate th
 </tr>
 
 <tr>
-    <td><a href="#vurderingsordning">vurderingsordning (examination-and-assesment<sup>@eng)</a></td>
+    <td><a href="#vurderingsordning">vurderingsordning</a>(examination-and-assesment<sup>@eng)</td>
     <td>Array</td>
     <td>Array of objects (for pupil and external candidate, respectively) that collect information about the examination and assessment scheme.</td>
     <td>0..*</td>
