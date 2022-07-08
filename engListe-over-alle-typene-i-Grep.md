@@ -45,7 +45,7 @@ To get all the data of an instance, you must follow / look up / traverse the URL
     </td>
 </tr>
 <tr>
-    <td>[[fagkode|type_fagkode]]<sup>@nob</sup> | subject-code</td>
+    <td>[[fagkode|eng_type_fagkode]]<sup>@eng</sup> | subject-code</td>
     <td><a href="https://data.udir.no/kl06/v201906/fagkoder">fagkoder</a></td>
     <td>
     [[fagkode]] 
