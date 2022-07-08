@@ -2,12 +2,12 @@
 # List of all types / classes in Grep
 Below we have listed all the types (classes) in Grep's data model (see the table below). When you look up an instance of a type, for example https://data.udir.no/kl06v201906/laereplaner-lk20/NOR01-06, you will see that it has a property called "grep-type" with the value "http://psi.udir.no/ontologi/kl06/laereplan_lk20" (note that this value is an URI (identifier) and not an URL (locator) yet. We have a task on our TODO list for these URIs to be able to resolve.
 
-In the left column of the table below, you will find a list of REST documentation of all grep types. These documents are organized so that we have described all the attributes in a table with attribute description, including information about multiplicity. Where the REST objects have sub-objects, we have described these in separate tables under the main table, but for what we have called special data types, common classes and rules, we link to a [[separate page for this|Spesielle datatyper fellesklasser og regler]]. We think this simplifies the reading of these documents, but if you have suggestions for an even better way to organize this documentation, we are grateful if you [[contact us|eng_Ta kontakt med oss]].
+In the left column of the table below, you will find a list of REST documentation of all grep types. There you will find attribute descriptions, including information about multiplicity. Where the REST objects have sub-objects, we have described these in separate tables under the main table, but for what we have called special data types, common classes and rules, we link to a [[separate page for this|Spesielle datatyper fellesklasser og regler]]<sup>@nob</sup>. We think this simplifies the reading of these documents, but if you have suggestions for an even better way to organize this documentation, we are grateful if you [[contact us|eng_Ta kontakt med oss]].
 
 ## Array of instances of the different Grep types:
-In the middle column of the table below, we have also linked up all the types with a link to a list of occurrences of the relevant type. The URLs are by shape `https://data.udir.no/kl06/v201906/[plural of the name of the grep-type]`. A given instance of a type will then have the URL by shape `https://data.udir.no/kl06/v201906/[plural of the name of the grep-type]/[the code of the instance]`, e.g.: https://data.udir.no/kl06/v201906/laereplaner-lk20/NOR01-06.
+In the middle column of the table below, we've linked up all the types with a link to a list of occurrences of the relevant type. The URLs are by shape `https://data.udir.no/kl06/v201906/[plural of the name of the grep-type]`. A given instance of a type will then have the URL by shape `https://data.udir.no/kl06/v201906/[plural of the name of the grep-type]/[the code of the instance]`, e.g.: https://data.udir.no/kl06/v201906/laereplaner-lk20/NOR01-06.
 
-One thing that may be worth noting is that the array of a type shows only some of the properties of each type - not all. In essence, the identifying properties are displayed first
+Note that these array links shows only some of the properties of each type - not all. In essence, the identifying properties displayed first
 - id
 - kode (code)
 - uri
@@ -22,7 +22,7 @@ and further language versioned title, and finally a bunch of other vital informa
 
 To get all the data of an instance, you must follow / look up / traverse the URL of the value of the 'url-data' property if you use the standard REST API. For those who use [RDF/SPARQL](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHome), use 'uri' for the same purpose.
 
-## Table of all grep types:
+## Table of the Grep types / classes:
 
 <br>
 
