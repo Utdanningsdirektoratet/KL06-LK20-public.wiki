@@ -39,7 +39,7 @@ To get all the data of an instance, you have to follow / look up / traverse the 
 <table>
 <tr>
 <th>Grep-type (with link to the REST documentation)</th>
-    <th>JSON array of occurrences<br>Lables: "type" in plural</th>
+    <th>JSON array of occurrences<br>(lables: "type" in plural)</th>
     <th>Glossary lookup<sup>@nob only</sup></th>
 </tr>
 <tr><td>[[fagkategori|eng_type_fagkategori]]<sup>@eng</sup> | subject-category</td>
