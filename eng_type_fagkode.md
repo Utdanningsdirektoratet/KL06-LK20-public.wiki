@@ -117,14 +117,14 @@ Reference(s) to objects (of type [[merkelapp|type_merkelapp]]) that associate th
 
 <tr>
     <td><a href="#naar-kan-man-ta-eksamen">naar-kan-man-ta-eksamen</a> (when-can-you-have-exams<sup>~@eng</sup>)</td>
-    <td>Object</td><td>Attribute for subject code to indicate the first and possibly last possible semester exam may occur</td>
+    <td>Object</td><td>Attribute for subject code to indicate the possibly first and last semester exam may occur</td>
     <td>0..1</td>
 </tr>
 
 <tr>
     <td><a href="#naar-gis-det-undervisning">naar-gis-det-undervisning</a> (when-the-teaching-is-or-was-administered<sup>@eng</sup>)</td>
     <td>Object</td>
-    <td>Subject code property to indicate first and possibly last possible semester teaching can be administered</td>
+    <td>Subject code property to indicate the possibly first and last semester teaching can be administered</td>
     <td>0..1</td>
     </tr>
 
@@ -258,7 +258,7 @@ We only have two target groups / candidate types today; pupil and private candid
 ## 1.2. naar-kan-man-ta-eksamen (when-can-you-have-exams~@eng)
 
 ###### Descriptoin
-Attribute for subject code to indicate the first and possibly last possible semester exam may occur.<br>
+Attribute for subject code to indicate the possibly first and last semester exam may occur.<br>
 In our RDF / SPARQL service, the objects below are flattened / merged as follows::
 - <a href="http://psi.udir.no/ontologi/kl06/naar-kan-man-ta-eksamen-foerste-semester">naar-kan-man-ta-eksamen-foerste-semester</a> with value, e.g. <a href="http://psi.udir.no/kl06/semester_hoest_2008">semester_hoest_2008</a>
 - <a href="http://psi.udir.no/ontologi/kl06/naar-kan-man-ta-eksamen-foerste-semester">naar-kan-man-ta-eksamen-siste-semester</a> with value, e.g. <a href="http://psi.udir.no/kl06/semester_hoest_2008">semester_hoest_2008</a>
