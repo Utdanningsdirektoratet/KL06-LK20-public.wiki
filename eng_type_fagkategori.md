@@ -55,7 +55,8 @@ Instances of this grep-type: <a href="https://data.udir.no/kl06/v201906/fagkateg
     <td>1</td>
 </tr>
 </tr>
-<tr><td>sist-endret (last-modified<sup>@eng</sup>)</td>
+<tr>
+    <td>sist-endret (last-modified<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Timestamp</a><sup>@nob</sup></td>
     <td>Indicates when last changes were made to the data base for the subject category</td>
     <td>1</td>
