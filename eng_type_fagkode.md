@@ -32,17 +32,11 @@ Element that acts as an identifier for a subject or single part of a subject, fo
 <tr>
     <td>url-data</td>
     <td>URI</td>
-    <td>Unique URL-based link to detailed information about the subject category</td>
-    <td>1</td>
-</tr>
-<tr>
-    <td>url-data</td>
-    <td>URI</td>
     <td>Unique URL-based link to detailed information about the subject code</td>
     <td>1</td>
 </tr>
-<tr><
-    td>tittel (title<sup>@eng</sup>)</td>
+<tr>
+    <td>tittel (title<sup>@eng</sup>)</td>
     <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a><sup>@nob</sup></td>
     <td>Title of the subject code</td>
     <td>1..*</td>
