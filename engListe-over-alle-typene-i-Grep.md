@@ -88,7 +88,7 @@ To get all the data of an instance, you have to follow / look up / traverse the 
     </td>
 </tr>
 <tr>
-    <td>[[karakter|type_karakter]]<sup>@nob</sup> | mark</td>
+    <td>[[karakter|type_karakter]]<sup>@nob</sup> | mark /grade</td>
     <td><a href="https://data.udir.no/kl06/v201906/karakterer">karakterer</a></td>
     <td>
     [[karakter]]
