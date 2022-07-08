@@ -259,7 +259,7 @@ We only have two target groups / candidate types today; pupil and private candid
 
 ###### Descriptoin
 Attribute for subject code to indicate the possibly first and last semester exam may occur.<br>
-In our RDF / SPARQL service, the objects below are flattened / merged as follows::
+In our RDF / SPARQL service, the objects below are flattened / merged as follows:
 - <a href="http://psi.udir.no/ontologi/kl06/naar-kan-man-ta-eksamen-foerste-semester">naar-kan-man-ta-eksamen-foerste-semester</a> with value, e.g. <a href="http://psi.udir.no/kl06/semester_hoest_2008">semester_hoest_2008</a>
 - <a href="http://psi.udir.no/ontologi/kl06/naar-kan-man-ta-eksamen-foerste-semester">naar-kan-man-ta-eksamen-siste-semester</a> with value, e.g. <a href="http://psi.udir.no/kl06/semester_hoest_2008">semester_hoest_2008</a>
 
@@ -374,82 +374,165 @@ Attribute for subject code to indicate the last possibly semester exam may occur
 
 
 <a name="naar-gis-det-undervisning"></a>
-## 1.3. naar-gis-det-undervisning (when-the-teaching-is-or-was-administered@eng)
+## 1.3. naar-gis-det-undervisning (when-the-teaching-is-or-was-administered<sup>@eng</sup>)
 
 ###### Beskrivelse 
-Egenskap for fagkode for å angi første og eventuelt siste semester det kan gis undervisning.<br>
-I RDF/SPARQL er objektene nedenfor forflatet/sammenslått slik:
-- <a href="http://psi.udir.no/ontologi/kl06/naar-gis-det-undervisning-foerste-semester">naar-gis-det-undervisning-foerste-semester</a> med verdi, f.eks. <a href="http://psi.udir.no/kl06/semester_hoest_2008">semester_hoest_2008</a>
-- <a href="http://psi.udir.no/ontologi/kl06/naar-gis-det-undervisning-foerste-semester">naar-gis-det-undervisning-siste-semester</a> med verdi, f.eks. <a href="http://psi.udir.no/kl06/semester_hoest_2008">semester_hoest_2008</a>
+Subject code property to indicate first and possibly last possible semester teaching can be administered.<br>
+In our RDF / SPARQL service, the objects below are flattened / merged as follows:
+- <a href="http://psi.udir.no/ontologi/kl06/naar-gis-det-undervisning-foerste-semester">naar-gis-det-undervisning-foerste-semester</a> with value, e.g. <a href="http://psi.udir.no/kl06/semester_hoest_2008">semester_hoest_2008</a>
+- <a href="http://psi.udir.no/ontologi/kl06/naar-gis-det-undervisning-foerste-semester">naar-gis-det-undervisning-siste-semester</a> with value, e.g. <a href="http://psi.udir.no/kl06/semester_hoest_2008">semester_hoest_2008</a>
 
-###### Attributter, naar-gis-det-undervisning
+###### Properties, naar-gis-det-undervisning
 <table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
-<tr><td><a href="#naar-gis-det-undervisning-foerste-semester">
-foerste-semester</a></td><td>Referanse til objekt</td><td>Referanse og beskrivelse på første semester det kan gis undervisning</td><td>0..1</td></tr>
+<tr>
+    <th>Property</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Multiplicity</th>
+</tr>
 
-<tr><td><a href="#naar-gis-det-undervisning-siste-semester">
-siste-semester</a></td><td>Referanse til objekt</td><td>Referanse og beskrivelse på siste semester det kan gis undervisning</td><td>0..1</td></tr>
+<tr>
+    <td><a href="#naar-gis-det-undervisning-foerste-semester">foerste-semester</a> (when-the-teaching-is-or-was-administered-first-semester<sup>@eng</sup>)</td>
+    <td>Reference to object</td>
+    <td>Property for "fagkode" (subject code<sup>@eng</sup>) to refere and describe the first possible term it can be taught.</td>
+    <td>0..1</td>
+</tr>
+
+<tr>
+    <td><a href="#naar-gis-det-undervisning-siste-semester">siste-semester</a> (when-the-teaching-is-or-was-administered-last-semester<sup>@eng</sup>)</td>
+    <td>Reference to object</td>
+    <td>Property for "fagkode" (subject code<sup>@eng</sup>) to refere and describe the last possible term it can be taught.</td>
+    <td>0..1</td>
+</tr>
 </table>
 
 <a name="naar-gis-det-undervisning-foerste-semester"></a>
-### 1.3.1 foerste-semester
-###### Beskrivelse 
-Egenskap for fagkode for å angi første semester det kan gis undervisning
+### 1.3.1 foerste-semester (first-semster<sup>@eng</sup>)
+###### Descripton
+Property for "fagkode" (subject code<sup>@eng</sup>) to refere and describe the first possible semster it can be taught.
 ###### Attributter, foerste-semester
 <table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
-<tr><td>beskrivelse</a></td><td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td><td>Eksempel: "Høst 2008"</td><td>1</td></tr>
-
-<tr><td>uri</a></td><td>URI</td><td>Unik URL-basert identifikator for aktuelt semester</td><td>1</td></tr>
-
-<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen "[[semester|type_semester]]" (se <a href="https://data.udir.no/kl06/v201906/semester">liste</a>) </td><td>1</td></tr>
+<tr>
+    <th>Property</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Multiplicity</th>
+</tr>
+<tr>
+    <td>beskrivelse (description<sup>@eng</sup>)</a></td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a></td>
+    <td>Example: "Høst 2008" ("Autumn 2008"<sup>@eng</sup></td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>uri</a>
+    </td><td>URI</td>
+    <td>Globally unique URL-based identifier for the current semester</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>grep-type</a></td>
+    <td>URI</td>
+    <td>Specifies the type of the current semester to be of the Grep type "[[semester|type_semester]]" (see <a href="https://data.udir.no/kl06/v201906/semester">array of occurrences</a>)</td>
+    <td>1</td>
+</tr>
 </table>
 
 
-<a name="naar-gis-det-undervisning-siste-semester"></a>
-### 1.3.2 siste-semester
-###### Beskrivelse 
-Egenskap for fagkode for å angi siste semester det kan gis undervisning
+### 1.3.2 siste-semester (last-semster<sup>@eng</sup>)
+###### Descripton
+Property for "fagkode" (subject code<sup>@eng</sup>) to refere and describe the last possible semster it can be taught.
 ###### Attributter, siste-semester
 <table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
-<tr><td>beskrivelse</a></td><td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td><td>Eksempel: "Høst 2008"</td><td>1</td></tr>
-
-<tr><td>uri</a></td><td>URI</td><td>Unik URL-basert identifikator for aktuelt semester</td><td>1</td></tr>
-
-<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen "[[semester|type_semester]]" (se <a href="https://data.udir.no/kl06/v201906/semester">liste</a>) </td><td>1</td></tr>
+<tr>
+    <th>Property</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Multiplicity</th>
+</tr>
+<tr>
+    <td>beskrivelse (description<sup>@eng</sup>)</a></td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a></td>
+    <td>Example: "Vår 2008" ("Spring 2008"<sup>@eng</sup></td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>uri</a>
+    </td><td>URI</td>
+    <td>Globally unique URL-based identifier for the current semester</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>grep-type</a></td>
+    <td>URI</td>
+    <td>Specifies the type of the current semester to be of the Grep type "[[semester|type_semester]]" (see <a href="https://data.udir.no/kl06/v201906/semester">array of occurrences</a>)</td>
+    <td>1</td>
+</tr>
 </table>
-
 
 
 
 <a name="sensur"></a>
-## 1.4 sensur
-###### Beskrivelse 
-Egenskap for fagkode for å angi om sensuren er administrert sentralt eller lokalt
-###### Attributter, sensur
+## 1.4 sensur (censorship-arrangement<sup>@eng</sup>)
+###### Description
+"fagkode" (subject code@eng) property to indicate whether the censorship is administered centrally or locally
+###### Properties, sensur
 <table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
-<tr><td>beskrivelse</a></td><td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td><td>Eksempel: "Lokal" eller "Sentral"</td><td>1</td></tr>
+<tr>
+    <th>Property</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Multiplicity</th>
+</tr>
+<tr>
+    <td>beskrivelse</a></td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a></td>
+    <td>Example: "Lokal" ("Locally"<sup>@eng</sup>) or "Sentral" ("Central"<sup>@eng</sup></td>
+    <td>1</td>
+</tr>
 
-<tr><td>uri</a></td><td>URI</td><td>Unik URL-basert identifikator for aktuell sensur.<br>Enten "http://psi.udir.no/kl06/sensur_lokal" eller "http://psi.udir.no/kl06/sensur_sentral"
-</td><td>1</td></tr>
-
-<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen "[[sensur|type_sensur]]" (ingen liste)</td><td>1</td></tr>
+<tr>
+    <td>uri</a></td>
+    <td>URI</td>
+    <td>Globally unique URL-based identifier for current censorship.<br>Either "http://psi.udir.no/kl06/sensur_lokal" or "http://psi.udir.no/kl06/sensur_sentral"</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>grep-type</a></td>
+    <td>URI</td>
+    <td>Specifies the type of the current censorship-arrangement to be of the Grep type"[[sensur|type_sensur]]" (no array in the API)</td>
+    <td>1</td>
+</tr>
 </table>
 
 <a name="oppgave"></a>
-## 1.5 oppgave
-###### Beskrivelse 
-Egenskap for fagkode for å angi om eksamen er sentralt gitt, eller lokalt gitt
-###### Attributter, sensur
+## 1.5 oppgave (examination-arrangement<sup>@eng</sup>)
+###### Description
+Property for "fagkode" (subject code<sup>@eng</sup>) to specify whether the exam is centrally provided, or locally provided.
+###### Property, oppgave
 <table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
-<tr><td>beskrivelse</a></td><td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td><td>Eksempel: "Lokal" eller "Sentral"</td><td>1</td></tr>
-
-<tr><td>uri</a></td><td>URI</td><td>Unik URL-basert identifikator for aktuell oppgave.<br>Enten "http://psi.udir.no/kl06/oppgave_lokal" eller "http://psi.udir.no/kl06/oppgave_sentral"
-</td><td>1</td></tr>
-
-<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen "[[oppgave|type_oppgave]]" (ingen liste)</td><td>1</td></tr>
+<tr>
+    <th>Property</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Multiplicity</th>
+</tr>
+<tr>
+    <td>beskrivelse (description<sup>@eng</sup>)</a></td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a></td>
+    <td>Example: "Lokal" ("Locally"<sup>@eng</sup>) or "Sentral" ("Central"<sup>@eng</sup>)</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>uri</a>
+    </td><td>URI</td>
+    <td>Globally unique URL-based identifier for current examination-arrangement<br>either "http://psi.udir.no/kl06/oppgave_lokal" or "http://psi.udir.no/kl06/oppgave_sentral"</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>grep-type</a></td>
+    <td>URI</td>
+    <td>Specifies the type of the current examination-arrangement to be of the Grep type "[[oppgave|type_oppgave]]" (no array in the API)</td>
+    <td>1</td>
+</tr>
 </table>
