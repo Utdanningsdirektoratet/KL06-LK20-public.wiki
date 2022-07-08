@@ -1,6 +1,7 @@
 > Sea also [[list of properties for all Grep-types|liste_properties]]<sup>@nob</sup><br><br>
 > **This page is under construction**
 <br>
+
 # List of all types / classes in Grep
 Below we have listed all the types (classes) in Grep's data model (see the table below). When you look up an instance of a type, for example https://data.udir.no/kl06v201906/laereplaner-lk20/NOR01-06, you will see that it has a property called "grep-type" with the value "http://psi.udir.no/ontologi/kl06/laereplan_lk20" (note that this value is an URI (identifier) and not an URL (locator) yet. We have a task on our TODO list for these URIs to be able to resolve.
 
