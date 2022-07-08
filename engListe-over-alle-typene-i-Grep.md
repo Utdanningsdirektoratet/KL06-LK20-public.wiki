@@ -16,17 +16,19 @@ One thing that may be worth noting is that the array of a type shows only some o
 and further language versioned title, and finally a bunch of other vital information that may be worth sorting on in searches, such as 
 - grep-type
 - status
-- sist-endret (eng: changed date)
-- gyldig-fra (eng: valid from date) og
-- gyldig-til (valid to date)
+- sist-endret (last modified<sup>@eng</sup>)
+- gyldig-fra (valid from<sup>@eng</sup>) and
+- gyldig-til (valid until (date)<sup>@eng</sup>)
 
 To get all the data of an instance, you must follow / look up / traverse the URL of the value of the 'url-data' property if you use the standard REST API. For those who use [RDF/SPARQL](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHome), use 'uri' for the same purpose.
 
-## Here is a table of all grep types:
+## Table of all grep types:
 (red links = article not written yet)
 <br>
 
 > Note that the language code marking behind a link indicates which language you can expect to find behind the link (<a href="https://example.com/">example<a><sup>@eng</sup>). 
+> 
+> We have also translated the property labels into English by: "example-property" <sup> @eng </sup>. You can not use these in the API, but you can use them to understand the semantic meaning of the labels. We plan to publish language-versioned SKOS schemas for Grep sometime in the future.
 > 
 > We will translate the documents behind the links in the first column of the table below as soon as we can, but we have to do it between other tasks and duties. It may take some time before everything is translated
 <br>
