@@ -23,9 +23,12 @@ and further language versioned title, and finally a bunch of other vital informa
 To get all the data of an instance, you must follow / look up / traverse the URL of the value of the 'url-data' property if you use the standard REST API. For those who use [RDF/SPARQL](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHome), use 'uri' for the same purpose.
 
 ## Table of all grep types:
-(red links = article not written yet)
+
 <br>
 
+> ### Reading guide:
+> Red links = article not written yet
+> 
 > Note that the language code marking behind a link indicates which language you can expect to find behind the link (<a href="https://example.com/">example<a><sup>@eng</sup>). 
 > 
 > We have also translated the property labels into English by: "example-property" <sup> @eng </sup>. You can not use these in the API, but you can use them to understand the semantic meaning of the labels. We plan to publish language-versioned SKOS schemas for Grep sometime in the future.
