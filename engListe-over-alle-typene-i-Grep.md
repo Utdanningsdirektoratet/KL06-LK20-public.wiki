@@ -24,16 +24,18 @@ To get all the data of an instance, you must follow / look up / traverse the URL
 
 ## Here is a table of all grep types:
 (red links = article not written yet)
+<br>
 
----
-TODO: translate the text behind the links in the first and third columns of the table below, which truely becomes a time consuming chore ;-)
+> Note that the language code marking behind a link indicates which language you can expect to find behind the link (<a href="https://example.com/">example<a><sup>@eng</sup>). 
+> 
+> We will translate the documents behind the links in the first column of the table below as soon as we can, but we have to do it between other tasks and duties. It may take some time before everything is translated
+<br>
 
----
 <table>
 <tr>
 <th>Grep-type (with link to the REST documentation)</th>
     <th>URL to list of occurrences of type (json-array)<br>"type" in plural</th>
-    <th>Glossary lookup (Norw. only)</th>
+    <th>Glossary lookup<sup>@nob only</sup></th>
 </tr>
 <tr><td>[[fagkategori|eng_type_fagkategori]]<sup>@eng</sup> | subject-category</td>
     <td><a href="https://data.udir.no/kl06/v201906/fagkategorier">fagkategorier</a>
