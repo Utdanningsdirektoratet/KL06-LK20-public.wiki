@@ -33,7 +33,7 @@ Element (for curricula in LK06) that indicates a subset of the competence a pupi
 <tr>
     <td>uri</td>
     <td>URI</td>
-    <td>Globally unique identifier for the subject code</td>
+    <td>Globally unique identifier for the competence aim</td>
     <td>1</td>
 </tr>
 <tr>
