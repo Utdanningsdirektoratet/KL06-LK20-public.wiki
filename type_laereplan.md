@@ -70,7 +70,7 @@ Element som uttrykker den samlede kompetansen en elev, lærling eller lærekandi
 <tr>
     <td>merkelapper</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
-    <td>Referanse(r) til objekter (av typen [[merkelapp|type_merkelapp]]) som tilknytter opplæringsfaget en semantisk knagg/tag til markerings- og filtreringsformål. Se liste over mulige <a href="https://data.udir.no/kl06/v201906/merkelapper">merkelapper</a>.</td>
+    <td>Referanse(r) til objekter (av typen [[merkelapp|type_merkelapp]]) som tilknytter læreplanen  en semantisk knagg/tag til markerings- og filtreringsformål. Se liste over mulige <a href="https://data.udir.no/kl06/v201906/merkelapper">merkelapper</a>.</td>
     <td>0..*</td>
 </tr>
 <tr>
@@ -100,7 +100,7 @@ Element som uttrykker den samlede kompetansen en elev, lærling eller lærekandi
 <tr>
     <td>fagtype</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
-    <td>Referanse til objekt (av grep-typen [[fagtype|type_fagtype]]) som angir hvilken type fag dette opplæringsfaget hører til.<br>Definisjon fagtype:<br>"Gruppering av fag etter <a href="https://sokeresultat.udir.no/?query=udir-1"><i>Rundskriv Udir-1-[et gitt årstall]</a></i>".<br>
+    <td>Referanse til objekt (av grep-typen [[fagtype|type_fagtype]]) som angir hvilken type fag denne læreplanen hører til.<br>Definisjon fagtype:<br>"Gruppering av fag etter <a href="https://sokeresultat.udir.no/?query=udir-1"><i>Rundskriv Udir-1-[et gitt årstall]</a></i>".<br>
 (se også <a href="https://data.udir.no/kl06/v201906/fagtyper">liste over fagtyper</a>)</td>
     <td>0..*</td>
 </tr>
