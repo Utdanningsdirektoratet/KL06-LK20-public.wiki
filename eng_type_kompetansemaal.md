@@ -5,7 +5,7 @@
 
 
 <a name="kompetansemaal"></a>
-# 1. kompetansemaal (competence_aim)
+# 1. kompetansemaal (competence_aim<sup>@eng</sup>)
 ###### Beskrivelse 
 Element (for curricula in LK06) that indicates a subset of the competence a pupil/ apprentice / trainee / participant must have acquired after completing training at a given year-level / level.
 
