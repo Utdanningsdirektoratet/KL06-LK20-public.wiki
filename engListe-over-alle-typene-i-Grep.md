@@ -221,7 +221,7 @@ To get all the data of an instance, you have to follow / look up / traverse the 
     </td>
 </tr>
 <tr>
-    <td>[[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]]<sup>@nob</sup> | cross_curriculum_priorities_lk20</td>
+    <td>[[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]]<sup>@nob</sup> | cross_curriculum_priorities_lk20 / interdisciplinary_tpoic_lk20</td>
     <td><a href="https://data.udir.no/kl06/v201906/tverrfaglige-temaer-lk20">tverrfaglige-temaer-lk20</a></td>
     <td>
     [[tverrfaglige temaer]]
