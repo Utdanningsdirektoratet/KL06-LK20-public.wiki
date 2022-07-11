@@ -11,7 +11,8 @@ Element that acts as an identifier for a subject or single part of a subject, fo
 ###### Properties, fagkode
 
 <table>
-<tr><th>Proprty</th>
+<tr>
+     <th>Proprty</th>
     <th>Type</th>
     <th>Description</th>
     <th>Multiplicity</th>
@@ -32,7 +33,7 @@ Element that acts as an identifier for a subject or single part of a subject, fo
 <tr>
     <td>url-data</td>
     <td>URI</td>
-    <td>Unique URL-based link to detailed information about the subject code</td>
+    <td>Globally unique URL-based link to detailed information about the subject code</td>
     <td>1</td>
 </tr>
 <tr>
