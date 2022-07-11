@@ -74,7 +74,7 @@ To get all the data of an instance, you have to follow / look up / traverse the 
     </td>
 </tr>
 <tr>
-    <td>[[grunnleggende_ferdighet_lk20|eng_type_grunnleggende_ferdighet_lk20]]<sup>@eng</sup> | basic_skilss_lk20</td>
+    <td>[[grunnleggende_ferdighet_lk20|eng_grunnleggende_ferdighet_lk20]]<sup>@eng</sup> | basic_skilss_lk20</td>
     <td><a href="https://data.udir.no/kl06/v201906/grunnleggende-ferdigheter-lk20">grunnleggende-ferdigheter-lk20</a></td>
     <td>
     [[grunnleggende ferdigheter]]
