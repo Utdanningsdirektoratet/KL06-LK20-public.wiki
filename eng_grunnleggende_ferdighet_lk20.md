@@ -14,7 +14,8 @@ Occurrences of this Grep type: See <a href="https://data.udir.no/kl06/v201906/gr
 
 <table>
 <table>
-<tr><th>Proprty</th>
+<tr>
+    <th>Proprty</th>
     <th>Type</th>
     <th>Description</th>
     <th>Multiplicity</th>
