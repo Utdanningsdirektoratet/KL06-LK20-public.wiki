@@ -46,7 +46,7 @@ See also [[kompetansemaalsett_lk20|eng_type_kompetansemaalsett_lk20]]
 </tr>
 <tr>
     <td>tittel (title<sup>@eng</sup>)</td>
-    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">language versioned regulatory text</a></td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">language versioned text</a></td>
     <td>Title of the competence aim</td><td>1..*</td></tr>
 </tr>
 <tr>
@@ -76,11 +76,14 @@ See also [[kompetansemaalsett_lk20|eng_type_kompetansemaalsett_lk20]]
 <tr>
     <td>tilhoerer-laereplan(belongs-to-curriculum<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Reference object</a></td>
-    <td>Reference to an object (of type [[laereplan|type_laereplan]])  to indicate which curriculum the competence aim belongs to</td>
+    <td>Reference to an object (of type [[laereplan|type_laereplan]])  to indicate which curriculum the competence aim set belongs to</td>
     <td>1</td>
 </tr>
-<tr><td>maal-for-kompetansemaalene-overskrift (goal-for-the-competence-aims-headline<sup>@eng</sup>)</td><td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-23-språkversjonert-tekst">language versioned text</a></td><td>The text (language versioned) that appears as a preamble under the competence aim heading in the curriculum, and which introduces the list of competence aims that belong to the competence aim set.<br>
-Example: "Mål for opplæringen er at eleven skal kunne"<sup>@nob</sup>, "The pupil is expected to be able to"<sup>@eng</sup></td><td>1</td></tr>
+<tr>
+    <td>maal-for-kompetansemaalene-overskrift (goal-for-the-competence-aims-headline<sup>@eng</sup>)</td><td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-23-språkversjonert-tekst">language versioned text</a></td><td>The text (language versioned) that appears as a preamble under the competence aim heading in the curriculum, and which introduces the list of competence aims that belong to the competence aim set.<br>
+Example: "Mål for opplæringen er at eleven skal kunne"<sup>@nob</sup>, "The pupil is expected to be able to"<sup>@eng</sup></td>
+    <td>1</td>
+</tr>
 <tr>
     <td>benyttes-paa-aarstrinn (used-at-year-levels<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of reference objects</a></td>
