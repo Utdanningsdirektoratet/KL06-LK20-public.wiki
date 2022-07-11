@@ -116,14 +116,14 @@ To get all the data of an instance, you have to follow / look up / traverse the 
     </td>
 </tr>
 <tr>
-    <td>[[kompetansemaalsett|type_kompetansemaalsett]]<sup>@nob</sup> | competence-aim-set</td>
+    <td>[[kompetansemaalsett|eng_type_kompetansemaalsett]]<sup>@eng</sup> | competence-aim-set</td>
     <td><a href="https://data.udir.no/kl06/v201906/kompetansemaalsett">kompetansemaalsett</a></td>
     <td>
     [[kompetansemålsett]]
     </td>
 </tr>
 <tr>
-    <td>[[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]]<sup>@nob</sup> | competence-aim-set_lk20</td>
+    <td>[[kompetansemaalsett_lk20|eng_type_kompetansemaalsett_lk20]]<sup>@eng</sup> | competence-aim-set_lk20</td>
     <td><a href="https://data.udir.no/kl06/v201906/kompetansemaalsett-lk20">kompetansemaalsett-lk20</a></td>
     <td>
     [[kompetansemålsett]]
