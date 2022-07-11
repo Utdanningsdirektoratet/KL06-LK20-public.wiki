@@ -81,7 +81,7 @@ To get all the data of an instance, you have to follow / look up / traverse the 
     </td>
 </tr>
 <tr>
-    <td>[[hovedomraade|type_hovedomraade]]<sup>@nob</sup> | main-subject-area (LK06 only)</td>
+    <td>[[hovedomraade|eng_type_hovedomraade]]<sup>@eng</sup> | main-subject-area (LK06 only)</td>
     <td><a href="https://data.udir.no/kl06/v201906/hovedomraader">hovedomraader</a> (LK06 only)</td>
     <td>
     [[hovedomraade]]
