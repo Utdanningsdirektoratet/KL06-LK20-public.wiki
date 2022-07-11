@@ -67,7 +67,7 @@ To get all the data of an instance, you have to follow / look up / traverse the 
     </td>
 </tr>
 <tr>
-    <td>[[fagtype|type_fagtype]]<sup>@nob</sup> | subject-type</td>
+    <td>[[fagtype|eng_type_fagtype]]<sup>@eng</sup> | subject-type</td>
     <td><a href="https://data.udir.no/kl06/v201906/fagtyper">fagtyper<a></td>
     <td>
     [[fagtype]]
