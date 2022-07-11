@@ -53,6 +53,7 @@ Element (for curricula in LK06) that indicates a subset of the competence a pupi
     <td>Specifies the type to be"kompetansemaal"</td>
     <td>1</td>
 </tr>
+<tr>
     <td>status</td>
     <td>URI</td>
     <td>Indicates whether the competence aim is "publisert" (published<sup>@eng</sup>) or "utgått" ("expired"<sup>@eng</sup>)</td>
