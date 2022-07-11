@@ -89,7 +89,7 @@ Forskriftstekst for kompetansemålsettet som beskriver underveisvurdering.
 <tr>
     <td>overskrift</td>
     <td>Objekt med array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">språkversjonert forskriftstekst</td>
-    <td>Fast overskrift til kompetansemålsettets avsnintt om underveisvurdering.<br>
+    <td>Fast overskrift til kompetansemålsettets avsnitt om underveisvurdering.<br>
     Eksemel, nynorsk: "Undervegsvurdering"</td>
     <td>1</td>
 </tr>
