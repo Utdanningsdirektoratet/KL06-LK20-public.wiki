@@ -47,7 +47,7 @@ Element (for læreplaner i LK06) som angir en delmengde av den kompetanse en ele
     <td>tittel</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">språkversjonert forskriftstekst</a></td>
     <td>Tittel på kompetansemålet</td><td>1..*</td></tr>
-<tr>
+</tr>
 <tr>
     <td>grep-type</td>
     <td>URI</td>
