@@ -109,7 +109,7 @@ To get all the data of an instance, you have to follow / look up / traverse the 
     </td>
 </tr>
 <tr>
-    <td>[[kompetansemaal_lk20|type_kompetansemaal_lk20]]<sup>@nob</sup> | competence-aim_lk20</td>
+    <td>[[kompetansemaal_lk20|eng_type_kompetansemaal_lk20]]<sup>@eng</sup> | competence-aim_lk20</td>
     <td><a href="https://data.udir.no/kl06/v201906/kompetansemaal-lk20">kompetansemaal-lk20</a></td>
     <td>
     [[kompetansemål]]
