@@ -46,7 +46,7 @@ Element (for curricula in LK06) that indicates a subset of the competence a pupi
     <td>tittel (title<sup>@eng</sup>)</td>
     <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">language versioned regulatory text</a></td>
     <td>Title of the competence aim</td><td>1..*</td></tr>
-<tr>
+</tr>
 <tr>
     <td>grep-type</td>
     <td>URI</td>
