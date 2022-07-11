@@ -7,7 +7,7 @@
 -->
 
 <a name="laereplan"></a>
-# 1. laereplanen
+# 1. laereplan
 ###### Beskrivelse 
 Element som uttrykker den samlede kompetansen en elev, lærling eller lærekandidat skal ha etter endt opplæring på et gitt nivå/trinn i ett eller flere fag (etter Kunnskapsløftet LK06).
 
