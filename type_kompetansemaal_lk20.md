@@ -28,7 +28,7 @@ Element (for læreplaner i LK20) som angir en delmengde av den kompetanse en ele
 <tr>
     <td>tilknyttede-tverrfaglige-temaer</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
-    <td>Referanse til objekt(er) (av typen [[tverrfaglige_temaer_lk20|type_tverrfaglige_temaer_lk20]]) for å angi hvilke(n) tverrfaglige tema(er) kompetansemålet kan ses i lys av. Referanseobjektene tar også (eventuelt) med egenskapen 'forklaring' som er en pedagosik forklaring til koblingen. Det tverrfaglige temaet kan ha en egen forklaring til selve elementet<br>
+    <td>Referanse til objekt(er) (av typen [[tverrfaglige_tema_lk20|type_tverrfaglige_tema_lk20]]) for å angi hvilke(n) tverrfaglige tema(er) kompetansemålet kan ses i lys av. Referanseobjektene tar også (eventuelt) med egenskapen 'forklaring' som er en pedagosik forklaring til koblingen. Det tverrfaglige temaet kan ha en egen forklaring til selve elementet<br>
     <strong>NB:</strong><br>Ikke en del av forskrift, men en pedagogisk lesehjelp, utviklet av læreplanforfatterne eller de som forvalter læreplanen.</td>
     <td>0..*</td>
 </tr>
