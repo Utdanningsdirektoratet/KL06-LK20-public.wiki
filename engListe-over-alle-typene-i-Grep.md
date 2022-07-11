@@ -95,7 +95,7 @@ To get all the data of an instance, you have to follow / look up / traverse the 
     </td>
 </tr>
 <tr>
-    <td>[[kjerneelement_lk20|type_kjerneelement_lk20]]<sup>@nob</sup> core-element_lk20</td>
+    <td>[[kjerneelement_lk20|eng_type_kjerneelement_lk20]]<sup>@eng</sup> core-element_lk20</td>
     <td><a href="https://data.udir.no/kl06/v201906/kjerneelementer-lk20">kjerneelementer-lk20</a></td>
     <td>
     [[kjerneelement]]
