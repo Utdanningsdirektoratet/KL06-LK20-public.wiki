@@ -1,0 +1,90 @@
+> - This page is part of
+>    - [[Mer i dybden]]<sup>@nob</sup> (more in depth)
+>    - [[List of all types / classes in Grep|engListe-over-alle-typene-i-Grep]]
+> - See also glossary lookup on [[kjerneelement]] (core element<sup>@eng</sup>)
+
+<!-- <br>&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
+-->
+
+<a name="kjerneelement_lk20"></a>
+# 1. kjerneelement_lk20 (core_element_lk20<sup>@eng</sup>)
+###### Description 
+Element that, together with the others in the same curriculum, expresses what is most important in the subject and what the pupils / apprentices / trainees must learn to master and use the subject (can be areas of knowledge, methods, concepts, ways of thinking and forms of expression)
+
+###### Properties, kjerneelement_lk20
+
+<table>
+<tr><th>Proprty</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Multiplicity</th>
+</tr>
+<tr>
+    <td>rekkefoelge (order<sup>@eng</sup>)</td>
+    <td>Int</td>
+    <td>Property that indicates where in the series of other core elements in the same curriculum this is to be listed</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>uri</td>
+    <td>URI</td>
+    <td>Globally unique URL-based identifier for the core element</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>id</td>
+    <td>UUID</td>
+    <td>Globally unique identifier for the core element</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>kode (code<sup>@eng</sup>)</td>
+    <td>String</td>
+    <td>Locally unique identifier for the core element</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>url-data</td>
+    <td>URI</td>
+    <td>Unique URL-based link to detailed information about the core element</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>tittel (title<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">language versioned regulatory text</a></td>
+    <td>Title of the core element</td><td>1..*</td></tr>
+<tr>
+<tr>
+    <td>beskrivelse (description<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">language versioned regulatory text</a></td>
+    <td>The description of the core element</td><td>1..*</td></tr>
+<tr>
+    <td>grep-type</td>
+    <td>URI</td>
+    <td>Specifies the type to be "kjerneelement_lk20"</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>forklaring (explanation<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a></td>
+    <td>Pedagogical text for the core element that is not part of the regulation, but written by the curriculum authors or those who manage the curriculum</td>
+    <td>0..*</td></tr>
+<tr>
+    <td>status</td>
+    <td>URI</td>
+    <td>Indicates whether the core element is "publisert" (published<sup>@eng</sup>) or "utgått" ("expired"<sup>@eng</sup>)</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>sist-endret (last-modified<sup>@eng</sup>)</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Timestamp</a><sup>@nob</sup></td>
+    <td>Indicates when last changes were made to the data base for the core element</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>tilhoerer-laereplan (belongs to the curriculum<sup>@eng</sup>)</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Reference object</a></td>
+    <td>Reference to object (of type [[laereplan_lk20|type_laereplan_lk20]] (curriculum_lk20)) to indicate which curriculum the core element belongs to</td>
+    <td>1</td>
+</tr>
+</table>
