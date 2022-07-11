@@ -97,7 +97,7 @@ Example: "Mål for opplæringen er at eleven skal kunne"<sup>@nob</sup>, "The pu
 <tr>
     <td>kompetansemaal (competence aims)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of referanseobjekter</a></td>
-    <td>Reference(s) to objects (of type [[kompetansemaal_lk20|type_kompetansemaal_lk20]]) which indicates which competence aims belong to the competence aim set</td>
+    <td>Reference(s) to objects (of type [[kompetansemaal_lk20|eng_type_kompetansemaal_lk20]]) which indicates which competence aims belong to the competence aim set</td>
     <td>0..*</td>
 </tr>
 <tr>
@@ -109,7 +109,7 @@ Example: "Mål for opplæringen er at eleven skal kunne"<sup>@nob</sup>, "The pu
 <tr>
     <td>etter-fag (by subject<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of reference objects</a></td>
-    <td>Reference(s) to object(s) (of the type [[opplaeringsfag|type_opplaeringsfag]]) indicating what a group of pupils / apprentices / private candidates who are connected to this competence aim set should be taught (acts as a bridge between the subject code and the curriculum sphere)</td>
+    <td>Reference(s) to object(s) (of the type [[opplaeringsfag|eng_type_opplaeringsfag]]) indicating what a group of pupils / apprentices / private candidates who are connected to this competence aim set should be taught (acts as a bridge between the subject code and the curriculum sphere)</td>
     <td>0..*</td>
 </tr>
 <tr>
