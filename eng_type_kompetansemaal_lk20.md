@@ -67,7 +67,7 @@ Element (for curricula in LK20) that indicates a subset of the competence a pupi
 <tr>
     <td>tilhoerer-laereplan (belongs-to-curriculum<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Reference object</a></td>
-    <td>reference to an object (of type [[laereplan_lk20|type_laereplan_lk20]])to indicate which curriculum the competence aim belongs to</td>
+    <td>Reference to an object (of type [[laereplan_lk20|type_laereplan_lk20]]) to indicate which curriculum the competence aim belongs to</td>
     <td>1</td>
 </tr>
 <tr>
