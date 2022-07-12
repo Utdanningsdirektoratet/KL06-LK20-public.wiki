@@ -132,184 +132,146 @@ Element expressing the overall competence a pupil, apprentice or training candid
     <td>Reference(s) to object(s) (of the type [[laereplan|type_laereplan]] (curriculum<sup>@eng</sup>)) indicating which curricula this is replaced by.</td>
     <td>1..*</td>
 </tr>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- 
-
-Har kommet hit
-
--->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <tr>
-    <td><a href="formaal-kapittel">formaal-kapittel</a></td>
-    <td>Objekt</td>
-    <td>Objekt som holder på læreplanens formålskapittel</td>
+    <td><a href="formaal-kapittel">formaal-kapittel</a> (purpose-chapter<sup>@eng</sup>)</td>
+    <td>Object</td>
+    <td>Object holding the purpose chapter of the curriculum</td>
     <td>1</td>
 </tr>
 <tr>
-    <td><a href="timetall-kapittel">timetall-kapittel</a></td>
-    <td>Objekt</td>
-    <td>Objekt som holder på læreplanens timetallkapittel</td>
+    <td><a href="timetall-kapittel">timetall-kapittel</a> (teaching-hours-chapter<sup>@eng</sup>))</td>
+    <td>Object</td>
+    <td>Object holding the teaching-hours-chapter of the curriculum</td>
     <td>1</td>
 </tr>
 <tr>
-    <td><a href="struktur-kapittel">struktur-kapittel</a></td>
-    <td>Objekt</td>
-    <td>Objekt som holder på læreplanens strukturkapittel</td>
+    <td><a href="struktur-kapittel">struktur-kapittel</a> (structure-chapter<sup>@eng</sup>))</td>
+    <td>Object</td>
+    <td>Object holding the structure chapter of the curriculum</td>
     <td>1</td>
 </tr>
 <tr>
-    <td><a href="grunnleggende-ferdigheter-kapittel">grunnleggende-ferdigheter-kapittel</a></td>
-    <td>Objekt</td>
-    <td>Objekt som holder på læreplanens kapittel om grunnleggende ferdigheter</td>
+    <td><a href="grunnleggende-ferdigheter-kapittel">grunnleggende-ferdigheter-kapittel</a> (basic-skills-chapter<sup>@eng</sup>)</td>
+    <td>Object</td>
+    <td>Objekt holding the basic skill chapter of the curriculum</td>
     <td>1</td>
 </tr>
 <tr>
-    <td><a href="vurdering-kapittel">vurdering-kapittel</a></td>
-    <td>Objekt</td>
-    <td>Objekt som holder på læreplanens kapittel om vurdering</td>
+    <td><a href="vurdering-kapittel">vurdering-kapittel</a> (assessment-chapter<sup>@eng</sup>)</td>
+    <td>Object</td>
+    <td>Object holding the assessment chapter of the curriculum</td>
     <td>1</td>
 </tr>
 <tr>
-    <td>siste-eksamen</td><td><a href="#tidsstempel">Tidsstempel</a></td><td>Egenskap for læreplan for å angi siste mulige dato det kan tas eksamen.</td><td>0..1</td>
+    <td>siste-eksamen (last-examination<sup>@eng</sup>)</td>
+    <td><a href="#tidsstempel">Timestamp</a></td>
+    <td>Attribute for "laereplan" (curriculum) to enter the latest possible date that can be taken exam.</td><td>0..1</td>
 </tr>
 <tr>
-    <td><a href="soekehjelp-navn-motsatt-maalform">soekehjelp-navn-motsatt-maalform</a></td>
+    <td>soekehjelp-navn-motsatt-maalform (search-aid-name-in-opposite-language-variant<sup>@eng</sup>)</td>
     <td>Str</td>
-    <td>Egenskap for laereplan for å angi læreplanens tittel på motsatt målform enn den som er fastsatt for å gjøre den lettere tilgjengelig for søk</td>
+    <td>Attribute for "laereplan" (curriculum) to specify the curriculum title on the opposite language variant than the one established - this to make it more accessible to search.</td>
     <td>1</td>
 </tr>
-    <td><a href="tilleggsopplysninger">tilleggsopplysninger</a></td>
+    <td>tilleggsopplysninger (comments-and-annotations<sup>@eng</sup>)</td>
     <td>Str</td>
-    <td>Egenskap for laereplan for å angi administrativ tilleggsinformasjon</td>
+    <td>Attribute for "laereplan" (curriculum<sup>@eng</sup>) to set administrative additional information.</td>
     <td>1</td>
 </tr>
 </table>
 
 <a name="programfag-kapittel"></a>
-## 1.1 programfag-kapittel
-###### Beskrivelse 
-Objekt som holder på programfag-kapittelet for læreplaner som har programfag i stedet for hovedområder (eks. http://data.udir.no/kl06/v20906/laereplaner/BAT1-01, se også har-hovedomraade og har-programfag).
+## 1.1 programfag-kapittel (programme-subect-chapter<sup>@eng</sup>)
+###### Description
+Object holding the program subject chapter for curricula that have program subjects instead of main subject areas (ex.http://data.udir.no/kl06/v20906/laereplaner/BAT1-01), see also har-hovedomraade (has-main-subject-area<sup>@eng</sup>) and har-programfag (has-programme-subject<sup>@eng</sup>))
 
-###### Attributter, programfag-kapittel
+###### Properties, programfag-kapittel
 <table>
-<tr><th>Attributt</th>
+<tr>
+    <th>Proprty</th>
     <th>Type</th>
-    <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Description</th>
+    <th>Multiplicity</th>
 </tr>
 <tr>
-    <td>overskrift</td>
-    <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
-    <td>Fast overskrift til programfag-kapittelet, f.eks bokmål: "Beskrivelse av programfagene"</td>
+    <td>overskrift (heading<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a></td>
+    <td>Fixed heading to the programme subject chapter, eg bokmål (@nob): "Beskrivelse av programfagene" (Description of the programme subjects<sup>@eng</sup>) </td>
     <td>1..*</td>
 </tr>
 <tr>
     <td><a href="programfag-array">programfag</a></td>
-    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
-    <td>Referanse til objekt(er) (av grep-typen [[programfag|type_programfag]] for å angi hvilke(t) programfag det tilhører</td>
+    <td><a href="#programfag-array">Array of reference objects</a></td>
+    <td>Reference to object(s) (of type [[programfag|type_programfag]]to indicate which programme subject(s) it belongs to</td>
     <td>1..*</td>
 </tr>
 
 </table>
 
 <a name="programfag-array"></a>
-### 1.2.1 programfag
-###### Beskrivelse 
-Objekt som holder på hovedomraade-kapittelet for læreplaner som har hovedomraade, se også har-hovedomraade og har-programfag).
+### 1.2.1 programfag (programme subject)
+###### Description
+Reference to object(s) (of type [[programfag|type_programfag]]to indicate which programme subject(s) it belongs to.
 
-###### Attributter, programfag
+###### Property, programfag
 <table>
-<tr><th>Attributt</th>
+<tr>
+    <th>Proprty</th>
     <th>Type</th>
-    <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Description</th>
+    <th>Multiplicity</th>
 </tr>
-
 <tr>
     <td>id</td>
     <td>UUID</td>
-    <td>Globalt unik identifikator for programfaget</td>
+    <td>Globally unique identifier for the programme subject</td>
     <td>1</td>
 </tr>
 <tr>
-    <td>kode</td>
+    <td>kode (code<sup>@eng</sup>)</td>
     <td>String</td>
-    <td>Lokalt unik identifikator for programfaget</td>
+    <td>Lokally unique identifier for the programme subject</td>
     <td>1</td>
 </tr>
 <tr>
     <td>uri</td>
     <td>URI</td>
-    <td>Globalt unik URL-basert identifikator for programfaget</td>
+    <td>Globally unique identifier for the programme subject</td>
     <td>1</td>
 </tr>
 <tr>
     <td>url-data</td>
     <td>URI</td>
-    <td>Unik URL-basert lenke til detaljert informasjon om programfaget</td>
+    <td>Globally unique URL-based link to detailed information about the programme subject</td>
     <td>1</td>
 </tr>
 <tr>
-    <td>tittel</td>
-    <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
-    <td>Programfagets tittel</td>
-    <td>1..*</td>
+    <td>tittel (title<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">language versioned text</a></td>
+    <td>Title of the programme subject</td><td>1..*</td></tr>
 </tr>
 <tr>
     <td>grep-type</td>
     <td>URI</td>
-    <td>Angir typen til "programfag"</td>
+    <td>pecifies the type to be "programfag"</td>
     <td>1</td>
 </tr>
 <tr>
-    <td>rekkefoelge</td>
+    <td>rekkefoelge (order<sup>@eng</sup>)</td>
     <td>Int</td>
-    <td>Angir plass i rekkefølgen når flere programfag listes opp i læreplanen</td>
+    <td>Indicates where in the order when several programme subjects are listed in the curriculum</td>
     <td>1</td>
 </tr>
 <tr>
-    <td>beskrivelse</td>
-    <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
-    <td>Beskrivelse av programfaget</td>
+    <td>beskrivelse (description<sup>@eng</sup>)</td>
+    <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a></td>
+    <td>Description of the programme subject</td>
     <td>1..*</td>
 </tr>
 <tr>
-    <td>underliggende-hovedomraader</td>
-    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
-    <td>Referanse til objekt (av grep-typen [[hovedomraade|type_hovedomraade]]) som angir hvilke(t) hovedområde(r) som ligger under dette programfaget hierarkisk</td>
+    <td>underliggende-hovedomraader (underlying-main-subject-area<sup>@eng</sup>)</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of reference objects</a></td>
+    <td>Reference to object(s) (of type [[hovedomraade|type_hovedomraade]]) indicating which main subject area(s) fall under this programme subject hierarchically</td>
     <td>0..*</td>
 </tr>
 </table>
@@ -317,16 +279,17 @@ Objekt som holder på hovedomraade-kapittelet for læreplaner som har hovedomraa
 
 
 <a name="hovedomraade-kapittel"></a>
-## 1.2 hovedomraade-kapittel
-###### Beskrivelse 
-Objekt som holder på hovedomraade-kapittelet for læreplaner som har hovedomraade, se også har-hovedomraade og har-programfag).
+## 1.2 hovedomraade-kapittel (main-subject-area-chapter<sup>@eng</sup>)
+###### Description
+Object holding the main subject area chapter for curricula that have a main subject area, see also 'har-hovedomraade' (has-main-subject-area<sup>@eng</sup>) and "har-programfag" (has-programme-subject<sup>@eng</sup>).
 
-###### Attributter, hovedomraade-kapittel
+###### Properties, hovedomraade-kapittel
 <table>
-<tr><th>Attributt</th>
+<tr>
+    <th>Proprty</th>
     <th>Type</th>
-    <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Description</th>
+    <th>Multiplicity</th>
 </tr>
 <tr>
     <td>overskrift</td>
