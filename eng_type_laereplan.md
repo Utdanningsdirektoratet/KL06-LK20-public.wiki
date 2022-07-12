@@ -292,26 +292,26 @@ Object holding the main subject area chapter for curricula that have a main subj
     <th>Multiplicity</th>
 </tr>
 <tr>
-    <td>overskrift</td>
-    <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
-    <td>Fast overskrift til hovedområdekapittelet, f.eks bokmål: "Hovedområder"</td>
+    <td>overskrift (heading<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a></td>
+    <td>Fixed heading to the main area chapter, e.g. bokmål (@nob): "Hovedområder" (Main subject areas<sup>@eng</sup></td>
     <td>1..*</td>
 </tr>
-    <td>innledning</td>
-    <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
-    <td>Fritekstfelt for læreplan for innledningen til hovedområdekapittelet i læreplanen</td>
-    <td>1..*</td>
-</tr>
-<tr>
-    <td><a href="programfag-array">programfag</a></td>
-    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
-    <td>Referanse til objekt(er) (av grep-typen [[programfag|type_programfag]] for å angi hvilke(t) programfag det tilhører</td>
+    <td>innledning </td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a></td>
+    <td>Freetext field for "laereplan" (curriculum<sup>@eng</sup>) to hold the introduction on main subject areas of the curriculum.</td>
     <td>1..*</td>
 </tr>
 <tr>
-    <td><a href="hovedomraader-array">hovedomraader</a></td>
-    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
-    <td>Referanse(r) til objekt(er) (av grep-typen [[hovedomraade|type_hovedomraade]] for å angi hvilke(t) hovedområde(t) som hører til læreplanen</td>
+    <td><a href="programfag-array">programfag</a> (programme-subjects)</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of reference objects</a></td>
+    <td>Reference to object(s) (of type [[programfag|type_programfag]] to indicate which programme subject(s) this main subject area belongs to</td>
+    <td>1..*</td>
+</tr>
+<tr>
+    <td><a href="#hovedomraader-array">hovedomraader</a> (main subject areas)</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of reference objects</a></td>
+    <td>Reference to object(s) (of type [[hovedomraade|type_hovedomraade]] to indicate which main subject area(s) belong to the curriculumn</td>
     <td>1..*</td>
 </tr>
 </table>
@@ -322,71 +322,70 @@ Object holding the main subject area chapter for curricula that have a main subj
 
 
 <a name="hovedomraader-array"></a>
-### 1.2.1 hovedomraade-hovedomraader
-###### Beskrivelse 
-Referanse(r) til objekt(er) (av grep-typen [[hovedomraade|type_hovedomraade]] for å angi hvilke(t) hovedområde(r) som hører til læreplanen.
+### 1.2.1 hovedomraader (main-subject-areas<sup>@eng</sup>)
+###### Description
+Reference to object(s) (of type [[hovedomraade|type_hovedomraade]] to indicate which main subject area(s) belong to the curriculumn
 
-###### Attributter, hovedomraade-kapittel
+###### Properties, hovedomraade-kapittel
 
 <table>
-<tr><th>Attributt</th>
+<tr>
+    <th>Proprty</th>
     <th>Type</th>
-    <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Description</th>
+    <th>Multiplicity</th>
 </tr>
-
 <tr>
     <td>id</td>
     <td>UUID</td>
-    <td>Globalt unik identifikator for hovedområdet</td>
+    <td>Globally unique identifier for the main subject area</td>
     <td>1</td>
 </tr>
 <tr>
-    <td>kode</td>
+    <td>kode (code<sup>@eng</sup>)</td>
     <td>String</td>
-    <td>Lokalt unik identifikator for hovedområdet</td>
+    <td>Lokally unique identifier for the main subject area</td>
     <td>1</td>
 </tr>
 <tr>
     <td>uri</td>
     <td>URI</td>
-    <td>Globalt unik URL-basert identifikator for hovedområdet</td>
+    <td>Globally unique identifier for the main subject area</td>
     <td>1</td>
 </tr>
 <tr>
     <td>url-data</td>
     <td>URI</td>
-    <td>Unik URL-basert lenke til detaljert informasjon om hovedområdet</td>
+    <td>Globally unique URL-based link to detailed information about the main subject area</td>
     <td>1</td>
 </tr>
 <tr>
-    <td>tittel</td>
-    <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
-    <td>Hovedområdets tittel</td>
-    <td>1..*</td>
+    <td>tittel (title<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">language versioned text</a></td>
+    <td>Title of the programme subject</td><td>1..*</td></tr>
 </tr>
 <tr>
     <td>grep-type</td>
     <td>URI</td>
-    <td>Angir typen til "hovedområdet"</td>
+    <td>pecifies the type to be "hovedomraade"</td>
     <td>1</td>
 </tr>
 <tr>
-    <td>rekkefoelge</td>
+    <td>rekkefoelge (order<sup>@eng</sup>)</td>
     <td>Int</td>
-    <td>Angir plass i rekkefølgen når flere hovedområder listes opp i læreplanen (hovedområdekapittelet</td>
+    <td>Indicates where in the order when several mainsubject areas are listed in the curriculum</td>
     <td>1</td>
 </tr>
 <tr>
-    <td>beskrivelse</td>
-    <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
-    <td>Beskrivelse av hovedområdet</td>
+    <td>beskrivelse (description<sup>@eng</sup>)</td>
+    <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a></td>
+    <td>Description of the main subject area</td>
     <td>1..*</td>
 </tr>
 <tr>
-    <td>underliggende-hovedomraader</td>
-    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
-    <td>Referanse til objekt (av grep-typen [[hovedomraade|type_hovedomraade]]) som angir hvilke(t) hovedområde(r) som ligger under dette programfaget hierarkisk</td>
+    <td>underliggende-hovedomraader (underlying-main-subject-area<sup>@eng</sup>)</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of reference objects</a></td>
+    <td>Reference to object(s) (of type [[hovedomraade|type_hovedomraade]]) indicating which main subject area(s) fall under this main subject area hierarchically</td>
     <td>0..*</td>
 </tr>
 </table>
