@@ -1,5 +1,5 @@
 <a name="laereplan_lk20"></a>
-# urriculum (LK20), properties and associated types (and their properties)
+# Curriculum (LK20), properties and associated types (and their properties)
 
 ###### Version: v201906
 
