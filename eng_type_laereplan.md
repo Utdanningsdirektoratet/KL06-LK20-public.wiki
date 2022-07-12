@@ -123,13 +123,13 @@ Element expressing the overall competence a pupil, apprentice or training candid
 <tr>
     <td>erstatter (replacing<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of reference objects</a></td>
-    <td>Reference(s) to object(s) (of the type [[laereplan|type_laereplan]] (curriculum<sup>@eng</sup>)) indicating which curricula this replaces.</td>
+    <td>Reference(s) to object(s) (of the type [[laereplan|eng_type_laereplan]] (curriculum<sup>@eng</sup>)) indicating which curricula this replaces.</td>
     <td>1..*</td>
 </tr>
 <tr>
     <td>erstattes-av (replaced-by<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of reference objects</a></td>
-    <td>Reference(s) to object(s) (of the type [[laereplan|type_laereplan]] (curriculum<sup>@eng</sup>)) indicating which curricula this is replaced by.</td>
+    <td>Reference(s) to object(s) (of the type [[laereplan|eng_type_laereplan]] (curriculum<sup>@eng</sup>)) indicating which curricula this is replaced by.</td>
     <td>1..*</td>
 </tr>
 <tr>
