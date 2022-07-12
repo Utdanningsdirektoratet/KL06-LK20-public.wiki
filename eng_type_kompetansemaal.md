@@ -50,7 +50,7 @@ Element (for curricula in LK06) that indicates a subset of the competence a pupi
 <tr>
     <td>grep-type</td>
     <td>URI</td>
-    <td>Specifies the type to be"kompetansemaal"</td>
+    <td>Specifies the type to be "kompetansemaal"</td>
     <td>1</td>
 </tr>
 <tr>
