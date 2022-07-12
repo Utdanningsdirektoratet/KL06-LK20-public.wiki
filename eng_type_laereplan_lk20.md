@@ -236,7 +236,7 @@ Brief descriptions of the subject's relevance, values and principles (these appe
     <td>1</td>
 </tr>
 <tr>
-    <td><a href="#lpgrunnleggendeferdigheterifaget">grunnleggende-ferdigheter-i-faget</a> (basic-skills-of the-subject<sup>@eng</sup>)</td><td>Objekt</td><td>Describes how to understand the basic skills as part of the competence in the subject and as a tool for learning in the subject.</td><td>1</td></tr>
+    <td><a href="#lpgrunnleggendeferdigheterifaget">grunnleggende-ferdigheter-i-faget</a> (basic-skills-of the-subject<sup>@eng</sup>)</td><td>Object</td><td>Describes how to understand the basic skills as part of the competence in the subject and as a tool for learning in the subject.</td><td>1</td></tr>
 </table>
 
 
