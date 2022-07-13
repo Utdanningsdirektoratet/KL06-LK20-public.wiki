@@ -155,13 +155,13 @@ Curricula for subjects contain three main parts:
     <td>1</td>
 </tr>
 <tr>
-    <td><a href="kompetansemaal-kapittel">kompetansemaal-kapittel (competence-aim-chapter<sup>@eng</sup>)</a></td>
+    <td><a href="#kompetansemaal-kapittel">kompetansemaal-kapittel (competence-aim-chapter<sup>@eng</sup>)</a></td>
     <td>Object</td>
     <td>Object holding the competence aim chapter for the curriculum</td>
     <td>1</td>
 </tr>
 <tr>
-    <td><a href="lpvurderingkapittel">vurdering-kapittel</a> (assessment-chapter<sup>@eng</sup>)</td>
+    <td><a href="#lpvurderingkapittel">vurdering-kapittel</a> (assessment-chapter<sup>@eng</sup>)</td>
     <td>Object</td>
     <td>Object holding the assessment chapter of the curriculum</td>
     <td>1</td>
@@ -510,6 +510,7 @@ The competence aims in the subject describes what competence a pupil or apprenti
     <td>Sets of competency aims that apply to a specified set of year level or level</i></td>
     <td>1..*</td></tr>
 </table>
+
 <a name="lpvurderingkapittel></a>
 <a name="lpvurderingsordningkapittel"></a>
 #### 1.1.3.a Vurderingsordning-kapittel (Examination and assesment chapter)
