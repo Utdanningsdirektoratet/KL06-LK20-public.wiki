@@ -221,33 +221,6 @@ Brief descriptions of the subject's relevance, values and principles (these appe
 </table>
 
 
-
-
-<!-- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-KOMMET HIT
-
-
-
-
-
-
-
--->
-
 <a name="lpfagetsrelevansogverdier"></a>
 ##### 1.1.1.1. Fagets relevans og verdier (The relevance and values of the subject<sup>@eng</sup>)
 
@@ -537,7 +510,7 @@ The competence aims in the subject describes what competence a pupil or apprenti
     <td>Sets of competency aims that apply to a specified set of year level or level</i></td>
     <td>1..*</td></tr>
 </table>
-
+<a name="lpvurderingkapittel></a>
 <a name="lpvurderingsordningkapittel"></a>
 #### 1.1.3.a Vurderingsordning-kapittel (Examination and assesment chapter)
 ###### Description
