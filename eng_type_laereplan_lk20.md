@@ -214,7 +214,7 @@ Brief descriptions of the subject's relevance, values and principles (these appe
 </tr>
 <tr>
     <td>overskrift (heading<sup>@eng</sup>)</td>
-    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned regulatory text</a></td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">language versioned regulatory text</a></td>
     <td>Fixed heading to the About the subject chapter, eg bokmål (@nob): "Om faget" (About the subject<sup>@eng</sup>) </td>
     <td>1..*</td>
 </tr>
@@ -268,162 +268,301 @@ KOMMET HIT
 -->
 
 <a name="lpfagetsrelevansogverdier"></a>
-##### 1.1.1.1. Fagets relevans og verdier
+##### 1.1.1.1. Fagets relevans og verdier (The relevance and values of the subject<sup>@eng</sup>)
 
-###### Attributter, fagets-relevans-og-verdier
+###### Properties, fagets-relevans-og-verdier
 
 <table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
+<tr>
+    <th>Proprty</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Multiplicity</th>
+</tr>
 
-<tr><td>overskrift</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Overskriftstekst til seksjonen <i>Fagets relevans og verdier</i>.</td><td>1..*</td></tr>
+<tr>
+    <td>overskrift (heading<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">language versioned regulatory text</a></td>
+    <td>Heading text for the section "The relevance and values of the subject"</td>
+    <td>1..*</td>
+</tr>
 
-<tr><td>fagets-relevans</td><td>Objekt</td><td>Beskriver på hvilke måter faget er relevant for den enkelte eleven eller lærlingen, og på hvilke måter faget er relevant i et bredt samfunns- og arbeidslivsperspektiv.</td><td>1</td></tr>
+<tr>
+    <td>fagets-relevans (the relevance of the subject<sup>@eng</sup>)</td>
+    <td>Object</td><td>Describes in which ways the subject is relevant to the individual pupil or apprentice, and in which ways the subject is relevant in a broad social and working life perspective.</td>
+    <td>1</td>
+</tr>
 
-<tr><td>verdier-og-prinsipper</td><td>Objekt</td><td>Beskriver hvordan verdier og prinsipper i overordnet del er synliggjort i faget.</td><td>1</td></tr>
+<tr>
+    <td>verdier-og-prinsipper (values-and-principles)</td>
+    <td>Object</td><td>Describes how values and principles from the core curriculum are part of the subject.</td>
+    <td>1</td>
+</tr>
 
-<tr><td>forklaring</td><td>Array av <a href="#spraakversjonerttekst">Språkversjonert tekst</a></td><td>Forklarer tankene bak læreplangruppens valg og prioriteringer for <i>Fagets relevans</i>. </td><td>0..*</td></tr>
+<tr>
+    <td>forklaring</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a></td>
+    <td>Explains the thoughts behind the curriculum writers' thinking and priorities for the section <i>Values-and-principles</i>.</td>
+    <td>0..*</td>
+</tr>
 </table>
 
 
 <a name="lpfagetsrelevans"></a>
-##### 1.1.1.1.1. Fagets relevans
+##### 1.1.1.1.1. Fagets relevans (The relevance of the subject<sup>@eng</sup>))
 
-###### Attributter, fagets-relevans
+###### Properties, fagets-relevans
 
 <table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
+<tr>
+     <th>Proprty</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Multiplicity</th>
+</tr>
 
-<tr><td>beskrivelse</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Beskriver på hvilke måter faget er relevant for den enkelte eleven eller lærlingen, og på hvilke måter faget er relevant i et bredt samfunns- og arbeidslivsperspektiv.</td><td>1..*</td></tr>
+<tr>
+    <td>beskrivelse (description<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">language versioned regulatory text</a></td>
+    <td>Describes in which ways the subject is relevant to the individual pupil or apprentice, and in which ways the subject is relevant in a broad social and working life perspective.</td>
+    <td>1..*</td></tr>
 
-<tr><td>forklaring</td><td>Array av <a href="#spraakversjonerttekst">Språkversjonert tekst</a></td><td>Forklarer tankene bak læreplangruppens valg og prioriteringer. </td><td>0..*</td></tr>
+<tr>
+    <td>forklaring (explanation<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a></td>
+    <td>Explains the thoughts behind the curriculum writers' thinking and priorities for the section <i>The relevance of the subject</i>.</td>
+    <td>0..*</td>
+</tr>
 </table>
 
 <a name="lpverdierogprinsipper"></a>
-##### 1.1.1.1.2. Verdier og prinsipper
+##### 1.1.1.1.2. Verdier og prinsipper (Values and principles<sup>@eng</sup>)
 
-###### Attributter, verdier-og-prinsipper
+###### Properties, verdier-og-prinsipper
 
 <table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
+<tr>
+     <th>Proprty</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Multiplicity</th>
+</tr>
 
-<tr><td>beskrivelse</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Beskriver hvordan verdier og prinsipper i overordnet del er synliggjort i faget.</td><td>1..*</td></tr>
-
-<tr><td>forklaring</td><td>Array av <a href="#spraakversjonerttekst">Språkversjonert tekst</a></td><td>Forklarer tankene bak læreplangruppens valg og prioriteringer. </td><td>0..*</td></tr>
+<tr>
+    <td>beskrivelse (description<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">language versioned regulatory text</a></td>
+    <td>Describes how values and principles in the core curriculum are part of the subject.</td>
+    <td>1..*</td>
+</tr>
+<tr>
+    <td>forklaring (explanation<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a></td>
+    <td>Explains the thoughts behind the curriculum writers' thinking and priorities for the section <i>Values and principles</i>.</td>
+    <td>0..*</td>
+</tr>
 </table>
 
 <a name="lpkjerneelementerifaget"></a>
-##### 1.1.1.2. Kjerneelementer i faget
+##### 1.1.1.2. Kjerneelementer i faget (The subject's core elements<sup>@eng</sup>)
 
-###### Attributter, kjerneelementer-i-faget
-
-<table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
-
-<tr><td>overskrift</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Overskriftstekst til seksjonen <i>Kjerneelementer i faget.</i></td><td>1..*</td></tr>
-
-<tr><td><a href="#lpkjerneelementer">kjerneelementer</a></td><td>Array</a></td><td>Beskriver og refererer til de mest sentrale begrepene, kunnskapsområdene, tenkemåtene, metodene og uttrykksformene i faget.</td><td>1..*</td></tr>
-</table>
-
-<a name="lpkjerneelementer"></a>
-##### 1.1.1.2.1. Kjerneelementer
-
-###### Attributter, kjerneelementer
+###### Properties, kjerneelementer-i-faget
 
 <table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
+<tr>
+     <th>Proprty</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Multiplicity</th>
+</tr>
 
-<tr><td>overskrift</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Overskriftstekst til kjerneelement.</i></td><td>1..*</td></tr>
+<tr>
+    <td>overskrift (heading<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">language versioned regulatory text</a></td>
+    <td>Heading text for the section <i>Core elements in the subject.</i></td>
+    <td>1..*</td>
+</tr>
 
-<tr><td>beskrivelse</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Beskrivelse av kjerneelement.</td><td>1..*</td></tr>
-
-<tr><td>forklaring</td><td>Array av <a href="#spraakversjonerttekst">Språkversjonert tekst</a></td><td>Forklarer tankene bak læreplangruppens valg og prioriteringer for kjerneelementet.</td><td>0..*</td></tr>
-
-<tr><td>referanse</td><td><a href="#referanse">Referanse</a> til <a href="#kjerneelement">Kjerneelement</a></td><td>Referanse til kjerneelement.</td><td>1</td></tr>
+<tr>
+    <td><a href="#lpkjerneelementer">kjerneelementer</a></td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Reference objects</a></td>
+    <td>Describes and refers to the most central concepts, areas of knowledge, ways of thinking, methods and forms of expression in the subject.</td>
+    <td>1..*</td>
+</tr>
 </table>
+
+
 
 <a name="lptverrfagligetemaerifaget"></a>
-##### 1.1.1.3. Tverrfaglige temaer i faget
-Tverrfaglige temaer er ordnet på følgende måte i læreplandokumentet:<br>
-Først et overskriftsobjekt for kapittelet i læreplanteksten, deretter et array av tekstobjekter for hvert tverrfaglig tema som forekommer i læreplanen. Hvert av disse tekstobjektene har hver sine referanser til respektive forekomster av den "globale" typen 'tverrfaglig_tema_lk20' (grep-type). Med andre ord – tekstobjektet i læreplanen handler om hvordan det aktuelle tverrfaglige temaet er løst i denne læreplanen, og peker videre til den generelle forekmsten av typen 'tverrfaglig_tema_lk20' (se <a href="https://data.udir.no/kl06/v201906/tverrfaglige-temaer-lk20">liste over forekomster</a>) som kan brukes av alle læreplaner som referanse. Dette er løst på samme måte for <a href="#lpgrunnleggendeferdigheterifaget">Grunnleggende ferdigheter</a>.
-###### Attributter, tverrfaglige-temaer-i-faget
+##### 1.1.1.3. Tverrfaglige temaer i faget (The subject's interdisciplinary topics<sup>@eng</sup>)
+Interdisciplinary topics are arranged in the following way in the curriculum document:<br>
+First a heading object for the chapter in the curriculum text, then an array of text objects for each interdisciplinary topic that appears in the curriculum. Each of these text objects has its own references to respective occurrences of the "global" type 'tverrfaglig_tema_lk20' (grep-type). In other words - the text object in the curriculum is about how the current interdisciplinary theme is solved in this curriculum, and points further to the general occurrence of the type 'tverrfaglig_tema_lk20' (see <a href="https://data.udir.no/kl06/v201906/tverrfaglige-temaer-lk20">array of occurrences</a>)which can be used by all curricula as a reference. This is solved in the same way for <a href="#lpgrunnleggendeferdigheterifaget">"Grunnleggende ferdigheter" (Basic skills<sup>@eng</sup>)</a>.
+###### Properties, tverrfaglige-temaer-i-faget
 
 <table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
+<tr>
+    <th>Proprty</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Multiplicity</th>
+</tr>
 
-<tr><td>overskrift</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Overskriftstekst til seksjonen <i>Tverrfaglige temaer i faget.</i></td><td>1..*</td></tr>
+<tr>
+    <td>overskrift (heading<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned regulatory text</a></td>
+    <td>Fixed heading to the section</td>
+    <td>1..*</td>
+</tr>
 
-<tr><td><a href="#lptverrfagligetemaer">tverrfaglige-temaer</a></td><td>Array</td><td>Beskriver og refererer til hvilke av de tre tverrfaglige temaene <i>folkehelse og livsmestring</i>, <i>demokrati og medborgerskap</i> og <i>bærekraftig utvikling</i> som er aktuelle i faget.</td><td>0..*</td></tr>
+<tr>
+    <td><a href="#lptverrfagligetemaer">tverrfaglige-temaer</a> (interdisciplinary-topics<sup>@eng</sup>)</td>
+    <td>Array</td><td>Describes and refers to which of the three interdisciplinary topics <i>folkehelse og livsmestring (health and life skills<sup>@eng</sup>)</i>, <i>demokrati og medborgerskap (democracy and citizenship<sup>@eng</sup>)</i> and <i>bærekraftig utvikling (sustainability<sup>@eng</sup>)</i> are relevant to the subject.</td>
+    <td>0..*</td>
+</tr>
+
 </table>
 <comment>
 <a name="lptverrfagligetemaer"></a>
-##### 1.1.1.3.1. Tverrfaglige temaer
+##### 1.1.1.3.1. Tverrfaglige temaer (Interdisciplinary topics<sup>@eng</sup>)
 
-###### Attributter, tverrfaglige-temaer
+###### Properties, tverrfaglige-temaer
 
 <table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
+<tr>
+    <th>Proprty</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Multiplicity</th>
+</tr>
 
-<tr><td>overskrift</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Overskriftstekst til tverrfaglig tema.</i></td><td>1..*</td></tr>
+<tr>
+    <td>overskrift (heading<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned regulatory text</a></td>
+    <td>Fixed heading to the section</td>
+    <td>1..*</td>
+</tr>
 
-<tr><td>beskrivelse</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Beskrivelse av tverrfaglig tema.</td><td>1..*</td></tr>
+<tr>
+    <td>beskrivelse (description<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned regulatory text</a></td>
+    <td>Description of the interdisciplinary topic in this subject.</td>
+    <td>1..*</td>
+</tr>
 
-<tr><td>forklaring</td><td>Array av <a href="#spraakversjonerttekst">Språkversjonert tekst</a></td><td>Forklarer tankene bak læreplangruppens valg og prioriteringer for tverrfaglig tema.</td><td>0..*</td></tr>
+<tr>
+    <td>forklaring (explanation<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a></td>
+    <td>Explains the thoughts behind the curriculum writers' thinking and priorities for this interdisciplinary topic in this subject.</td>
+    <td>0..*</td>
+</tr>
 
-<tr><td>referanse</td><td><a href="#referanse">Referanse</a> til <a href="#tverrfagligtema">Tverrfaglig tema</a></td><td>Referanse til tverrfaglig tema.</td><td>1</td></tr>
+<tr>
+    <td>referanse (reference<sup>@eng</sup>)</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Reference object</a></td>
+    <td>Reference to the interdisciplinary topic</td><td>1</td></tr>
 </table>
 
 <a name="lpgrunnleggendeferdigheterifaget"></a>
-##### 1.1.1.4. Grunnleggende ferdigheter i faget
-Grunnleggende ferdigheter er ordnet på følgende måte i læreplandokumentet:<br>
-Først et overskriftsobjekt for kapittelet i læreplanteksten, deretter et array av tekstobjekter for hver grunnleggende ferdighet som forekommer i læreplanen. Hvert av disse tekstobjektene har hver sine referanser til respektive forekomster av den "globale" typen 'grunnleggende_ferdighet_lk20' (grep-type). Med andre ord – tekstobjektet i læreplanen handler om hvordan den aktuelle grunnleggende ferdigheten er løst i denne læreplanen, og peker videre til den generelle forekmsten av typen 'grunnleggende_ferdighet_lk20' (se <a href="https://data.udir.no/kl06/v201906/grunnleggende-ferdigheter-lk20">liste over forekomster</a>) som kan brukes av alle læreplaner som referanse. Dette er løst på samme måte for <a href="#lptverrfagligetemaer">Tverrfaglige temaer</a>.
-###### Attributter, grunnleggende-ferdigheter-i-faget
+##### 1.1.1.4. Grunnleggende ferdigheter i faget (The subject's Basic skills<sup>@eng</sup>)
+Basic skills are arranged in the following way in the curriculum document:<br>
+First a heading object for the chapter in the curriculum text, then an array of text objects for each basic skill that appears in the curriculum. Each of these text objects has its own references to respective occurrences of the "global" type 'grunnleggende_ferdighet_lk20' (grep-type). In other words - the text object in the curriculum is about how the relevant basic skill is solved in this curriculum, and points further to the general occurrence of the type 'grunnleggende_ferdighet_lk20' (see <a href="https://data.udir.no/kl06/v201906/grunnleggende-ferdigheter-lk20">array of occurrences</a>) which can be used by all curricula as a reference. This is solved in the same way for <a href="#lptverrfagligetemaer">Tverrfaglige temaer</a> (Interdisciplinary topics<sup>@eng</sup>).
+
+###### Properties, grunnleggende-ferdigheter-i-faget
 
 <table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
+<tr>
+    <th>Proprty</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Multiplicity</th>
+</tr>
 
-<tr><td>overskrift</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Overskriftstekst til seksjonen <i>Grunnleggende ferdigheter i faget.</i></td><td>1..*</td></tr>
-
-<tr><td><a href="#lpgrunnleggendeferdigheter">grunnleggende-ferdigheter</a></td><td>Array</td><td>Beskriver og refererer til hvordan forstå de grunnleggende ferdighetene som del av kompetansen i faget og som redskap for læring i faget.</td><td>1..*</td></tr>
+<tr>
+    <td>overskrift (heading<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned regulatory text</a></td>
+    <td>Fixed heading to the section</td>
+    <td>1..*</td>
+</tr>
+<tr>
+    <td><a href="#lpgrunnleggendeferdigheter">grunnleggende-ferdigheter</a></td>
+    <td>Array of objects</td>
+    <td>Describes and refers to how to understand the basic skills as part of the competence in the subject and as a tool for learning in the subject.</td>
+    <td>1..*</td>
+</tr>
 </table>
 
 <a name="lpgrunnleggendeferdigheter"></a>
 ##### 1.1.1.4.1. Grunnleggende ferdigheter
 
-###### Attributter, grunnleggende-ferdigheter
+###### Attributter, grunnleggende-ferdigheter (basic-skills<sup>@eng</sup>)
 
 <table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
+<tr>
+    <th>Proprty</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Multiplicity</th>
+</tr>
 
-<tr><td>overskrift</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Overskriftstekst til grunnleggende ferdighet.</i></td><td>1..*</td></tr>
+<tr>
+    <td>overskrift (heading<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned regulatory text</a></td>
+    <td>Fixed heading to the section</td>
+    <td>1..*</td>
+</tr>
 
-<tr><td>beskrivelse</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Beskrivelse av grunnleggende ferdighet.</td><td>1..*</td></tr>
+<tr>
+    <td>beskrivelse (description<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned regulatory text</a></td>
+    <td>Description of this basic skill in this subject.</td>
+    <td>1..*</td>
+</tr>
 
-<tr><td>forklaring</td><td>Array av <a href="#spraakversjonerttekst">Språkversjonert tekst</a></td><td>Forklarer tankene bak læreplangruppens valg og prioriteringer for grunnleggende ferdighet.</td><td>0..*</td></tr>
-
-<tr><td>referanse</td><td><a href="#referanse">Referanse</a> til <a href="#grunnleggendeferdighet">Grunnleggende ferdighet</a></td><td>Referanse til grunnleggende ferdighet.</td><td>1</td></tr>
+<tr>
+    <td>forklaring (explanation<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a></td>
+    <td>Explains the thoughts behind the curriculum writers' thinking and priorities for this basic skill in this subject.</td>
+    <td>0..*</td>
+</tr>
+<tr>
+    <td>referanse (reference<sup>@eng</sup>)</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Reference object</a></td>
+    <td>Reference to the basic skill</td><td>1</td></tr>
 </table>
 
 <a name="lpkompetansemaalkapittel"></a>
-#### 1.1.2. Kompetansemål kapittel
+#### 1.1.2. Kompetansemål kapittel (Cometence aim chapter)
 
-###### Beskrivelse 
-Kompetansemålene i faget beskriver hvilken kompetanse en elev eller lærling skal ha oppnådd etter endt opplæring på et gitt nivå eller trinn.
+###### Description
+The competence aims in the subject describes what competence a pupil or apprentice should have acquired after completing training at a given level or year level.
 
-###### Attributter, kompetansemaal-kapittel
+###### Properties, kompetansemaal-kapittel
 <table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
+<tr>
+    <th>Proprty</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Multiplicity</th>
+</tr>
+<tr>
+    <td>overskrift (heading<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned regulatory text</a></td>
+    <td>Fixed heading to the section</td>
+    <td>1..*</td>
+</tr>
 
-<tr><td>overskrift</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Overskriftstekst til kapittelet <i>Kompetansemål</i>.</i></td><td>1..*</td></tr>
-
-<tr><td><a href="type_kompetansemaalsett_lk20">kompetansemaalsett</a></td><td>Array av <a href="#referanse">referanser</td><td>Sett med kompetansemål som gjelder for et angitt sett med årstrinn eller nivå</i></td><td>1..*</td></tr>
+<tr>
+    <td><a href="type_kompetansemaalsett_lk20">kompetansemaalsett</a></td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Reference objects</a></td>
+    <td>Sets of competency aims that apply to a specified set of year level or level</i></td>
+    <td>1..*</td></tr>
 </table>
 
 <a name="lpvurderingsordningkapittel"></a>
-#### 1.1.3.a Vurderingsordning-kapittel
-###### Beskrivelse 
-Denne delen kommer ut i dataene på to ulike måter, men med prinsipielt samme meningsinnhold. Den første varianten (denne) er den opprinnelige, mens den andre er beskrevet nedenfor (se [1.1.3.b Vurderingsordninger-kapittel](#lpvurderingsordningerkapittel)). Grunnen til at vi har to varianter, er at like etter at vi gikk ut med de første publiserte læreplanene i LK20, fikk vi pålegg om å dele opp teksten med overskrifter som støtter tilgjengelighetskrav. For ikke å bryte kontrakten i v201906, har vi derfor valgt å heller legge ut begge variantene. Den versjonen som støtter tilgjengelighetskrav er altså 1.1.3.b som er beskrevet nedenfor.
+#### 1.1.3.a Vurderingsordning-kapittel (Examination and assesment chapter)
+###### Description
+This part comes out in the data in two different ways, but with basically the same meaning content. The first variant (this one) is the original, while the second is described below (see [1.1.3.b Vurderingsordninger-kapittel](#lpvurderingsordningerkapittel)). The reason why we have two variants is that just after we launched the first published curricula in LK20, we were ordered to divide the text with headings that support accessibility requirements. In order not to break the contract in the v201906 version, we have therefore chosen to publish both variants. The version that supports accessibility requirements is thus 1.1.3.b which is described below.
 
-Beskrivelse-objektet i vurderingsordning-kapittelet består av et språkversjonert array av forskriftstekst. Innholdet i "tekst": kan potensielt være delt opp i følgende fire &lt;p&gt;-avsnitt som handler om
+Beskrivelse-objektet i vurderingsordning-kapittelet består av et språkversjonert array av forskriftstekst. Innholdet i attributtet "tekst" kan potensielt være delt opp i følgende fire &lt;p&gt;-avsnitt som handler om
 - standpunktvurdering
 - eksamen for elever
 - eksamen for privatister
