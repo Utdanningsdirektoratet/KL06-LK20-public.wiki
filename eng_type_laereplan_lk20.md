@@ -1,6 +1,7 @@
 > - This page is part of
 >    - [[Mer i dybden]]<sup>@nob</sup> (more in depth)
 >    - [[List of all types / classes in Grep|engListe-over-alle-typene-i-Grep]]
+> - See also glossary lookup on [[læreplan]]<sup>@nob</sup>
 
 <a name="laereplan_lk20"></a>
 # Curriculum (LK20), properties and associated types (and their properties)
