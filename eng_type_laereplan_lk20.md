@@ -562,41 +562,58 @@ The competence aims in the subject describes what competence a pupil or apprenti
 ###### Description
 This part comes out in the data in two different ways, but with basically the same meaning content. The first variant (this one) is the original, while the second is described below (see [1.1.3.b Vurderingsordninger-kapittel](#lpvurderingsordningerkapittel)). The reason why we have two variants is that just after we launched the first published curricula in LK20, we were ordered to divide the text with headings that support accessibility requirements. In order not to break the contract in the v201906 version, we have therefore chosen to publish both variants. The version that supports accessibility requirements is thus 1.1.3.b which is described below.
 
-Beskrivelse-objektet i vurderingsordning-kapittelet består av et språkversjonert array av forskriftstekst. Innholdet i attributtet "tekst" kan potensielt være delt opp i følgende fire &lt;p&gt;-avsnitt som handler om
-- standpunktvurdering
-- eksamen for elever
-- eksamen for privatister
-- sluttvurdering
+The description object in the examination and assessment chapter consists of a language-versioned array of regulatory text. The content of the attribute "text" can potentially be divided into the following four &lt;p&gt;-section describing
+- standpunktvurdering (overall achievement grades<sup>@eng</sup>)
+- eksamen for elever (examination for pupils<sup>@eng</sup>)
+- eksamen for privatister (examination for private candidats<sup>@eng</sup>)
+- sluttvurdering (final assessment<sup>@eng</sup>)
 
-Sluttvurderingen omfatter trinn for standpunktvurdering, vurderingsuttrykk og eventuell eksamensordning for elever og fag- eller svenneprøve for lærlinger. Sluttvurderingen uttrykker også vurderingsuttrykk og eksamensordning for privatister i fag i videregående opplæring.
+The final assessment includes steps for overall achievement grades, expressions of assessment and any examination arrangement for pupils and trade or journeyman test for apprentices. The final assessment also expresses the assessment expression and examination arrangement for private candidates in subjects in upper secondary education.
 
-**Vurderingsordningene er under revidering, og vi vil digitalisere  dette ytterligere (mer data-sentrisk og mindre prosa) når struktur og innhold er fastsatt.**<br><br>
-Se også mer om vurdering under [Fagkoder](type_fagkode.md).
-###### Attributter, vurderingsordning-kapittel
+**The overall examination arrangement is under revision, and we will digitize this further (more data-centric and less prose) once the structure and content have been determined.**<br><br>
+See also more about assessment in [Fagkoder (subject codes<sup>@eng</sup>)](eng_type_fagkode).
+###### Properties, vurderingsordning-kapittel
 
 <table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
+<tr>
+    <th>Proprty</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Multiplicity</th>
+</tr>
 
-<tr><td>overskrift</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Overskriftstekst til kapittelet <i>Virderingsordning</i>.</i></td><td>1..*</td></tr>
-
-<tr><td>beskrivelse</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Beskrivelse av vurderingsordninger for de ulike målgruppene for faget.</td><td>1..*</td></tr>
+<tr>
+    <td>overskrift (heading<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned regulatory text</a></td>
+    <td>Fixed heading to the section</td>
+    <td>1..*</td>
+</tr>
+<tr>
+    <td>beskrivelse (description<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned regulatory text</a></td>
+    <td>Description of the examination and assessment for the various target groups for the subject.</td>
+    <td>1..*</td>
+</tr>
 </table>
 
 
 <a name="lpvurderingsordningerkapittel"></a>
-#### 1.1.3.b Vurderingsordninger-kapittel
+#### 1.1.3.b Vurderingsordninger-kapittel (Examination and assesment chapter<sup>@eng</sup>)
 ###### Beskrivelse 
-Denne delen kommer ut i dataene på to ulike måter, men med prisnipielt samme meningsinnhold. Den nye varianten (denne) er bekrevet nedenfor, mens den opprinnelige er beskrevet i forrige avsnitt (se [1.1.3.a Vurderingsordning-kapittel](#lpvurderingsordningkapittel)). Grunnen til at vi har to varianter, er at like etter at vi gikk ut med de første publiserte læreplanene i LK20, fikk vi pålegg om å dele opp teksten med overskrifter som støtter tilgjengelighetskrav. For ikke å bryte kontrakten i v201906, har vi derfor valgt å heller legge ut begge variantene. Den versjonen som støtter tilgjengelighetskrav er altså denne som er beskrevet nedenfor.
+This part comes out in the data in two different ways, but with basically the same meaning content. The first variant (this one) is the original, while the second is described below (see [1.1.3.b Vurderingsordninger-kapittel](#lpvurderingsordningerkapittel)). The reason why we have two variants is that just after we launched the first published curricula in LK20, we were ordered to divide the text with headings that support accessibility requirements. In order not to break the contract in the v201906 version, we have therefore chosen to publish both variants. The version that supports accessibility requirements is thus 1.1.3.b which is described below.
 
-Beskrivelsen kan potensielt være delt opp i følgende fire språkversjonerte objekter (med hver sin overskrift og beskrivelse), der "overskrift" kan være:
-- Standpunktvurdering
-- Eksamen for elever
-- Eksamen for privatister
-- Sluttvurdering
+The description object in the examination and assessment chapter consists of a language-versioned array of regulatory text. The content of the attribute "text" can potentially be divided into the following four &lt;p&gt;-section describing
+- standpunktvurdering (overall achievement grades<sup>@eng</sup>)
+- eksamen for elever (examination for pupils<sup>@eng</sup>)
+- eksamen for privatister (examination for private candidats<sup>@eng</sup>)
+- sluttvurdering (final assessment<sup>@eng</sup>)
 
-Sluttvurderingen omfatter trinn for standpunktvurdering, vurderingsuttrykk og eventuell eksamensordning for elever og fag- eller svenneprøve for lærlinger. Sluttvurderingen uttrykker også vurderingsuttrykk og eksamensordning for privatister i fag i videregående opplæring.
+The final assessment includes steps for overall achievement grades, expressions of assessment and any examination arrangement for pupils and trade or journeyman test for apprentices. The final assessment also expresses the assessment expression and examination arrangement for private candidates in subjects in upper secondary education.
 
-###### Attributter, vurderingsordninger-kapittel
+**The overall examination arrangement is under revision, and we will digitize this further (more data-centric and less prose) once the structure and content have been determined.**<br><br>
+See also more about assessment in [Fagkoder (subject codes<sup>@eng</sup>)](eng_type_fagkode).
+
+###### Properties, vurderingsordninger-kapittel (Examination and assesment chapter<sup>@eng</sup>)
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
 
@@ -610,27 +627,37 @@ Sluttvurderingen omfatter trinn for standpunktvurdering, vurderingsuttrykk og ev
 #### 1.1.3.b.1 Vurderingsordninger
 ###### Attributter, vurderingsordninger
 <table>
-<tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
+<tr>
+    <th>Proprty</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Multiplicity</th>
+</tr>
+<tr>
+    <td>overskrift (heading<sup>@eng</sup>)</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">language versioned regulatory text</a></td>
+    <td>Fixed heading to the section</td>
+    <td>1..*</td>
+</tr>
+<tr>
+    <td>overskrift (heading<sup>@eng</sup>)</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Heading text for the current examination and assesment in the examination and assesment chapter</td>
+    <td>1..*</td>
+</tr>
 
-<tr><td>overskrift</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Overskriftstekst til den aktuelle vurderingsordningen i kapittelet <i>Vurderingsordning</i>.</td><td>1..*</td></tr>
-
-<tr><td>beskrivelse</td><td>Array av <a href="#forskriftstekst">Forskriftstekst</a></td><td>Beskrivelse av den aktuelle vurderingsordningen.</td><td>1..*</td></tr>
+<tr>
+    <td>beskrivelse</td>
+    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">language versioned regulatory text</a></td>
+    <td>Description of the actual  examination and assesment scheme.</td>
+    <td>1..*</td>
+</tr>
 </table>
 
-I "skrivende stund" er det ikke alle læreplaner som ennå har tatt i bruk denne varianten (variant b). I de tilfellene bør du bruke variant a. Men der variant b foreligger, anbefaler vi at du bruker denne, siden variant a ikke vedlikeholdes etter at variant b er tatt i bruk. 
+At the time of writing, not all curricula have yet adopted this variant (variant b). In those cases, you should use variant a. However, where variant b is present, we recommend that you use this, since variant a is not maintained after variant b has been used.
 
-Vurderingsordningene er under revidering, og vi vil digitalisere  dette ytterligere (mer data-sentrisk og mindre prosa) når struktur og innhold er fastsatt.
+The examination and assessment schemes are under revision, and we will digitize this further (more data-centric and less prose) once the structure and content have been determined.
 
-Ved en senere versjon av Grep-APIet, vil vi fase ut variant a og vi vil sannsynligvis beholde variant b, med de tilleggene som er resultatet av revisjonen av vurderingsordningene (om vi ikke må skrive om hele vurderings-kapittelet). Derfor – i de læreplanene der både variant a og variant b foreligger, anbefaler vi å bruke variant b.
+In a later version of the Grep API, we will phase out variant a and we will probably keep variant b, with the additions that are the result of the revision of the assessment schemes (unless we have to write about the entire assessment chapter). Therefore - in the curricula where both variant a and variant b exist, we recommend using variant b.
 
-Ved RDF/SPARQL-bruk av dette kapittelet, er det foreløpig slik at vi kun eksponerer variant a. Vi har valgt å ikke gjøre noe med dette før vi får en mer digital versjon av vurderingsordningene. I RDF/SPARQL og annen datasentrisk bruk av Grep, er ikke prosa like viktig siden meningsinnholdet av denne delen er bedre uttrykt via data fra det administrative kodeverket (fagkoder, opplæringsfag og programområder som er relatert til læreplanen).
+In the case of RDF / SPARQL use of this chapter, it is currently the case that we only expose variant a. We have chosen not to do anything about this until we get a more digital version of the assessment schemes. In RDF / SPARQL and other data-centric use of Grep, prose is not as important since the meaning content of this section is better expressed via data from the administrative coding system (subject codes, training subjects and programme areas related to the curriculum).
 
-Les mer om vurdering under [Fagkoder](type_fagkode.md).
-
-
-
-
-
-<a name="spesielledatatyperogregler"></a>
-## 2. Spesielle datatyper, fellesklasser og regler
-<a href="spesielle-datatyper-fellesklasser-og-regler">Se egen artikkel om spesielle datatyper, fellesklasser og regler</a> som det blant annet er referert til i tabellene over.
+Read more about assessment at [Fagkoder](eng_type_fagkode).
