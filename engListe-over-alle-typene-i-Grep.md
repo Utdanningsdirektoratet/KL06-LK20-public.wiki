@@ -172,7 +172,7 @@ To get all the data of an instance, you have to follow / look up / traverse the 
     </td>
 </tr>
 <tr>
-    <td>[[ordforklaring_lk20|type_ordforklaring_lk20]]<sup>@nob</sup> | explanation</td>
+    <td>[[ordforklaring_lk20|type_ordforklaring_lk20]]<sup>@nob</sup> | word-explanation</td>
     <td><a href="https://data.udir.no/kl06/v201906/ordforklaringer-lk20">ordforklaringer-lk20</a></td>
     <td>
     [[ordforklaring]]
