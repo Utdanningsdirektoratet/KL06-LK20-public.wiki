@@ -3,25 +3,6 @@
 
 ###### Version: v201906
 
-## Table of contents
-1.	[Models](#modeller)  
-	* 	1.1. [Curriculum &#40;LK20&#41;](#laereplan_lk20) 
-		*	1.1.1. [About the subject](#lpomfagetkapittel)  
-		* 	1.1.2. [Competence aim chapter](#lpkompetansemaalkapittel)
-		*  	1.1.3. [Assessment](#lpvurderingkapittel)
-	* 	1.2. [Core elements](#kjerneelement)
-	*  	1.3. [Interdisciplinary topics](#tverrfagligtema)
-	*  	1.4. [Basic skills](#grunnleggendeferdighet)
-	*  	1.5. [Competence aim set](#kompetansemaalsett)
-	*  	1.6. [Competence aim](#kompetansemaal)
-	*  	1.7. [Verb](#verb)
-2. [Special data types, common classes and rules](#spesielledatatyperogregler)
-	*	2.1. [Language codes](#spraakkoder)
-	* 	2.2. [Timestamp](#tidsstempel)
-	* 	2.3. [Language version text](#spraakversjonerttekst)
-	*	2.4. [Regulatory text](#forskriftstekst)
-	* 	2.5. [Reference](#referanse)
-	*  	2.6. [Validity](#gyldighet)
 
 <a name="modeller"></a>
 ## 1. Models
