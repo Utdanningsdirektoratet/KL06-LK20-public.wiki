@@ -27,7 +27,7 @@
 ## 1. Models
 **laereplan_lk20 (curriculum_lk20<sup>@eng</sup>)**<br>
 Curriculum (both LK06 and LK20) is one of the most central elements in Grep. Below we have tried to illustrate this with a graph showing the Grep-type  curriculum (LK20) in the context of associated types (core elements, basic skills, competence aim set, competence aims and verbs), but also how the curriculum part of Grep is connected to the administrative part of Grep via competence aim set and teaching subjects (which is the pathway to for example finding associated subject codes, programme structure (structure of available courses and apprenticeships in upper secondary education and training), etc ..<br>
-![Illustrasjon: Grep as graphs (simplified)](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/Grep-som-grafer-eng.png)<br>
+![Illustrasjon: Grep as graphs (simplified)](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/grep-som-grafer-lk20-eng.png)<br>
 Note that the competence aims in laereplan_lk20 is directly below the competence aim sets, in contrast to what in laereplan (LK06) was called the main subject areas. See the LK06 model below for comparison. In LK20, the competence aims directly under the competence aim set. In addition, there are references to the three types of elements under "about the subject"; core elements, interdisciplinary topics and basic skills. Note that a competency aim can be connected to anything from none to one or more of these three types at a time. For example, one competence goal can be linked to two core elements, no interdisciplinary topics and all basic skills.
 
 **curriculum (LK06)** (in comparison)<br>
