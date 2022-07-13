@@ -137,7 +137,7 @@ To get all the data of an instance, you have to follow / look up / traverse the 
     </td>
 </tr>
 <tr>
-    <td>[[laereplan_lk20|type_laereplan_lk20]]<sup>@nob</sup> | curriculum_lk20</td>
+    <td>[[laereplan_lk20|eng_type_laereplan_lk20]]<sup>@eng</sup> | curriculum_lk20</td>
     <td><a href="https://data.udir.no/kl06/v201906/laereplaner-lk20">laereplaner-lk20</a></td>
     <td>
     [[læreplan]]
