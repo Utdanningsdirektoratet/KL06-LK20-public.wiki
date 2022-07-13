@@ -121,8 +121,8 @@ Curricula for subjects contain three main parts:
 </tr>
 
 <tr>
-    <td><a href="gyldighetsperiode">gyldighetsperiode</a> (validity-period<sup>@eng</sup>)</td>
-    <td>Object</td>
+    <td>gyldighetsperiode (validity-period<sup>@eng</sup>)</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Timestamp</a></td>
     <td>Object holding the section on when the curriculum is valid</td>
     <td>1</td>
 </tr>
@@ -349,7 +349,7 @@ Brief descriptions of the subject's relevance, values and principles (these appe
 <a name="lptverrfagligetemaerifaget"></a>
 ##### 1.1.1.3. Tverrfaglige temaer i faget (The subject's interdisciplinary topics<sup>@eng</sup>)
 Interdisciplinary topics are arranged in the following way in the curriculum document:<br>
-First a heading object for the chapter in the curriculum text, then an array of text objects for each interdisciplinary topic that appears in the curriculum. Each of these text objects has its own references to respective occurrences of the "global" type 'tverrfaglig_tema_lk20' (grep-type). In other words - the text object in the curriculum is about how the current interdisciplinary theme is solved in this curriculum, and points further to the general occurrence of the type 'tverrfaglig_tema_lk20' (see <a href="https://data.udir.no/kl06/v201906/tverrfaglige-temaer-lk20">array of occurrences</a>)which can be used by all curricula as a reference. This is solved in the same way for <a href="#lpgrunnleggendeferdigheterifaget">"Grunnleggende ferdigheter" (Basic skills<sup>@eng</sup>)</a>.
+First a heading object for the chapter in the curriculum text, then an array of text objects for each interdisciplinary topic that appears in the curriculum. Each of these text objects has its own references to respective occurrences of the "global" type 'tverrfaglig_tema_lk20' (grep-type). In other words - the text object in the curriculum is about how the current interdisciplinary theme is solved in this curriculum, and points further to the general occurrence of the type 'tverrfaglig_tema_lk20' (see <a href="https://data.udir.no/kl06/v201906/tverrfaglige-temaer-lk20">array of occurrences</a>) which can be used by all curricula as a reference. This is solved in the same way for <a href="#lpgrunnleggendeferdigheterifaget">"Grunnleggende ferdigheter"</a> (Basic skills<sup>@eng</sup>).
 ###### Properties, tverrfaglige-temaer-i-faget
 
 <table>
@@ -511,7 +511,7 @@ The competence aims in the subject describes what competence a pupil or apprenti
     <td>1..*</td></tr>
 </table>
 
-<a name="lpvurderingkapittel></a>
+<a name="lpvurderingkapittel"></a>
 <a name="lpvurderingsordningkapittel"></a>
 #### 1.1.3.a Vurderingsordning-kapittel (Examination and assesment chapter)
 ###### Description
