@@ -6,9 +6,9 @@
 
 # Gjenbruksreferanse i kompetansemaal-lk20 mellom ny og gammel læreplan ved revisjon
 ## Bakgrunn
-I de forrige versjonene av Grep (før v201906), uttrykte vi læreplanrevisjoner blant annet ved å gjenbruke de kompetansemålkodene som var like i de ulike revisjonene, og i tillegg legge til attributtene erstatter/erstattes av på involverte lærepaner og kompetansemålsett.
+I de forrige versjonene av Grep (LK06), uttrykte vi læreplanrevisjoner blant annet ved å gjenbruke de kompetansemålkodene som var like i de ulike revisjonene, og i tillegg legge til attributtene erstatter/erstattes av på involverte lærepaner og kompetansemålsett.
 
-Fra og med v201906, har vi ikke gjenbruk av kompetansemålkoder. Ved revisjon av læreplan der kompetansemål er uendret videreført fra forrige revisjon vil det gjenbrukte kompetansemålet få en ny kode, mens altså teksten er uendret. Dette uttrykker vi ved å merke kompetanse som skal videreføres i revidert læreplan ved å innføre en ny kobling på kompetansemålnivå som går fra revidert læreplan til utgått læreplan, kalt "gjenbruk-av". På læreplannivå viderefører vi erstatter/erstattes av for å binde sammen læreplanrevisjonene.
+Fra og med LK20, har vi ikke gjenbruk av kompetansemålkoder. Ved revisjon av læreplan der kompetansemål er uendret videreført fra forrige revisjon vil det gjenbrukte kompetansemålet få en ny kode, mens altså teksten er uendret. Dette uttrykker vi ved å merke kompetanse som skal videreføres i revidert læreplan ved å innføre en ny kobling på kompetansemålnivå som går fra revidert læreplan til utgått læreplan, kalt "gjenbruk-av". På læreplannivå viderefører vi erstatter/erstattes av for å binde sammen læreplanrevisjonene.
 
 Når den reviderte læreplanen publiseres i KL06, så skal denne referansen ligge på kompetansemålet, slik at mottakerne vet at dette kompetansemålet er videreført uendret fra forrige revisjon. Det muliggjør "dette er endret"-sammendrag, og automatisk oppdatering av læremiddel-merking, m.v.
 
