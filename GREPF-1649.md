@@ -3,6 +3,7 @@
 > **Vår ref.:** GREPF-1649<br>
 > **Status:** Under arbeid<br>
 
+# Gjenbruksreferanse i kompetansemaal-lk20 mellom ny og gammel læreplan ved revisjon
 ## Bakgrunn
 I de forrige versjonene av Grep (før v201906), uttrykte vi læreplanrevisjoner blant annet ved å gjenbruke de kompetansemålkodene som var like i de ulike revisjonene, og i tillegg legge til attributtene erstatter/erstattes av på involverte lærepaner og kompetansemålsett.
 
