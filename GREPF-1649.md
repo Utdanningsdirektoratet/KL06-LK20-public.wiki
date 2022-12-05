@@ -1,7 +1,8 @@
-> Denne siden er en underside av [[Mapping av læreplaninnhold mellom gammel og ny laereplan_lk20]]<br>
+> Denne siden er del av siden [[Videreutvikling]]<br>
 > **Sak:** Gjenbruksreferanse i kompetansemaal-lk20<br>
 > **Vår ref.:** GREPF-1649<br>
-> **Status:** Under arbeid<br>
+> **Status:** Ferdigutviklet, men release-dato ikke satt<br>
+> Sist redigert 2022.12.05
 
 # Gjenbruksreferanse i kompetansemaal-lk20 mellom ny og gammel læreplan ved revisjon
 ## Bakgrunn
@@ -27,7 +28,17 @@ Enkel referanse (normale felter - tittel, uri, url-data, greptype, gyldighet, et
       "gyldig-til": null
     },
 ```
-Dette eksempelet er på vei ut i Prod., så du vil ennå ikke finne det ved oppslag. Vi kan også nevne at gyldighetsinformasjonen trolig  trolig alltid vil ha null-verdier for gyldig-fra/til.
+### JSON-LD og SPARQL (RDF):
+I RDF vil denne referansen kun bestå av en enkel referanse
+```json
+  "gjenbruk-av": {
+    "uri": "http://psi.udir.no/kl06/KM1829"
+    },
+```
+Der "gjenbruk-av" har verdien null, vil denne propertien ikke vises. Derfor vil du kun få treff på kompetansemål som har en referanse ved SPARQL-søk.
+
+
+Dette konkrete eksempelet er ikke publisert i Prod. ennå, så du vil foreløpig ikke finne det ved oppslag. Vi kan også nevne at gyldighetsinformasjonen trolig  trolig alltid vil ha null-verdier for gyldig-fra/til.
 
 ### Presisering
 Legg merke til at i LK06, gjenbrukte vi kodene til kompetansemålene som er gjenbrukt i ny versjon, mens i LK20 gjenbruker vi kun teksten i den nye revisjonen. Kompetansemålet får da en ny kode, men har et "gjenbruk-av"-attributt som peker bakover til det gjenbrukte kompetansemålet.
