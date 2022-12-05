@@ -15,7 +15,7 @@ Når den reviderte læreplanen publiseres i KL06, så skal denne referansen ligg
 kompetansemaal-lk20 utvides med ny referanse, "gjenbruk-av". Det vil være 1:1 eller null (Ikke array/flere referanser).<br>
 Enkel referanse (normale felter - tittel, uri, url-data, greptype, gyldighet, etc).
 
-"gjenbruk-av"-relasjonen er enveis, bakover og er en en-til-en-kobling der kompetansemålet er videreført uendret i ny revisjon. Slik ser dette ut i REST for et tilfeldig valgt kompetansemål (https://qa-data.udir.no/kl06/v201906/kompetansemaal-lk20/KM10382):
+"gjenbruk-av"-relasjonen er enveis, bakover og er en en-til-en-kobling der kompetansemålet er videreført uendret i ny revisjon. Slik ser dette ut i REST for et tilfeldig valgt kompetansemål (https://data.udir.no/kl06/v201906/kompetansemaal-lk20/KM10382):
 ```json
   "gjenbruk-av": {
     "kode": "KM1829",
