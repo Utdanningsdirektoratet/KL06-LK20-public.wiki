@@ -29,7 +29,7 @@ Enkel referanse (normale felter - tittel, uri, url-data, greptype, gyldighet, et
 ```
 Dette eksempelet er på vei ut i Prod., så du vil ennå ikke finne det ved oppslag. Vi kan også nevne at gyldighetsinformasjonen trolig  trolig alltid vil ha null-verdier for gyldig-fra/til.
 
-Presisering:<br>
+### Presisering
 Legg merke til at i LK06, gjenbrukte vi kodene til kompetansemålene som er gjenbrukt i ny versjon, mens i LK20 gjenbruker vi kun teksten i den nye revisjonen. Kompetansemålet får da en ny kode, men har et "gjenbruk-av"-attributt som peker bakover til det gjenbrukte kompetansemålet.
 
 Legg også merke til at vi i LK06 "gjenbrukte" kompetansemål som uttrykte den samme kompetansen i andre læreplaner – altså ikke bare mellom revisjoner. Dette gjør vi ikke i LK20. Det finnes riktig nok et attributt for kompetansemaal_lk20 som heter "samme-som", men den er foreløpig ikke tatt i bruk. Det er også mulig den vil falle bort ved neste versjon av Grep, siden vi har problemer med å løse det redaksjonelt. I og med vi ikke har harde koblinger i slike tilfeller, vil løsningen da være å gjøre komparative tekst-søk for å finne likelydende (eller nesten likelydende) kompetansemål. Vurdering av pedagogisk relevans ved treff må da uansett gjøres "for hånd".
