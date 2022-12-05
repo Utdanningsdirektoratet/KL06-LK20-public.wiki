@@ -38,7 +38,7 @@ I RDF vil denne referansen kun bestå av en enkel referanse
 Der "gjenbruk-av" har verdien null, vil denne propertien ikke vises. Derfor vil du kun få treff på kompetansemål som har en referanse ved SPARQL-søk.
 
 
-Dette konkrete eksempelet er ikke publisert i Prod. ennå, så du vil foreløpig ikke finne det ved oppslag. Vi kan også nevne at gyldighetsinformasjonen trolig  trolig alltid vil ha null-verdier for gyldig-fra/til.
+Dette konkrete eksempelet er ikke publisert i Prod. ennå, så du vil foreløpig ikke finne det ved oppslag (kodene vil også avvike). Vi kan også nevne at gyldighetsinformasjonen trolig  trolig alltid vil ha null-verdier for gyldig-fra/til.
 
 ### Presisering
 Legg merke til at i LK06, gjenbrukte vi kodene til kompetansemålene som er gjenbrukt i ny versjon, mens i LK20 gjenbruker vi kun teksten i den nye revisjonen. Kompetansemålet får da en ny kode, men har et "gjenbruk-av"-attributt som peker bakover til det gjenbrukte kompetansemålet.
