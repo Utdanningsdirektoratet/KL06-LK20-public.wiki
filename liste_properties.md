@@ -187,6 +187,11 @@ For veiledning med SPARQL-spørringer, se <a href="https://github.com/Utdannings
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
     </tr>
     <tr>
+        <td>[[gjenbruk-av|property_gjenbruk-av]]</td>
+        <td>[[kompetansemaal_lk20|type_kompetansemaal_lk20]]</td>
+        <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
+    </tr>
+    <tr>
         <td>[[globalt-verb|property_globalt-verb]]</td>
         <td>[[verb_lk20|type_verb_lk20]]</td>
         <td><img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-logo-24.png" alt="json" width="24" height="24"> <img src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/json-ld-logo-24.png" alt="json-ld" width="24" height="24"></td>
