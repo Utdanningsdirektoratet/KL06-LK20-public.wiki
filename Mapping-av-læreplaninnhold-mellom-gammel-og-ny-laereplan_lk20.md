@@ -1,6 +1,6 @@
-> Denne siden er en del av siden [[Videreutvikling]]<br>
+> Denne siden var en del av siden [[Videreutvikling]], men erstattes av [[GREPF-1649]]<br>
 > **Vår ref.:** GREPF-1180 (Epic)<br>
-> **Status:** Under arbeid<br>
+
 
 Når man lager en revisjon av en læreplan (av LK20-typen), kan det være at mye av innholdet skal videreføres. Vi har ikke etter innføringen av LK20, fagfornyelsen gjenbruk av kompetansemål, så for å hjelpe brukerne våre – spesielt innholdsleverandører som lager læremidler, men også lærere som lager egne opplegg – så bør vi hjelpe dem med å merke kompetanse som videreføres.
 Dette vil typisk være kompetansemål som har eksakt ordlyd som kompetansemål i forrige revisjon, eller om har svært lik ordlyd (fagansvarlig må være endelig dommer her).
