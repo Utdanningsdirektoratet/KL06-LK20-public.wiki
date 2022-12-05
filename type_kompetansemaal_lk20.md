@@ -72,6 +72,12 @@ Element (for læreplaner i LK20) som angir en delmengde av den kompetanse en ele
     <td>1</td>
 </tr>
 <tr>
+    <td>gjenbruk-av</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Referanseobjekt</a></td>
+    <td>Referanse til ett objekt (av typen [[kompetansemaal_lk20|type_kompetansemaal_lk20]]) for å angi hvilket kompetansemål dette er gjenbruk av etter en læreplanrevisjon (1:1 bakover mot forrige kompetansemål)</td>
+    <td>1</td>
+</tr>
+<tr>
     <td>id</td>
     <td>UUID</td>
     <td>Globalt unik identifikator for kompetansemålet</td>
