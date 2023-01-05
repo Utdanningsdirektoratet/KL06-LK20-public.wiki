@@ -1,13 +1,14 @@
 Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke direkte synlig for datakonsumentene, og handler om drift og effektivisering, samt bakenforliggende systemer for læreplanutvikling og administrasjon av øvrig kodeverk. Det skriver vi ikke så mye om her. Nedenfor lister vi opp det som kommer mer direkte til nytte for datakonsumentene våre (teksten i parentes antyder status).
 
 #### Kommende:
-- [[GREPF-1649]] Mapping av kompetansemål mellom gammelt og nytt kompetansemaal_lk20 ved revidering av laereplan_lk20
+- [[Modulstrukturerte læreplaner for voksne til KL06]] (i samarbeid med HK-Dir)
 - [[Ontologi/Terminologi med definisjoner]] (under fundering/planlegging. Fullt mulig vi går for [SKOS](https://data.norge.no/specification/skos-ap-no-begrep/))
 
 #### Ferdige:
+- [[GREPF-1649]] Mapping av kompetansemål mellom gammelt og nytt kompetansemaal_lk20 ved revidering av laereplan_lk20
 - [[Tidligere navn på utdanningsprogram, programområder og merknader (og evt. senere utvidelser/anvendelser)]]
 - [[URI-oppslag]]
 - [[Dump av json og json-ld]] (2021-10-06)
 
-
+> * Se også [[Versjoneringspolicy]] (med liste over tilgjengelige versjoner)<br>
 
