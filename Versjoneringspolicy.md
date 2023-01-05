@@ -5,5 +5,6 @@ Normalt vil gjeldende og forrige versjon være tilgjengelig for våre datakonsum
 For tiden er følgende versjoner tilgjengelig:
 * Gjeldende: v201906
 * Forrige: v201802
+* På overtid, men fortsatt tilgjengelig: v201604
 
 > **NB:** Dette må ikke forveksles med ulike versjoner av innholdet, f.eks. læreplaner. Den forrige norsk-læreplanen NOR1-05 erstattes av NOR01-06 (som er den gjeldende). Beskrivelsen over gjelder datastruktur for API og endepunkt, uavhengig av innholdet.
