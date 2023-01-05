@@ -16,7 +16,7 @@ I tillegg er du velkommen til å bruke [den åpne Slack-kanalen vår](https://jo
 ## Gjeldende versjon av Grep: v201906
 Denne versjonen inkluderer både de gamle læreplanene i LK06 og de nye som kom med LK20 (også kalt fagfornyelsen), samt øvrig kodeverk for både LK06 og LK20. For den forrige versjonen som kun har LK06-innhold, se [dokumentasjonen om v201802](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Om-forrige-versjon-(v201802)).
 
-> * [[Versjoneringspolicy]]<br>
+> * [[Versjoneringspolicy]] (med liste over tilgjengelige versjoner)<br>
 > * [[KL06, LK06 og LK20 – hva er greia???]]
 
 ## Et bra sted å starte
