@@ -10,4 +10,5 @@ Her finner du Utdanningsprogram, programområder, læreplaner og fag via ulike e
 - Brukermanual for alle tjenestene: [brukermanual](https://kl06-doc.gitbooks.io/kl06-public/)
 - Oversikt over SOAP-tjenesten, med beskrivelse av metoder og typer: https://data.udir.no/kl06/soap
 
-> **Husk at nye grep-typer som kom med Kunnskapsløftet 2020 (også kalt fagfornyelsen), ikke er med i v201802.**
+> * **Husk at nye grep-typer som kom med Kunnskapsløftet 2020 (også kalt fagfornyelsen), ikke er med i v201802.**
+> * Se også [[Versjonspolicy]] med liste over tilgjengelige versjoner av Grep
