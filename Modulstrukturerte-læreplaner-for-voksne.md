@@ -32,10 +32,10 @@ Når vi dykker ned i selve læreplanteksten kan kompetansemålsett for modulstru
 ### Modulstrukturering
 Vi har ikke opprettet en egen type for moduler. Hver modul identifisers gjennom læreplanens 'kompetansemaalsett_lk20'. Med andre ord er modul i kontekst av en læreplan for voksne et kompetansemålsett.
 
-Merk at kompetansemålsettets 'rekkefoelge' kun angir modulens rekkefølge i læreplandokumentet. Vi har en foreløpig plan for at hvis modulene skal tas i en bestemt rekkefølge, skal angis dette angis gjennom en 'bygger-paa'-referanse mellom kompetansemålsettene. Dette må vi teste litt ut internt før vi går for en endelig løsning.
+Merk at kompetansemålsettets 'rekkefoelge' kun angir modulens rekkefølge i læreplandokumentet. Vi har en foreløpig plan for at hvis modulene skal tas i en bestemt rekkefølge, skal dette angis gjennom en 'bygger-paa'-referanse mellom kompetansemålsettene. Dette må vi teste litt ut internt før vi går for en endelig løsning.
 
 ### Relasjon til vanlige LK20-planer
-Målet for disse læreplanene er å gi deltakerne den samme kompetansen som for de som tar et "vanlig" løp på den delen av læreplanen som gjør deltakerne klare til å ta fagprøve (NB: Ikke vitnemål, men kun fagprøve). Derfor – når læreplangruppene utformer læreplanene for voksne, henter de kompetansemål fra "kilde-læreplanen", og dette vil komme til uttrykk gjennom en 'hentet-fra'-relajon fra voksen-planens kompetansemål til det opprinnelige kompetansemålet. Dette er da en enveis relasjon på kompetansemålnivå.
+Målet for disse læreplanene er å gi deltakerne den samme kompetansen som for de som tar et "vanlig" løp på den delen av læreplanen som gjør deltakerne klare til å ta fagprøve (NB: Ikke vitnemål, men kun fagprøve). Derfor – når læreplangruppene utformer læreplanene for voksne, henter de kompetansemål fra "kilde-læreplanen", og dette vil komme til uttrykk gjennom en 'hentet-fra'-relasjon fra voksen-planens kompetansemål til det opprinnelige kompetansemålet. Dette er da en enveis relasjon på kompetansemålnivå.
 
 Disse relasjonene kan være nyttige ved utforming av hjelpe- og læremidler, for eksempel at deler av et læremiddel kan knyttes til flere læreplaner.
 
