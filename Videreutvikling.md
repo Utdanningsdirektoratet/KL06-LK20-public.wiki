@@ -6,6 +6,7 @@ Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke di
 
 #### Ferdige:
 - [[GREPF-1649]] Mapping av kompetansemål mellom gammelt og nytt kompetansemaal_lk20 ved revidering av laereplan_lk20
+- ~~[[Mapping av læreplaninnhold mellom gammel og ny laereplan_lk20]]~~ (erstattet av GREPF-1649 over)
 - [[Tidligere navn på utdanningsprogram, programområder og merknader (og evt. senere utvidelser/anvendelser)]]
 - [[URI-oppslag]]
 - [[Dump av json og json-ld]] (2021-10-06)
