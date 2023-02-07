@@ -1,5 +1,5 @@
 # Velkommen til Grep (_"KL06 med både LK06 og LK20"_)
->  <img align="left" width="150" src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/udir-logo_med_undertekst.png"><br>
+>  <img align="left" width="150" src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/udir-logo_med_undertekst_w150.png">
 > Denne wikien handler om Grep generelt, og Greps REST-API spesielt. Se også [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki)._
 >
 > _Grep er den nasjonale databasen for fag, læreplaner og opplæringstilbud i grunnopplæringen. Alle fastsatte læreplaner i Kunnskapsløftet legges inn i Grep. I tillegg finnes kodeverk og informasjon om fag i grunnskole og videregående opplæring (vgo), inkludert vurderingsordninger, samt fag- og vitnemålsmerknader til bruk i dokumentasjon av opplæringen._
