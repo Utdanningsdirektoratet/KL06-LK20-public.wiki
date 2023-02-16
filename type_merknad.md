@@ -95,7 +95,7 @@ Se liste over mulige <a href="https://data.udir.no/kl06/v201906/merknader">merkn
 <tr>
     <td><a href="dokumenttype">dokumenttype</a></td>
     <td>Objekt</td>
-    <td>Referanse til objekt (av typen [[dokumenttype|type_dokumenttype]]) for å angi om den enten er en "Fagmerknad" eller "Vitnemålsmerknad"</td>
+    <td>Referanse til objekt (av typen [[dokumenttype|type_dokumenttype]]) for å angi om merknaden enten gjelder dokumenttypen "kompetansebevis" eller "Vitnemål"</td>
     <td>1</td>
 </tr>
 <tr>
