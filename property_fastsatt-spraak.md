@@ -2,7 +2,7 @@
 
 # "fastsatt-spraak"
 
-### Definisjon, "fastsatt-spraak" | Definition, "determination-date"
+### Definisjon, "fastsatt-spraak" | Definition, "determination-language"
 -  @nob: "fastsatt-spraak": _Egenskap for "laereplan" og "laereplan_lk20" for å angi hvilket språk/målform læreplanen er fastsatt på_
 - @eng: "determination-date": _Attribute for "laereplan" and "laereplan_lk20" (curriculum) to specify the original language / language form for the curriculum_
 
