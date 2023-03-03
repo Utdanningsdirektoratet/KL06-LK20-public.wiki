@@ -2,7 +2,7 @@
 
 # "etter-aarstrinn"
 
-### Definisjon, "etter-aarstrinn" | Definition, "replaces-by"
+### Definisjon, "etter-aarstrinn" | Definition, "achieved-after-year-level"
 -  @nob: "etter-aarstrinn": _Egenskap for "kompetansemaalsett" for å angi etter hvilket årstrinn kompetansen skal være oppnådd_
 - @eng: "has-achieved-after-year-level": _Property for "kompetansemaalsett" (competence aim set), indicating by what year the learner will have aquired the competences described by the set_
 
