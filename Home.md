@@ -15,7 +15,7 @@ Vi har valgt å skille disse to siden de representerer to ganske forskjellige m�
 I tillegg er du velkommen til å bruke [den åpne Slack-kanalen vår](https://join.slack.com/t/data-udir-no-kl06/shared_invite/zt-6i746mfa-9UZ66SuquKrFYEvWvK~0Eg). Her kan du følge med på varslinger, samt stille spørsmål.
 
 ## Gjeldende versjon av Grep: v201906
-<img  align="left" width="100" src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/kontinuerlig_arbeid_hv_bg.png" /> Vi jobber kontinuerlig med videreutvikling og forbedre Grep. Den gjeldende versjonen inkluderer både de gamle læreplanene i LK06 og de nye som kom med LK20 (også kalt fagfornyelsen), samt øvrig kodeverk for både LK06 og LK20. For den forrige versjonen som kun har LK06-innhold, se [dokumentasjonen om v201802](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Om-forrige-versjon-(v201802)).
+<img  align="left" width="100" src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/kontinuerlig_arbeid_hv_bg.png" /> Vi jobber kontinuerlig med videreutvikling og å forbedre Grep. Den gjeldende versjonen inkluderer både de gamle læreplanene i LK06 og de nye som kom med LK20 (også kalt fagfornyelsen), samt øvrig kodeverk for både LK06 og LK20. For den forrige versjonen som kun har LK06-innhold, se [dokumentasjonen om v201802](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Om-forrige-versjon-(v201802)).
 
 Husk at versjoner av Grep ikke må forveksles med versjoner av innholdselementer, f.eks. versjoner av de ulike læreplanene.
 
