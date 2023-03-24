@@ -13,6 +13,9 @@ Målet er å lage en full oversikt, slik at
 
 Til nå har vi bare laget lista. Det som gjenstår, er å gå igjennom egenskap for egenskap og lage små oppslagssider for hver egenskap, og markere om egenskapen kan brukes i REST og/eller RDF.
 
+## Et alternativ til denne oversikten - prøv SPARQL
+I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med et utkast til ontologi for Grep. Her finner du blant annet oversikt over alle klasser og egenskaper, samt beskrivelse/definisjon av disse. Gå til https://sparql-beta-data.udir.no/sparql og velg repositoriet "Ontologi", etter at du har lest Greps SPARQL-wiki-artikkel [Ontologi for Grep](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Ontologi-for-Grep).
+
 <!--
 Her er spørringen vi har tatt som utgangspunkt:
  ```sparql
