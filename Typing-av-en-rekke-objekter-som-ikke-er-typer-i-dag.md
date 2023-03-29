@@ -1,6 +1,8 @@
 > Denne siden er en del av [[videreutvikling]]
 > 
 > [Se den samme saken, men tilpasset SPARQL-miljøet (RDF)](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/GraphDB-1.9.0)
+>
+> NB: Det kan forekomme endringer i detaljer fram til vi får en release-dato. Dette er ment som en skisse for det vi har planlagt for releasen.
 
 ---
 Releasen GREPF-nnnn (nummer ikke tildelt ennå) (dato ikke satt), inneholder følgende saker:<br>
