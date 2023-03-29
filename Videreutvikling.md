@@ -3,7 +3,7 @@ Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke di
 #### Kommende:
 - [[Typing av en rekke objekter som ikke er typer i dag]]
 - [[Modulstrukturerte læreplaner for voksne]] (i samarbeid med HK-Dir)
-- [[Ontologi/Terminologi med definisjoner]] (under fundering/planlegging. Fullt mulig vi går for [SKOS](https://data.norge.no/specification/skos-ap-no-begrep/))
+- [[Ontologi/Terminologi med definisjoner]] (under utprøving, [se artilkkel i SPARQL-wikien vår](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Ontologi-for-Grep). Det er også mulig vi også går for [SKOS](https://data.norge.no/specification/skos-ap-no-begrep/))
 
 #### Ferdige:
 - [[GREPF-1649]] Mapping av kompetansemål mellom gammelt og nytt kompetansemaal_lk20 ved revidering av laereplan_lk20
