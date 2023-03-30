@@ -45,6 +45,10 @@ Grep-type som brukes til gruppering av fag etter <a href="https://sokeresultat.u
     <td>Unik URL-basert lenke til detaljert informasjon om fagtypen</td>
     <td>1</td>
 </tr>
+<tr><td>uri</td>
+    <td>URI</td>
+    <td>Unik URL-basert identifikator for fagtypen</td>
+    <td>1</td>
 </tr>
 <tr><td>tittel</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
