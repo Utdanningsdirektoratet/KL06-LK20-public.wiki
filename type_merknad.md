@@ -14,6 +14,8 @@
 Fag- og vitnemålsmerknader som kan benyttes ved dokumentasjon av opplæringen, angitt i retningslinjer for føring av vitnemål og kompetansebevis fra Utdanningsdirektoratet.
 Se liste over mulige <a href="https://data.udir.no/kl06/v201906/merknader">merknader</a>.
 
+Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/merknader">json-array</a>.
+
 ###### Attributter, merkelapp
 
 <table>
