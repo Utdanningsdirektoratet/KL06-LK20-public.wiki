@@ -11,6 +11,8 @@
 ###### Beskrivelse 
 Fastsatt pakke av fag, med et gitt samlet årstimetall, og som tas under et utdanningsprogram.
 
+Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/programomraader">json-array</a>.
+
 ###### Attributter, programomraade
 
 <table>
