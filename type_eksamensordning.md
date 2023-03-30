@@ -31,6 +31,11 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/e
     <td>1</td>
 </tr>
 </tr>
+<tr><td>uri</td>
+    <td>URI</td>
+    <td>Unik URL-basert identifikator for eksamensordningen</td>
+    <td>1</td>
+</tr>
 <tr><td>url-data</td>
     <td>URI</td>
     <td>Unik URL-basert lenke til detaljert informasjon om eksamensordningen</td>
