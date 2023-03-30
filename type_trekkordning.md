@@ -36,6 +36,11 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/t
     <td>Unik URL-basert lenke til detaljert informasjon om trekkordningen</td>
     <td>1</td>
 </tr>
+<tr><td>uri</td>
+    <td>URI</td>
+    <td>Unik URL-basert identifikator for trekkordningen</td>
+    <td>1</td>
+</tr>
 </tr>
 <tr><td>tittel</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
