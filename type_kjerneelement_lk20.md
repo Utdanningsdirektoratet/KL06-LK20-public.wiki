@@ -11,6 +11,8 @@
 ###### Beskrivelse 
 Element som sammen med de andre i samme læreplan, uttrykker hva som er det viktigste i faget og hva elevene/lærlingene/praksiskandidatene må lære for å mestre og bruke faget (kan være kunnskapsområder, metoder, begreper, tenkemåter og uttrykksformer)
 
+Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/kjerneelementer-lk20">json-array</a>.
+
 ###### Attributter, kjerneelement_lk20
 
 <table>
