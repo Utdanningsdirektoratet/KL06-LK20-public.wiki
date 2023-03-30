@@ -1,8 +1,9 @@
 <a name="laereplan_lk20"></a>
 # Læreplan (LK20), attributter og tilhørende typer (og deres egenskaper) 
 
-###### Versjon: v201906
-###### Status for dette dokumentet: Under arbeid
+Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/laereplaner-lk20">json-array</a>.
+
+Se også: [laereplan](type_laereplan) (LK06)
 
 ## Innholdsfortegnelse
 1.	[Modeller](#modeller)  
