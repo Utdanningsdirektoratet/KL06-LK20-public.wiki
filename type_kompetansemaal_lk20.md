@@ -13,7 +13,7 @@ Element (for læreplaner i LK20) som angir en delmengde av den kompetanse en ele
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/kompetansemaal-lk20">json-array</a>.
 
-Se også: [kompetansemaal_lk20](type_kompetansemaal_lk20)
+Se også: [kompetansemaal](type_kompetansemaal)
 
 ###### Attributter, kompetansemaal
 
