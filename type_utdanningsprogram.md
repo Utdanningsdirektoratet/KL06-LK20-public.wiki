@@ -62,6 +62,12 @@ Utdanningsløp i videregående utdanning som fører fram til studie- og eller yr
     <td>1</td>
 </tr>
 <tr>
+    <td>tidligere-navn</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
+    <td>Referanse(r) til objekt(er) (av typen [[tidligere_navn|type_tidligere_navn]]) for å angi tidligere versjon av "tittel"</td>
+    <td>0..*</td>
+</tr>
+<tr>
     <td>sist-endret</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
     <td>Angir når det sist ble gjort endringer i datagrunnlaget til utdanningsprogrammet</td>
