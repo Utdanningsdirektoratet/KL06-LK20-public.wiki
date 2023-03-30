@@ -11,6 +11,8 @@
 ###### Beskrivelse 
 Strukturelt element for å angi hva en gruppe elever/lærlinger/praksiskandidater/deltakere på et gitt årstrinn skal undervises i.
 
+Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/opplaeringsfag">json-array</a>.
+
 ###### Attributter, opplaeringsfag
 
 <table>
