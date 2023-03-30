@@ -30,6 +30,10 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/f
     <td>Lokalt unik identifikator for fagområdet</td>
     <td>1</td>
 </tr>
+<tr><td>uri</td>
+    <td>URI</td>
+    <td>Unik URL-basert identifikator for fagområdet</td>
+    <td>1</td>
 </tr>
 <tr><td>url-data</td>
     <td>URI</td>
