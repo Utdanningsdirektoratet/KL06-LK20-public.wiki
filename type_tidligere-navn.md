@@ -10,8 +10,9 @@
 <a name="tidligere-navn"></a>
 # 1. tidligere-navn
 ###### Beskrivelse 
-Grep-type som bærer informasjon om tidligere tittel/navn/ordlyd på [[utdanningsprogram|type_utdanningsprogram]], [[programomraade|type_programomraade]] og [[merknad|type_merknad]], perionden den disse egenskapene gjaldt, samt referanse til objektene som gjelder i dag. <a href="https://data.udir.no/kl06/v201906/tidligere-navn/">Se liste over forekomster av tidligere-navn</a><br><br>
-Dette er en helt ny Grep-type, og foreløpig har vi bare <a href="https://data.udir.no/kl06/v201906/tidligere-navn/tidligere_navn_1">én forekomst</a>. Flere historiske navn er på vei fra "redaksjonelle krefter".
+Grep-type som bærer informasjon om tidligere tittel/navn/ordlyd på [[utdanningsprogram|type_utdanningsprogram]], [[programomraade|type_programomraade]] og [[merknad|type_merknad]], perionden den disse egenskapene gjaldt, samt referanse til objektene som gjelder i dag.
+
+Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/tidligere-navn">json-array</a>.
 
 ###### Attributter, tidligere-navn
 
