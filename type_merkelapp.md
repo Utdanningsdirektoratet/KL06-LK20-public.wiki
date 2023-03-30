@@ -7,6 +7,8 @@
 <!-- <br>&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
 -->
 
+Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/merkelapper">json-array</a>.
+
 <a name="merkelapp"></a>
 # 1. Merkelapp
 ###### Beskrivelse 
