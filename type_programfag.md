@@ -13,6 +13,8 @@ Delmengde av læreplan (LK06) for inndeling av det faglige innholdet i logiske b
 
 Merk at programfag kan ha underliggende hovedområder.
 
+Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/programfag">json-array</a>.
+
 ###### Attributter, programfag
 
 <table>
