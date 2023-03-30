@@ -11,6 +11,10 @@
 ###### Beskrivelse 
 Element som uttrykker den samlede kompetansen en elev, lærling eller lærekandidat skal ha etter endt opplæring på et gitt nivå/trinn i ett eller flere fag (etter Kunnskapsløftet LK06).
 
+Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/laereplaner">json-array</a>.
+
+Se også: [laereplan_lk20](type_laereplan_lk20)
+
 ###### Attributter, laereplan
 
 <table>
