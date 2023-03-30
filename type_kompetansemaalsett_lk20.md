@@ -8,6 +8,8 @@
 ###### Beskrivelse 
 Et sett med kompetansemål, som gjelder for et angitt trinn eller nivå etter Kunnskapsløftet LK20 (fagfornyelsen)).
 
+Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/kompetansemaalsett-lk20">json-array</a>.
+
 Se også [[kompetansemaalsett|type_kompetansemaalsett]] (LK06).
 
 ###### Attributter, kompetansemaalsett_lk20
