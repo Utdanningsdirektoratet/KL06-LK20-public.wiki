@@ -11,6 +11,8 @@
 ###### Beskrivelse 
 Tidsperiode som viser til et konkret skolesemester i et gitt skoleår, f.eks. vår 2022. <a href="https://data.udir.no/kl06/v201906/semester/">Se liste over forekomster av semester</a>.
 
+Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/semester">json-array</a>.
+
 ###### Attributter, semester
 
 <table>
