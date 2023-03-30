@@ -9,7 +9,10 @@
 <a name="ordforklaring_lk20"></a>
 # 1. ordforklaring_lk20
 ###### Beskrivelse 
-Grep-type som brukes til å forklare ord som forekommer i læreplanens tesktelementer. Disse forklaringene har ikke forskriftsstatus, men er en pedagogisk tekst, skrevet av læreplanforfatterne eller de som forvalter læreplanen.
+Grep-type som brukes til å forklare ord som forekommer i læreplanens tesktelementer. Disse forklaringene har ikke forskriftsstatus, men er en pedagogisk tekst, skrevet av læreplanforfatterne eller de som forvalter læreplanen.<br>
+Merk at dette er en ny type som ble innført til Kunnskapsløftet LK20, fagfornyelsen.
+
+Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/ordforklaringer-lk20">json-array</a>.
 
 ###### Attributter, ordforklaring_lk20
 
