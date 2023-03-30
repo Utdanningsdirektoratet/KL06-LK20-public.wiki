@@ -34,6 +34,22 @@ For å få fram alle dataene til en forekomst, må du følge/slå opp/traversere
     <th>URL til liste over forekomster av type (json-array)</th>
     <th>Ordlisteoppslag</th>
 </tr>
+<!-- Ny --> 
+<tr><td>[[eksamensordning|type_eksamensordning]]</td>
+    <td><a href="https://data.udir.no/kl06/v201906/eksamensordninger">eksamensordninger</a>
+    </td>
+    <td>
+    [[eksamensordninger]]
+    </td>
+</tr>
+<!-- Ny GraphDB 1.8.0 --> 
+<tr><td>[[trekkordning|type_trekkordning]] (ny 28.03.2023)</td>
+    <td><a href="https://data.udir.no/kl06/v201906/trekkordninger">trekkordninger</a>
+    </td>
+    <td>
+    [[trekkordning]]
+    </td>
+</tr>
 <tr><td>[[fagkategori|type_fagkategori]]</td>
     <td><a href="https://data.udir.no/kl06/v201906/fagkategorier">fagkategorier</a>
     </td>
@@ -195,6 +211,14 @@ For å få fram alle dataene til en forekomst, må du følge/slå opp/traversere
     [[språk]]
     </td>
 </tr>
+<!-- Ny GraphDB 1.7.0--> 
+<tr><td>[[spraaknivaa|type_spraaknivaa]] (ny 06.12.2022)</td>
+    <td><a href="https://data.udir.no/kl06/v201906/spraaknivaa">spraaknivaa</a>
+    </td>
+    <td>
+    [[spraaknivaa]]
+    </td>
+</tr>
 <tr>
     <td>[[status|type_status]]</td>
     <td><a href="https://data.udir.no/kl06/v201906/status">status</a></td>
@@ -207,6 +231,14 @@ For å få fram alle dataene til en forekomst, må du følge/slå opp/traversere
     <td><a href="https://data.udir.no/kl06/v201906/tidligere-navn">tidligere-navn</a></td>
     <td>
     [[tidligere navn]]
+    </td>
+</tr>
+<!-- Ny GraphDB 1.8.0 --> 
+<tr><td>[[trekkordning|type_trekkordning]] (ny 28.03.2023)</td>
+    <td><a href="https://data.udir.no/kl06/v201906/trekkordninger">trekkordninger</a>
+    </td>
+    <td>
+    [[trekkordning]]
     </td>
 </tr>
 <tr>
@@ -228,6 +260,14 @@ For å få fram alle dataene til en forekomst, må du følge/slå opp/traversere
     <td><a href="https://data.udir.no/kl06/v201906/verb-lk20">verb-lk20</a></td>
     <td>
     [[verb]]
+    </td>
+</tr>
+<!-- Ny GraphDB 1.8.0--> 
+<tr><td>[[vurderingsuttrykk|type_vurderingsuttrykk]] (ny 28.03.2023)</td>
+    <td><a href="https://data.udir.no/kl06/v201906/vurderingsuttrykk">vurderingsuttrykk</a>
+    </td>
+    <td>
+    [[vurderingsuttrykk]]
     </td>
 </tr>
 <tr>
