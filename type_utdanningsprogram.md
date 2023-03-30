@@ -9,7 +9,9 @@
 <a name="utdanningsprogram"></a>
 # 1. utdanningsprogram
 ###### Beskrivelse 
-Utdanningsløp i videregående utdanning som fører fram til studie- og eller yrkeskompetanse/fag- eller svennebrev jf. Rundskriv Udir-1-[et gitt årstall].
+Utdanningsløp i videregående utdanning som fører fram til studie- og eller yrkeskompetanse/fag- eller svennebrev jf. [Rundskriv Udir-1-[et gitt årstall]](https://sokeresultat.udir.no/?query=rundskriv+udir-1).
+
+Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/utdanningsprogram">json-array</a>.
 
 ###### Attributter, utdanningsprogram
 
