@@ -11,6 +11,8 @@
 ###### Beskrivelse 
 Et sett med kompetansemål, gruppert under hovedområder, som gjelder for et angitt sett med trinn eller nivå etter Kunnskapsløftet LK06.
 
+Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/kompetansemaalsett">json-array</a>.
+
 Se også [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]]
 
 ###### Attributter, kompetansemaalsett
