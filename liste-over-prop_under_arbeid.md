@@ -9,12 +9,19 @@ Tabellen er ordnet slik (fra venstre kolonne):
 * Label@no<br>Etikett for egenskapen på norsk
 * Label@en<br>Etikett for egenskapen på engelsk
 * Domain
-* Range
+* Range *
 * See also<br>Lenke til mer informasjon (for noen egenskaper)
 
+> *<br>
+> Prefikser for "Range" for DataProperties:
+> * xsd: www.w3.org/2001/XMLShema#
+> * rdf: www.w3.org/1999/02/22-rdf-schema# (husk at rdf:langString er definert som subProperty av xsd:string (kan dermed brukes om hverandre)<br>Vi skiller på disse her for å markere når en streng er språkversjonert eller ikke
+
+
+<!--
 ## Et alternativ til denne oversikten - prøv SPARQL
 I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med et utkast til ontologi for Grep. Her finner du blant annet oversikt over alle klasser og egenskaper, samt beskrivelse/definisjon av disse. Gå til https://sparql-beta-data.udir.no/sparql og velg repositoriet "Ontologi", etter at du har lest Greps SPARQL-wiki-artikkel [Ontologi for Grep](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Ontologi-for-Grep).
-
+-->
 
 
 ## DataProperties
@@ -96,7 +103,7 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **Defininsjon@no:**<br>Egenskap for "laereplan" for formålskapittelet i læreplanen
 * **Definition@en:**<br>Property for "laereplan" (curriculum) to hold the "formaal" (purpose) chapter of the curriculum
 * **Domain:** [[laereplan|type_laereplan]]
-* **Range:** 
+* **Range:** rdf:langString
 
 ### [[globalt-verb|http://psi.udir.no/ontologi/kl06/globalt-verb]]
 * **@no:** globalt verb
@@ -274,14 +281,6 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **Definition@en:**<br>Attribute for several types of elements to give a title not exceeding 30 characters, for reasons of printing on form, like diploma
 * **Domain:** [[fagkategori|type_fagkategori]], [[merknad|type_merknad]], [[fagtype|type_fagtype]], [[aarstrinn|type_aarstrinn]], [[spraaknivaa|type_spraaknivaa]], [[utdanningsprogram|type_utdanningsprogram]], [[semester|type_semester]], [[fagkode|type_fagkode]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[laereplan_lk20|type_laereplan_lk20]], [[opplaeringsfag|type_opplaeringsfag]], [[programomraade|type_programomraade]]
 * **Range:** rdf:langString
-
-### [[|http://psi.udir.no/ontologi/kl06/]]
-* **@no:** 
-* **@en:** 
-* **Defininsjon@no:**<br>
-* **Definition@en:**<br>
-* **Domain:** [[|type_]]
-* **Range:** 
 
 ### [[krav-om-vedlegg|http://psi.udir.no/ontologi/kl06/krav-om-vedlegg]]
 * **@no:** krav om vedlegg
@@ -1078,50 +1077,54 @@ Arrangement allowing the selection of a Vg2 course that normally requires a diff
 * **Domain:** [[programomraade|type_programomraade]]
 * **Range:** [[utdanningsprogram|type_utdanningsprogram]]
 
-### [[|http://psi.udir.no/ontologi/kl06/]]
-* **@no:** 
-* **@en:** 
-* **Defininsjon@no:**<br>
-* **Definition@en:**<br>
-* **Domain:** [[|type_]]
-* **Range:** [[|type_]]
+### [[vurderingsordning-eksamensform-paa-vitnemaalet-elev|http://psi.udir.no/ontologi/kl06/vurderingsordning-eksamensform-paa-vitnemaalet-elev]]
+* **@no:** Vurderingsordning - eksamensform på vitnemålet, elev
+* **@en:** examination-and-assesment - examination-form-to-certificate, pupil
+* **Defininsjon@no:**<br>Egenskap for fagkode for å angi hvilken eksamensform som skal påføres vitnemålet for elever
+* **Definition@en:**<br>Property for "fagkode" (subject code) to specify the examination form to be applied the certificate/testimony for pupils
+* **Domain:** [[fagkode|type_fagkode]]
+* **Range:** [[eksamensform|type_eksamensform]]
+
+### [[vurderingsordning-eksamensform-paa-vitnemaalet-privatist|http://psi.udir.no/ontologi/kl06/vurderingsordning-eksamensform-paa-vitnemaalet-privatist]]
+* **@no:** vurderingsordning - eksamensform på vitnemålet, privatist
+* **@en:** examination-and-assesment - examination-form-to-certificate, external candidates
+* **Defininsjon@no:**<br>Egenskap for fagkode (i vurderingsordning-objektet i REST) for å angi hvilken eksamensform som skal påføres vitnemålet for privatister
+* **Definition@en:**<br>Property for "fagkode" (subject code) and it's "vurderingsordning" (examination-and-assesment object in REST) to specify the examination form to be applied the certificate/testimony for external candidates
+* **Domain:** [[fagkode|type_fagkode]]
+* **Range:** [[eksamensform|type_eksamensform]]
+
+### [[vurderingsordning-type-eksamensordning-elev|http://psi.udir.no/ontologi/kl06/vurderingsordning-type-eksamensordning-elev]]
+* **@no:** vurderingsordning - type eksamensordning, elev
+* **@en:** examination-and-assesment - type-of-examination-arrangement, pupil
+* **Defininsjon@no:**<br>Egenskap for fagkode for å angi hvilken eksamensordning som gjelder for elever
+* **Definition@en:**<br>Property for "fagkode" (subject code) to specify what type of "ekamensordning" (examination arrangement) applicable to pupils/students
+* **Domain:** [[fagkode|type_fagkode]]
+* **Range:** [[eksamensordning|type_eksamensordning]]
+
+### [[vurderingsordning-type-eksamensordning-privatist|http://psi.udir.no/ontologi/kl06/vurderingsordning-type-eksamensordning-privatist]]
+* **@no:** vurderingsordning - type eksamensordning, privatist
+* **@en:** examination-and-assesment - type-of-examination-arrangement, external candidate
+* **Defininsjon@no:**<br>Egenskap for fagkode for å angi hvilken eksamensordning som gjelder for elever
+* **Definition@en:**<br>Property for "fagkode" (subject code) to specify what type of "ekamensordning" (examination arrangement) applicable to external candidates
+* **Domain:** [[fagkode|type_fagkode]]
+* **Range:** [[eksamensordning|type_eksamensordning]]
+
+### [[vurderingsordning-vurderingsuttrykk-elev|http://psi.udir.no/ontologi/kl06/vurderingsordning-vurderingsuttrykk-elev]]
+* **@no:** vurderingsordning - vurderingsuttrykk, elev
+* **@en:** examination-and-assesment - expression-of-assessment, pupil
+* **Defininsjon@no:**<br>Egenskap for fagkode for å angi om det skal gis tallkarakterer eller om det skal benyttes andre uttrykk for vurderingen for elever
+* **Definition@en:**<br>Property for "fagkode" (subject code) to specify whether it should be given numerical grades or whether to use other expressions of assessment for pupils/students
+* **Domain:** [[fagkode|type_fagkode]]
+* **Range:** [[vurderingsuttrykk|type_vurderingsuttrykk]]
 
 ### [[|http://psi.udir.no/ontologi/kl06/]]
-* **@no:** 
-* **@en:** 
-* **Defininsjon@no:**<br>
-* **Definition@en:**<br>
-* **Domain:** [[|type_]]
-* **Range:** [[|type_]]
+* **@no:** vurderingsordning-vurderingsuttrykk-privatist
+* **@en:** examination-and-assesment - expression-of-assessment, external candidate
+* **Defininsjon@no:**<br>Egenskap for fagkode for å angi om det skal gis tallkarakterer eller om det skal benyttes andre uttrykk for vurderingen for privatister
+* **Definition@en:**<br>Property for "fagkode" (subject code) to specify whether it should be given numerical grades or whether to use other expressions of assessment for external candidates
+* **Domain:** [[fagkode|type_fagkode]]
+* **Range:** [[vurderingsuttrykk|type_vurderingsuttrykk]]
 
-### [[|http://psi.udir.no/ontologi/kl06/]]
-* **@no:** 
-* **@en:** 
-* **Defininsjon@no:**<br>
-* **Definition@en:**<br>
-* **Domain:** [[|type_]]
-* **Range:** [[|type_]]
 
-### [[|http://psi.udir.no/ontologi/kl06/]]
-* **@no:** 
-* **@en:** 
-* **Defininsjon@no:**<br>
-* **Definition@en:**<br>
-* **Domain:** [[|type_]]
-* **Range:** [[|type_]]
 
-### [[|http://psi.udir.no/ontologi/kl06/]]
-* **@no:** 
-* **@en:** 
-* **Defininsjon@no:**<br>
-* **Definition@en:**<br>
-* **Domain:** [[|type_]]
-* **Range:** [[|type_]]
 
-### [[|http://psi.udir.no/ontologi/kl06/]]
-* **@no:** 
-* **@en:** 
-* **Defininsjon@no:**<br>
-* **Definition@en:**<br>
-* **Domain:** [[|type_]]
-* **Range:** [[|type_]]
