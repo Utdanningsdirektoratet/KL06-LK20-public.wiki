@@ -7,14 +7,14 @@
 <!-- <br>&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
 -->
 
-<a name="tidligere-navn"></a>
-# 1. tidligere-navn
+<a name="tidligere_navn"></a>
+# 1. tidligere_navn
 ###### Beskrivelse 
 Grep-type som bærer informasjon om tidligere tittel/navn/ordlyd på [[utdanningsprogram|type_utdanningsprogram]], [[programomraade|type_programomraade]] og [[merknad|type_merknad]], perionden den disse egenskapene gjaldt, samt referanse til objektene som gjelder i dag.
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/tidligere-navn">json-array</a>.
 
-###### Attributter, tidligere-navn
+###### Attributter, tidligere_navn
 
 <table>
 <tr><th>Attributt</th>
@@ -25,37 +25,37 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/t
 <tr>
     <td>id</td>
     <td>UUID</td>
-    <td>Globalt unik identifikator for tidligere-navn-elementet</td>
+    <td>Globalt unik identifikator for tidligere_navn-elementet</td>
     <td>1</td>
 </tr>
 <tr>
     <td>kode</td>
     <td>String</td>
-    <td>Lokalt unik identifikator for tidligere-navn-elementet</td>
+    <td>Lokalt unik identifikator for tidligere_navn-elementet</td>
     <td>1</td>
 </tr>
 <tr>
     <td>uri</td>
     <td>URI</td>
-    <td>Globalt unik URL-basert identifikator for tidligere-navn-elementet</td>
+    <td>Globalt unik URL-basert identifikator for tidligere_navn-elementet</td>
     <td>1</td>
 </tr>
 <tr>
     <td>url-data</td>
     <td>URI</td>
-    <td>Unik URL-basert lenke til detaljert informasjon om tidligere-navn-elementet</td>
+    <td>Unik URL-basert lenke til detaljert informasjon om tidligere_navn-elementet</td>
     <td>1</td>
 </tr>
 <tr>
     <td>tittel</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
-    <td>Tidligere-navn-elementets tittel</td>
+    <td>Tidligere_navn-elementets tittel</td>
     <td>1..*</td>
 </tr>
 <tr>
     <td>grep-type</td>
     <td>URI</td>
-    <td>Angir typen til "tidligere-navn"</td>
+    <td>Angir typen til "tidligere_navn"</td>
     <td>1</td>
 </tr>
 <tr>
@@ -65,7 +65,7 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/t
     <td>1</td>
 </tr>
 <tr>
-    <td>sist-endret</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td><td>Angir når det sist ble gjort endringer i datagrunnlaget til tidligere-navn-elementet</td>
+    <td>sist-endret</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td><td>Angir når det sist ble gjort endringer i datagrunnlaget til tidligere_navn-elementet</td>
     <td>1</td>
 </tr>
 <tr>
