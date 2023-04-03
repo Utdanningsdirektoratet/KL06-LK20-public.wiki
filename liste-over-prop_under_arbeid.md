@@ -372,7 +372,7 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **@en:** last modified
 * **Defininsjon@no:**<br>Egenskap for flere typer elementer for å angi når det sist er endret
 * **Definition@en:**<br>Property for multiple types of element to specify when it was last modified
-* **Domain:** [[verb_lk20|type_verb_lk20]], [[tidligere_navn|type_tidligere_navn]], [[fagkode|type_fagkode]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[fagomraade|type_fagomraade]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[utdanningsprogram|type_utdanninsgprogram]], [[programomraade|type_programomraade]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[ordforklaring_lk20|type_ordforklaring_lk20]], [[opplaeringsfag|type_opplaeringsfag]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[merkelapp|type_merkelapp]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[laereplan|type_laereplan]], [[laereplan_lk20|type_laereplan_lk20]]
+* **Domain:** [[verb_lk20|type_verb_lk20]], [[tidligere_navn|type_tidligere_navn]], [[fagkode|type_fagkode]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[fagomraade|type_fagomraade]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[utdanningsprogram|type_utdanningsprogram]], [[programomraade|type_programomraade]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[ordforklaring_lk20|type_ordforklaring_lk20]], [[opplaeringsfag|type_opplaeringsfag]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[merkelapp|type_merkelapp]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[laereplan|type_laereplan]], [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** xsd:dateTime
 
 ### [[siste-eksamen|http://psi.udir.no/ontologi/kl06/siste-eksamen]]
@@ -396,7 +396,7 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **@en:** overall achievement-grades
 * **Defininsjon@no:**<br>Egenskap for fagkode for å angi om det gis standpunktvurdering
 * **Definition@en:**<br>Attribute for "fagkode" (subject code) to specify whether pupil or the apprentice will be given overall achievement grades
-* **Domain:** [[kompetansemaalsett_lk20|type_]]
+* **Domain:** [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]]
 * **Range:** xsd:langString
 
 ### [[struktur|http://psi.udir.no/ontologi/kl06/struktur]]
@@ -543,14 +543,6 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** xsd:anyURI
 
-### [[|http://psi.udir.no/ontologi/kl06/]]
-* **@no:** 
-* **@en:** 
-* **Defininsjon@no:**<br>
-* **Definition@en:**<br>
-* **Domain:** [[|type_]]
-* **Range:** 
-<!-- 
 ### [[yrkestittel|http://psi.udir.no/ontologi/kl06/yrkestittel]]
 * **@no:** yrkestittel
 * **@en:** professional title
@@ -558,4 +550,12 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **Definition@en:**<br>Attribute for "programomraade" (program area) to specify which "yrkestittel" (professional title) this causes
 * **Domain:** [[programomraade|type_programomraade]]
 * **Range:** rdf:langString
+<!-- 
+### [[|http://psi.udir.no/ontologi/kl06/]]
+* **@no:** 
+* **@en:** 
+* **Defininsjon@no:**<br>
+* **Definition@en:**<br>
+* **Domain:** [[|type_]]
+* **Range:** 
 -->
