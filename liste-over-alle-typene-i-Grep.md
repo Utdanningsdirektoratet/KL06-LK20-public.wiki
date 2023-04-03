@@ -227,8 +227,8 @@ For å få fram alle dataene til en forekomst, må du følge/slå opp/traversere
     </td>
 </tr>
 <tr>
-    <td>[[tidligere-navn|type_tidligere-navn]]</td>
-    <td><a href="https://data.udir.no/kl06/v201906/tidligere-navn">tidligere-navn</a></td>
+    <td>[[tidligere_navn|type_tidligere_navn]]</td>
+    <td><a href="https://data.udir.no/kl06/v201906/tidligere_navn">tidligere_navn</a></td>
     <td>
     [[tidligere navn]]
     </td>
