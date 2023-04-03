@@ -1,21 +1,24 @@
 > Se også [[liste-over-alle-typene-i-Grep]] (side under arbeid)
 # Liste over alle egenskaper (properties) i Grep
-Nedenfor har vi listet opp alle egenskapene som brukes av typene/klassene i Greps datamodell. Vær oppmerksom på at vi i tabellen nedenfor har skilt mellom "object properties" og "data properties", slik de vil sorteres når vi implementerer en ontologi for Grep. Dette skillet kan forklares slik:
+Nedenfor har vi listet opp alle egenskapene som brukes av typene/klassene i Greps datamodell. Vær oppmerksom på at vi i lsita nedenfor har skilt mellom "object properties" og "data properties", slik de vil sorteres når vi implementerer en ontologi (owl) for Grep. Dette skillet kan forklares slik:
 * DataProperty:<br>Egenskap som har en datatype som "range"
 * ObjectProperty:<br>Egenskap som har ett eller flere objekter i datamodellen som "range"
 
-Tabellen er ordnet slik (fra venstre kolonne):
+Lista nedenfor er ordnet slik:
 * Egenskap (med uri)
-* Label@no<br>Etikett for egenskapen på norsk
-* Label@en<br>Etikett for egenskapen på engelsk
-* Domain
-* Range *
-* See also<br>Lenke til mer informasjon (for noen egenskaper)
+* Label@no: _Etikett for egenskapen på norsk_
+* Label@en: _Etikett for egenskapen på engelsk_
+* Definisjon@no: _Definisjon for egenskapen på norsk_
+* Definition@en: _English definition of the property_
+* Domain: _Domene_
+* Range*: _Dataområde_
+* Se også/See also: _Lenke til mer informasjon eller til motsvarende type/klasse i noen tilfeller_
 
-> *<br>
-> Prefikser for "Range" for DataProperties:
+> * **Prefikser brukt for "Range" for DataProperties:**
 > * xsd: www.w3.org/2001/XMLShema#
-> * rdf: www.w3.org/1999/02/22-rdf-schema# (husk at rdf:langString er definert som subProperty av xsd:string (kan dermed brukes om hverandre)<br>Vi skiller på disse her for å markere når en streng er språkversjonert eller ikke
+> * rdf: www.w3.org/1999/02/22-rdf-schema#<br>
+>   * _rdf:langString er pr.def. definert som subProperty av xsd:string_
+>   * _Vi skiller på xsd:string og og rdf:langString i lista under for å gjøre det tydelig når en streng er språkversjonert eller ikke_
 
 
 <!--
@@ -23,6 +26,9 @@ Tabellen er ordnet slik (fra venstre kolonne):
 I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med et utkast til ontologi for Grep. Her finner du blant annet oversikt over alle klasser og egenskaper, samt beskrivelse/definisjon av disse. Gå til https://sparql-beta-data.udir.no/sparql og velg repositoriet "Ontologi", etter at du har lest Greps SPARQL-wiki-artikkel [Ontologi for Grep](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Ontologi-for-Grep).
 -->
 
+### Gå rett til
+* [[DataProperties|#dataproperties]]
+* [[ObjectProperties|#objectproperties]]
 
 ## DataProperties
 ### [[aarstimer|http://psi.udir.no/ontologi/kl06/aarstimer]]
