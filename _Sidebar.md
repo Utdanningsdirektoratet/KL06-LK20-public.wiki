@@ -3,7 +3,7 @@
 - [[Forsiden|https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/]] <!-- ([eng](engHome)) -->
 - [[Hva er nytt med v201906]]<br>- [[Om forrige versjon (v201802)]]
 - [[Videreutvikling]]
-- **[[API]]**<br>- [[REST (json)]]<br>- [[Swagger]]<br>- [[dump]]<br>- _[SPARQL-API](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#endepunkt-for-maskiner) i egen SPARQL-wiki (<a href="https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Samling-av-SPARQL-spørringer">inkl eksempler</a>)_
+- **[[API]]**<br>- [[REST (json)]]<br>- [[Swagger]]<br>- [[Dump]]<br>- _[SPARQL-API](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#endepunkt-for-maskiner) i egen SPARQL-wiki (<a href="https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Samling-av-SPARQL-spørringer">inkl eksempler</a>)_
 - Typer og egenskaper<br>- [[Liste over alle typene i Grep]] <!--([eng](engListe-over-alle-typene-i-Grep)) --><br>- [[Liste over properties/egenskaper i Grep|liste_properties]]
 - [[Mer i dybden]] (på utvalgte temaer)
 - [[Ofte stilte spørsmål]]
