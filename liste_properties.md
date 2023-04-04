@@ -16,7 +16,6 @@ Hver egenskap er beskrevet slik:
 * Range*: _Dataområde_
 * Se også/See also: _Lenke til mer informasjon eller til motsvarende type/klasse i noen tilfeller_
 
-Noen av lenkene i "Range" eller "Se også/See also" er [[røde|denne artikkelen er ikke laget ennå]]. Det handler da om artikler om typer som er under produksjon. Se artikkelen _[Typing av en rekke objekter som ikke er typer i dag](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Typing-av-en-rekke-objekter-som-ikke-er-typer-i-dag)_ for å lese mer om disse. Vi oppdaterer disse utover våren 2023.
 
 
 <!--
@@ -566,6 +565,10 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 ---
 <br><br>
 ## ObjectProperties
+
+> Noen av lenkene i "Range" eller "Se også/See also" er [[røde|denne artikkelen er ikke laget ennå]]. Det handler da om artikler om typer som er under produksjon. Se artikkelen _[Typing av en rekke objekter som ikke er typer i dag](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Typing-av-en-rekke-objekter-som-ikke-er-typer-i-dag)_ for å lese mer om disse. Vi oppdaterer disse utover våren 2023.
+
+
 ### [[benyttes-paa-aarstrinn|http://psi.udir.no/ontologi/kl06/benyttes-paa-aarstrinn]]
 * **@no:** benyttes på årstrinn
 * **@en:** taught in year levels
