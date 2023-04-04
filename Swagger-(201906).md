@@ -16,8 +16,17 @@ Se også [[liste-over-alle-typene-i-Grep]]
 _Skrive mer om {filter} og {format}_
 
 ## Lenke til Swagger-løsningen:
+* UI: https://data.udir.no/kl06/swagger/ui/index#/Rest
+* Definisjoner: 
+  * v201906: https://data.udir.no/swagger/docs/201906
+  * v201802: https://data.udir.no/swagger/docs/201802
+  * v201604: https://data.udir.no/swagger/docs/201604
+
+
+<!--
 - UI: https://data.udir.no/kl06/v201906/swagger/ui/index
 - Definisjoner: https://data.udir.no/kl06/201906/swagger
+-->
 
 ## GET-requests:
 > **Beskrivelse:**
