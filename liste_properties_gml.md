@@ -1,4 +1,4 @@
-> Denne siden er under oppbygging. Planen er å gi en oversikt over properties, felles for REST og RDF/SPARQL. Dokumentet kan inneholde mangler, og små redaksjonelle merknader (som "Todo:..." o.l.)
+> Denne siden er utgått, og er erstattet av [Liste over properties/egenskaper i Grep](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/liste_properties)
 >
 > Se også [[liste over alle typene i Grep|liste-over-alle-typene-i-Grep]]
 
