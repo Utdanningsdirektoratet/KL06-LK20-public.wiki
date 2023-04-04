@@ -1,4 +1,4 @@
-> Se også [[liste-over-alle-typene-i-Grep]]
+> Se også [[liste-over-alle-typene-i-Grep]]<br>
 > Denne siden erstatter [[liste_properties_gml]]
 
 # Liste over alle properties/egenskaper i Grep
