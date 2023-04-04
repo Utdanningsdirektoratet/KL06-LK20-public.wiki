@@ -1,5 +1,5 @@
 ![KL06](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/kl06_bg_246.png)
-* [[Forsiden|https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/]] ([eng](engHome))
+* [[Forsiden|https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/]] <!-- ([eng](engHome)) -->
 * [[Hva er nytt med v201906]]<br>- [[Om forrige versjon (v201802)]]
 * [[Videreutvikling]]
 * **[[API]]**<br>- [[REST (json)]]<br>- [[Swagger (201906)]]<br>- _[SPARQL-API](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#endepunkt-for-maskiner) (i egen SPARQL-wiki (<a href="https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Samling-av-SPARQL-spørringer">inkl eksempler</a>))_
