@@ -19,13 +19,6 @@ Hver egenskap er beskrevet slik:
 Noen av lenkene i "Range" eller "Se også/See also" er [[røde|denne artikkelen er ikke laget ennå]]. Det handler da om artikler om typer som er under produksjon. Se artikkelen _[Typing av en rekke objekter som ikke er typer i dag](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Typing-av-en-rekke-objekter-som-ikke-er-typer-i-dag)_ for å lese mer om disse. Vi oppdaterer disse utover våren 2023.
 
 
-<br><br>
-> * **Prefikser brukt for "Range" for DataProperties:**
-> * xsd: www.w3.org/2001/XMLShema#
-> * rdf: www.w3.org/1999/02/22-rdf-schema#<br>
->   * _rdf:langString er pr.def. definert som subProperty av xsd:string_
->   * _Vi skiller på xsd:string og og rdf:langString i lista under for å gjøre det tydelig når en streng er språkversjonert eller ikke_
-<br><br>
 <!--
 ## Et alternativ til denne oversikten - prøv SPARQL
 I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med et utkast til ontologi for Grep. Her finner du blant annet oversikt over alle klasser og egenskaper, samt beskrivelse/definisjon av disse. Gå til https://sparql-beta-data.udir.no/sparql og velg repositoriet "Ontologi", etter at du har lest Greps SPARQL-wiki-artikkel [Ontologi for Grep](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Ontologi-for-Grep).
@@ -39,6 +32,12 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 
 
 ## DataProperties
+> * **Prefikser brukt for "Range" for DataProperties:**
+> * xsd: www.w3.org/2001/XMLShema#
+> * rdf: www.w3.org/1999/02/22-rdf-schema#<br>
+>   * _rdf:langString er pr.def. definert som subProperty av xsd:string_
+>   * _Vi skiller på xsd:string og og rdf:langString i lista under for å gjøre det tydelig når en streng er språkversjonert eller ikke_
+
 ### [[aarstimer|http://psi.udir.no/ontologi/kl06/aarstimer]]
 * **@no:** årstimer
 * **@en:** school year hours
