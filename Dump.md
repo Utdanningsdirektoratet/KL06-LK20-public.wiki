@@ -7,4 +7,4 @@ Endepunktene:
 
 Endepunktene returnerer siste dump, koblet mot nattlig tanking. Tankingen er av erfaring ferdig rundt 00:30 hver natt, men hvis du henter fila etter ca 01:00, er du rimelig sikker på å få siste versjon.
 <br><br><br>
-> _Vi kan nevne at vi selv bruker jsonld.zip hver natt når vi oppdaterer SPARQL-endepunktet vårt ([se egen wiki](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/). Rutinen er at vi sletter hele graf-databasen, og importerer den ferske zip-fila hver natt._
+> _Vi kan nevne at vi selv bruker jsonld.zip hver natt når vi oppdaterer SPARQL-endepunktet vårt ([se egen wiki])(https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/). Rutinen er at vi sletter hele graf-databasen, og importerer den ferske zip-fila hver natt._
