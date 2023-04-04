@@ -27,8 +27,8 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 -->
 
 ### Gå rett til
-* [[DataProperties|#dataproperties]]
-* [[ObjectProperties|#objectproperties]]
+* [DataProperties](#dataproperties)
+* [ObjectProperties](#objectproperties)
 
 ## DataProperties
 ### [[aarstimer|http://psi.udir.no/ontologi/kl06/aarstimer]]
@@ -377,7 +377,7 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **@en:** last modified
 * **Defininsjon@no:**<br>Egenskap for flere typer elementer for å angi når det sist er endret
 * **Definition@en:**<br>Property for multiple types of element to specify when it was last modified
-* **Domain:** [[verb_lk20|type_verb_lk20]], [[tidligere-navn|type_tidligere-navn]], [[fagkode|type_fagkode]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[fagomraade|type_fagomraade]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[utdanningsprogram|type_utdanningsprogram]], [[programomraade|type_programomraade]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[ordforklaring_lk20|type_ordforklaring_lk20]], [[opplaeringsfag|type_opplaeringsfag]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[merkelapp|type_merkelapp]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[laereplan|type_laereplan]], [[laereplan_lk20|type_laereplan_lk20]]
+* **Domain:** [[verb_lk20|type_verb_lk20]], [[tidligere_navn|type_tidligere_navn]], [[fagkode|type_fagkode]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[fagomraade|type_fagomraade]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[utdanningsprogram|type_utdanningsprogram]], [[programomraade|type_programomraade]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[ordforklaring_lk20|type_ordforklaring_lk20]], [[opplaeringsfag|type_opplaeringsfag]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[merkelapp|type_merkelapp]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[laereplan|type_laereplan]], [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** xsd:dateTime
 
 ### [[siste-eksamen|http://psi.udir.no/ontologi/kl06/siste-eksamen]]
@@ -433,7 +433,7 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **@en:** 
 * **Defininsjon@no:**<br>Egenskap for flere typer elementer for å gi det en benevnelse eller et navn/etikett
 * **Definition@en:**<br>Attribute for several types of elements to give it a term or a name/label
-* **Domain:** [[kompetansemaalsett|type_kompetansemaalsett]], [[programomraade|type_programomraade]], [[laereplan|type_laereplan]], [[fagkategori|type_fagkategori]], [[fagtype|type_fagtype]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kompetansemaal|type_kompetansemaal]], [[karakter|type_karakter]], [[spraaknivaa|type_spraaknivaa]], [[opplaeringsfag|type_opplaeringsfag]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[merkelapp|type_merkelapp]], [[aarstrinn|type_aarstrinn]], [[tdiligere-navn|type_tidligere-navn]], [[hovedomraade|type_hovedomraade]], [[verb_lk20|type_verb_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[ordforklaring_lk20|type_ordforklaring_lk20]], [[fagomraade|type_fagomraade]], [[merknad|type_merknad]], [[spraak|type_spraak]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[utdanningsprogram|type_utdanningsprogram]], [[semester|type_semester]], [[laereplan_lk20|type_laereplan_lk20]], [[status|type_status]], [[fagkode|type_fagkode]], [[programfag|type_programfag]]
+* **Domain:** [[kompetansemaalsett|type_kompetansemaalsett]], [[programomraade|type_programomraade]], [[laereplan|type_laereplan]], [[fagkategori|type_fagkategori]], [[fagtype|type_fagtype]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kompetansemaal|type_kompetansemaal]], [[karakter|type_karakter]], [[spraaknivaa|type_spraaknivaa]], [[opplaeringsfag|type_opplaeringsfag]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[merkelapp|type_merkelapp]], [[aarstrinn|type_aarstrinn]], [[tdiligere_navn|type_tidligere_navn]], [[hovedomraade|type_hovedomraade]], [[verb_lk20|type_verb_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[ordforklaring_lk20|type_ordforklaring_lk20]], [[fagomraade|type_fagomraade]], [[merknad|type_merknad]], [[spraak|type_spraak]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[utdanningsprogram|type_utdanningsprogram]], [[semester|type_semester]], [[laereplan_lk20|type_laereplan_lk20]], [[status|type_status]], [[fagkode|type_fagkode]], [[programfag|type_programfag]]
 * **Range:** rdf:langString
 
 ### [[underveisvurdering|http://psi.udir.no/ontologi/kl06/underveisvurdering]]
@@ -603,8 +603,8 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **Defininsjon@no:**<br>Egenskap for merknad for å angi om den gjelder for enten “Vitnemål” eller “Kompetansebevis”
 * **Definition@en:**<br>Property for notice ("merknad") to specify whether it applies to either "diploma" or "certificate of competence/vocational training certificate"
 * **Domain:** [[merknad|type_merknad]]
-* **Range:** [[dokumenttype|type_]]
-* **Se også/see also** [[dokumenttype som type/document type as a class|type_dokumenttype]]
+* **Range:** [[dokumenttype|type_dokumenttype]]
+* **Se også/see also** [[dokumenttype|type_dokumenttype]] som type / as a Class
 
 ### [[erstatter|http://psi.udir.no/ontologi/kl06/erstatter]]
 * **@no:** erstatter
