@@ -14,7 +14,7 @@ Lista nedenfor er ordnet slik:
 * Range*: _Dataområde_
 * Se også/See also: _Lenke til mer informasjon eller til motsvarende type/klasse i noen tilfeller_
 
-Noen av lenkene i "Range" eller "Se også/See also" er [[røde|denne artikkelen er ikke laget ennå]]. Det handler da om artikler om typer som er på vei, og som er under produksjon. Vi oppdaterer disse utover våren 2023. Se artikkelen _[Typing av en rekke objekter som ikke er typer i dag](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Typing-av-en-rekke-objekter-som-ikke-er-typer-i-dag)._
+Noen av lenkene i "Range" eller "Se også/See also" er [[røde|denne artikkelen er ikke laget ennå]]. Det handler da om artikler om typer som er under produksjon. Se artikkelen _[Typing av en rekke objekter som ikke er typer i dag](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Typing-av-en-rekke-objekter-som-ikke-er-typer-i-dag)_ for å lese mer om disse. Vi oppdaterer disse utover våren 2023.
 
 > * **Prefikser brukt for "Range" for DataProperties:**
 > * xsd: www.w3.org/2001/XMLShema#
