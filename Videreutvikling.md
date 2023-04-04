@@ -1,14 +1,13 @@
 Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke direkte synlig for datakonsumentene, og handler om drift og effektivisering, samt bakenforliggende systemer for læreplanutvikling og administrasjon av øvrig kodeverk. Det skriver vi ikke så mye om her. Nedenfor lister vi opp det som kommer mer direkte til nytte for datakonsumentene våre.
 
-> _"GREPF-nnnn"_ nedenfor kan ses på som "vår referanse"
-
 # Prosjekter vi jobber med:
 ## Større Epics
 - [[Modulstrukturerte læreplaner for voksne]] (i samarbeid med HK-Dir)
 - Ontologi/Terminologi med definisjoner (under utprøving, [se artilkkel i SPARQL-wikien vår](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Ontologi-for-Grep). Det er også mulig vi også går for [SKOS](https://data.norge.no/specification/skos-ap-no-begrep/))
 
 ## Endringslogg
-(Synkende rekkefølge)
+> _"GREPF-nnnn"_ nedenfor kan ses på som "vår referanse"
+
 - 📅 GREPF-1945 (dato ikke satt) [[Typing av en rekke objekter som ikke er typer i dag]]
 - 📅 [[GREPF-1939]] (dato ikke satt) Ny kobling mellom fagkoder: tilleggseksamen-ikke-normalt-loep (kun v201906)
 - ✔️ [[GREPF-1649]] (2022-10-04) Mapping av kompetansemål mellom gammelt og nytt kompetansemaal_lk20 ved revidering av laereplan_lk20
