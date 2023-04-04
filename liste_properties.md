@@ -1,11 +1,12 @@
-> Se også [[liste-over-alle-typene-i-Grep]] (side under arbeid)
+> Se også [[liste-over-alle-typene-i-Grep]]
+> Denne siden erstatter [[liste_properties_gml]]
 
 # Liste over alle properties/egenskaper i Grep
 Nedenfor har vi listet opp alle egenskapene som brukes av typene/klassene i Greps datamodell. Vær oppmerksom på at vi i lsita nedenfor har skilt mellom "object properties" og "data properties", slik de vil sorteres når vi implementerer en ontologi (owl) for Grep. Dette skillet kan forklares slik:
 * DataProperty:<br>Egenskap som har en datatype som "range"
 * ObjectProperty:<br>Egenskap som har ett eller flere objekter i datamodellen som "range"
 
-Lista nedenfor er ordnet slik:
+Hver egenskap er beskrevet slik:
 * Egenskap (med uri)
 * Label@no: _Etikett for egenskapen på norsk_
 * Label@en: _Etikett for egenskapen på engelsk_
@@ -17,12 +18,6 @@ Lista nedenfor er ordnet slik:
 
 Noen av lenkene i "Range" eller "Se også/See also" er [[røde|denne artikkelen er ikke laget ennå]]. Det handler da om artikler om typer som er under produksjon. Se artikkelen _[Typing av en rekke objekter som ikke er typer i dag](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Typing-av-en-rekke-objekter-som-ikke-er-typer-i-dag)_ for å lese mer om disse. Vi oppdaterer disse utover våren 2023.
 
-> * **Prefikser brukt for "Range" for DataProperties:**
-> * xsd: www.w3.org/2001/XMLShema#
-> * rdf: www.w3.org/1999/02/22-rdf-schema#<br>
->   * _rdf:langString er pr.def. definert som subProperty av xsd:string_
->   * _Vi skiller på xsd:string og og rdf:langString i lista under for å gjøre det tydelig når en streng er språkversjonert eller ikke_
-
 
 <!--
 ## Et alternativ til denne oversikten - prøv SPARQL
@@ -32,6 +27,15 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 ### Gå rett til
 * [DataProperties](#dataproperties)
 * [ObjectProperties](#objectproperties)
+
+<br><br>
+> * **Prefikser brukt for "Range" for DataProperties:**
+> * xsd: www.w3.org/2001/XMLShema#
+> * rdf: www.w3.org/1999/02/22-rdf-schema#<br>
+>   * _rdf:langString er pr.def. definert som subProperty av xsd:string_
+>   * _Vi skiller på xsd:string og og rdf:langString i lista under for å gjøre det tydelig når en streng er språkversjonert eller ikke_
+<br><br>
+
 
 ## DataProperties
 ### [[aarstimer|http://psi.udir.no/ontologi/kl06/aarstimer]]
