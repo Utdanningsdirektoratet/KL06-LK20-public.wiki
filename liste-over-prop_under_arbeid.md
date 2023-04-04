@@ -14,6 +14,8 @@ Lista nedenfor er ordnet slik:
 * Range*: _Dataområde_
 * Se også/See also: _Lenke til mer informasjon eller til motsvarende type/klasse i noen tilfeller_
 
+Noen av lenkene i "Range" eller "Se også/See also" er [[røde|denne artikkelen er ikke laget ennå]]. Det handler da om artikler om typer som er på vei, og som er under produksjon. Vi oppdaterer disse utover våren 2023. Se artikkelen _[Typing av en rekke objekter som ikke er typer i dag](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Typing-av-en-rekke-objekter-som-ikke-er-typer-i-dag)._
+
 > * **Prefikser brukt for "Range" for DataProperties:**
 > * xsd: www.w3.org/2001/XMLShema#
 > * rdf: www.w3.org/1999/02/22-rdf-schema#<br>
@@ -487,7 +489,7 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 ### [[vurderingsordning|http://psi.udir.no/ontologi/kl06/vurderingsordning]]
 * **@no:** vurderingsordning
 * **@en:** examination and assesment
-* **Defininsjon@no:**<br>Egenskap for læreplan (LK20) for vurderingsordnings-kapittelet (enkel HTML-streng). Se også egenskapen "vurderingsordninger-kapittel"
+* **Defininsjon@no:**<br>Egenskap for læreplan (LK20) for vurderingsordnings-kapittelet (enkel HTML-streng). Se også egenskapen "[vurderingsordninger-kapittel](#vurderingsordninger-kapittel)"
 * **Definition@en:**<br>Property for curriculum (LK20) to hold the examination-and-assesment chapter (simpel HTML-string). See also the property "vurderingsordninger-kapittel"
 * **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** rdf:langString
@@ -645,7 +647,7 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **Definition@en:**<br>
 * **Domain:** [[fagomraade|type_fagomraade]]
 * **Range:** [[fagkategori|type_fagkategori]]
-* **Se også|See also:** [[fagkategori som type/fagkategori as a class|type_fagkategori]]
+* **Se også|See also:** [[fagkategori|type_fagkategori]] som type / as a Class
 
 ### [[fagkode-referanser|http://psi.udir.no/ontologi/kl06/fagkode-referanser]]
 * **@no:** fagkodereferanse(r)
@@ -750,7 +752,7 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **Definition@en:**<br>A set of competence aims, grouped under the main areas, applies to a specified set of steps or levels
 * **Domain:** [[laereplan|type_laereplan]], [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** [[kompetansemaalsett|type_kompetansemaalsett]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]]
-* **Se også|See also:** [[kompetansemålsett som type/competence ain set as a class|type_kompetansemaalsett]]
+* **Se også|See also:** [[kompetansemålsett|type_kompetansemaalsett]] som type / as a Class
 
 ### [[laereplan-referanse|http://psi.udir.no/ontologi/kl06/laereplan-referanse]]
 * **@no:** læreplan-referanse
@@ -771,7 +773,7 @@ Cross-area specialization, Cross-discipline:<br>
 Arrangement allowing the selection of a Vg2 course that normally requires a different Vg1 course than a pupil has completed, or the selection of a Vg3 course or an apprenticeship that normally requires a different Vg2 than the pupil has completed.
 * **Domain:** [[programomraade|type_programomraade]]
 * **Range:** [[programomraade|type_programomraade]]
-* **Se også|See also:** [[Kryssløp|_type_kryssloep]]
+* **Se også/See also:** [[loepstype|_type_loepstype]] som type / as a Class
 
 ### [[merkelapper|http://psi.udir.no/ontologi/kl06/merkelapper]]
 * **@no:** merkelapper
@@ -836,7 +838,7 @@ Arrangement allowing the selection of a Vg2 course that normally requires a diff
 * **Definition@en:**<br>Structural element to define what a group of learners at a given grade should be taught
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** [[opplaeringsfag|type_opplaeringsfag]]
-* **Se også|See also:** [[opplaeringsfag som type/opplaeringsfag as a class|type_opplaeringsfag]]
+* **Se også|See also:** [[opplaeringsfag|type_opplaeringsfag]] som type / as a Class
 
 ### [[opplaeringsnivaa|http://psi.udir.no/ontologi/kl06/opplaeringsnivaa]]
 * **@no:** opplæringsnivå
@@ -944,7 +946,7 @@ Arrangement allowing the selection of a Vg2 course that normally requires a diff
 * **@en:** status
 * **Defininsjon@no:**<br>Flagg som angir om elementet det opptrer i er “Publisert” (del av gjeldende tilbud), eller “Utgått” (ikke lenger tilbudt)
 * **Definition@en:**<br>Flag indicating whether the item is "Publisert" ("Published" i.e. part of current offers), or "Utgått" ("Expired" i.e. no longer offered)
-* **Domain:** [[kjerneelement_lk20|type_kjerneelement_lk20]], [[fagtype|type_fagtype]], [[fagomraade|type_fagomraade]], [[semester|type_]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[tidligere_navn|type_tidligere_navn]], [[verb_lk20|type_verb_lk20]], [[merknad|type_merknad]], [[opplaeringsnivaa|type_opplaeringsnivaa]], [[kompetansemaal|type_kompetansemaal]], [[ordforklaring_lk20|type_ordforklaring_lk20]], [[laereplan_lk20|type_laereplan_lk20]], [[utdanningsprogram|type_utdanningsprogram]], [[spraak|type_spraak]], [[laereplan|type_laereplan]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[fagkategori|type_fagkategori]], [[opplaeringsfag|type_opplaeringsfag]], [[aarstrinn|type_aarstrinn]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[programomraade|type_programomraade]], [[spraaknivaa|type_spraaknivaa]], [[fagkode|type_fagkode]]
+* **Domain:** [[kjerneelement_lk20|type_kjerneelement_lk20]], [[fagtype|type_fagtype]], [[fagomraade|type_fagomraade]], [[semester|type_semester]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[tidligere_navn|type_tidligere_navn]], [[verb_lk20|type_verb_lk20]], [[merknad|type_merknad]], [[opplaeringsnivaa|type_opplaeringsnivaa]], [[kompetansemaal|type_kompetansemaal]], [[ordforklaring_lk20|type_ordforklaring_lk20]], [[laereplan_lk20|type_laereplan_lk20]], [[utdanningsprogram|type_utdanningsprogram]], [[spraak|type_spraak]], [[laereplan|type_laereplan]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[fagkategori|type_fagkategori]], [[opplaeringsfag|type_opplaeringsfag]], [[aarstrinn|type_aarstrinn]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[programomraade|type_programomraade]], [[spraaknivaa|type_spraaknivaa]], [[fagkode|type_fagkode]]
 * **Range:** [[status|type_status]]
 
 ### [[tidligere-navn|http://psi.udir.no/ontologi/kl06/tidligere-navn]]
