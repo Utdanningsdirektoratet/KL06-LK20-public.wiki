@@ -1,5 +1,6 @@
 > Se også [[liste-over-alle-typene-i-Grep]] (side under arbeid)
-# Liste over alle egenskaper (properties) i Grep
+
+# Liste over alle properties/egenskaper i Grep
 Nedenfor har vi listet opp alle egenskapene som brukes av typene/klassene i Greps datamodell. Vær oppmerksom på at vi i lsita nedenfor har skilt mellom "object properties" og "data properties", slik de vil sorteres når vi implementerer en ontologi (owl) for Grep. Dette skillet kan forklares slik:
 * DataProperty:<br>Egenskap som har en datatype som "range"
 * ObjectProperty:<br>Egenskap som har ett eller flere objekter i datamodellen som "range"
