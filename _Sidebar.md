@@ -4,8 +4,7 @@
 - [[Hva er nytt med v201906]]<br>- [[Om forrige versjon (v201802)]]
 - [[Videreutvikling]]
 - **[[API]]**<br>- [[REST (json)]]<br>- [[Swagger]]<br>- _[SPARQL-API](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#endepunkt-for-maskiner) (i egen SPARQL-wiki (<a href="https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Samling-av-SPARQL-spørringer">inkl eksempler</a>))_
-- [[Liste over alle typene i Grep]] <!--([eng](engListe-over-alle-typene-i-Grep)) -->
-- [[Liste over properties/egenskaper i Grep|liste_properties]]
+- Typer og egenskaper<br>- [[Liste over alle typene i Grep]] <!--([eng](engListe-over-alle-typene-i-Grep)) --><br>- [[Liste over properties/egenskaper i Grep|liste_properties]]
 - [[Mer i dybden]] (på utvalgte temaer)
 - [[Ofte stilte spørsmål]]
 - [[Ordliste]]
