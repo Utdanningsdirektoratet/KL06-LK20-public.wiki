@@ -32,6 +32,7 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 
 
 ## DataProperties
+
 > * **Prefikser brukt for "Range" for DataProperties:**
 > * xsd: www.w3.org/2001/XMLShema#
 > * rdf: www.w3.org/1999/02/22-rdf-schema#<br>
