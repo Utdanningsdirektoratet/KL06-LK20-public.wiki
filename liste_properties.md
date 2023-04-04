@@ -562,7 +562,8 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **Definition@en:**<br>Attribute for "programomraade" (program area) to specify which "yrkestittel" (professional title) this causes
 * **Domain:** [[programomraade|type_programomraade]]
 * **Range:** rdf:langString
----<br><br>
+---
+<br><br>
 ## ObjectProperties
 ### [[benyttes-paa-aarstrinn|http://psi.udir.no/ontologi/kl06/benyttes-paa-aarstrinn]]
 * **@no:** benyttes på årstrinn
