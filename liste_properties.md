@@ -16,12 +16,9 @@ Hver egenskap er beskrevet slik:
 * Range*: _Dataområde_
 * Se også/See also: _Lenke til mer informasjon eller til motsvarende type/klasse i noen tilfeller_
 
-
-
-<!--
 ## Et alternativ til denne oversikten - prøv SPARQL
-I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med et utkast til ontologi for Grep. Her finner du blant annet oversikt over alle klasser og egenskaper, samt beskrivelse/definisjon av disse. Gå til https://sparql-beta-data.udir.no/sparql og velg repositoriet "Ontologi", etter at du har lest Greps SPARQL-wiki-artikkel [Ontologi for Grep](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Ontologi-for-Grep).
--->
+I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med et utkast til ontologi for Grep. Her finner du blant annet oversikt over alle klasser og egenskaper, samt beskrivelse/definisjon av disse. [Se hvordan du får denne oversikten via SPARQL](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Ontologi-for-Grep#spørring-som-gir-full-oversikt-over-alle-owlobjectproperty-eller-owldatatypeproperty) (lenke til SPARQL-wikien).
+
 
 ### Gå rett til
 * [DataProperties](#dataproperties)
