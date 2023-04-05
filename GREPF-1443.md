@@ -2,7 +2,7 @@ Denne siden er en del av [[Videreutvikling]]
 > <strong>Vår referanse:</strong> GREPF-1443<br>
 > <strong>Status:</strong> Satt i produksjon 09.06.2022<br>
 
-
+# API for URI oppslag
 ## Brukerhistorie
 Når jeg åpner en uri fra et grep-element i KL06 (format: https://psi.udir.no/kl06/<kode> med et etterfølgende ".json"-extension eller gjør en HTTP GET request med header "accept": "application/json", så skal det komme respons i json-format på det som finnes av informasjon på løsningen for GREPF-1441 [[URI-oppslag]](https://jira.udir.no/browse/GREPF-1441)
 
