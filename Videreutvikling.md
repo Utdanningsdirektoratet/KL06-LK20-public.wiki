@@ -8,14 +8,14 @@ Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke di
 ## Endringslogg
 > _"GREPF-nnnn"_ nedenfor kan ses på som "vår referanse"
 
-- 📅 GREPF-1945 (dato ikke satt) [[Typing av en rekke objekter som ikke er typer i dag]]
+- 📅 [[GREPF-1945]] (dato ikke satt) [[Typing av en rekke objekter som ikke er typer i dag]]
 - 📅 [[GREPF-1939]] (dato ikke satt) Ny kobling mellom fagkoder: tilleggseksamen-ikke-normalt-loep (kun v201906)
 - ✔️ [[GREPF-1649]] (2022-10-04) Mapping av kompetansemål mellom gammelt og nytt kompetansemaal_lk20 ved revidering av laereplan_lk20
 - :x: ~~[[Mapping av læreplaninnhold mellom gammel og ny laereplan_lk20]]~~ (erstattet av GREPF-1649 over)
-- ✔️ GREPF-1443 (2022-06-09) [[API for URI-oppslag]]
-- ✔️ GREPF-1441 (2022-06-09) [[URI-oppslag]]
-- ✔️ GREPF-1234 (2022-04-06) [[Tidligere navn på utdanningsprogram, programområder og merknader (og evt. senere utvidelser/anvendelser)]]
-- ✔️ GREPF-1250 (2021-10-06) [[Dump av json og json-ld]]
+- ✔️ [[GREPF-1443]] (2022-06-09) API for URI-oppslag
+- ✔️ [[GREPF-1441]] (2022-06-09) URI-oppslag
+- ✔️ [[GREPF-1403]] (2022-01-17) Tidligere navn på utdanningsprogram, programområder og merknader (og evt. senere utvidelser/anvendelser)
+- ✔️ [[GREPF-1250]] (2021-10-06) Dump av json og json-ld
 
 <!-- 📅 -->
 <br><br><br>
