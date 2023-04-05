@@ -1,8 +1,7 @@
 > Denne siden er del av siden [[Videreutvikling]]<br>
 > **Sak:** Gjenbruksreferanse i kompetansemaal-lk20<br>
 > **Vår ref.:** GREPF-1649<br>
-> **Status:** Ferdigutviklet, men release-dato ikke satt<br>
-> Sist redigert 2022.12.05
+> **Status:** Ferdigutviklet 04.10.2022<br>
 
 # Gjenbruksreferanse i kompetansemaal-lk20 mellom ny og gammel læreplan ved revisjon
 ## Bakgrunn
