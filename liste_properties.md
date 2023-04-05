@@ -408,6 +408,8 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **Domain:** [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]]
 * **Range:** xsd:langString
 
+
+
 ### [[struktur|http://psi.udir.no/ontologi/kl06/struktur]]
 * **@no:** struktur-kapittel
 * **@en:** structure-chapter
@@ -496,7 +498,19 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** rdf:langString
 
+
+### vurderingsordning/halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO
+Denne egenskapen gjelder json. For json-ld/RDF-SPARQL, se [vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-elev](#vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-elev) og [vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-privatist](#vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-privatist)
+* **@no:** halvaarsvurdering 2, benyttes ved inntak til høyere trinn, VIGO
+* **@en:** half year-assessment 2, used for admission to higher level in upper scondary school, VIGO
+* **Defininsjon@no:**<br>Egenskap for vurderingsordning uten standpunktvurdering for å angi om halvårsvurdering benyttes ved inntak til høyere trinn i videregående skole (http://vigo.no)
+* **Definition@en:**<br>Property for "fagkode" (subject code) without "standpunktvurdering" (overall-achievement-grades) to indicate whether half-year assessment is used for admission to higher level in upper secondary school (http://vigo.no)
+* **Domain:** [[fagkode|type_fagkode]]
+* **Range:** xsd:boolean
+
+
 ### [[vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-elev|http://psi.udir.no/ontologi/kl06/vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-elev]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO](#vurderingsordninghalvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO)
 * **@no:** vurderingsordning - halvaarsvurdering 2, benyttes ved inntak til høyere trinn, VIGO, for elever
 * **@en:** examination-and-assesment - half year-assessment 2, used for admission to higher level in upper scondary school, VIGO, for pupils/students
 * **Defininsjon@no:**<br>Egenskap for vurderingsordning uten standpunktvurdering for å angi om halvårsvurdering benyttes ved inntak til høyere trinn i videregående skole (http://vigo.no)
@@ -505,6 +519,7 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **Range:** xsd:boolean
 
 ### [[vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-privatist|http://psi.udir.no/ontologi/kl06/vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-privatist]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO](#vurderingsordninghalvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO)
 * **@no:** vurderingsordning - halvaarsvurdering 2, benyttes ved inntak til høyere trinn, VIGO, for privatister
 * **@en:** examination-and-assesment - half year-assessment 2, used for admission to higher level in upper scondary school, VIGO, for pupils/students
 * **Defininsjon@no:**<br>Egenskap for vurderingsordning uten standpunktvurdering for å angi om halvårsvurdering benyttes ved inntak til høyere trinn i videregående skole (http://vigo.no), for elever
@@ -512,7 +527,17 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** xsd:boolean
 
+### vurderingsordning/standpunktvurdering
+Denne egenskapen gjelder egenskapen standpunktvurdering i json-objektet vurderingsordning for fagkoder. For json-ld/RDF-SPARQL. For json, se [vurderingsordning-standpunktvurdering-elev](#vurderingsordning-standpunktvurdering-elev) og [vurderingsordning-standpunktvurdering-privatist](#vurderingsordning-standpunktvurdering-privatist)
+* **@no:** standpunktvurdering
+* **@en:** overall achievement grade
+* **Defininsjon@no:**<br>Egenskap for fagkode for å angi om det gis standpunktvurdering
+* **Definition@en:**<br>Attribute for "fagkode" (subject code) to specify whether it will be given overall achievement grades
+* **Domain:** [[fagkode|type_fagkode]]
+* **Range:** xsd:boolean
+
 ### [[vurderingsordning-standpunktvurdering-elev|http://psi.udir.no/ontologi/kl06/vurderingsordning-standpunktvurdering-elev]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/standpunktvurdering](#vurderingsordning/standpunktvurdering)
 * **@no:** vurderingsordning, standpunktvurdering elev
 * **@en:** overall achievement grade, pupil
 * **Defininsjon@no:**<br>Egenskap for fagkode for å angi om det gis standpunktvurdering for elever
@@ -521,6 +546,7 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **Range:** xsd:boolean
 
 ### [[vurderingsordning-standpunktvurdering-privatist|http://psi.udir.no/ontologi/kl06/vurderingsordning-standpunktvurdering-privatist]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/standpunktvurdering](#vurderingsordningstandpunktvurdering)
 * **@no:** vurderingsordning, standpunktvurdering privatist
 * **@en:** overall achievement grade, apprentices
 * **Defininsjon@no:**<br>Egenskap for fagkode for å angi om det gis standpunktvurdering for privatister
@@ -528,7 +554,17 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** xsd:boolean
 
+### vurderingsordning/trekkordning
+Denne egenskapen gjelder egenskapen trekkordning i json-objektet vurderingsordning. For json-ld/RDF/SPARQL, se [vurderingsordning-trekkordning-elev](#vurderingsordning-trekkordning-elev) og [vurderingsordning-trekkordning-privatist](#vurderingsordning-trekkordning-privatist)
+* **@no:** vurderingsordning - trekkordning, elev
+* **@en:** examination-and-assesment - draw-system, pupil
+* **Defininsjon@no:**<br>Egenskap for fagkode, for å angi om faget er trekkfag eller om det er obligatorisk eksamen for elever
+* **Definition@en:**<br>Property for "fagkode" (subject code) to determine whether the subject is "trekkfag" (subject which examination you were drawn out in) or whether it is "obligatorsik" (mandatory) exam for pupils
+* **Domain:** [[fagkode|type_fagkode]]
+* **Range:** xsd:anyURI
+
 ### [[vurderingsordning-trekkordning-elev|http://psi.udir.no/ontologi/kl06/vurderingsordning-trekkordning-elev]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/trekkordning](#vurderingsordningtrekkordning)
 * **@no:** vurderingsordning - trekkordning, elev
 * **@en:** examination-and-assesment - draw-system, pupil
 * **Defininsjon@no:**<br>Egenskap for fagkode, for å angi om faget er trekkfag eller om det er obligatorisk eksamen for elever
@@ -537,6 +573,7 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **Range:** xsd:anyURI
 
 ### [[vurderingsordning-trekkordning-privatist|http://psi.udir.no/ontologi/kl06/vurderingsordning-trekkordning-privatist]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/trekkordning](#vurderingsordningtrekkordning)
 * **@no:** vurderingsordning - trekkordning, privatist
 * **@en:** examination-and-assesment - draw-system, external candidate
 * **Defininsjon@no:**<br>Egenskap for fagkode, for å angi om faget er trekkfag eller om det er obligatorisk eksamen for privatister
@@ -614,6 +651,7 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **Domain:** [[merknad|type_merknad]]
 * **Range:** [[dokumenttype|type_dokumenttype]]
 * **Se også/see also** [[dokumenttype|type_dokumenttype]] som type / as a Class
+
 
 ### [[erstatter|http://psi.udir.no/ontologi/kl06/erstatter]]
 * **@no:** erstatter
@@ -1092,7 +1130,18 @@ Arrangement allowing the selection of a Vg2 course that normally requires a diff
 * **Domain:** [[programomraade|type_programomraade]]
 * **Range:** [[utdanningsprogram|type_utdanningsprogram]]
 
+
+### vurderingsordning/eksamensform-paa-vitnemaalet
+Dette er en egenskap for json-objektet vurderingsordning for fagkoder. For json-ld/RDF-SPARQL, se [vurderingsordning-eksamensform-paa-vitnemaalet-elev](#vurderingsordning-eksamensform-paa-vitnemaalet-elev) og [vurderingsordning-eksamensform-paa-vitnemaalet-privatist](#vurderingsordning-eksamensform-paa-vitnemaalet-privatist)
+* **@no:** Vurderingsordning - eksamensform på vitnemålet
+* **@en:** examination-and-assesment - examination-form-to-certificate
+* **Defininsjon@no:**<br>Egenskap for fagkode for å angi hvilken eksamensform som skal påføres vitnemålet
+* **Definition@en:**<br>Property for "fagkode" (subject code) to specify the examination form to be applied the certificate/testimony
+* **Domain:** [[fagkode|type_fagkode]]
+* **Range:** [[eksamensform|type_eksamensform]]
+
 ### [[vurderingsordning-eksamensform-paa-vitnemaalet-elev|http://psi.udir.no/ontologi/kl06/vurderingsordning-eksamensform-paa-vitnemaalet-elev]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/eksamensform-paa-vitnemaalet](#vurderingsordningeksamensform-paa-vitnemaalet)
 * **@no:** Vurderingsordning - eksamensform på vitnemålet, elev
 * **@en:** examination-and-assesment - examination-form-to-certificate, pupil
 * **Defininsjon@no:**<br>Egenskap for fagkode for å angi hvilken eksamensform som skal påføres vitnemålet for elever
@@ -1101,6 +1150,7 @@ Arrangement allowing the selection of a Vg2 course that normally requires a diff
 * **Range:** [[eksamensform|type_eksamensform]]
 
 ### [[vurderingsordning-eksamensform-paa-vitnemaalet-privatist|http://psi.udir.no/ontologi/kl06/vurderingsordning-eksamensform-paa-vitnemaalet-privatist]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/eksamensform-paa-vitnemaalet](#vurderingsordningeksamensform-paa-vitnemaalet)
 * **@no:** vurderingsordning - eksamensform på vitnemålet, privatist
 * **@en:** examination-and-assesment - examination-form-to-certificate, external candidates
 * **Defininsjon@no:**<br>Egenskap for fagkode (i vurderingsordning-objektet i REST) for å angi hvilken eksamensform som skal påføres vitnemålet for privatister
@@ -1108,7 +1158,17 @@ Arrangement allowing the selection of a Vg2 course that normally requires a diff
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** [[eksamensform|type_eksamensform]]
 
+### vurderingsordning/type-eksamensordning
+Dette er en egenskap i json-objektet "vurderingsordning" for fagkoder. For json-ld/RDF-SPARQL, se [vurderingsordning-type-eksamensordning-elev](#vurderingsordning-type-eksamensordning-elev) og [vurderingsordning-type-eksamensordning-privatist](#vurderingsordning-type-eksamensordning-privatist)
+* **@no:** vurderingsordning - type eksamensordning
+* **@en:** examination-and-assesment - type-of-examination-arrangement
+* **Defininsjon@no:**<br>Egenskap for fagkode for å angi hvilken eksamensordning som gjelder
+* **Definition@en:**<br>Property for "fagkode" (subject code) to specify what type of "ekamensordning" (examination arrangement) applicable to the learners
+* **Domain:** [[fagkode|type_fagkode]]
+* **Range:** [[eksamensordning|type_eksamensordning]]
+
 ### [[vurderingsordning-type-eksamensordning-elev|http://psi.udir.no/ontologi/kl06/vurderingsordning-type-eksamensordning-elev]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning-type-eksamensordning-elev](#vurderingsordningtype-eksamensordning)
 * **@no:** vurderingsordning - type eksamensordning, elev
 * **@en:** examination-and-assesment - type-of-examination-arrangement, pupil
 * **Defininsjon@no:**<br>Egenskap for fagkode for å angi hvilken eksamensordning som gjelder for elever
@@ -1117,6 +1177,7 @@ Arrangement allowing the selection of a Vg2 course that normally requires a diff
 * **Range:** [[eksamensordning|type_eksamensordning]]
 
 ### [[vurderingsordning-type-eksamensordning-privatist|http://psi.udir.no/ontologi/kl06/vurderingsordning-type-eksamensordning-privatist]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/type-eksamensordning)(#vurderingsordningtype-eksamensordning)
 * **@no:** vurderingsordning - type eksamensordning, privatist
 * **@en:** examination-and-assesment - type-of-examination-arrangement, external candidate
 * **Defininsjon@no:**<br>Egenskap for fagkode for å angi hvilken eksamensordning som gjelder for elever
@@ -1124,7 +1185,17 @@ Arrangement allowing the selection of a Vg2 course that normally requires a diff
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** [[eksamensordning|type_eksamensordning]]
 
+### vurderingsordning/vurderingsuttrykk
+Dette er en egenskap for json-objektet vurderingsordning for fagkoder. For json-ld/RDF-SPARQL, se [vurderingsordning-vurderingsuttrykk-elev](#vurderingsordning-vurderingsuttrykk-elev) og [vurderingsordning-vurderingsuttrykk-privatist](#vurderingsordning-vurderingsuttrykk-privatist)
+* **@no:** vurderingsordning - vurderingsuttrykk
+* **@en:** examination-and-assesment - expression-of-assessment
+* **Defininsjon@no:**<br>Egenskap for fagkode for å angi om det skal gis tallkarakterer eller om det skal benyttes andre uttrykk for vurderingen
+* **Definition@en:**<br>Property for "fagkode" (subject code) to specify whether it should be given numerical grades or whether to use other expressions of assessment
+* **Domain:** [[fagkode|type_fagkode]]
+* **Range:** [[vurderingsuttrykk|type_vurderingsuttrykk]]
+
 ### [[vurderingsordning-vurderingsuttrykk-elev|http://psi.udir.no/ontologi/kl06/vurderingsordning-vurderingsuttrykk-elev]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL, for json, se [vurderingsordningvurderingsuttrykk](#vurderingsordning-vurderingsuttrykk)
 * **@no:** vurderingsordning - vurderingsuttrykk, elev
 * **@en:** examination-and-assesment - expression-of-assessment, pupil
 * **Defininsjon@no:**<br>Egenskap for fagkode for å angi om det skal gis tallkarakterer eller om det skal benyttes andre uttrykk for vurderingen for elever
@@ -1133,6 +1204,7 @@ Arrangement allowing the selection of a Vg2 course that normally requires a diff
 * **Range:** [[vurderingsuttrykk|type_vurderingsuttrykk]]
 
 ### [[vurderingsordning-vurderingsuttrykk-privatist|http://psi.udir.no/ontologi/kl06/vurderingsordning-vurderingsuttrykk-privatist]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL, for json, se [vurderingsordning/vurderingsuttrykk](#vurderingsordningvurderingsuttrykk)
 * **@no:** vurderingsordning – vurderingsuttrykk, privatist
 * **@en:** examination-and-assesment - expression-of-assessment, external candidate
 * **Defininsjon@no:**<br>Egenskap for fagkode for å angi om det skal gis tallkarakterer eller om det skal benyttes andre uttrykk for vurderingen for privatister
