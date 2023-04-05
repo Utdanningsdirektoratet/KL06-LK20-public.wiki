@@ -1,8 +1,9 @@
 Denne siden er en del av [[Videreutvikling]]
 > <strong>Vår referanse:</strong> GREPF-1403<br>
-> <strong>Status:</strong> Satt i produksjon, men mangler data (med unntak av ett utdanningsprogram)<br>
+> <strong>Status:</strong> Satt i produksjon 17.01.2022<br
 
-
+# Tidligere navn på utdanningsprogram, programområder og merknader 
+(og evt. senere utvidelser/anvendelser)
 ## Brukerhistorie
 Som ekstern bruker ønsker jeg å kunne slå opp i tidligere navn på elementer i Grep for å gjenfinne utdanningsprogram, programområder og merknader (fag- og vitnemålsmerknader) som har endret navn, men har beholdt kode.
 
