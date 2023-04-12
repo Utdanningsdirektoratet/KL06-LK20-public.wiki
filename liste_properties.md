@@ -118,7 +118,7 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 ### [[globalt-verb|http://psi.udir.no/ontologi/kl06/globalt-verb]]
 * **@no:** globalt verb
 * **@en:** global verb
-* **Defininsjon@no:**<br>Egenskap for "verb_lk20" for å angi om verbet kan være assosiert til alle verb i kompetansemål (LK20) – hvis ikke, at det kun er gjelder for til tilhørende kompetansemål
+* **Defininsjon@no:**<br>Egenskap for "verb_lk20" for å angi om verbet kan være assosiert til alle verb i kompetansemål (LK20) – hvis ikke, at det kun gjelder tilhørende kompetansemål
 * **Definition@en:**<br>Property for "verb_lk20" to indicate whether the verb can be associated with all verbs in competence aim (LK20) - if not, that it only applies to associated competence aim
 * **Domain:** [[verb_lk20|type_verb_lk20]]
 * **Range:** xsd:boolean
