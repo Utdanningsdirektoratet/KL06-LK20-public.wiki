@@ -6,7 +6,8 @@ Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke di
 - Ontologi/Terminologi med definisjoner (under utprøving, [se artilkkel i SPARQL-wikien vår](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Ontologi-for-Grep). Det er også mulig vi også går for [SKOS](https://data.norge.no/specification/skos-ap-no-begrep/))
 
 ## Endringslogg
-> _"GREPF-nnnn"_ nedenfor kan ses på som "vår referanse"
+> _"GREPF-nnnn"_ nedenfor kan ses på som "vår referanse"<br>
+> Fallende sortering
 
 - 📅 [[GREPF-1945]] (dato ikke satt) Typing av en rekke objekter som ikke er typer i dag
 - 📅 [[GREPF-1939]] (dato ikke satt) Ny kobling mellom fagkoder: tilleggseksamen-ikke-normalt-loep (kun v201906)
