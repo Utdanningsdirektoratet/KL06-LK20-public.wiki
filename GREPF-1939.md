@@ -1,7 +1,7 @@
 > Denne siden er en del av [[videreutvikling]]
 
 ---
-GREPF-1939 (dato ikke satt):<br>
+GREPF-1939 (2023-04-18):<br>
 
 # Ny kobling mellom fagkoder i KL06 (v201906)
 ## Bakgrunn
