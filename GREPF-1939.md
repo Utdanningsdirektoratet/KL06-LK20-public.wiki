@@ -1,4 +1,5 @@
-> Denne siden er en del av [[videreutvikling]]
+> Denne siden er en del av [[videreutvikling]]<br>
+> For SPARQL-versjon av denne saken, se [SPARQL-wikien vår](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/GREPF-1939)<br>
 
 ---
 GREPF-1939 (2023-04-18):<br>
