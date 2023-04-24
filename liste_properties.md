@@ -614,8 +614,8 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/tre
 ### [[benyttes-sammen-med|http://psi.udir.no/ontologi/kl06/benyttes-sammen-med]]
 * **@no:** benyttes sammen med
 * **@en:** used together with
-* **Defininsjon@no:**<br>Egenskap for fagkode som viser hvilke andre fagkoder som inngår i helhetsvurderingen av samme fag (der det er flere innenfor samme opplaeringsfag)
-* **Definition@en:**<br>Attribute for "fagkode" (subject code) that shows which other subject codes that are part of the overall assessment of the same subject (where there are several within the same "opplaeringsfag" (teaching subject))
+* **Defininsjon@no:**<br>Egenskap for fagkode som viser hvilke andre fagkoder som inngår i helhetsvurderingen av samme fag der det er flere innenfor samme opplaeringsfag (presisering: fagkoden benyttes sammen med minst en av de tilkoblede – den kan ikke stå alene i en helhetsvurdering)
+* **Definition@en:**<br>Attribute for "fagkode" (subject code) that shows which other subject codes that are part of the overall assessment of the same subject where there are several within the same "opplaeringsfag" (teaching subject) (clarification: the subject code is used together with at least one of the connected ones – it cannot stand alone in an overall assessment)
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** [[fagkode|type_fagkode]]
 
