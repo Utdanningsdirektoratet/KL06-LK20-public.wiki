@@ -1,6 +1,6 @@
 Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke direkte synlig for datakonsumentene, og handler om drift og effektivisering, samt bakenforliggende systemer for læreplanutvikling og administrasjon av øvrig kodeverk. Det skriver vi ikke så mye om her. Nedenfor lister vi opp det som kommer mer direkte til nytte for datakonsumentene våre.
 
-> Se også Videreutvikling av [RDF/SPARQL-grensesninttet](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Videreutvikling)
+> Se også videreutvikling av [RDF/SPARQL-grensesninttet](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Videreutvikling)
 
 # Prosjekter vi jobber med:
 ## Større Epics
