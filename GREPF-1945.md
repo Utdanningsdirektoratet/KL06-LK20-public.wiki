@@ -184,4 +184,8 @@ Det er allerede slik at vi kan slå opp URL-er som er verdier for egenskapen "ur
 Denne siden er også tilgjengelig som json: https://psi.udir.no/kl06/NOR01-06.json som gir<br>
 ![image](https://user-images.githubusercontent.com/716899/236054261-3c34916e-90c4-4848-8bfa-ffb3e09ac8d2.png)<br>
 
-Denne oppgaven sørger for at vi kan gjøre det samme med de nye typene som er beskrevet over. Dette kan testes ved å for eksempel slå opp https://psi.udir.no/kl06/spraaknivaa_i og https://psi.udir.no/kl06/spraaknivaa_i.json
+Denne oppgaven sørger for at vi kan gjøre det samme med de nye typene som er beskrevet over. Dette kan testes ved å for eksempel slå opp 
+* https://psi.udir.no/kl06/spraaknivaa_i og 
+* https://psi.udir.no/kl06/spraaknivaa_i.json
+
+etter release.
