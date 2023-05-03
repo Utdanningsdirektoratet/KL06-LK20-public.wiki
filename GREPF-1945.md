@@ -5,8 +5,9 @@
 > NB: Det kan forekomme endringer i detaljer fram til vi får en release-dato. Dette er ment som en skisse for det vi har planlagt for releasen.
 
 ---
-Releasen GREPF-nnnn (nummer ikke tildelt ennå) (dato ikke satt), inneholder følgende saker:<br>
-* "Typing" av en rekke objekter som ikke er typer i dag
+Releasen GREPF-1945 (nummer ikke tildelt ennå) (dato ikke satt), inneholder følgende saker:<br>
+* ["Typing" av en rekke objekter som ikke er typer i dag](#typing-av-en-rekke-objekter-som-ikke-er-typer-i-dag)
+* ["URI-oppslag" på forekomster av de nye typene](#uri-oppslag-p%C3%A5-forekomster-av-de-nye-typene)
 
 
 # "Typing" av en rekke objekter som ikke er typer i dag
@@ -84,8 +85,8 @@ Dette gjelder (og lista fungerer som innholdsfortegnelse):
 * [utdanningsprogramtype](#utdanningsprogramtype)
 
 
-# Testkriterier (etter release)
-## dokumenttype
+## Testkriterier (etter release)
+### dokumenttype
 <!-- GREPF-1960 -->
 ### AK.1 - listevisning json
 Gitt at jeg slår opp https://data.udir.no/kl06/v201906/dokumenttype<br>
@@ -96,7 +97,7 @@ Når jeg klikker på verdien for "url-data", f.eks https://data.udir.no/kl06/v20
 Så skal jeg kunne finne egenskaper og verdier i tråd med skissen i beskrivelsen over.
 
 
-## loepstype
+### loepstype
 <!-- GREPF-1961 -->
 ### AK.1 - listevisning json
 Gitt at jeg slår opp https://data.udir.no/kl06/v201906/loepstype<br>
@@ -106,17 +107,17 @@ Gitt AK.1,<br>
 Når jeg klikker på verdien for "url-data",  https://data.udir.no/kl06/v201906/loepstype/loepstype_kryssloep<br>
 Så skal jeg kunne finne egenskaper og verdier i tråd med skissen i beskrivelsen over.
 
-## merknadstype
+### merknadstype
 <!-- GREPF-1962 -->
 ### AK.1 - listevisning json
 Gitt at jeg slår opp https://data.udir.no/kl06/v201906/merknadstype<br>
 Så skal jeg kunne se et array av (de to) merknadstypene, der hver forekomst har egenskaper og verdier i tråd med skissen i beskrivelsen over.
-### AK.2 - detaljvisning json
+#### AK.2 - detaljvisning json
 Gitt AK.1,<br>
 Når jeg klikker på verdien for "url-data", f.eks https://data.udir.no/kl06/v201906/merknadstype/merknadstype_fagmerknad<br>
 Så skal jeg kunne finne egenskaper og verdier i tråd med skissen i beskrivelsen over.
 
-## oppgave
+### oppgave
 <!-- GREPF-1963 -->
 ### AK.1 - listevisning json
 Gitt at jeg slår opp https://data.udir.no/kl06/v201906/oppgave<br>
@@ -126,9 +127,9 @@ Gitt AK.1,<br>
 Når jeg klikker på verdien for "url-data", f.eks https://data.udir.no/kl06/v201906/oppgave/oppgave_sental<br>
 Så skal jeg kunne finne egenskaper og verdier i tråd med skissen i beskrivelsen over.
 
-## opplaeringssted
+### opplaeringssted
 <!-- GREPF-1964 -->
-### AK.1 - listevisning json
+#### AK.1 - listevisning json
 Gitt at jeg slår opp https://data.udir.no/kl06/v201906/opplaeringssted<br>
 Så skal jeg kunne se et array av (de to) forekomsteme, der hver forekomst har egenskaper og verdier i tråd med skissen i beskrivelsen over.
 ### AK.2 - detaljvisning json
@@ -136,44 +137,51 @@ Gitt AK.1,<br>
 Når jeg klikker på verdien for "url-data", f.eks https://data.udir.no/kl06/v201906/opplaeringssted/opplaeringssted_skole<br>
 Så skal jeg kunne finne egenskaper og verdier i tråd med skissen i beskrivelsen over.
 
-## programomraadetype
+### programomraadetype
 <!-- GREPF-1965 -->
-### AK.1 - listevisning json
+#### AK.1 - listevisning json
 Gitt at jeg slår opp https://data.udir.no/kl06/v201906/programomraadetype<br>
 Så skal jeg kunne se et array av (de to) forekomstene, der hver forekomst har egenskaper og verdier i tråd med skissen i beskrivelsen over.
-### AK.2 - detaljvisning json
+#### AK.2 - detaljvisning json
 Gitt AK.1,<br>
 Når jeg klikker på verdien for "url-data", f.eks. https://data.udir.no/kl06/v201906/programomraadetype/programomraadetype_skole<br>
 Så skal jeg kunne finne egenskaper og verdier i tråd med skissen i beskrivelsen over.
 
-## sensur
+### sensur
 <!-- GREPF-1966 -->
-### AK.1 - listevisning json
+#### AK.1 - listevisning json
 Gitt at jeg slår opp https://data.udir.no/kl06/v201906/sensur<br>
 Så skal jeg kunne se et array av (de to) forekomstene, der hver forekomst har egenskaper og verdier i tråd med skissen i beskrivelsen over.
-### AK.2 - detaljvisning json
+#### AK.2 - detaljvisning json
 Gitt AK.1,<br>
 Når jeg klikker på verdien for "url-data", f.eks https://data.udir.no/kl06/v201906/sensur/sensur_lokal<br>
 Så skal jeg kunne finne egenskaper og verdier i tråd med skissen i beskrivelsen over.
 
-## sluttkompetanse
+### sluttkompetanse
 <!-- GREPF-1967 -->
-### AK.1 - listevisning json
+#### AK.1 - listevisning json
 Gitt at jeg slår opp https://data.udir.no/kl06/v201906/sluttkompetanse<br>
 Så skal jeg kunne se et array av (de to) forekomsteme, der hver forekomst har egenskaper og verdier i tråd med skissen i beskrivelsen over.
-### AK.2 - detaljvisning json
+#### AK.2 - detaljvisning json
 Gitt AK.1,<br>
 Når jeg klikker på verdien for "url-data", f.eks https://data.udir.no/kl06/v201906/sluttkompetanse/sluttkompetanse_fagbrev<br>
 Så skal jeg kunne finne egenskaper og verdier i tråd med skissen i beskrivelsen over.
 
-## utdanningsprogramtype
+### utdanningsprogramtype
 <!-- GREPF-1968 -->
-### AK.1 - listevisning json
+#### AK.1 - listevisning json
 Gitt at jeg slår opp https://data.udir.no/kl06/v201906/utdanningsprogramtype<br>
 Så skal jeg kunne se et array av (de to) forekomstene, der hver forekomst har egenskaper og verdier i tråd med skissen i beskrivelsen over.
-### AK.2 - detaljvisning json
+#### AK.2 - detaljvisning json
 Gitt AK.1,<br>
 Når jeg klikker på verdien for "url-data", f.eks https://data.udir.no/kl06/v201906/utdanningsprogramtype/utdanningsprogramtype_yrkesfaglig<br>
 Så skal jeg kunne finne egenskaper og verdier i tråd med skissen i beskrivelsen over.
 
 
+# "URI-oppslag" på forekomster av de nye typene
+Det er allerede slik at vi kan slå opp URL-er som er verdier for egenskapen "uri". Se for eksempel https://psi.udir.no/kl06/NOR01-06 som gir:<br>
+![image](https://user-images.githubusercontent.com/716899/236054049-64e07a30-31ea-4c9b-a1fa-62a8b3bbf239.png)<br>
+Denne siden er også tilgjengelig som json: https://psi.udir.no/kl06/NOR01-06.json som gir<br>
+![image](https://user-images.githubusercontent.com/716899/236054261-3c34916e-90c4-4848-8bfa-ffb3e09ac8d2.png)<br>
+
+Denne oppgaven sørger for at vi kan gjøre det samme med de nye typene som er beskrevet over. Dette kan testes ved å for eksempel slå opp https://psi.udir.no/kl06/spraaknivaa_i og https://psi.udir.no/kl06/spraaknivaa_i.json
