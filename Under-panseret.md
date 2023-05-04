@@ -1,4 +1,6 @@
 # Grep – en sniktitt under panseret
+Du som datakonsument av Grep, ser bare den delen av Grep som er beskrevet som API og SPARQL-endepunkt. Produksjonen av disse dataene skjer via flere systemer som til slutt sørger for at dette blir publisert, åpent tilgjengelig for alle.
+
 ## Fire systemer
 I grove trekk består Grep av fire systemer:
 * Læreplanutvikleren (LPU)
@@ -68,4 +70,4 @@ Måten denne er bygget på, er at vi har laget et script som hver natt litt fore
 ## Menneskelige ressurser i Grep
 Den viktigste Grep-komponenten er likevel det vi kaller Grep-teamet. De av oss i teamet om jobber internt i Utdanningsdirektoratet består til daglig av 2,5 årsverk på systemforvaltersiden (Divisjon for kunnskap og teknologi), og 1,5 ressurser på systemeiersiden (Divisjon for læring og vurdering). I tillegg har vi (for tiden) 3 årsverk med eksterne utviklere.
 
-Men det er likevel flere mennesker som er involvert i Grep. For eksempel er det et eget læreplanforvaltningsteam som bruker LPU og (i noen grad) Grepadmin i sitt arbeid med å forvalte og utvikle læreplanene. Ved større reformer/revisjoner av læreplaner (slik som LK06 og LK20), involveres også eksterne som rekruteres i de forkjellige læreplangruppene. Det er de som vi gjerne kaller læreplanforfattere.
+Men det er likevel flere mennesker som er involvert i Grep. For eksempel er det et eget læreplanforvaltningsteam som bruker LPU og (i noen grad) Grepadmin i sitt arbeid med å forvalte og utvikle læreplanene. Ved større reformer/revisjoner av læreplaner (slik som LK06 og LK20), involveres også eksterne som rekrutteres i de forskjellige læreplangruppene. Det er de som vi gjerne kaller læreplanforfattere.
