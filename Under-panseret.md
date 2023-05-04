@@ -20,7 +20,7 @@ Det hele startet i 2004 da det ble besluttet at flere kodeverket skulle samles t
 Målet var at alt dette skulle utgjøre et felles nasjonalt kodeverk som kunne være én autorativ kilde for de områdene som representeres av kulepunktene over.
 
 I 2005 fikk vi den første utgaven av det vi kaller Grep-klienten som ble brukt til å opprette og forvalte dataene som utgjør Grep. Vi var nå klare for å kunne publisere de nye læreplanene i Kunnskapsløftet (LK06) som skulle gjelde fra høsten 2006. I starten var det slik at vi mottok Word-filer fra læreplangruppeene med de læreplanene som skulle publiseres. Disse ble så punshet, eller rettere – "for hånd" klipt og limt inn i Grep-klienten. Vi måtte leie inn en god bunke studenter for å kunne rekke dette før den første lanseringen.<br>
-![Skjermdump av den gamle Grep-klienten](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/grepklient.png)
+![Skjermdump av den gamle Grep-klienten](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/grepklient2.png)
 
 Hvis vi gjør et langt hopp til arbeidet med Kunnskapsløtet LK20, Fagfornyelsen i 2020, så sørget vi denne gangen for å utvikle det vi kaller Læreplanutvikleren (forkortet LPU), slik at læreplangruppene selv kunne legge dette rett inn i Grep. På det mest hektiske, besto brukermassen til Læreplanutvikleren av over 1000 brukere. 
 
