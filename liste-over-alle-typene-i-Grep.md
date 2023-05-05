@@ -25,6 +25,9 @@ og videre språkversjonert tittel, og til slutt et knippe annen vital informasjo
 
 For å få fram alle dataene til en forekomst, må du følge/slå opp/traversere URLen til verdien til egenskapen 'url-data' hvis du bruker det vanlige REST APIet. For de som bruker [RDF/SPARQL](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki), bruk 'uri' til det samme formålet.
 
+## List of lists (lol 😉)
+Vi har ingen list of lists i APIet vårt, men vi har hardkodet en som du finner i kodebiblioteket. Se [lol.json](https://raw.githubusercontent.com/Utdanningsdirektoratet/KL06-LK20-public/master/lol.json).<br> Men ta da også hensyn til det siste avsnittet under forrige overskrift – dette med å bruke 'url-data' for å parse videre hvis du vil få ut alt pr. type.
+
 ## Her er tabell over alle grep-typene:
 (røde lenker = artikkelenen er ikke skrevet ennå)
 
