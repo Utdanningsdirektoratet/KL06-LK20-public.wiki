@@ -35,19 +35,28 @@ For å få fram alle dataene til en forekomst, må du følge/slå opp/traversere
     <th>Ordlisteoppslag</th>
 </tr>
 <!-- Ny --> 
-<tr><td>[[eksamensordning|type_eksamensordning]]</td>
+<tr><td>[[dokumenttype|type_dokumenttype]] (ny 05.05.2023)</td>
+    <td><a href="https://data.udir.no/kl06/v201906/dokumenttype">dokumenttype</a>
+    </td>
+    <td>
+    [[dokumenttype]]
+    </td>
+<!-- Ny --> 
+</tr>
+<tr><td>[[eksamensform|type_eksamensform]]</td>
+    <td><a href="https://data.udir.no/kl06/v201906/eksamensformer">eksamensform</a>
+    </td>
+    <td>
+    [[eksamensform]]
+    </td>
+</tr>
+<!-- Ny --> 
+</tr>
+<tr><td>[[eksamensordning|type_eksamensordning]] (ny 05.05.2023)</td>
     <td><a href="https://data.udir.no/kl06/v201906/eksamensordninger">eksamensordninger</a>
     </td>
     <td>
     [[eksamensordninger]]
-    </td>
-</tr>
-<!-- Ny GraphDB 1.8.0 --> 
-<tr><td>[[trekkordning|type_trekkordning]] (ny 28.03.2023)</td>
-    <td><a href="https://data.udir.no/kl06/v201906/trekkordninger">trekkordninger</a>
-    </td>
-    <td>
-    [[trekkordning]]
     </td>
 </tr>
 <tr><td>[[fagkategori|type_fagkategori]]</td>
@@ -149,6 +158,13 @@ For å få fram alle dataene til en forekomst, må du følge/slå opp/traversere
     </td>
 </tr>
 <tr>
+    <td>[[loepstype|type_loepstype]] (ny 05.05.2023)</td>
+    <td><a href="https://data.udir.no/kl06/v201906/loepstype">loepstype</a></td>
+    <td>
+    [[loepstype]]
+    </td>
+</tr>
+<tr>
     <td>[[merkelapp|type_merkelapp]]</td>
     <td><a href="https://data.udir.no/kl06/v201906/merkelapper">merkelapper</a></td>
     <td>
@@ -163,6 +179,20 @@ For å få fram alle dataene til en forekomst, må du følge/slå opp/traversere
     </td>
 </tr>
 <tr>
+    <td>[[merknadstype|type_merknadstype]] (ny 05.05.2023)</td>
+    <td><a href="https://data.udir.no/kl06/v201906/merknadstype">merknadstype</a></td>
+    <td>
+    [[merknadstype]]
+    </td>
+</tr>
+<tr>
+    <td>[[oppgave|type_oppgave]] (ny 05.05.2023)</td>
+    <td><a href="https://data.udir.no/kl06/v201906/oppgave">oppgave</a></td>
+    <td>
+    [[oppgave]]
+    </td>
+</tr>
+<tr>
     <td>[[opplaeringsfag|type_opplaeringsfag]]</td>
     <td><a href="https://data.udir.no/kl06/v201906/opplaeringsfag">opplaeringsfag</a></td>
     <td>
@@ -174,6 +204,13 @@ For å få fram alle dataene til en forekomst, må du følge/slå opp/traversere
     <td><a href="https://data.udir.no/kl06/v201906/opplaeringsnivaa">opplaeringsnivaa</a></td>
     <td>
     [[opplæringsnivå]]
+    </td>
+</tr>
+<tr>
+    <td>[[opplaeringssted|type_opplaeringssted]] (ny 05.05.2023)</td>
+    <td><a href="https://data.udir.no/kl06/v201906/opplaeringssted">opplaeringssted</a></td>
+    <td>
+    [[opplæringssted]]
     </td>
 </tr>
 <tr>
@@ -198,10 +235,31 @@ For å få fram alle dataene til en forekomst, må du følge/slå opp/traversere
     </td>
 </tr>
 <tr>
+    <td>[[programomraadetype|type_programomraadetype]] (ny 05.05.2023)</td>
+    <td><a href="https://data.udir.no/kl06/v201906/programomraadetype">programomraadetype</a></td>
+    <td>
+    [[programområdetype]]
+    </td>
+</tr>
+<tr>
     <td>[[semester|type_semester]]</td>
     <td><a href="https://data.udir.no/kl06/v201906/semester">semester</a></td>
     <td>
     [[semester]]
+    </td>
+</tr>
+<tr>
+    <td>[[sensur|type_sensur]] (ny 05.05.2023)</td>
+    <td><a href="https://data.udir.no/kl06/v201906/sensur">sensur</a></td>
+    <td>
+    [[sensur]]
+    </td>
+</tr>
+<tr>
+    <td>[[sluttkompetanse|type_sluttkompetanse]] (ny 05.05.2023)</td>
+    <td><a href="https://data.udir.no/kl06/v201906/sluttkompetanse">sluttkompetanse</a></td>
+    <td>
+    [[sluttkompetanse]]
     </td>
 </tr>
 <tr>
@@ -216,7 +274,7 @@ For å få fram alle dataene til en forekomst, må du følge/slå opp/traversere
     <td><a href="https://data.udir.no/kl06/v201906/spraaknivaa">spraaknivaa</a>
     </td>
     <td>
-    [[spraaknivaa]]
+    [[spraaknivå]]
     </td>
 </tr>
 <tr>
@@ -253,6 +311,13 @@ For å få fram alle dataene til en forekomst, må du følge/slå opp/traversere
     <td><a href="https://data.udir.no/kl06/v201906/utdanningsprogram">utdanningsprogram</a></td>
     <td>
     [[utdanningsprogram]]
+    </td>
+</tr>
+<tr>
+    <td>[[utdanningsprogramtype|type_utdanningsprogramtype]] (ny 05.05.2023)</td>
+    <td><a href="https://data.udir.no/kl06/v201906/utdanningsprogramtype">utdanningsprogramtype</a></td>
+    <td>
+    [[utdanningsprogramtype]]
     </td>
 </tr>
 <tr>
