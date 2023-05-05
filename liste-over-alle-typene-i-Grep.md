@@ -44,7 +44,7 @@ For å få fram alle dataene til en forekomst, må du følge/slå opp/traversere
 <!-- Ny --> 
 </tr>
 <tr><td>[[eksamensform|type_eksamensform]]</td>
-    <td><a href="https://data.udir.no/kl06/v201906/eksamensformer">eksamensform</a>
+    <td><a href="https://data.udir.no/kl06/v201906/eksamensformer">eksamensformer</a>
     </td>
     <td>
     [[eksamensform]]
