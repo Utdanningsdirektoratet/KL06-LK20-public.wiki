@@ -11,7 +11,7 @@ Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke di
 > _"GREPF-nnnn"_ nedenfor kan ses på som "vår referanse"<br>
 > Fallende sortering
 
-- 📅 [[GREPF-1945]] (2023-05-04) Typing av en rekke objekter som ikke er typer i dag
+- ✔️ [[GREPF-1945]] (2023-05-04) Typing av en rekke objekter som ikke er typer i dag
 - ✔️ [[GREPF-1939]] (2023-04-18) Ny kobling mellom fagkoder: tilleggseksamen-ikke-normalt-loep (kun v201906)
 - ✔️ [[GREPF-1649]] (2022-10-04) Mapping av kompetansemål mellom gammelt og nytt kompetansemaal_lk20 ved revidering av laereplan_lk20
 - :x: ~~[[Mapping av læreplaninnhold mellom gammel og ny laereplan_lk20]]~~ (erstattet av GREPF-1649 over)
