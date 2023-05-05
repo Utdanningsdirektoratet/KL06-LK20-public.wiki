@@ -6,8 +6,8 @@
 <a name="loepstype"></a>
 # 1. loepstype
 ###### Beskrivelse | Description
-- @no Element for "programomraade" for å angi hvilken løpstype det er (p.t. er kun kryssløp tilgjengelig). Se også egenskapen "loepstype-kryssloep"
-- @en Element for "programomraade" (programme area) to specify what type of educational pathway it is. See also the property "loepstype-kryssloep" (type of educational pathway: cross-discipline / cross-area specialization)
+- @no Element for "programomraade" for å angi hvilken løpstype det er (p.t. er kun kryssløp tilgjengelig). Se også egenskapen ["loepstype-kryssloep"](liste_properties#loepstype-kryssloep)
+- @en Element for "programomraade" (programme area) to specify what type of educational pathway it is. See also the property ["loepstype-kryssloep"](liste_properties#loepstype-kryssloep) (type of educational pathway: cross-discipline / cross-area specialization)
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/loepstype">json-array</a>.
 
