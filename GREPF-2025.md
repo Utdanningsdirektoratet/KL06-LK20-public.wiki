@@ -18,8 +18,10 @@ Denne endringen vil ikke påvirke SPARQL-søket, men som et tips kan vi ta med e
 ```sparql
 PREFIX u: <http://psi.udir.no/ontologi/kl06/>
 PREFIX d: <http://psi.udir.no/kl06/>
-select distinct ?opplaeringsfag (GROUP_CONCAT(?poKode; separator=", ") AS ?po2) (COUNT (distinct ?po ) as ?antallPo) where { 
-
+select distinct ?opplaeringsfag 
+                (GROUP_CONCAT(?poKode; separator=", ") AS ?po2) 
+                (COUNT (distinct ?po ) as ?antallPo) 
+where { 
     ?opplaeringsfag a u:opplaeringsfag ;
         u:programomraader-referanse ?po .
     ?po u:kode ?poKode .  
