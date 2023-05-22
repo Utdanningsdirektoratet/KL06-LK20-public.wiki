@@ -12,7 +12,7 @@ Da de første læreplanene ble skrevet, ble hele dette kapittelet samlet i ett t
 
 Vi kunne legge til den nye egenskapen "vurderingsordninger-kapittel" uten å bryte kontrakt (Grep-versjon), men vi kunne ikke slette "vurderingsordning-kapittel".  Derfor er begge disse egenskapene fortsatt tilstede i datagrunnlaget. I de aller fleste tilfeller finner du data i begge disse, men du skal altså kun bruke "vurderingsordninger-kapittel". Ved neste versjon av Grep (neste etter v201906) kan det hende vi restrukturerer hele dette kapittelet.
 
-Objektet "vurderingsordninger-kapittel" kom i 2019, og etter mars 2021 er det 17 læreplaner (LK20) som ikke har data under "vurderingsordning-kapittel" (alle disse er fastsatt etter 19.03.2021):
+Objektet "vurderingsordninger-kapittel" kom i 2019, og etter mars 2021 er det i skrivende stund 17 læreplaner (LK20) som ikke har data under "vurderingsordning-kapittel" (alle disse er fastsatt etter 19.03.2021):
 - ANG03-02
 - BAN03-02
 - BET03-02
