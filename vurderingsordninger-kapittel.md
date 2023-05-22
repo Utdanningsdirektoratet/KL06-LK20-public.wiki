@@ -2,6 +2,7 @@
 ---
 > Kortversjon:<br>- Ikke bruk "vurderingsordning", bruk heller "vurderingsordninger-kapittel" i denne versjonen av Grep (v201906)<br>- "vurderingsordning" forsvinner ved neste versjon av Grep<br>- Ved neste versjon av Grep kan det hende vi restrukturerer hele dette kapittelet
 
+> Se også tilsvarende artikkel i [SPARQL-wikien](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/vurderingsordninger-kapittel)
 
 Dette dokumentet beskriver hvordan kapittelet "Vurderingsordning" i lærpelanen er løst i Grep, og for å gå rett på sak – det er to egenskaper for grep-typen laereplan_lk20 som handler om dette:
 - vurderingsordninger-kapittel og 
