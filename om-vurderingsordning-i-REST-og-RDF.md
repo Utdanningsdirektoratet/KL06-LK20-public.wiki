@@ -1,6 +1,7 @@
 # Om hvordan vurderingsordning er løst forkjellig i REST og RDF
 
-> Denne artikkelen bør ses i lys av artikkelen i SPARQL-wikien, <i><a href="https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Forflatning-av-objekter-og-oppløfting-av-attributter,-JSON-VS-JSON-LD">Forflatning av objekter og oppløfting av attributter, JSON VS JSON-LD</a></i>, som forklarer **hvorfor** det er forskjellig løst. Artikkelen nedenfor viser et eksempel på **hvordan**.
+> Denne artikkelen bør ses i lys av artikkelen i SPARQL-wikien, <i><a href="https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Forflatning-av-objekter-og-oppløfting-av-attributter,-JSON-VS-JSON-LD">Forflatning av objekter og oppløfting av attributter, JSON VS JSON-LD</a></i>, som forklarer **hvorfor** det er forskjellig løst. Artikkelen nedenfor viser et eksempel på **hvordan**.<br>
+> Se også en egen [artikkel om læreplanens "vurderingsordninger-kapittel"](vurderingsordninger-kapittel)
 
 ## Beskrivelse av løsningen i REST
 Vi tar fagkoden <a href="https://data.udir.no/kl06/v201906/fagkoder/ADI2001">ADI2001</a> som eksempel. Dette er en fagkode som har vurderingsordning for både elever og privater, uttrykt gjennom attributtet ```elevtype``` (se de rød ringene i bildet under) for hver vurderingsordning i arrayet ```vurderingsordning```. 
