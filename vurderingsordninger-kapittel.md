@@ -8,6 +8,9 @@ Dette dokumentet beskriver hvordan kapittelet under overskriften "Vurderingsordn
 - "vurderingsordninger-kapittel" og 
 - "vurderingsordning-kapittel" (samme som "vurderingsordning" i SPARQL)
 
+![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/30f828e3-d3b9-42a4-8d0e-2901ec9e9744)<br>
+_Utsnitt av kapittelet i læreplanen_
+
 Da de første læreplanene ble skrevet, ble hele dette kapittelet samlet i ett tekstobjekt, knyttet til egenskapen "vurderingsordning-kapittel". Senere ble læreplanforvalterne instruert til å fordele denne teksten over i den nye egenskapen "vurderingsordninger-kapittel". Dette i hovedsak for å tilfredsstille WCAG-krav for overskrifter som "standpunktvurdering", "Eksamen for elever" og "Eksamen for privatister".
 
 Vi kunne legge til den nye egenskapen "vurderingsordninger-kapittel" uten å bryte kontrakt (Grep-versjon), men vi kunne ikke slette "vurderingsordning-kapittel".  Derfor er begge disse egenskapene fortsatt tilstede i datagrunnlaget. I de aller fleste tilfeller finner du data i begge disse, men du skal altså kun bruke "vurderingsordninger-kapittel". Ved neste versjon av Grep (neste etter v201906) kan det hende vi restrukturerer hele dette kapittelet.
