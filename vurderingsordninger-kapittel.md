@@ -6,7 +6,7 @@
 
 Dette dokumentet beskriver hvordan kapittelet under overskriften "Vurderingsordning" i læreplanen er løst i Grep, og for å gå rett på sak – det er to egenskaper for grep-typen laereplan_lk20 som handler om dette:
 - "vurderingsordninger-kapittel" og 
-- "vurderingsordning-kapittel" (eller bare "vurderingsordning" i SPARQL)
+- "vurderingsordning-kapittel" (samme som "vurderingsordning" i SPARQL)
 
 Da de første læreplanene ble skrevet, ble hele dette kapittelet samlet i ett tekstobjekt, knyttet til egenskapen "vurderingsordning-kapittel". Senere ble læreplanforvalterne instruert til å fordele denne teksten over i den nye egenskapen "vurderingsordninger-kapittel". Dette i hovedsak for å tilfredsstille WCAG-krav for overskrifter som "standpunktvurdering", "Eksamen for elever" og "Eksamen for privatister".
 
