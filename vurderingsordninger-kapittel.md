@@ -1,6 +1,6 @@
 # Vurderingsordninger-kapittel i laereplan_lk20
 ---
-> Kortversjon:<br>- Ikke bruk "vurderingsordning-kapittel", bruk heller "vurderingsordninger-kapittel" i denne versjonen av Grep (v201906)<br>- "vurderingsordning-kapittel" forsvinner ved neste versjon av Grep<br>- Ved neste versjon av Grep kan det hende vi restrukturerer hele dette kapittelet
+> Oppsummering:<br>- Ikke bruk "vurderingsordning-kapittel", bruk heller "vurderingsordninger-kapittel" i denne versjonen av Grep (v201906)<br>- "vurderingsordning-kapittel" forsvinner ved neste versjon av Grep<br>- Ved neste versjon av Grep kan det hende vi restrukturerer hele dette kapittelet
 
 > Se også tilsvarende artikkel i [SPARQL-wikien](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/vurderingsordninger-kapittel)
 
