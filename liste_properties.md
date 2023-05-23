@@ -497,7 +497,7 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **Definition@en:**<br>Property for curriculum (LK20) to hold the examination-and-assesment chapter (simpel HTML-string). See also the property "vurderingsordninger-kapittel"
 * **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** rdf:langString
-* **Se også** [[vurderingsordninger-kapittel]]
+* **Se også** egen artikkel om [[vurderingsordninger-kapittel]]
 
 
 ### vurderingsordning/halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO
