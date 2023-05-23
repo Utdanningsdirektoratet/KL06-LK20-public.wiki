@@ -490,13 +490,14 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **Domain:** [[laereplan|type_laereplan]]
 * **Range:** rdf:langString
 
-### [[vurderingsordning|http://psi.udir.no/ontologi/kl06/vurderingsordning]]
+### [[vurderingsordning-kapittel (rest), vurderingsordning (sparql)|http://psi.udir.no/ontologi/kl06/vurderingsordning]]
 * **@no:** vurderingsordning
 * **@en:** examination and assesment
 * **Defininsjon@no:**<br>Egenskap for læreplan (LK20) for vurderingsordnings-kapittelet (enkel HTML-streng). Se også egenskapen "[vurderingsordninger-kapittel](#vurderingsordninger-kapittel)"
 * **Definition@en:**<br>Property for curriculum (LK20) to hold the examination-and-assesment chapter (simpel HTML-string). See also the property "vurderingsordninger-kapittel"
 * **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** rdf:langString
+* **Se også** [[vurderingsordninger-kapittel]]
 
 
 ### vurderingsordning/halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO
