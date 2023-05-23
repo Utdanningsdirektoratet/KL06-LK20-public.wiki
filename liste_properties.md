@@ -589,6 +589,7 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/tre
 * **Definition@en:**<br>Property for curriculum (LK20) to hold the examination-and-assesment chapter (object with more properties)
 * **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** xsd:anyURI
+* **Se også** egen artikkel om [[vurderingsordninger-kapittel]]
 
 ### [[yrkestittel|http://psi.udir.no/ontologi/kl06/yrkestittel]]
 * **@no:** yrkestittel
