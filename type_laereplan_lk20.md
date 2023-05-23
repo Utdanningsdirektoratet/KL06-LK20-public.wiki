@@ -94,9 +94,9 @@ Læreplaner for fag inneholder tre hoveddeler:
 
 <tr><td><a href="#lpkompetansemaalkapittel">kompetansemaal-kapittel</a></td><td>Objekt</td><td>Kompetansemålene i faget beskriver hva eleven eller lærlingen skal mestre etter endt opplæring på bestemte årstrinn.</td><td>1</td></tr>
 
-<tr><td><a href="#lpvurderingkapittel">vurdering-kapittel</a></td><td>Objekt</td><td>Sluttvurderingen omfatter trinn for standpunktvurdering, vurderingsuttrykk og eventuell eksamensordning for elever og fag- eller svenneprøve for lærlinger. Sluttvurderingen uttrykker også vurderingsuttrykk og eksamensordning for privatister i fag i videregående opplæring.</td><td>1</td></tr>
+<tr><td><a href="#lpvurderingkapittel">vurderingsordning-kapittel</a></td><td>Objekt</td><td>Sluttvurderingen omfatter trinn for standpunktvurdering, vurderingsuttrykk og eventuell eksamensordning for elever og fag- eller svenneprøve for lærlinger. Sluttvurderingen uttrykker også vurderingsuttrykk og eksamensordning for privatister i fag i videregående opplæring. Se også egen artikkel om [[vurderingsordninger-kapittel]]</td><td>1</td></tr>
 
-<tr><td><a href="#lpvurderingsordninger-kapittel">vurderingsordninger-kapittel</a></td><td>Objekt</td><td>Sluttvurderingen omfatter trinn for standpunktvurdering, vurderingsuttrykk og eventuell eksamensordning for elever og fag- eller svenneprøve for lærlinger. Sluttvurderingen uttrykker også vurderingsuttrykk og eksamensordning for privatister i fag i videregående opplæring.</td><td>1</td></tr>
+<tr><td><a href="#lpvurderingsordninger-kapittel">vurderingsordninger-kapittel</a></td><td>Objekt</td><td>Sluttvurderingen omfatter trinn for standpunktvurdering, vurderingsuttrykk og eventuell eksamensordning for elever og fag- eller svenneprøve for lærlinger. Sluttvurderingen uttrykker også vurderingsuttrykk og eksamensordning for privatister i fag i videregående opplæring. Se også egen artikkel om [[vurderingsordninger-kapittel]]</td><td>1</td></tr>
 
 <tr><td>tilleggsopplysninger</td><td>Array</td><td>Array av språkversjonert tekst for tilleggsopplysninger.</td><td>0..*</td></tr>
 </table>
