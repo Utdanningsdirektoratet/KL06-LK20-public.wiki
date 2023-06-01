@@ -100,7 +100,7 @@ Se også "[[Forskrift]]" fra [[Ordliste]].
 <tr><td>grep-type</td><td>URI</td><td>Angir hvilken type i Greps datamodell det refererte objektet er</td><td>1</td></tr>
 <tr><td>status</td><td>URI</td><td>Angir om det refererte objektet er "publisert" (er gjeldende/gyldig) eller "utgått".</td><td>1</td></tr>
 </table>
-
+Merk at noen referanseobjekter kan mangle "gyldighet" der den ikke er aktuell.
 ###### Eksempel
 ```
 {
