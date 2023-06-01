@@ -40,7 +40,7 @@ Språkversjonert tekst.
 {
 	"spraak": "default",
 	"verdi": "Læreplan i matematikk fellesfag"
-}.
+},
 {
 	"spraak": "http://data.udir.no/kl06/nob",
 	"verdi": "Læreplan i matematikk fellesfag"
