@@ -36,7 +36,7 @@ Språkversjonert tekst.
 </table>
 
 ###### Eksempel
-```
+```json
 {
 	"spraak": "default",
 	"verdi": "Læreplan i matematikk fellesfag"
@@ -65,7 +65,7 @@ Se også "[[Forskrift]]" fra [[Ordliste]].
 </table>
 
 ###### Eksempel
-```
+```json
 {
 	"tekst": [
 		{
@@ -101,8 +101,9 @@ Se også "[[Forskrift]]" fra [[Ordliste]].
 <tr><td>status</td><td>URI</td><td>Angir om det refererte objektet er "publisert" (er gjeldende/gyldig) eller "utgått".</td><td>1</td></tr>
 </table>
 Merk at noen referanseobjekter kan mangle "gyldighet" der den ikke er aktuell.
+
 ###### Eksempel
-```
+```json
 {
 	"kode": "K1",
 	"uri": "http://test-psi.udir.no/kl06/K1",
@@ -148,7 +149,7 @@ Noen referanser ligner på referanser i avsnittet over ved at de har egenkapene 
 </table>
 
 ###### Eksempel fra programomraade, programomraade-type
-```
+```json
 "programomraade-type": {
 	"beskrivelse": [
 		{
@@ -184,7 +185,7 @@ Noen referanser ligner på referanser i avsnittet over ved at de har egenkapene 
 </table>
 
 ###### Eksempel
-```
+```json
 {
 	"gyldig-fra": "2015-08-01T00:00:00",
 	"gyldig-til": "2018-08-01T00:00:00"
