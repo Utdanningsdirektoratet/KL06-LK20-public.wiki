@@ -91,15 +91,14 @@ Se også "[[Forskrift]]" fra [[Ordliste]].
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
 
-<tr><td>id</td><td>UUID eller URI</td><td>Globalt unik identifikator</td><td>1</td></tr>
-
 <tr><td>kode</td><td>String</td><td>Lokalt unik identifikator</td><td>1</td></tr>
-
 <tr><td>uri</td><td>URI</td><td>Unik URL-basert identifikator</td><td>1</td></tr>
-
 <tr><td>url-data</td><td>URI</td><td>Unik URL-basert lenke til detaljert informasjon om objektet det refereres til</td><td>1</td></tr>
-
 <tr><td>tittel</td><td>Array av <a href="#spraakversjonerttekst">Språkversjonert tekst</a>/String</td><td>Tittel</td><td>1..*</td></tr>
+<tr><td>gyldighet</td><td>gyldighet</td><td>Objekt med "gydlig-fra" og "gyldig-til" som angir gyldighet for referansen/koblingen</td><td>1</td></tr>
+<tr><td>id</td><td>UUID eller URI</td><td>Globalt unik identifikator</td><td>1</td></tr>
+<tr><td>grep-type</td><td>URI</td><td>Angir hvilken type i Greps datamodell det refererte objektet er</td><td>1</td></tr>
+<tr><td>status</td><td>URI</td><td>Angir om det refererte objektet er "publisert" (er gjeldende/gyldig) eller "utgått".</td><td>1</td></tr>
 </table>
 
 ###### Eksempel
