@@ -144,7 +144,7 @@ De modulstrukturerte læreplanene omfatter
 		- læreplanens 'fagtype' "felles programfag"  **og**
 		- at kompetansemålsettene til læreplanen refererer til opplæringsfag som har egenskapen "for-aarstrinn" med verdien "vg3"
 
-[Les mer ommodulstrukturert opplæring og mer detaljert om FOV og VOV på HK-dir sine sider)](https://hkdir.no/voksenopplaering/modulstrukturert-opplaering-for-voksne/hva-er-modulstrukturert-opplaering).  
+[Les mer om modulstrukturert opplæring og mer detaljert om FOV og VOV på HK-dir sine sider)](https://hkdir.no/voksenopplaering/modulstrukturert-opplaering-for-voksne/hva-er-modulstrukturert-opplaering).  
 
 
 ### Mål for opplæringen er at deltakeren/lærlingen skal kunne
