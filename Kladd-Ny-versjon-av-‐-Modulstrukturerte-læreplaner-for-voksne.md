@@ -168,6 +168,8 @@ Vi har ikke opprettet en egen type for moduler. Hver modul identifisers gjennom 
 
 Merk at kompetansemålsettets 'rekkefoelge' kun angir modulens rekkefølge i læreplandokumentet. Vi har tidligere beskrevet at hvis modulene skal tas i en bestemt rekkefølge, skulle dette angis gjennom en slags 'bygger-paa'-referanse mellom kompetansemålsettene. Dette er funksjonalitet som de faglige ansvarlige har meldt at de ikke ønsker. Dette er derfor lagt på is.
 
+Når vi først er inne på det med kompetansemålsett, så er det verdt å merke seg at vurderingsordning (underveisvurdering/standpunktvurdering) ennå ikke er bestemt for de modulstruturerte læreplanene. Hvordan dette blir løst må vi derfor komme tilbake til.
+
 ### Relasjon til vanlige LK20-planer
 Målet for noen av disse læreplanene (særlig programfagene) er å gi deltakerne den samme kompetansen som for de som tar et "vanlig" løp på den delen av læreplanen som gjør deltakerne klare til å ta fagprøve (NB: Ikke vitnemål, men kun fagprøve). Derfor – når læreplangruppene utformer læreplanene for voksne, henter de kompetansemål fra "kilde-læreplanen". Dette vil komme til uttrykk gjennom en  'hentet-fra'-relasjon fra voksen-planens kompetansemål til det opprinnelige kompetansemålet. Dette er da en enveis relasjon på kompetansemålnivå.
 
