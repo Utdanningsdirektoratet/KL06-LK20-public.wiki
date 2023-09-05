@@ -6,6 +6,7 @@
 Fra høsten 2024 skal to nye læreplantyper kunne tas i bruk via Grep:
 - Forberedende opplæring for voksne (FOV)
 - Videregåense opplæring for voksne (VOV)
+
 Utviklingen av disse læreplanene er et samarbeid mellom Utdanningsdirektoratet (Udir) og Direktoratet for høyere utdanning og kompetanse (HK-dir).
 
 Dette vil føre til at vi får en ny målgruppe for læreplaner, nemlig voksne. Beskrivelsen nedenfor viser hvordan disse planene skiller seg fra de "vanlige" læreplanene vi allerede har i Grep. Det vi i praksis gjør for å oppnå dette, er at vi foretar noen endringer på allerede eksisterende typer/klasser og properties/egenskaper, i tillegg til noen redaksjonelle tillegg for å skille dem fra læreplanene vi kjenner fra før. Dette medfører med andre ord ingen brudd i teknisk kontrakt – vi er altså fortsatt i v201906-versjonen av Grep.
