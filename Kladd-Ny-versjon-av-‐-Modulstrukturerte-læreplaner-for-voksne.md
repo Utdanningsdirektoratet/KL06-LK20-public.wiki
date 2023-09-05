@@ -1,6 +1,11 @@
 > **_Forbehold:_**<br>
-> _Læreplanene som er beskrevet nedenfor er under arbeid, og skal ikke tas i bruk før høsten 2024. Derfor tar vi forbehold om endringer og vi vil oppdatere dette dokumentet i takt med hva vi vet til enhver tid fram til det foreligger en endelig løsning._
-> _Merk at beskrivelsene under omfatter [læreplaner for voksne etter Opplæringslova](https://hkdir.no/voksenopplaering/modulstrukturert-opplaering-for-voksne) (og ikke [læreplaner i norsk og samfunnskunnskap for voksne innvandrere etter Integreringsloven](https://www.kompetansenorge.no/Norsk-og-samfunnskunnskap/Lareplan/))_
+> _Læreplanene som er beskrevet nedenfor er under arbeid, og skal ikke tas i bruk før høsten 2024. Derfor tar vi forbehold om endringer og vi vil oppdatere dette dokumentet i takt med hva vi vet til enhver tid fram til det foreligger en endelig løsning._<br>
+
+> _Merk at beskrivelsene under omfatter [læreplaner for voksne etter Opplæringslova](https://hkdir.no/voksenopplaering/modulstrukturert-opplaering-for-voksne) (og ikke [læreplaner i norsk og samfunnskunnskap for voksne innvandrere etter Integreringsloven](https://www.kompetansenorge.no/Norsk-og-samfunnskunnskap/Lareplan/))_<br>
+
+> _Vurderingsordning (underveisvurdering/standpunktvurdering) ennå ikke er bestemt for de modulstruturerte læreplanene. Hvordan dette blir løst må vi derfor komme tilbake til._<br>
+
+> _Vi må også ta forbehold om at det kan komme endringer som følge av at forskrift til opplæringslova skal på høring._
 
 ## Bakgrunn:
 Fra høsten 2024 skal to nye læreplantyper kunne tas i bruk via Grep:
