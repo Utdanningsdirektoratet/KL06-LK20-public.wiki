@@ -142,7 +142,7 @@ De modulstrukturerte læreplanene omfatter
 		- at kompetansemålsettene til læreplanen refererer til opplæringsfag som har egenskapen "for-aarstrinn" med verdien "10. årstrinn"
 - **Videregåense opplæring for voksne (VOV)**
 	- identifiseres gjennom (i tillegg til læreplanstruktur og merkelapp som beskrevet over)
-		- læreplanens 'fagtype' "felles programfag"  **og**
+		- læreplanens 'fagtype' "felles programfag" eller "fellesfag"  **og**
 		- at kompetansemålsettene til læreplanen refererer til opplæringsfag som har egenskapen "for-aarstrinn" med verdien "vg3"
 
 [Les mer om modulstrukturert opplæring og mer detaljert om FOV og VOV på HK-dir sine sider)](https://hkdir.no/voksenopplaering/modulstrukturert-opplaering-for-voksne/hva-er-modulstrukturert-opplaering).  
@@ -176,5 +176,5 @@ Disse relasjonene kan være nyttige ved utforming av hjelpe- og læremidler, for
 Det er verdt å merke seg at denne "hentet-fra"-relasjonen kun gjelder når begge kompetansemålene i relasjonen er helt like (lik tekst). Konseptuelt vil man likevel kunne finne omformuleringer, sammenslåtte eller "splittede" kompetansemål som i sum eller i prinsippet gir den samme kompetansen, men da er den tekniske relsjonen brutt. Et annet forbehold/forutsetning er at læreplanutviklerne har brukt vårt koblingsverktøy, og ikke opprettet nytt kompetansemål og "håndskrevet"/kopiert det likelydende kompetansemålet. Da vil ikke relasjonen vises.<br>
 | plassholder for kodeeksempel |
 
-I tillegg vil vi få en 'opprinnelige-planer'-relasjon mellom en voksen-plan og en eller flere fag som voksen-planen har kopiert kometansemål fra.<br>
+I tillegg vil vi få en 'opprinnelige-planer'-relasjon mellom en voksen-plan og en eller flere læreplaner som voksen-planen har kopiert kompetansemål fra.<br>
 | plassholder for kodeeksempel |
