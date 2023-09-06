@@ -1,7 +1,7 @@
 > Denne siden er en del av [[videreutvikling]]<br>
 > Se også: [modulstrukturerte læreplaner for voksne](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Modulstrukturerte-læreplaner-for-voksne)<br>
-> Se også: [GREPF-2096](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/GREPF‐2096)
-> Merk av vi ikke vil få data (verdier) ut i Prod før etter at de første modustrukturerte læreplanene er fastsatt og publisert
+> Se også: [GREPF-2096](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/GREPF‐2096)<br>
+> Merk at vi ikke vil få data (verdier) ut i Prod før etter at de første modustrukturerte læreplanene er fastsatt og publisert
 
 ---
 Vår referanse: GREPF-2041, release: 2023-05-31
