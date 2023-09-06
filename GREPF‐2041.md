@@ -1,5 +1,6 @@
 > Denne siden er en del av [[videreutvikling]]<br>
-> Se også: [modulstrukturerte læreplaner for voksne](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Modulstrukturerte-læreplaner-for-voksne)
+> Se også: [modulstrukturerte læreplaner for voksne](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Modulstrukturerte-læreplaner-for-voksne)<br>
+> Se også [[GREPF_2096]]
 > 
 
 ---
@@ -15,7 +16,7 @@ Hentet-fra' er en ny kobling/referanse på kompetansemål som angir original-kom
 
 Denne referansen skal kun vises dersom kompetansemålet er uendret etter henting i det Udir-interne systemet Læreplanutvikleren (v0).
 
-Det er også verdt å merke seg at alle læreplaner av typen 'laereplan_lk20' får denne egenskapen, men det er kun de [modulstrukturerte](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Modulstrukturerte-læreplaner-for-voksne) som får verdier til dem. Alle de andre får verdien 'null'.
+Det er også verdt å merke seg at alle læreplaner av typen 'laereplan_lk20' får denne egenskapen i en json-representasjon, men det er kun de [modulstrukturerte](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Modulstrukturerte-læreplaner-for-voksne) som får verdier til dem. Alle de andre får verdien 'null'.
 
 ### Kodeeksempel, json:
 ```json
