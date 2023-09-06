@@ -11,9 +11,11 @@ Vår referanse: GREPF-2041, release: 2023.05.31
 Som konsument av data fra KL06, skal jeg kunne se at et kompetansemål i en [modulstrukturert læreplan for voksne](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Modulstrukturerte-læreplaner-for-voksne) er hentet fra en annen læreplan.
 
 ## Løsningsbeskrivelse
-hentet-fra' er en ny kobling/referanse på kompetansemål som angir original-kompetansemålet som er kopiert. Dette ligner mye på "gjenbruk-av", og selv om det som regel for mottaker er mest interessant å vite hvilken læreplan og hvilket kompetansemålsett dette er hentet fra, så kan man få denne informasjonen ved å slå opp detaljvisning av original-kompetansemålet. Vi nøyer oss derfor med vanlig referanse (id, url-data, type, etc). 
+Hentet-fra' er en ny kobling/referanse på kompetansemål som angir original-kompetansemålet som er kopiert. Dette ligner mye på "gjenbruk-av", og selv om det som regel for mottaker er mest interessant å vite hvilken læreplan og hvilket kompetansemålsett dette er hentet fra, så kan man få denne informasjonen ved å slå opp detaljvisning av original-kompetansemålet. Vi nøyer oss derfor med vanlig referanse (id, url-data, type, etc). 
 
 Denne referansen skal kun vises dersom kompetansemålet er uendret etter henting i det Udir-interne systemet Læreplanutvikleren (v0).
+
+Det er også verdt å merke seg at alle læreplaner av typen 'laereplan_lk20' får denne egenskapen, men det er kun de [modulstrukturerte](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Modulstrukturerte-læreplaner-for-voksne) som får verdier til dem. Alle de andre får verdien 'null'.
 
 ### Kodeeksempel, json:
 ```json
