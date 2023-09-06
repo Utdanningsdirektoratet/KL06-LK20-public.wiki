@@ -201,5 +201,25 @@ Det er verdt å merke seg at denne "hentet-fra"-relasjonen kun gjelder når begg
 }
 ```
 
-I tillegg vil vi få en 'opprinnelige-planer'-relasjon mellom en voksen-plan og en eller flere læreplaner som voksen-planen har kopiert kompetansemål fra.<br>
-| plassholder for kodeeksempel |
+I tillegg vil vi få en 'opprinnelige-planer'-relasjon mellom en voksen-plan og en eller flere læreplaner som voksen-planen har kopiert kompetansemål fra. Se [[GREPF-2096]]<br>
+**Kodeeksempel, json**<br>
+```json
+{
+  "kode": "CBA03-01",
+  "opprinnelig-plan": [
+    {
+      "kode": "ABC01-03",
+      "uri": "http://qa-psi.udir.no/kl06/ABC01-03",
+      "url-data": "https://qa-data.udir.no/kl06/v201906/laaereplaner-lk20/ABC01-03",
+      "tittel": "Navnet på den opprinnelige læreplanen...",
+      "gyldighet": {
+        "gyldig-fra": null,
+        "gyldig-til": null
+      },
+      "id": "12f0aded-5ffa-4eff-988e-18940aa4f15f",
+      " grep-type": "http://qa-psi.udir.no/ontologi/kl06/laereplan_lk20",
+      "status": "https://qa-data.udir.no/kl06/v201906/status/status_publisert"
+    }
+  ]
+}
+```
