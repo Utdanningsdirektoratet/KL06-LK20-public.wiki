@@ -7,6 +7,11 @@
 
 > _Vi vet at forskrift til opplæringslova skal på høring. Derfor må vi også ta forbehold om at det kan komme endringer i det vi har beskrevet her som følge av en revidert forskrift._
 
+#### Relaterte saker (utvikling/videreutvikling):
+- [[GREPF‐2041]] 'hentet-fra'-relasjon mellom kompetansemål (ferdigutviklet og produksjonssatt)
+- [[GREPF‐2096]] 'opprinnelig-plan'-relasjon mellom læreplaner (ferdigutviklet og produksjonssatt)
+- [[GREPF-2141]] 'laereplanstruktur' – ny attributt for å markere om en læreplan er modulstrukturert eller ikke (under utvikling)
+
 ## Bakgrunn:
 Fra høsten 2024 skal to nye læreplantyper kunne tas i bruk via Grep:
 - Forberedende opplæring for voksne (FOV)
