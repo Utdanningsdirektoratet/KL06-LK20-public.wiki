@@ -11,7 +11,7 @@ Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke di
 > _"GREPF-nnnn"_ nedenfor kan ses på som "vår referanse"<br>
 > Fallende sortering
 
-- ✔️ [[GREPF‐2041]] (2023-05-30) "Hentet fra" i KL06 (ny referanse mellom kompetansemål for modulstrukturerte læreplaner)
+- ✔️ [[GREPF‐2041]] (2023-05-30) "Hentet fra" i KL06 (ny referanse mellom kompetansemål for [[modulstrukturerte læreplaner for voksne]])
 - ✔️ [[GREPF-2025]] (2023-05-11) Sortering av rekkefølge på programområde-referanse i opplæringsfag
 - ✔️ [[GREPF-1945]] (2023-05-04) Typing av en rekke objekter som ikke er typer i dag
 - ✔️ [[GREPF-1939]] (2023-04-18) Ny kobling mellom fagkoder: tilleggseksamen-ikke-normalt-loep (kun v201906)
