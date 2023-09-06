@@ -10,7 +10,7 @@
 #### Relaterte saker (utvikling/videreutvikling):
 - [[GREPF‐2041]] 'hentet-fra'-relasjon mellom kompetansemål (ferdigutviklet og produksjonssatt)
 - [[GREPF‐2096]] 'opprinnelig-plan'-relasjon mellom læreplaner (ferdigutviklet og produksjonssatt)
-- [[GREPF-2141]] 'laereplanstruktur' – ny attributt for å markere om en læreplan er modulstrukturert eller ikke (under utvikling)
+- [[GREPF-2141]] 'laereplanstruktur' – nytt attributt for å markere om en læreplan er modulstrukturert eller ikke (under utvikling)
 
 ## Bakgrunn:
 Fra høsten 2024 skal to nye læreplantyper kunne tas i bruk via Grep:
