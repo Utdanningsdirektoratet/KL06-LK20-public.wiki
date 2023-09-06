@@ -1,4 +1,4 @@
-> Denne siden er en del av [[videreutvikling]]
+> Denne siden er en del av [[videreutvikling]]<br>
 > Se også: [modulstrukturerte læreplaner for voksne](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Modulstrukturerte-læreplaner-for-voksne)
 > 
 
