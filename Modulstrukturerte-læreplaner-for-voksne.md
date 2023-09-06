@@ -181,7 +181,25 @@ Målet for noen av disse læreplanene (særlig programfagene) er å gi deltakern
 Disse relasjonene kan være nyttige ved utforming av hjelpe- og læremidler, for eksempel at deler av et læremiddel kan knyttes til flere læreplaner.
 
 Det er verdt å merke seg at denne "hentet-fra"-relasjonen kun gjelder når begge kompetansemålene i relasjonen er helt like (lik tekst). Konseptuelt vil man likevel kunne finne omformuleringer, sammenslåtte eller "splittede" kompetansemål som i sum eller i prinsippet gir den samme kompetansen, men da er den tekniske relsjonen brutt. Et annet forbehold/forutsetning er at læreplanutviklerne har brukt vårt koblingsverktøy, og ikke opprettet nytt kompetansemål og "håndskrevet"/kopiert det likelydende kompetansemålet. Da vil ikke relasjonen vises.<br>
-| plassholder for kodeeksempel |
+**Kodeeksempel:**<br>
+```json
+{
+  "kode": "KM7654321",
+  "gjenbruk-av": {
+    "kode": "KM1234567",
+    "uri": "http://qa-psi.udir.no/kl06/KM1829",
+    "url-data": "https://qa-data.udir.no/kl06/v201906/kompetansemaal-lk20/KM123456",
+    "tittel": "lytte til og forstå enkel og tydelig tale osv. osv...",
+    "gyldighet": {
+      "gyldig-fra": null,
+      "gyldig-til": null
+    },
+    "id": "12f0aded-5ffa-4eff-988e-18940aa4f15f",
+    " grep-type": "http://qa-psi.udir.no/ontologi/kl06/kompetansemaal_lk20",
+    "status": "https://qa-data.udir.no/kl06/v201906/status/status_publisert"
+  }
+}
+```
 
 I tillegg vil vi få en 'opprinnelige-planer'-relasjon mellom en voksen-plan og en eller flere læreplaner som voksen-planen har kopiert kompetansemål fra.<br>
 | plassholder for kodeeksempel |
