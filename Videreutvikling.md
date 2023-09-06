@@ -11,7 +11,7 @@ Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke di
 > _"GREPF-nnnn"_ nedenfor kan ses på som "vår referanse"<br>
 > Fallende sortering
 
-- 📅 [[GREPF‐2141]] (dato ikke satt) "laereplanstruktur" i KL06 (nytt attributt for læreplaner for å angi om en læreplan er [modulstrukturert](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Modulstrukturerte-læreplaner-for-voksne)) eller ikke
+- 📅 [[GREPF-2141]] (dato ikke satt) "laereplanstruktur" i KL06 (nytt attributt for læreplaner for å angi om en læreplan er [modulstrukturert](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Modulstrukturerte-læreplaner-for-voksne)) eller ikke
 - ✔️ [[GREPF‐2096]] (2023-09-04) "opprinnelig-plan" i KL06 (ny referanse mellom læreplaner for [modulstrukturerte læreplaner](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Modulstrukturerte-læreplaner-for-voksne))
 - ✔️ [[GREPF‐2041]] (2023-05-30) "hentet-fra" i KL06 (ny referanse mellom kompetansemål for [modulstrukturerte læreplaner](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Modulstrukturerte-læreplaner-for-voksne))
 - ✔️ [[GREPF-2025]] (2023-05-11) Sortering av rekkefølge på programområde-referanse i opplæringsfag
