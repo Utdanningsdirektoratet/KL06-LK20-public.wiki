@@ -3,7 +3,7 @@
 > 
 
 ---
-Vår referanse: GREPF-2041, release: 2023.05.31
+Vår referanse: GREPF-2041, release: 2023-05-31
 
 # "Hentet fra" i KL06
 
