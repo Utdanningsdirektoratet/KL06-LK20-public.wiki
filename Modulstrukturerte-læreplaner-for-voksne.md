@@ -201,7 +201,7 @@ Det er verdt å merke seg at denne "hentet-fra"-relasjonen kun gjelder når begg
 }
 ```
 
-I tillegg vil vi få en 'opprinnelige-planer'-relasjon mellom en voksen-plan og en eller flere læreplaner som voksen-planen har kopiert kompetansemål fra. Se [[GREPF-2096]]<br>
+I tillegg vil vi få en 'opprinnelige-planer'-relasjon mellom en voksen-plan og en eller flere læreplaner som voksen-planen har kopiert kompetansemål fra. Se [[GREPF‐2096]]<br>
 **Kodeeksempel, json**<br>
 ```json
 {
