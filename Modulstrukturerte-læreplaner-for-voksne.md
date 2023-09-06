@@ -181,6 +181,7 @@ Målet for noen av disse læreplanene (særlig programfagene) er å gi deltakern
 Disse relasjonene kan være nyttige ved utforming av hjelpe- og læremidler, for eksempel at deler av et læremiddel kan knyttes til flere læreplaner.
 
 Det er verdt å merke seg at denne "hentet-fra"-relasjonen kun gjelder når begge kompetansemålene i relasjonen er helt like (lik tekst). Konseptuelt vil man likevel kunne finne omformuleringer, sammenslåtte eller "splittede" kompetansemål som i sum eller i prinsippet gir den samme kompetansen, men da er den tekniske relsjonen brutt. Et annet forbehold/forutsetning er at læreplanutviklerne har brukt vårt koblingsverktøy, og ikke opprettet nytt kompetansemål og "håndskrevet"/kopiert det likelydende kompetansemålet. Da vil ikke relasjonen vises.<br>
+Se [[GREPF‐2041]] for detaljer. <br>
 **Kodeeksempel:**<br>
 ```json
 {
@@ -201,8 +202,8 @@ Det er verdt å merke seg at denne "hentet-fra"-relasjonen kun gjelder når begg
 }
 ```
 
-I tillegg vil vi få en 'opprinnelige-planer'-relasjon mellom en voksen-plan og en eller flere læreplaner som voksen-planen har kopiert kompetansemål fra. Se [[GREPF‐2096]]<br>
-**Kodeeksempel, json**<br>
+I tillegg vil vi få en 'opprinnelige-planer'-relasjon mellom en voksen-plan og en eller flere læreplaner som voksen-planen har kopiert kompetansemål fra. Se [[GREPF‐2096]] for detaljer.<br>
+**Kodeeksempel, json:**<br>
 ```json
 {
   "kode": "CBA03-01",
