@@ -22,7 +22,7 @@ Det er også verdt å merke seg at alle læreplaner av typen 'laereplan_lk20' f�
 ```json
 {
   "kode": "KM7654321",
-  "gjenbruk-av": {
+  "hentet-fra": {
     "kode": "KM1234567",
     "uri": "http://qa-psi.udir.no/kl06/KM1829",
     "url-data": "https://qa-data.udir.no/kl06/v201906/kompetansemaal-lk20/KM123456",
