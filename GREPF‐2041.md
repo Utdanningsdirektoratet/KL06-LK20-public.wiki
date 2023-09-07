@@ -24,8 +24,8 @@ Det er også verdt å merke seg at alle læreplaner av typen 'laereplan_lk20' f�
   "kode": "KM7654321",
   "hentet-fra": {
     "kode": "KM1234567",
-    "uri": "http://qa-psi.udir.no/kl06/KM1829",
-    "url-data": "https://qa-data.udir.no/kl06/v201906/kompetansemaal-lk20/KM123456",
+    "uri": "http://qa-psi.udir.no/kl06/KM1234567",
+    "url-data": "https://qa-data.udir.no/kl06/v201906/kompetansemaal-lk20/KM1234567",
     "tittel": "lytte til og forstå enkel og tydelig tale osv. osv...",
     "gyldighet": {
       "gyldig-fra": null,
