@@ -1,5 +1,5 @@
-> Denne siden er en del av [[videreutvikling]]<br>
-> Det kan ta noe tid fra egenskapen 'tillatte-uttrykk' er synlig i json, til de får verdier (redaksjonelle krefter må legge inn data.<br>
+> - Denne siden er en del av [[videreutvikling]]<br>
+> - Det kan ta noe tid fra egenskapen 'tillatte-uttrykk' er synlig i json, til de får verdier (redaksjonelle krefter må legge inn data).<br>
 
 
 ---
