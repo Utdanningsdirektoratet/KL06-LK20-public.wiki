@@ -22,7 +22,7 @@ Som konsument av data fra KL06, skal jeg kunne se hvilke typer vurderingsuttrykk
 Når vi står på et 'vurderingsuttrykk', så skal vi kunne angi hvilke(n) karakter(er) (grep-typen "karakter") som er lovlige å benytte. 
 Det må også være mulig å angi gyldig til/fra på hver kobling, for å støtte der bestemmelser om føring/dokumentasjon endres (sjelden).
 
-På filer av typen 'vurderingsuttrykk' vil vi derfor en ny egenskap (array av referanser), med property kalt 'tillatte-uttrykk'. Standard referanse (id, tittel, grep-type, etc.) til elementer av typen 'karakter'.
+På filer av typen 'vurderingsuttrykk' vil vi derfor legge til en ny egenskap, 'tillatte-uttrykk' (array av referanser). Standard referanse (id, tittel, grep-type, etc.) til elementer av typen 'karakter'.
 
 ## Testkriterium
 - <u>Gitt</u> at det  i databasen er angitt gyldige karakterer for en gitt forekomst av et vurderingsuttrykk (fra arrayet https://data.udir.no/kl06/v201906/vurderingsuttrykk),<br>
