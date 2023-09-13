@@ -8,7 +8,7 @@ Vår referanse: GREPF-2074, release-dato: Ikke satt
 # Kobling, vurderingsuttrykk mot karakter, kalt "tillatte-uttrykk" i KL06
 
 ## Bakgrunn
-Vi kan starte med å se på et gitt vurderingsuttrykk, f.eks. "vurderingsuttrykk_bestaatt_meget_godt_bestaatt_ikke_bestaatt", med tittelen "Bestått meget godt/Bestått/Ikke bestått". Her ser i prosa at det er en kobling til tre ulike karakterer:
+Vi kan starte med å se på et gitt vurderingsuttrykk, f.eks. "vurderingsuttrykk_bestaatt_meget_godt_bestaatt_ikke_bestaatt", med tittelen "Bestått meget godt/Bestått/Ikke bestått". Her ser vi i prosa at det er en kobling til tre ulike karakterer:
 - bestått
 - bestått meget godt
 - ikke bestått
