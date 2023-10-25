@@ -14,7 +14,7 @@ Listen over typer elementer i denne modellen er ikke uttømmende – dette er ba
 
 På denne siden nøyer vi oss med å beskrive noen hovedprinsipper for hvordan du kan navigere rundt i Grep og hvilke prinsipper du bør vite om når du vil få oversikt over, hente og traversere data.
 
-### Noen de viktigste egenskapene
+### Noen av de viktigste egenskapene
 Her er en liste over de aller viktigste egenskapene som alle elementer i Grep har
 
 - Egenskaper for identifikasjon (mer eller mindre unike)
