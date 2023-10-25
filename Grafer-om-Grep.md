@@ -30,5 +30,26 @@ Her er en liste over de aller viktigste egenskapene som alle elementer i Grep ha
 
 Dette siste punktet er spesielt viktig å legge merke til i når du står på en av type-listene (f.eks https://data.udir.no/kl06/v201906/laereplaner-lk20/ som er liste over alle læreplaner av LK20-typen). Hvert objekt i dette store arrayet viser ikke hele læreplanen – de er bare referanser du må slå opp, enten via "url-data" eller "uri" (se også [[liste over alle typene i Grep]] for flere detaljer rundt dette.
 
+**Eksempel på en referanse:**<br>
+Nedenfor har vi et eksempel på en læreplan som erstatter en annen via egenskapen "erstatter":
+```json
+"erstatter": [
+    {
+      "kode": "SAS1-04",
+      "uri": ["http://psi.udir.no/kl06/SAS1-04"](http://psi.udir.no/kl06/SAS1-04),
+      "url-data": ["https://data.udir.no/kl06/v201906/laereplaner/SAS1-04"](https://data.udir.no/kl06/v201906/laereplaner/SAS1-04),
+      "tittel": "Læreplan i samisk som andrespråk",
+      "gyldighet": {
+        "gyldig-fra": "2013-08-01T00:00:00",
+        "gyldig-til": "2022-07-31T00:00:00"
+      },
+      "id": "uuid:2e4d7bd2-5954-4f11-9256-c063939cb69b",
+      "grep-type": ["http://psi.udir.no/ontologi/kl06/laereplan"](http://psi.udir.no/ontologi/kl06/laereplan),
+      "status": ["https://data.udir.no/kl06/v201906/status/status_utgaatt"](https://data.udir.no/kl06/v201906/status/status_utgaatt)
+    }
+  ]
+```
+
+
 Lykke til!
 
