@@ -36,16 +36,16 @@ Nedenfor har vi et eksempel på en læreplan som erstatter en annen via egenskap
 "erstatter": [
     {
       "kode": "SAS1-04",
-      "uri": ["http://psi.udir.no/kl06/SAS1-04"](http://psi.udir.no/kl06/SAS1-04),
-      "url-data": ["https://data.udir.no/kl06/v201906/laereplaner/SAS1-04"](https://data.udir.no/kl06/v201906/laereplaner/SAS1-04),
+      "uri": "http://psi.udir.no/kl06/SAS1-04",
+      "url-data": "https://data.udir.no/kl06/v201906/laereplaner/SAS1-04",
       "tittel": "Læreplan i samisk som andrespråk",
       "gyldighet": {
         "gyldig-fra": "2013-08-01T00:00:00",
         "gyldig-til": "2022-07-31T00:00:00"
       },
       "id": "uuid:2e4d7bd2-5954-4f11-9256-c063939cb69b",
-      "grep-type": ["http://psi.udir.no/ontologi/kl06/laereplan"](http://psi.udir.no/ontologi/kl06/laereplan),
-      "status": ["https://data.udir.no/kl06/v201906/status/status_utgaatt"](https://data.udir.no/kl06/v201906/status/status_utgaatt)
+      "grep-type": "http://psi.udir.no/ontologi/kl06/laereplan",
+      "status": "https://data.udir.no/kl06/v201906/status/status_utgaatt"
     }
   ]
 ```
