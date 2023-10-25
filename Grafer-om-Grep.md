@@ -31,25 +31,26 @@ Her er en liste over de aller viktigste egenskapene som alle elementer i Grep ha
 Dette siste punktet er spesielt viktig å legge merke til i når du står på en av type-listene (f.eks https://data.udir.no/kl06/v201906/laereplaner-lk20/ som er liste over alle læreplaner av LK20-typen). Hvert objekt i dette store arrayet viser ikke hele læreplanen – de er bare referanser du må slå opp, enten via "url-data" eller "uri" (se også [[liste over alle typene i Grep]] for flere detaljer rundt dette.
 
 **Eksempel på en referanse:**<br>
-Nedenfor har vi et eksempel på en læreplan som erstatter en annen via egenskapen "erstatter":
+Nedenfor har vi et eksempel på en læreplan som er fastsatt på nordsamisk (derfor samisk tittel) og som har referanser til tilhørende kompetansemålsett:
 ```json
-"erstatter": [
-    {
-      "kode": "SAS1-04",
-      "uri": "http://psi.udir.no/kl06/SAS1-04",
-      "url-data": "https://data.udir.no/kl06/v201906/laereplaner/SAS1-04",
-      "tittel": "Læreplan i samisk som andrespråk",
-      "gyldighet": {
-        "gyldig-fra": "2013-08-01T00:00:00",
-        "gyldig-til": "2022-07-31T00:00:00"
+"kompetansemaalsett": [
+      {
+        "kode": "KV229",
+        "uri": "http://psi.udir.no/kl06/KV229",
+        "url-data": "https://data.udir.no/kl06/v201906/kompetansemaalsett-lk20/KV229",
+        "tittel": "Gealbomihttomearit ja árvvoštallan jo2 fidnofágalaš oahppoprográmmat",
+        "gyldighet": {
+          "gyldig-fra": null,
+          "gyldig-til": null
+        },
+        "id": "326a6dac-96dc-4394-903b-7e3a392991e7",
+        "grep-type": "http://psi.udir.no/ontologi/kl06/kompetansemaalsett_lk20",
+        "status": "https://data.udir.no/kl06/v201906/status/status_publisert"
       },
-      "id": "uuid:2e4d7bd2-5954-4f11-9256-c063939cb69b",
-      "grep-type": "http://psi.udir.no/ontologi/kl06/laereplan",
-      "status": "https://data.udir.no/kl06/v201906/status/status_utgaatt"
-    }
-  ]
+...osv
+]
 ```
-
+For å få tittelen på kompetansemålsettet på bokmål, må jeg slå opp referansen, og velge språk der.
 
 Lykke til!
 
