@@ -16,7 +16,7 @@ Vi har valgt å skille disse to siden de representerer to ganske forskjellige m�
 I tillegg er du velkommen til å bruke [den åpne Slack-kanalen vår](https://join.slack.com/t/data-udir-no-kl06/shared_invite/zt-6i746mfa-9UZ66SuquKrFYEvWvK~0Eg). Her kan du følge med på varslinger, samt stille spørsmål.
 
 ## Hva inneholder Grep?
-[<img align="left" width="300" src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/grep_som_grafer_l_trsp.png">](../Grafer-om-Grep)
+[<img align="left" width="300" src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/grep_som_grafer_l_trsp.png">](../wiki/Grafer-om-Grep)
 Grep består i hovedsak av to hoveddeler.
 
 1. Læreplansfæren <br>Den første kan vi kalle "læreplansfæren", altså alt som har med læreplanene i LK06 og LK20 å gjøre, og innholdet i dem, slik som kompetansemålsett og kompetansemål. 
