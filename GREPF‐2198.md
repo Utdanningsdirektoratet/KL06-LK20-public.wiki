@@ -1,5 +1,5 @@
 > - Denne siden er en del av [[videreutvikling]]<br>
-> - Det å rette feilen som er beskrevet nedenfor, medfører i prinsippet et kontraktsbrudd i v201906. Derfor sender vi dette ut på høring blant brukerne våre. Gi oss tilbakemelding innen 24.11.2023 om dette vil skape problemer for ditt system om vi fjerner disse json-objektene
+> - Det å rette feilen som er beskrevet nedenfor, medfører i prinsippet et kontraktsbrudd i v201906. Derfor sender vi dette ut på høring blant brukerne våre. [Gi oss tilbakemelding](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Ta-kontakt-med-oss) innen 24.11.2023 om dette vil skape problemer for ditt system om vi fjerner disse json-objektene
 
 ---
 Vår referanse: GREPF-2098, release-dato: Ikke satt
