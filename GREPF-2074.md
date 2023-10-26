@@ -3,7 +3,7 @@
 
 
 ---
-Vår referanse: GREPF-2074, release-dato: Ikke satt
+Vår referanse: GREPF-2074, release-dato: 2023.09.28
 
 # Kobling, vurderingsuttrykk mot karakter, kalt "tillatte-uttrykk" i KL06
 
