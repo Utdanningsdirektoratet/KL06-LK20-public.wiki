@@ -44,6 +44,8 @@ Eksempelet er hentet fra https://data.udir.no/kl06/v201906/laereplaner-lk20/PSP0
 
 I referanseobjekter, slik som "erstatter" og "erstattes-av", skal datoene i objektet "gyldihet" være gyldighetsinformasjon for koblingen som f.eks i dette eksempelet, koblingen mellom PSP01-02 og PSP1-01, og ikke gyldighetsinformasjonen til PSP1-01 i seg selv.
 
+
+## Løsningsbeskrivelse
 Oppgaven består i å "nulle ut" verdiene i "gyldig-fra" og "gyldig-til" i objektene "erstatter" og "erstattes-av" for grep-typen 'laereplan_lk20'.
 
 I prinsippet kunne vi fjernet hele "gyldighet"-objektet for disse, siden det ikke er logisk at et læreplan erstatter en annen læreplan fra/til en gitt dato. Det kan vi ikke gjøre, siden det ville bryte kontrakten for v201906. Vi fjerner derfor bare verdiene. De berørte læreplanene har, og vil selvsagt beholde, gyldihetsinformasjonen til selve læreplanen.
