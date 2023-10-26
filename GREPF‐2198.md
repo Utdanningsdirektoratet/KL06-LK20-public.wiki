@@ -1,54 +1,51 @@
 > - Denne siden er en del av [[videreutvikling]]<br>
-> - Det å rette feilen som er beskrevet nedenfor, medfører i prinsippet et kontraktsbrudd i v201906. Derfor sender vi dette ut på høring blant brukerne våre. [Gi oss tilbakemelding](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Ta-kontakt-med-oss) innen 24.11.2023 om dette vil skape problemer for ditt system om vi fjerner disse json-objektene
+> - Det å rette feilen "nuller vi ut" verdier fra gyldighetsinformasjon som noen av dere kanskje har brukt. Derfor sender vi dette ut på høring blant brukerne våre. [Gi oss tilbakemelding](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Ta-kontakt-med-oss) innen 24.11.2023 om dette vil skape problemer for ditt system om vi fjerner disse datoene fra gyldighets-objektene.
 
 ---
 Vår referanse: GREPF-2098, release-dato: Ikke satt
 
-# Erstatter/erstattes-av-koblinger skal ikke ha gyldighet
+# Erstatter/erstattes-av-koblinger skal ikke ha gyldighetsdatoer (laereplan_lk20)
 
 ## Bakgrunn
-Erstatter/erstatter-av-referanser har ingen egen gyldighet i databasen, men ved en inkurie har json-objektet gyldighet sneket seg med, slik at vi får slike ting som dette:
+Erstatter/erstatter-av-referanser har ingen egen gyldighetsdatoer i databasen, men ved en inkurie har json-objektet gyldighet fått med gyldighetsdatoene til det refererte objektet slik at vi får slike ting som dette:
 ```json
 "erstatter":[
    {
-      "kode":"YRK3Z01",
-      "uri":"http://psi.udir.no/kl06/YRK3Z01",
-      "url-data":"https://data.udir.no/kl06/v201906/opplaeringsfag/YRK3Z01",
-      "tittel":"Yrkessjåførfaget",
+      "kode":"PSP1-01",
+      "uri":"http://psi.udir.no/kl06/PSP1-01",
+      "url-data":"https://data.udir.no/kl06/v201906/laereplaner/PSP1-01",
+      "tittel":"Læreplan i fremmedspråk - programfag i utdanningsprogram for studiespesialisering",
       "gyldighet":{
-         "gyldig-fra":null,
-         "gyldig-til":null
+         "gyldig-fra":"2006-08-01T00:00:00",
+         "gyldig-til":"2022-07-31T00:00:00"
       },
-      "id":"uuid:6b5efb1d-ea6d-49ac-939b-60ced46b2176",
-      "grep-type":"http://psi.udir.no/ontologi/kl06/opplaeringsfag",
+      "id":"uuid:0f23d135-c652-411d-8a9b-11184f8aba45",
+      "grep-type":"http://psi.udir.no/ontologi/kl06/laereplan",
       "status":"https://data.udir.no/kl06/v201906/status/status_utgaatt"
    }
 ],
 "erstattes-av":[
    {
-      "kode":"YRK3Z03",
-      "uri":"http://psi.udir.no/kl06/YRK3Z03",
-      "url-data":"https://data.udir.no/kl06/v201906/opplaeringsfag/YRK3Z03",
-      "tittel":"Yrkessjåførfaget",
+      "kode":"PSP01-03",
+      "uri":"http://psi.udir.no/kl06/PSP01-03",
+      "url-data":"https://data.udir.no/kl06/v201906/laereplaner-lk20/PSP01-03",
+      "tittel":"Læreplan i fremmedspråk programfag",
       "gyldighet":{
-         "gyldig-fra":null,
+         "gyldig-fra":"2023-01-01T00:00:00",
          "gyldig-til":null
       },
-      "id":"uuid:5b8ef8ae-9826-45ca-819b-137b06a6f26c",
-      "grep-type":"http://psi.udir.no/ontologi/kl06/opplaeringsfag",
+      "id":"0d82004a-0470-40c1-b65e-1c47f2e1c5e3",
+      "grep-type":"http://psi.udir.no/ontologi/kl06/laereplan_lk20",
       "status":"https://data.udir.no/kl06/v201906/status/status_publisert"
    }
-]
+],
 ```
-Eksempelet er hentet fra https://data.udir.no/kl06/v201906/opplaeringsfag/YRK3Z02
+Eksempelet er hentet fra https://data.udir.no/kl06/v201906/laereplaner-lk20/PSP01-02
 
-Ingen av disse gyldighetsobjektene har noen faktiske datoer i data – de er alltid tomme.
+I referanseobjekter, slik som "erstatter" og "erstattes-av", skal datoene i objektet "gyldihet" være gyldighetsinformasjon for koblingen som f.eks i dette eksempelet, koblingen mellom PSP01-02 og PSP1-01, og ikke gyldighetsinformasjonen til PSP1-01 i seg selv.
 
-Følgende grep-typer er berørt av denne feilen:
-- fagkode
-- laereplan
-- laereplan_lk20
-- opplaeringsfag
-- programomraade
-- utdanningsprogram
+Oppgaven består i å "nulle ut" verdiene i "gyldig-fra" og "gyldig-til" i objektene "erstatter" og "erstattes-av".
 
+I prinsippet kunne vi fjernet hele "gyldighet" for disse, siden det ikke er logisk at et objekt erstatter et annet objekt fra/til en gitt dato. Det kan vi ikke gjøre, siden det ville bryte kontrakten for v201906. Vi fjerner derfor bare verdiene.
+
+[Gi oss tilbakemelding](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Ta-kontakt-med-oss) innen utgangen av 24.11.2023 om dette vil skape problemer for ditt system om vi fjerner disse datoene fra gyldighets-objektene.
