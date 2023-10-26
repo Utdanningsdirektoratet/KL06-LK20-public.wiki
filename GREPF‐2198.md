@@ -1,5 +1,5 @@
 > - Denne siden er en del av [[videreutvikling]]<br>
-> - Det å rette feilen "nuller vi ut" verdier fra gyldighetsinformasjon som noen av dere kanskje har brukt. Derfor sender vi dette ut på høring blant brukerne våre. [Gi oss tilbakemelding](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Ta-kontakt-med-oss) innen 24.11.2023 om dette vil skape problemer for ditt system om vi fjerner disse datoene fra gyldighets-objektene.
+> - Denne saken handler om at vi "nuller vi ut" verdier fra gyldighetsinformasjon som noen av dere kanskje har brukt. Derfor sender vi dette ut på høring blant brukerne våre. [Gi oss tilbakemelding](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Ta-kontakt-med-oss) innen 24.11.2023 om dette vil skape problemer for ditt system om vi fjerner disse datoene fra gyldighets-objektene.
 
 ---
 Vår referanse: GREPF-2098, release-dato: Ikke satt
@@ -44,8 +44,8 @@ Eksempelet er hentet fra https://data.udir.no/kl06/v201906/laereplaner-lk20/PSP0
 
 I referanseobjekter, slik som "erstatter" og "erstattes-av", skal datoene i objektet "gyldihet" være gyldighetsinformasjon for koblingen som f.eks i dette eksempelet, koblingen mellom PSP01-02 og PSP1-01, og ikke gyldighetsinformasjonen til PSP1-01 i seg selv.
 
-Oppgaven består i å "nulle ut" verdiene i "gyldig-fra" og "gyldig-til" i objektene "erstatter" og "erstattes-av".
+Oppgaven består i å "nulle ut" verdiene i "gyldig-fra" og "gyldig-til" i objektene "erstatter" og "erstattes-av" for grep-typen 'laereplan_lk20'.
 
-I prinsippet kunne vi fjernet hele "gyldighet" for disse, siden det ikke er logisk at et objekt erstatter et annet objekt fra/til en gitt dato. Det kan vi ikke gjøre, siden det ville bryte kontrakten for v201906. Vi fjerner derfor bare verdiene.
+I prinsippet kunne vi fjernet hele "gyldighet"-objektet for disse, siden det ikke er logisk at et læreplan erstatter en annen læreplan fra/til en gitt dato. Det kan vi ikke gjøre, siden det ville bryte kontrakten for v201906. Vi fjerner derfor bare verdiene. De berørte læreplanene har, og vil selvsagt beholde, gyldihetsinformasjonen til selve læreplanen.
 
 [Gi oss tilbakemelding](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Ta-kontakt-med-oss) innen utgangen av 24.11.2023 om dette vil skape problemer for ditt system om vi fjerner disse datoene fra gyldighets-objektene.
