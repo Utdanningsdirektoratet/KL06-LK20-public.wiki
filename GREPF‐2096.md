@@ -1,5 +1,5 @@
 > Denne siden er en del av [[videreutvikling]]<br>
-> Se også: [modulstrukturerte læreplaner for voksne](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Modulstrukturerte-læreplaner-for-voksne)<br>
+> Se også: [modulstrukturerte læreplaner](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Modulstrukturerte-læreplaner)<br>
 > Se også [[GREPF‐2041]], 'hentet-fra'<br>
 > Merk av vi ikke vil få data (verdier) ut i Prod før etter at de første modustrukturerte læreplanene er fastsatt og publisert
 
@@ -14,12 +14,12 @@ Vi må kunne angi hvilke(n) læreplan(er) som en modulstrukturert læreplan er m
 Vi må både kunne angi LK20-plan i Grepadmin (Udir-internt system), og vi må legge til et array av referanser i KL06 (Grep-APIet) for læreplaner av typen laereplan_LK20.
 
 ## Brukerhistorie
-Som konsument av data fra KL06, skal jeg kunne se at en [modulstrukturert læreplan for voksne](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Modulstrukturerte-læreplaner-for-voksne) har kompetansemål som er hentet fra en annen læreplan.
+Som konsument av data fra KL06, skal jeg kunne se at en [modulstrukturert læreplan](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Modulstrukturerte-læreplaner) har kompetansemål som er hentet fra en annen læreplan.
 
 ## Løsningsbeskrivelse
 'opprinnelige-planer' er en ny kobling/referanse i en læreplan som angir hvilke(t) læreplan(er) som den har hentet kompetansemål fra.  
 
-Det er også verdt å merke seg at alle læreplaner av typen 'laereplan_lk20' får denne egenskapen i en json-representasjon, men det er kun de [modulstrukturerte](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Modulstrukturerte-læreplaner-for-voksne) som får verdier til dem. Alle de andre får et tomt array.
+Det er også verdt å merke seg at alle læreplaner av typen 'laereplan_lk20' får denne egenskapen i en json-representasjon, men det er kun de [modulstrukturerte](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Modulstrukturerte-læreplaner) som får verdier til dem. Alle de andre får et tomt array.
 
 ### Kodeeksempel, json:
 ```json
