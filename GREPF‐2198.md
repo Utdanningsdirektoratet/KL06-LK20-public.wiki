@@ -1,5 +1,5 @@
 > - Denne siden er en del av [[videreutvikling]]<br>
-> - Denne saken handler om at vi "nuller ut" verdier fra gyldighetsinformasjon som noen av dere kanskje har brukt. Derfor sender vi dette ut på høring blant brukerne våre. [:warning:Gi oss tilbakemelding](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Ta-kontakt-med-oss) innen 24.11.2023 om dette vil skape problemer for ditt system om vi fjerner disse datoene fra gyldighets-objektene.
+> - Denne saken handler om at vi "nuller ut" verdier fra gyldighetsinformasjon som noen av dere kanskje har brukt. Derfor sendte vi dette ut på høring blant brukerne våre. ~~[:warning:Gi oss tilbakemelding](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Ta-kontakt-med-oss) innen 24.11.2023 om dette vil skape problemer for ditt system om vi fjerner disse datoene fra gyldighets-objektene.~~
 
 ---
 Vår referanse: GREPF-2098, release-dato: Ikke satt
@@ -50,4 +50,4 @@ Oppgaven består i å "nulle ut" verdiene i "gyldig-fra" og "gyldig-til" i objek
 
 I prinsippet kunne vi fjernet hele "gyldighet"-objektet for disse, siden det ikke er logisk at et læreplan erstatter en annen læreplan fra/til en gitt dato. Det kan vi ikke gjøre, siden det ville bryte kontrakten for v201906. Vi fjerner derfor bare verdiene. De berørte læreplanene har, og vil selvsagt beholde, gyldihetsinformasjonen til selve læreplanen.
 
-[Gi oss tilbakemelding](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Ta-kontakt-med-oss) innen utgangen av 24.11.2023 om dette vil skape problemer for ditt system om vi fjerner disse datoene fra gyldighets-objektene.
+~~[Gi oss tilbakemelding](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Ta-kontakt-med-oss) innen utgangen av 24.11.2023 om dette vil skape problemer for ditt system om vi fjerner disse datoene fra gyldighets-objektene.~~
