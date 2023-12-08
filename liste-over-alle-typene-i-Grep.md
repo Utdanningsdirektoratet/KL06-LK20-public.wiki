@@ -162,6 +162,13 @@ Det som kan være praktisk med denne lista, er at den viser forskjellen på URIe
     </td>
 </tr>
 <tr>
+    <td>[[laereplanstruktur|type_laereplanstruktur]]</td>
+    <td><a href="https://data.udir.no/kl06/v201906/laereplanestruktur">laereplanstruktur</a></td>
+    <td>
+    [[læreplanstruktur]]
+    </td>
+</tr>
+<tr>
     <td>[[loepstype|type_loepstype]] (ny 05.05.2023)</td>
     <td><a href="https://data.udir.no/kl06/v201906/loepstype">loepstype</a></td>
     <td>
