@@ -163,7 +163,7 @@ Det som kan være praktisk med denne lista, er at den viser forskjellen på URIe
 </tr>
 <tr>
     <td>[[laereplanstruktur|type_laereplanstruktur]]</td>
-    <td><a href="https://data.udir.no/kl06/v201906/laereplanestruktur">laereplanstruktur</a></td>
+    <td><a href="https://data.udir.no/kl06/v201906/laereplanstruktur">laereplanstruktur</a></td>
     <td>
     [[læreplanstruktur]]
     </td>
