@@ -2,7 +2,7 @@
 > - Denne saken handler om at vi "nuller ut" verdier fra gyldighetsinformasjon som noen av dere kanskje har brukt. Derfor sendte vi dette ut på høring blant brukerne våre. ~~[:warning:Gi oss tilbakemelding](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Ta-kontakt-med-oss) innen 24.11.2023 om dette vil skape problemer for ditt system om vi fjerner disse datoene fra gyldighets-objektene.~~
 
 ---
-Vår referanse: GREPF-2098, release-dato: Ikke satt
+Vår referanse: GREPF-2098, release-dato: 2024.01.07
 
 # Erstatter/erstattes-av-koblinger skal ikke ha gyldighetsdatoer (laereplan_lk20)
 
