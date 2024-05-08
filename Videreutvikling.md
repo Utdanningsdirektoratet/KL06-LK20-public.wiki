@@ -13,7 +13,7 @@ Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke di
 
 
 - 📅 [[GREPF‐2316]] (dato ikke satt) Fase ut gamle API ( :warning: høringsfrist: 31.05.2024)
-- ✔️ [[GREPF‐2317]] (2024.05.26) Nye vurderingsordninger for modulstrukturerte læreplaner
+- ✔️ [[GREPF‐2317]] (2024.05.06) Nye vurderingsordninger for modulstrukturerte læreplaner
 - ✔️ [[GREPF‐2198]] (2024.01.07) Erstatter/erstattes-av-koblinger skal ikke ha gyldighet ~~( :warning:høringsfrist: 24.11.2023)~~
 - ✔️ [[GREPF-2141]] (2023.11.15) "laereplanstruktur" i KL06 (nytt attributt for læreplaner for å angi om en læreplan er [modulstrukturert](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Modulstrukturerte-læreplaner)) eller ikke
 - ✔️ [[GREPF-2074]] (2023.09.28) Kobling, vurderingsuttrykk mot karakter
