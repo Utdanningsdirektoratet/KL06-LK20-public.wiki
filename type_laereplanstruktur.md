@@ -4,7 +4,7 @@
 > - Se også ordliste-oppslag på [[laereplanstruktur]]
 
 <a name="laereplanstruktur"></a>
-# 1. oppgave
+# Læreplanstruktur
 ###### Beskrivelse | Description
 - @no Egenskap for læreplan (lk20) for å angi om hvilken struktur den følger (foreløpig) enten "vanlig" (strukturert etter årstrinn/fag) eller "modulstrukturert" (strukturert etter angitte moduler).
 - @en Curriculum element (lk20) to indicate which structure it follows (currently) either "regular" (structured by year level/subject) or "module structured" (structured by specified modules).
