@@ -611,6 +611,7 @@ Gjelder kun REST. For RDF/SPARQL, se hhv
 - [vurderingsordning-eksamen-for-deltakere](#vurderingsordning-eksamen-for-deltakere)
 - [vurderingsordning-sluttvurdering](#vurderingsordning-sluttvurdering)
 - [vurderingsordning-modulvurdering](#vurderingsordning-modulvurdering)
+
 Vi har valgt å bruke singularis-form av termen i REST-objektet "vurderingsordninger" i RDF-SPARQL. REST-objektet "vurderingsordning" (singularis) og RDF/SPARQL-egenskapen "vurderingsordning" inneholder et stort tekstfelt for alle aktuelle vurderingsordninger for en gitt læreplan, og dette feltet vil utgå ved et senere kontraktbrudd av APIet. I dag er dette feltet nedbrutt til de egenskapene som er gjengitt i listen over, og vi har som nevnt valgt å bruke singularis-formen i SPARQL. For REST finner vi de ulike objektene i listen over som underobjekter under objektet "vurderingsordninger" (da uten prefikset "vurderingsordninger-", og uten eventuelle postfikser som "-elever", "-privatister").
 * **@no:** vurderingsordninger-kapittel
 * **@en:** examination and assesment chapter
