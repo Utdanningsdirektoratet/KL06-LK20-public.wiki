@@ -205,10 +205,11 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **Range:** xsd:dateTime
 
 ### [[hoeyeste-nivaa|http://psi.udir.no/ontologi/kl06/hoeyeste-nivaa]]
+Denne forekommer kun i REST. For RDF/SPARQL, se [[vurderingsordning-hoeyeste-nivaa-elev|#vurderingsordning-hoeyeste-nivaa-elev]] og [[vurderingsordning-hoeyeste-nivaa-privatist|#vurderingsordning-hoeyeste-nivaa-privatist]]
 * **@no:** høyeste nivå
 * **@en:** highest-level
-* **Defininsjon@no:**<br>Egenskap for fagkode for å angi om den representerer høyeste nivå
-* **Definition@en:**<br>Attribute for "fagkode" (subject code) to specify whether it represents the highest level for pupils and apprentices
+* **Defininsjon@no:**<br>Egenskap for fagkode, og objektet vurderingsordning for å angi om den representerer høyeste nivå
+* **Definition@en:**<br>Attribute for "fagkode" (subject code) and its object 'vurderingsordning' (examination-and-assesment) to specify whether it represents the highest level for pupils and apprentices
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** xsd:boolean
 
@@ -525,6 +526,26 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/hal
 * **@en:** examination-and-assesment - half year-assessment 2, used for admission to higher level in upper scondary school, VIGO, for pupils/students
 * **Defininsjon@no:**<br>Egenskap for vurderingsordning uten standpunktvurdering for å angi om halvårsvurdering benyttes ved inntak til høyere trinn i videregående skole (http://vigo.no), for elever
 * **Definition@en:**<br>Property for "fagkode" (subject code) without "standpunktvurdering" (overall-achievement-grades) to indicate whether half-year assessment is used for admission to higher level in upper secondary school (http://vigo.no), for for external candidates
+* **Domain:** [[fagkode|type_fagkode]]
+* **Range:** xsd:boolean
+
+
+
+### [[vurderingsordning-hoeyeste-nivaa-elev|http://psi.udir.no/ontologi/kl06/vurderingsordning-hoeyeste-nivaa-elev]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [hoeyeste-nivaa](#hoeyeste-nivaa)
+* **@no:** vurderingsordning, høeyeste nivå, elev
+* **@en:** examination and assessments, highest level, pupil
+* **Defininsjon@no:**<br>Boolsk egenskap for fagkode for å angi om vurderingsordningen er høyeste nivå for eleven
+* **Definition@en:**<br>Boolean property for subject code to indicate if the examination and assessments is the highest level for the pupil
+* **Domain:** [[fagkode|type_fagkode]]
+* **Range:** xsd:boolean
+
+### [[vurderingsordning-hoeyeste-nivaa-privatist|http://psi.udir.no/ontologi/kl06/vurderingsordning-hoeyeste-nivaa-privatist]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [hoeyeste-nivaa](#hoeyeste-nivaa)
+* **@no:** vurderingsordning, høeyeste nivå, privatist
+* **@en:** examination and assessments, highest level, external candidate
+* **Defininsjon@no:**<br>Boolsk egenskap for fagkode for å angi om vurderingsordningen er høyeste nivå for privatisten
+* **Definition@en:**<br>Boolean property for subject code to indicate if the examination and assessments is the highest level for the external candidate
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** xsd:boolean
 
