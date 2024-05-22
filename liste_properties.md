@@ -205,7 +205,7 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **Range:** xsd:dateTime
 
 ### [[hoeyeste-nivaa|http://psi.udir.no/ontologi/kl06/hoeyeste-nivaa]]
-Denne forekommer kun i REST. For RDF/SPARQL, se [[vurderingsordning-hoeyeste-nivaa-elev|#vurderingsordning-hoeyeste-nivaa-elev]] og [[vurderingsordning-hoeyeste-nivaa-privatist|#vurderingsordning-hoeyeste-nivaa-privatist]]
+Denne forekommer kun i REST. For RDF/SPARQL, se [[#vurderingsordning-hoeyeste-nivaa-elev|#vurderingsordning-hoeyeste-nivaa-elev]] og [[#vurderingsordning-hoeyeste-nivaa-privatist|#vurderingsordning-hoeyeste-nivaa-privatist]]
 * **@no:** høyeste nivå
 * **@en:** highest-level
 * **Defininsjon@no:**<br>Egenskap for fagkode, og objektet vurderingsordning for å angi om den representerer høyeste nivå
