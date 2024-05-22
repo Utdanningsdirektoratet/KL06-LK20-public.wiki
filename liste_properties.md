@@ -500,15 +500,6 @@ Gjelder RDF/SPARQL og viser "vurderingsordning-kapittel/beskrivelse/tekst" i RES
 * **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** rdf:langString
 
-### [[vurderingsordning-kapittel (rest), vurderingsordning (sparql)|http://psi.udir.no/ontologi/kl06/vurderingsordning]]
-* **@no:** vurderingsordning
-* **@en:** examination and assesment
-* **Defininsjon@no:**<br>Egenskap for læreplan (LK20) for vurderingsordnings-kapittelet (enkel HTML-streng). Se også egenskapen "[vurderingsordninger-kapittel](#vurderingsordninger-kapittel)"
-* **Definition@en:**<br>Property for curriculum (LK20) to hold the examination-and-assesment chapter (simpel HTML-string). See also the property "vurderingsordninger-kapittel"
-* **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
-* **Range:** rdf:langString
-* **Se også** egen artikkel om [[vurderingsordninger-kapittel]]
-
 
 ### vurderingsordning/halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO
 Denne egenskapen gjelder json. For json-ld/RDF-SPARQL, se [vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-elev](#vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-elev) og [vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-privatist](#vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-privatist)
