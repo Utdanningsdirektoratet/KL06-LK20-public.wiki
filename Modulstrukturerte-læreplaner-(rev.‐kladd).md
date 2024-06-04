@@ -10,7 +10,7 @@
 ## Bakgrunn:
 Fra høsten 2024 tas to nye læreplanvarianter i bruk via Grep:
 - Forberedende opplæring for voksne (FOV)
-- Videregåense opplæring for voksne (VOV)
+- Videregående opplæring for voksne (VOV)
 
 Utviklingen av disse læreplanene er et samarbeid mellom Utdanningsdirektoratet (Udir) og Direktoratet for høyere utdanning og kompetanse (HK-dir).
 
@@ -172,7 +172,7 @@ De modulstrukturerte læreplanene omfatter
 	- identifiseres gjennom (i tillegg til læreplanstruktur og merkelapp som beskrevet over)
 		- læreplanens 'fagtype' "grunnskolefag" **og**
 	>	- at kompetansemålsettene til læreplanen refererer til opplæringsfag som har egenskapen "for-aarstrinn" med verdien "10. årstrinn"
-- **Videregåense opplæring for voksne (VOV)**
+- **Videregående opplæring for voksne (VOV)**
 	- identifiseres gjennom (i tillegg til læreplanstruktur og merkelapp som beskrevet over)
 		- læreplanens 'fagtype' "felles programfag" eller "fellesfag"  **og**
 		- at kompetansemålsettene til læreplanen refererer til opplæringsfag som har egenskapen "for-aarstrinn" med verdien "vg3"
