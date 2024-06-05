@@ -15,7 +15,11 @@ Utviklingen av disse læreplanene er et samarbeid mellom Utdanningsdirektoratet 
 
 En konsekvens av dette, er at vi nå har en ny målgruppe for læreplaner, nemlig voksne. Beskrivelsen nedenfor viser hvordan disse planene skiller seg fra de "vanlige" læreplanene vi allerede har i Grep. Det vi i praksis har gjort, er at vi har foretatt noen endringer på allerede eksisterende typer/klasser og properties/egenskaper, i tillegg til noen redaksjonelle tillegg for å skille dem fra læreplanene vi kjenner fra før. Dette medfører med andre ord ingen brudd i teknisk kontrakt – vi er fortsatt i v201906-versjonen av Grep.
 
-[Les mer om modulstrukturert opplæring på HK-dir sine sider)](https://hkdir.no/voksenopplaering/modulstrukturert-opplaering-for-voksne/hva-er-modulstrukturert-opplaering).  
+Les mer om modulstrukturert opplæring på Udir og HK-dir sine sider:
+- [Udir](https://www.udir.no/laring-og-trivsel/lareplanverket/modulstrukturert)
+- [HK-dir](https://hkdir.no/voksenopplaering/modulstrukturert-opplaering-for-voksne/hva-er-modulstrukturert-opplaering).
+
+<br><br>
 ## Beskrivelse:
 ### Identifisering av modulstruktrukturerte læreplaner i Grep:
 De modulstrukturerte læreplanene vil være av grep-typen `laereplan_lk20` og de vil kunne identifiseres som en "voksen-plan" gjennom følgende av læreplanens egenskaper:
