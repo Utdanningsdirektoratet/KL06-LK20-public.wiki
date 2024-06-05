@@ -133,7 +133,7 @@ Se [[GREPF‐2041]] for detaljer. <br>
     }
 }
 ```
-*fiktivt eksempel*
+<sup>*fiktivt eksempel*</sup>
 
 I tillegg vil vi få en 'opprinnelige-planer'-relasjon mellom en voksen-plan og en eller flere læreplaner som voksen-planen har kopiert kompetansemål fra. Se [[GREPF‐2096]] for detaljer.<br>
 **Kodeeksempel, json:**<br>
@@ -157,4 +157,4 @@ I tillegg vil vi få en 'opprinnelige-planer'-relasjon mellom en voksen-plan og 
     ]
 }
 ```
-*fiktivt eksempel*
+<sup>*fiktivt eksempel*</sup>
