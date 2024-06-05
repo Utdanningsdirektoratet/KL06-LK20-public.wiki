@@ -8,7 +8,7 @@
 ## Bakgrunn:
 Fra høsten 2024 tas to nye læreplanvarianter i bruk via Grep:
 - Forberedende opplæring for voksne (FOV)
-- Videregående opplæring for voksne (VOV)
+- Modulstrukturerte læreplaner for voksne (yrkesfag)
 
 Utviklingen av disse læreplanene er et samarbeid mellom Utdanningsdirektoratet (Udir) og Direktoratet for høyere utdanning og kompetanse (HK-dir).
 
