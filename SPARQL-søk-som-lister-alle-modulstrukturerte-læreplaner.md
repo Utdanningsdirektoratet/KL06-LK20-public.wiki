@@ -1,17 +1,28 @@
+> Denne artikkelen er et vedlegg til "[[Modulstrukturerte læreplaner]]"
 
+Gjennom Greps SPARQL-tjeneste kan du enkelt hente opp alle modulstrukturerte læreplaner.
+Gå til [veiledningen i SPARQL-wikien vår](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste), under overskriften "[GraphDB-workbench for mennesker](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#graphdb-workbench-for-mennesker)" og for å se hvordan du kjører spørringer i beta-miljøet vårt, https://sparql-beta-data.udir.no/sparql (bruk https://sparql-data.udir.no/sparql til produksjonsformål).
 
+Klipp ut, og lim inn spørringen nedenfor, og klikk "Run".
 
 ```SPARQL
 PREFIX u: <http://psi.udir.no/ontologi/kl06/>
 PREFIX d: <http://psi.udir.no/kl06/>
 select * where { 
-	?s a u:laereplan_lk20 ;
+	?lpKode a u:laereplan_lk20 ;
        u:tittel ?tittel ;
        u:merkelapper d:for_voksenopplaering ;
        u:opplaeringsnivaa ?opplaeringsnivaa
     FILTER(LANG(?tittel)="default")
 }
-ORDER BY ?opplaeringsnivaa
+ORDER BY ?opplaeringsnivaa ?lpKode
 ```
 Resultat (i skrivende stund):<br>
-![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/5521b491-b78c-48e5-8d2d-69237fc38747)<br>
+![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/67df0dc4-ef62-442f-afef-858ea2823361)<br>
+*utsnitt av resultatet av spørringen*
+
+<br><br>
+**Tips:**<br>
+Du kan også hente resultatet i flere format:<br>
+![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/7ef83730-cf29-4734-b11f-13ddf3ff4f64)<br>
+
