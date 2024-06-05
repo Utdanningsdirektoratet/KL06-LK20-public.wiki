@@ -1,7 +1,8 @@
 > *Denne artikkelen er et vedlegg til "[[Modulstrukturerte læreplaner]]"*
 >
 > *Se også [egen wiki om Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki)*
-
+--- 
+<br><br>
 Gjennom Greps SPARQL-tjeneste kan du enkelt hente opp alle modulstrukturerte læreplaner.
 Gå til [veiledningen i SPARQL-wikien vår](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste), under overskriften "[GraphDB-workbench for mennesker](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#graphdb-workbench-for-mennesker)" og for å se hvordan du kjører spørringer i beta-miljøet vårt, https://sparql-beta-data.udir.no/sparql (bruk https://sparql-data.udir.no/sparql til produksjonsformål).
 
