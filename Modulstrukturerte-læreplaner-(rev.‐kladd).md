@@ -41,10 +41,10 @@ Se også artikkelen: [[SPARQL-søk som lister alle modulstrukturerte læreplaner
 
 <br><br>
 ### Læreplanstruktur som egen Grep-type
-Vi har lagt det opp slik at du kan slå opp forekomster av de ulike læreplanstruktur-elementene via endepunktet https://data.udir.no/kl06/v201906/laereplanstruktur
+Vi har lagt det opp slik at du kan slå opp forekomster av de ulike læreplanstruktur-elementene via endepunktet https://data.udir.no/kl06/v201906/laereplanstruktur <sup>json</sup>
 
 #### Detaljvisning
-Oppslag på en forekomst av læreplanstruktur: f.eks https://data.udir.no/kl06/v201906/laereplanstruktur/laereplanstruktur_2
+Oppslag på en forekomst av læreplanstruktur: f.eks https://data.udir.no/kl06/v201906/laereplanstruktur/laereplanstruktur_2  <sup>json</sup>
 
 På den måten blir de (til nå) to læreplanstruktur-elementene selvstendige objekter det kan refereres til i læreplanene slik vi viste i det første json-eksempelet, akkurat som for merkelapp (altså via verdien til egenskapen "url-data").
 
