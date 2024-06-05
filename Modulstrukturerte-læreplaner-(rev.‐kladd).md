@@ -32,10 +32,10 @@ De modulstrukturerte læreplanene vil være av grep-typen `laereplan_lk20` og de
 
 Her er et noen eksempeler på modulstrukturerte læreplaner du kan slå opp:
 - Forberedende opplæring for voksne (FOV):
-  - https://data.udir.no/kl06/v201906/laereplaner-lk20/FOV01-01, grunnmodul – forberedende opplæring for voksne 
-  - https://data.udir.no/kl06/v201906/laereplaner-lk20/MAT10-01, matematikk – forberedende opplæring for voksne
+  - https://data.udir.no/kl06/v201906/laereplaner-lk20/FOV01-01 <sup>json</sup> "grunnmodul – forberedende opplæring for voksne"
+  - https://data.udir.no/kl06/v201906/laereplaner-lk20/MAT10-01 <sup>json</sup> "matematikk – forberedende opplæring for voksne"
 - Modulstrukturerte læreplaner for voksne (yrkesfag): 
-  - https://data.udir.no/kl06/v201906/laereplaner-lk20/BET05-01, betongfaget – modulstrukturert opplæring for voksne
+  - https://data.udir.no/kl06/v201906/laereplaner-lk20/BET05-01 <sup>json</sup>  "betongfaget – modulstrukturert opplæring for voksne"
 
 Se også artikkelen: [[SPARQL-søk som lister alle modulstrukturerte læreplaner]]
 
