@@ -1,10 +1,12 @@
 > _Merk at beskrivelsene under omfatter læreplaner for voksne etter Opplæringslova – [forberedende opplæring for voksne (FOV)](https://hkdir.no/voksenopplaering/modulstrukturert-opplaering-for-voksne/laereplaner#Læreplaner%20for%20forberedende%20opplæring%20for%20voksne%20(FOV)) og  [modulstrukturerte læreplaner for voksne (yrkesfag)](https://www.udir.no/laring-og-trivsel/lareplanverket/modulstrukturert), og ikke [læreplaner i norsk og samfunnskunnskap for voksne innvandrere etter Integreringsloven](https://www.kompetansenorge.no/Norsk-og-samfunnskunnskap/Lareplan/))_<br>
 
-#### Relaterte saker (utvikling/videreutvikling):
-- [[GREPF‐2041]] 'Hentet-fra'-relasjon mellom kompetansemål'
-- [[GREPF‐2096]] 'Opprinnelig-plan'-relasjon mellom læreplaner'
-- [[GREPF-2141]] 'Laereplanstruktur' – nytt attributt for å markere om en læreplan er modulstrukturert eller ikke'
-- [[GREPF‐2317]] 'Nye vurderingsordninger for modulstrukturerte læreplaner'
+>#### Relaterte saker (utvikling/videreutvikling):
+>- [[GREPF‐2041]] 'Hentet-fra'-relasjon mellom kompetansemål'
+>- [[GREPF‐2096]] 'Opprinnelig-plan'-relasjon mellom læreplaner'
+>- [[GREPF-2141]] 'Laereplanstruktur' – nytt attributt for å markere om en læreplan er modulstrukturert eller ikke'
+>- [[GREPF‐2317]] 'Nye vurderingsordninger for modulstrukturerte læreplaner'
+
+----
 
 ## Bakgrunn:
 Fra høsten 2024 tas to nye læreplanvarianter i bruk via Grep:
