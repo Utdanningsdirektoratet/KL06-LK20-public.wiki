@@ -29,6 +29,7 @@ Her er et noen eksempeler på modulstrukturerte læreplaner du kan slå opp:
 - Modulstrukturerte læreplaner for voksne (yrkesfag): 
   - https://data.udir.no/kl06/v201906/laereplaner-lk20/BET05-01, betongfaget – modulstrukturert opplæring for voksne
 
+Se også artikkelen: [[SPARQL-søk som lister alle modulstrukturerte læreplaner]]
 
 #### Læreplanstruktur som egen Grep-type
 Vi har lagt det opp slik at du kan slå opp forekomster av de ulike læreplanstruktur-elementene via endepunktet https://data.udir.no/kl06/v201906/laereplanstruktur
