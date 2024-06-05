@@ -1,4 +1,4 @@
-> _Merk at beskrivelsene under omfatter [læreplaner for voksne etter Opplæringslova](https://hkdir.no/voksenopplaering/modulstrukturert-opplaering-for-voksne) (og ikke [læreplaner i norsk og samfunnskunnskap for voksne innvandrere etter Integreringsloven](https://www.kompetansenorge.no/Norsk-og-samfunnskunnskap/Lareplan/))_<br>
+> _Merk at beskrivelsene under omfatter [læreplaner for voksne etter Opplæringslova](https://www.udir.no/laring-og-trivsel/lareplanverket/modulstrukturert/) (og ikke [læreplaner i norsk og samfunnskunnskap for voksne innvandrere etter Integreringsloven](https://www.kompetansenorge.no/Norsk-og-samfunnskunnskap/Lareplan/))_<br>
 
 > _Vi vet at forskrift til opplæringslova skal på høring. Derfor må vi også ta forbehold om at det kan komme endringer i det vi har beskrevet her som følge av en revidert forskrift._
 
