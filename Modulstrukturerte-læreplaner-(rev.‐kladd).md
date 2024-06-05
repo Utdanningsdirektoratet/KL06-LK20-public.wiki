@@ -1,9 +1,10 @@
-> _Merk at beskrivelsene under omfatter [læreplaner for voksne etter Opplæringslova](https://www.udir.no/laring-og-trivsel/lareplanverket/modulstrukturert/) (og ikke [læreplaner i norsk og samfunnskunnskap for voksne innvandrere etter Integreringsloven](https://www.kompetansenorge.no/Norsk-og-samfunnskunnskap/Lareplan/))_<br>
+> _Merk at beskrivelsene under omfatter læreplaner for voksne etter Opplæringslova – [forberedende opplæring for voksne (FOV)](https://hkdir.no/voksenopplaering/modulstrukturert-opplaering-for-voksne/laereplaner#Læreplaner%20for%20forberedende%20opplæring%20for%20voksne%20(FOV)) og  [modulstrukturerte læreplaner for voksne (yrkesfag)](https://www.udir.no/laring-og-trivsel/lareplanverket/modulstrukturert), og ikke [læreplaner i norsk og samfunnskunnskap for voksne innvandrere etter Integreringsloven](https://www.kompetansenorge.no/Norsk-og-samfunnskunnskap/Lareplan/))_<br>
 
 #### Relaterte saker (utvikling/videreutvikling):
 - [[GREPF‐2041]] 'hentet-fra'-relasjon mellom kompetansemål (ferdigutviklet og produksjonssatt)
 - [[GREPF‐2096]] 'opprinnelig-plan'-relasjon mellom læreplaner (ferdigutviklet og produksjonssatt)
 - [[GREPF-2141]] 'laereplanstruktur' – nytt attributt for å markere om en læreplan er modulstrukturert eller ikke (ferdigutviklet og produksjonssatt)
+- [[GREPF‐2317]] 'nye vurderingsordninger for modulstrukturerte læreplaner'
 
 ## Bakgrunn:
 Fra høsten 2024 tas to nye læreplanvarianter i bruk via Grep:
@@ -17,144 +18,17 @@ En konsekvens av dette, er at vi nå har en ny målgruppe for læreplaner, nemli
 [Les mer om modulstrukturert opplæring på HK-dir sine sider)](https://hkdir.no/voksenopplaering/modulstrukturert-opplaering-for-voksne/hva-er-modulstrukturert-opplaering).  
 ## Beskrivelse:
 ### Identifisering av modulstruktrukturerte læreplaner i Grep:
-De modulstrukturerte læreplanene vil være av grep-typen 'laereplan_lk20' og de vil kunne identifiseres som en "voksen-plan" gjennom følgende av læreplanens egenskaper:
-- Egenskapen "laereplanstruktur" med koden "laereplanstruktur_2", og tittelen "Modulstrukturert". De ordinære/vanlige læreplanene vil ha koden "laereplanstruktur_1" med tittelen "Vanlig".
+De modulstrukturerte læreplanene vil være av grep-typen `laereplan_lk20` og de vil kunne identifiseres som en "voksen-plan" gjennom følgende av læreplanens egenskaper:
+- Egenskapen `laereplanstruktur` med koden "laereplanstruktur_2", og tittelen "Modulstrukturert". De ordinære/vanlige læreplanene vil ha koden "laereplanstruktur_1" med tittelen "Vanlig".
 - Egenskapen (arrayet) `merkelapper` der `kode` er  "for_voksenopplaering"
 
-Her er et eksempel på hvordan en modulstrukturert læreplan vil kunne se ut i json (her har vi kun tatt med de egenskapene som er viktige for å forstå sammenhenhengen):
+Her er et noen eksempeler på modulstrukturerte læreplaner du kan slå opp:
+- Forberedende opplæring for voksne (FOV):
+  - https://data.udir.no/kl06/v201906/laereplaner-lk20/FOV01-01, grunnmodul – forberedende opplæring for voksne 
+  - https://data.udir.no/kl06/v201906/laereplaner-lk20/MAT10-01, matematikk – forberedende opplæring for voksne
+- Modulstrukturerte læreplaner for voksne (yrkesfag): 
+  - https://data.udir.no/kl06/v201906/laereplaner-lk20/BET05-01, betongfaget – modulstrukturert opplæring for voksne
 
-```json
-{
-    "id": "1ba744ea-0a29-4dc2-8f96-b0ebb933f6eb",
-    "kode": "FOV01-01",
-    "uri": "http://psi.udir.no/kl06/FOV01-01",
-    "url-data": "https://data.udir.no/kl06/v201906/laereplaner-lk20/FOV01-01",
-    "tittel": {
-        "tekst": [
-            {
-                "spraak": "default",
-                "verdi": "Læreplan i grunnmodul – forberedende opplæring for voksne"
-            },
-            {
-                "spraak": "nob",
-                "verdi": "Læreplan i grunnmodul – forberedende opplæring for voksne"
-            }
-        ],
-        "grep-type": "http://psi.udir.no/ontologi/kl06/laereplan_lk20",
-        "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
-        "laereplanstruktur": {
-            "kode": "laereplanstruktur_2",
-            "uri": "http://psi.udir.no/kl06/laereplanstruktur_2",
-            "url-data": "https://data.udir.no/kl06/v201906/laereplanstruktur/laereplanstruktur_2",
-            "tittel": "Modulstrukturert",
-            "gyldighet": {
-                "gyldig-fra": null,
-                "gyldig-til": null
-            },
-            "id": "uuid:dd3dc435-d047-4984-b3af-aae1778a24dd",
-            "grep-type": "http://psi.udir.no/ontologi/kl06/laereplanstruktur",
-            "status": "https://data.udir.no/kl06/v201906/status/status_publisert"
-        },
-        "opplaeringsnivaa": [
-            {
-                "kode": "opplaeringsnivaa_grunnskole",
-                "uri": "http://psi.udir.no/kl06/opplaeringsnivaa_grunnskole",
-                "url-data": "https://data.udir.no/kl06/v201906/opplaeringsnivaa/opplaeringsnivaa_grunnskole",
-                "tittel": "Grunnskole",
-                "gyldighet": {
-                    "gyldig-fra": null,
-                    "gyldig-til": null
-                },
-                "id": "http://psi.udir.no/ontologi/opplaeringsnivaa_grunnskole",
-                "grep-type": "http://psi.udir.no/ontologi/kl06/opplaeringsnivaa",
-                "status": "https://data.udir.no/kl06/v201906/status/status_publisert"
-            }
-        ],
-        "merkelapper": [
-            {
-                "kode": "for_voksenopplaering",
-                "uri": "http://psi.udir.no/kl06/for_voksenopplaering",
-                "url-data": "https://data.udir.no/kl06/v201906/merkelapper/for_voksenopplaering",
-                "tittel": "For voksenopplæring",
-                "gyldighet": {
-                    "gyldig-fra": null,
-                    "gyldig-til": null
-                },
-                "id": "http://psi.udir.no/kl06/merkelapp_for_voksenopplaering",
-                "grep-type": "http://psi.udir.no/ontologi/kl06/merkelapp",
-                "status": "https://data.udir.no/kl06/v201906/status/status_publisert"
-            }
-        ],
-        "vurderingsordning-kapittel": {
-            "overskrift": {
-                "tekst": [
-                    {
-                        "spraak": "default",
-                        "verdi": "Vurderingsordning"
-                    },
-                    {
-                        "spraak": "nob",
-                        "verdi": "Vurderingsordning"
-                    }
-                ],
-                "forskrift": true
-            },
-            "beskrivelse": {
-                "tekst": [],
-                "forskrift": true
-            },
-            "forklaring": []
-        },
-        "vurderingsordninger-kapittel": {
-            "overskrift": {
-                "tekst": [
-                    {
-                        "spraak": "default",
-                        "verdi": "Vurderingsordning"
-                    },
-                    {
-                        "spraak": "nob",
-                        "verdi": "Vurderingsordning"
-                    }
-                ],
-                "forskrift": true
-            },
-            "vurderingsordninger": [
-                {
-                    "overskrift": {
-                        "tekst": [
-                            {
-                                "spraak": "default",
-                                "verdi": "Modulvurdering"
-                            },
-                            {
-                                "spraak": "nob",
-                                "verdi": "Modulvurdering"
-                            }
-                        ],
-                        "forskrift": true
-                    },
-                    "beskrivelse": {
-                        "tekst": [
-                            {
-                                "spraak": "default",
-                                "verdi": "<p>Deltakeren skal ha én vurdering.</p><p>Karakteruttrykket som skal brukes er deltatt, ikke deltatt.</p>"
-                            },
-                            {
-                                "spraak": "nob",
-                                "verdi": "<p>Deltakeren skal ha én vurdering.</p><p>Karakteruttrykket som skal brukes er deltatt, ikke deltatt.</p>"
-                            }
-                        ],
-                        "forskrift": true
-                    },
-                    "forklaring": []
-                }
-            ]
-        },
-        "opprinnelige-planer": []
-    }
-}
-```
 
 #### Læreplanstruktur som egen Grep-type
 Vi har lagt det opp slik at du kan slå opp forekomster av de ulike læreplanstruktur-elementene via endepunktet https://data.udir.no/kl06/v201906/laereplanstruktur
@@ -168,14 +42,13 @@ På den måten blir de (til nå) to læreplanstruktur-elementene selvstendige ob
 De modulstrukturerte læreplanene omfatter
 - **Forberedende opplæring for voksne (FOV)**
 	- identifiseres gjennom (i tillegg til læreplanstruktur og merkelapp som beskrevet over)
-		- læreplanens 'fagtype' "grunnskolefag" **og**
-	>	- at kompetansemålsettene til læreplanen refererer til opplæringsfag som har egenskapen "for-aarstrinn" med verdien "10. årstrinn"
-- **Videregående opplæring for voksne (VOV)**
+		- læreplanens `fagtype`, "grunnskolefag" **og**
+	>	- læreplanens `opplaeringsnivaa`, "grunnskole"  
+- **Modulstrukturerte læreplaner for voksne (yrkesfag)**
 	- identifiseres gjennom (i tillegg til læreplanstruktur og merkelapp som beskrevet over)
-		- læreplanens 'fagtype' "felles programfag" eller "fellesfag"  **og**
-		- at kompetansemålsettene til læreplanen refererer til opplæringsfag som har egenskapen "for-aarstrinn" med verdien "vg3"
+		- læreplanens `opplaeringsnivaa`, "videregående"
 
-[Les mer om modulstrukturert opplæring og mer detaljert om FOV og VOV på HK-dir sine sider)](https://hkdir.no/voksenopplaering/modulstrukturert-opplaering-for-voksne/hva-er-modulstrukturert-opplaering).  
+<br><br><br>
 
 
 ### Mål for opplæringen er at deltakeren/lærlingen skal kunne
@@ -200,11 +73,11 @@ For de modulstrukturerte læreplanene vil den samme innledningen lyde "Mål for 
     }
 }
 ```
-
+<br><br>
 ### Kompetansemålsett vs Modul
 Vi har ikke opprettet en egen type for moduler. Hver modul identifisers gjennom læreplanens 'kompetansemaalsett_lk20'. Med andre ord er modul i kontekst av en læreplan for voksne et kompetansemålsett, rent teknisk.
 
->Merk at kompetansemålsettets 'rekkefoelge' kun angir modulens rekkefølge i læreplandokumentet, og ikke hvilken rekkfølge modulene skal tas. ~~Vi har tidligere beskrevet at hvis modulene skal tas i en  bestemt rekkefølge, skulle dette angis gjennom en slags 'bygger-paa'-referanse mellom kompetansemålsettene. Dette er funksjonalitet som de faglige ansvarlige har meldt at de ikke ønsker. Dette er derfor lagt på is~~.
+>Merk at kompetansemålsettets 'rekkefoelge' kun angir modulens rekkefølge i læreplandokumentet, og ikke hvilken rekkfølge modulene skal tas.
 
 >Når vi først er inne på det med kompetansemålsett, så er det verdt å merke seg at `vurderingsordninger-kapittel` i læreplanen har fått to nye avsnitt:
 - eksamen-deltaker
@@ -218,10 +91,14 @@ Disse kommer da i forlengelse av de allerede eksisterende:
 
 Hvilke av disse avsnittene som er med i en læreplan, kommer an på læreplanen, men det er kun voksen-planer som kan ha `eksamen-deltaker` og `modulvurdering`.
 
-### Relasjon til vanlige LK20-planer
-Målet for noen av disse læreplanene (særlig programfagene) er å gi deltakerne den samme kompetansen som for de som tar et "vanlig" løp på den delen av læreplanen som gjør deltakerne klare til å ta fagprøve (NB: Ikke vitnemål, men kun fagprøve). Derfor – når læreplangruppene utformer læreplanene for voksne, henter de kompetansemål fra "kilde-læreplanen". Dette vil komme til uttrykk gjennom egenskapen `opprinnelige-planer` i læreplanen, og egenskapen `hentet-fra` i voksen-planens kompetansemål. Det siste er da en enveis relasjon på kompetansemålnivå.
 
-Disse relasjonene kan være nyttige ved utforming av hjelpe- og læremidler, for eksempel at deler av et læremiddel kan knyttes til flere læreplaner.
+<br><br>
+### Relasjon til vanlige LK20-planer (yrkesfag)
+Målet for de modulstrukturerte læreplaner for voksne (yrkesfag) er å gi deltakerne en opplæring der de skal bygge på kompetansen den enkelte har, slik at veien til fag- eller svennebrev blir mer effektiv. Det er ingen bestemt rekkefølge modulene må tas i, og flere moduler kan tas samtidig. Sluttkompetansen er den samme som for ordinært løp.
+
+Derfor, når læreplangruppene har utformet disse læreplanene, henter de kompetansemål fra "kilde-læreplanen" (den ordinære læreplanen). Dette vil komme til uttrykk gjennom egenskapen `opprinnelige-planer` i læreplanen, og egenskapen `hentet-fra` i voksen-planens kompetansemål. Det siste er da en enveis relasjon på kompetansemålnivå.
+
+Disse relasjonene kan være nyttige ved utvikling av læremidler, for eksempel at deler av et læremiddel kan knyttes til flere læreplaner.
 
 Det er verdt å merke seg at denne `hentet-fra`-relasjonen kun gjelder når begge kompetansemålene i relasjonen er helt like (lik tekst). Konseptuelt vil man likevel kunne finne omformuleringer, sammenslåtte eller "splittede" kompetansemål som i sum eller i prinsippet gir den samme kompetansen, men da er den tekniske relsjonen brutt. Et annet forbehold/forutsetning er at læreplanutviklerne har brukt vårt koblingsverktøy, og ikke opprettet nytt kompetansemål og "håndskrevet"/kopiert det likelydende kompetansemålet. Da vil ikke relasjonen vises.<br>
 Se [[GREPF‐2041]] for detaljer. <br>
