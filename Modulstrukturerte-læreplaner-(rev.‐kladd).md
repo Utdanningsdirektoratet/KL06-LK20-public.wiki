@@ -99,7 +99,9 @@ Hvilke av disse avsnittene som er med i en læreplan, kommer an på læreplanen,
 
 
 <br><br>
-### Relasjon til vanlige LK20-planer (beskrivelsen under gjelder yrkesfag)
+### Relasjon til vanlige LK20-planer
+> Merk at beskrivelsen i dette avsnittet gjelder yrkesfag
+
 Målet for de modulstrukturerte læreplaner for voksne (yrkesfag) er å gi deltakerne en opplæring der de skal bygge på kompetansen den enkelte har, slik at veien til fag- eller svennebrev blir mer effektiv. Det er ingen bestemt rekkefølge modulene må tas i, og flere moduler kan tas samtidig. Sluttkompetansen er den samme som for ordinært løp.
 
 Derfor, når læreplangruppene har utformet disse læreplanene, har de hentet kompetansemål fra "kilde-læreplanen" (den ordinære læreplanen). Dette vil komme til uttrykk gjennom egenskapen `opprinnelige-planer` i læreplanen, og egenskapen `hentet-fra` i voksen-planens kompetansemål. Det siste er da en enveis relasjon på kompetansemålnivå.
