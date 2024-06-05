@@ -49,7 +49,7 @@ De modulstrukturerte læreplanene omfatter
 - **Forberedende opplæring for voksne (FOV)**
 	- identifiseres gjennom (i tillegg til læreplanstruktur og merkelapp som beskrevet over)
 		- læreplanens `fagtype`, "grunnskolefag" **og**
-	>	- læreplanens `opplaeringsnivaa`, "grunnskole"  
+		- læreplanens `opplaeringsnivaa`, "grunnskole"  
 - **Modulstrukturerte læreplaner for voksne (yrkesfag)**
 	- identifiseres gjennom (i tillegg til læreplanstruktur og merkelapp som beskrevet over)
 		- læreplanens `opplaeringsnivaa`, "videregående"
