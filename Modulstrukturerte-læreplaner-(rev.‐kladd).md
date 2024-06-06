@@ -37,7 +37,11 @@ Her er et noen eksempeler på modulstrukturerte læreplaner du kan slå opp:
 - Modulstrukturerte læreplaner for voksne (yrkesfag): 
   - https://data.udir.no/kl06/v201906/laereplaner-lk20/BET05-01 <sup>json</sup>  "betongfaget – modulstrukturert opplæring for voksne"
 
-Se også artikkelen: [[SPARQL-søk som lister alle modulstrukturerte læreplaner]]
+I skrivende stund, er det 
+- 7 læreplaner for forberedende opplæring for voksne (FOV), og
+- 13 læreplaner for modulstrukturerte læreplaner for voksne (yrkesfag)
+
+> Se også artikkelen: [[SPARQL-søk som lister alle modulstrukturerte læreplaner]]
 
 <br><br>
 ### Læreplanstruktur som egen Grep-type
@@ -52,7 +56,6 @@ På den måten blir de (til nå) to læreplanstruktur-elementene selvstendige ob
 De modulstrukturerte læreplanene omfatter
 - **Forberedende opplæring for voksne (FOV)**
 	- identifiseres gjennom (i tillegg til læreplanstruktur og merkelapp som beskrevet over)
-		- læreplanens `fagtype`, "grunnskolefag" **og**
 		- læreplanens `opplaeringsnivaa`, "grunnskole"  
 - **Modulstrukturerte læreplaner for voksne (yrkesfag)**
 	- identifiseres gjennom (i tillegg til læreplanstruktur og merkelapp som beskrevet over)
@@ -64,7 +67,7 @@ De modulstrukturerte læreplanene omfatter
 ### Mål for opplæringen er at deltakeren/lærlingen skal kunne
 I de "vanlige" læreplanene er det slik at kompetansemålene i hvert kompetansemålsett innledes med teksten "Mål for opplæringen er at _eleven_ skal kunne". Læreplaner for lærefag har innledningen "Mål for opplæringen er at _lærlingen_ skal kunne".
 
-For de modulstrukturerte læreplanene vil den samme innledningen lyde "Mål for opplæringen er at _deltakeren_ skal kunne", med unntak av voksen-planer som er lærefag som også for disse vil bruke målgruppemarkeringen "_lærlingen_" i den samme frasen.
+For de modulstrukturerte læreplanene vil den samme innledningen lyde "Mål for opplæringen er at _deltakeren_ skal kunne", med unntak av voksen-planer som er lærefag og vil bruke målgruppemarkeringen "_lærlingen_" i den samme frasen.
 
 **Kode-eksempel (json for et tilfeldig kompetansemålsett):**
 ```json
