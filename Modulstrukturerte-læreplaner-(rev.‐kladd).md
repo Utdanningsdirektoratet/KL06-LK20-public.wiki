@@ -102,6 +102,8 @@ Disse kommer da i forlengelse av de allerede eksisterende:
 - eksamen-privatist
 - sluttvurdering
 
+Det er kun FOV-planene av voksen-planene som har "eksamen-elev" og "modulvurdering".
+
 Hvilke av disse avsnittene som er med i en læreplan, kommer an på læreplanen, men det er kun voksen-planer som kan ha `eksamen-deltaker` og `modulvurdering`.
 
 
