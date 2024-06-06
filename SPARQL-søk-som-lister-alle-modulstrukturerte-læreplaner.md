@@ -30,6 +30,6 @@ Resultat (i skrivende stund):<br>
 
 <br><br>
 **Tips:**<br>
-Du kan også hente resultatet i flere format:<br>
+Du kan også hente resultatet i flere formater:<br>
 ![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/7ef83730-cf29-4734-b11f-13ddf3ff4f64)<br>
 <sup>*Hvis du vil kjøre spørringer maskinelt, se [endepunkt for maskiner](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#endepunkt-for-maskiner)*</sup>
