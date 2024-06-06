@@ -4,8 +4,8 @@ Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke di
 
 # Prosjekter vi jobber med:
 ## Større Epics
-- [[Modulstrukturerte læreplaner]] (i samarbeid med HK-dir)
-- Ontologi/Terminologi med definisjoner (under utprøving, [se artilkkel i SPARQL-wikien vår](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Ontologi-for-Grep). Det er også mulig vi også går for [SKOS](https://data.norge.no/specification/skos-ap-no-begrep/))
+- ✔️ [[Modulstrukturerte læreplaner]] (i samarbeid med HK-dir)
+- 📅 Ontologi/Terminologi med definisjoner (under utprøving, [se artilkkel i SPARQL-wikien vår](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Ontologi-for-Grep). Det er også mulig vi også går for [SKOS](https://data.norge.no/specification/skos-ap-no-begrep/))
 
 ## Endringslogg
 > _"GREPF-nnnn"_ nedenfor kan ses på som "vår referanse"<br>
