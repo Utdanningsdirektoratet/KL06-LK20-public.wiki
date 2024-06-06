@@ -4,10 +4,10 @@
 --- 
 <br><br>
 Gjennom Greps SPARQL-tjeneste kan du enkelt hente opp alle modulstrukturerte læreplaner.
-Gå til [veiledningen i SPARQL-wikien vår](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste), under overskriften "[GraphDB-workbench for mennesker](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#graphdb-workbench-for-mennesker)" og for å se hvordan du kjører spørringer i <!-- beta-miljøet vårt, https://sparql-beta-data.udir.no/sparql (bruk <!-->https://sparql-data.udir.no/sparql <!-- til produksjonsformål)-->.
+Gå til [veiledningen i SPARQL-wikien vår](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste), under overskriften "[GraphDB-workbench for mennesker](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#graphdb-workbench-for-mennesker)" og for å se hvordan du kjører spørringer i beta-miljøet vårt, https://sparql-beta-data.udir.no/sparql (bruk https://sparql-data.udir.no/sparql til produksjonsformål).
 
 Men her er kortversjonen av "oppskriften":
-1. Gå til https://sparql-data.udir.no/sparql
+1. Gå til https://sparql-beta-data.udir.no/sparql
 1. Velg repoet "201906" oppe i høyre hjørne
 1. Hvis du ikke ser ruta der du kan lime inn spørringen, velg "SPARQL" i menyen til venstre
 1. Kopier, og lim inn spørringen nedenfor, og klikk "Run".
