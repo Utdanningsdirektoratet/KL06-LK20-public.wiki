@@ -26,7 +26,7 @@ ORDER BY ?opplaeringsnivaa ?lpKode
 ```
 Resultat (i skrivende stund):<br>
 ![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/67df0dc4-ef62-442f-afef-858ea2823361)<br>
-*utsnitt av resultatet av spørringen*
+<sup>*utsnitt av resultatet av spørringen*</sup>
 
 <br><br>
 **Tips:**<br>
