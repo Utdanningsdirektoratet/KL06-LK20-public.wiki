@@ -10,7 +10,6 @@ Men her er kortversjonen av "oppskriften":
 1. Gå til https://sparql-data.udir.no/sparql
 1. Velg repoet "201906" oppe i høyre hjørne
 1. Hvis du ikke ser ruta der du kan lime inn spørringen, velg "SPARQL" i menyen til venstre
-1. Erstatt dummy-spørringen med spørringen nedenfor her
 1. Kopier, og lim inn spørringen nedenfor, og klikk "Run".
 
 ```SPARQL
