@@ -4,6 +4,7 @@ Så rart det enn høres, så finnes det ikke noen egen type/klasse i Grep som he
 - Læreplan (som jo er læreplan for fag)
 - Fagkode (som er en identifikator for et fag eller del av et fag, for presist å kunne angi opplæring, eksamensgjennomføring, vurdering og dokumentasjon)
 - Opplæringsfag (som er en konstruksjon vi i Grep har laget for å lage en bro mellom læreplan og fagkode, programområde osv)
+
 De to siste, hvis vi ser på en forekomst av hver og en av de to typene over, har et målgruppe-element i seg. De er f.eks. en fagkode for et bestemt trinn, eller en bestemt eksamensordning. Opplæringsfag er f.eks. et opplæringsfag for et bestemt trinn eller en definert målgruppe.
 
 ## Begrepet fag
