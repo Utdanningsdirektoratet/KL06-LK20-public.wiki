@@ -22,7 +22,7 @@ Fagene i skolen er det første eksempelet som listes opp. På tross av ganske pr
 Kan vi fingere eller simulere en ting vi kan kalle "fag", ut fra dataene vi har fra Grep?<br>
 Ja, kanskje – og her er det muligens to tilnærminger vi kan ta utgangspunkt i:<br>
 1. Læreplankodens tre første tegn (f.eks "NOR")
-2. Læreplankodens tre fem første tegn (f.eks "NOR01"). Tegnene etter bindestreken i NOR01-06 viser til at det er den 6. revisjonen av NOR01.
+2. Læreplankodens fem første tegn (f.eks "NOR01"). Tegnene etter bindestreken i NOR01-06 viser til at det er den 6. revisjonen av NOR01.
 
 ### Fag, basert på læreplankodens tre første tegn
 Denne tilnærmingen gjør blant annet at f.eks fellesfaget "Norsk" og "Norsk for elever med tegnspråk er det samme faget "Norsk". Det gjør også at alle de ti matematikk-planene (Matematikk 1-10, Matematikk P, Matematikk 2P-Y osv) er "Matematikk. Hvis man godtar det, så må vi også nevne at kan komme opp i litt navnetrøbbel når vi kommer til programfagene i VGO. Ta f.eks "MDD"<br>
