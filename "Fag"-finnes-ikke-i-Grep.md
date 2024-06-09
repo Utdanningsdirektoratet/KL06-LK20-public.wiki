@@ -1,0 +1,88 @@
+> Denne artikkelen er en del av artikkelserien [[Mer i dybden]]
+
+Så rart det enn høres, så finnes det ikke noen egen type/klasse i Grep som heter fag. Vi har riktig nok flere typer som kretser rundt begrepet fag, slik som<br>
+- Læreplan (som jo er læreplan for fag)
+- Fagkode (som er en identifikator for et fag eller del av et fag, for presist å kunne angi opplæring, eksamensgjennomføring, vurdering og dokumentasjon)
+- Opplæringsfag (som er en konstruksjon vi i Grep har laget for å lage en bro mellom læreplan og fagkode, programområde osv)
+De to siste, hvis vi ser på en forekomst av hver og en av de to typene over, har et målgruppe-element i seg. De er f.eks. en fagkode for et bestemt trinn, eller en bestemt eksamensordning. Opplæringsfag er f.eks. et opplæringsfag for et bestemt trinn eller en definert målgruppe.
+
+## Begrepet fag
+Hvis vi ser leksikalsk på det, så viser flere kilder at definisjonen kan være ganske vid. Vi slår eksempelvis opp i Det norske akademis ordbok (NAOB), og ser vi at de har [denne definisjonen](https://naob.no/ordbok/fag_1) (og vi hopper til betydning 6)<br>
+![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/020b80f4-f8cb-4b66-8380-127bff18f4ef)<br>
+![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/c1c5c875-ca39-40ee-afe6-9acd3301247f)<br>
+Fagene i skolen er det første eksempelet som listes opp. På tross av ganske presise definisjoner, kan vi likevel hevde at "Fagene i skolen" kan ha flere konnotasjoner:
+- det som på timeplanen som henger på kjøleskapet står som det jeg skal ha i 4. time på tirsdag – "Matte"
+- det jeg skal ta eksamen i en vakker vårdag: "Norsk sidemål, vg3 studieforberedende utdanningsprogram, skriftlig" (fagkode: NOR1268). Men faget er norsk, og læreplanen er Norsk (NOR01-06).
+- det som læreren setter seg inn i for å forberede undervisningen - læreplanen for faget, f.eks. norsk (NOR01-06)
+  - men læreren i Norsk for elever med tegnspråk, setter seg inn i NOR05-05. Men det er fortsatt faget norsk.
+
+
+## Eksperiment: Kan vi fingere/simulere "fag" fra Grep-data?
+Kan vi fingere eller simulere en ting vi kan kalle "fag", ut fra dataene vi har fra Grep?<br>
+Ja, kanskje – og her er det muligens to tilnærminger vi kan ta utgangspunkt i:<br>
+1. Læreplankodens tre første tegn (f.eks "NOR")
+2. Læreplankodens tre fem første tegn (f.eks "NOR01"). Tegnene etter bindestreken i NOR01-06 viser til at det er den 6. revisjonen av NOR01.
+
+### Fag, basert på læreplankodens tre første tegn
+Denne tilnærmingen gjør blant annet at f.eks fellesfaget "Norsk" og "Norsk for elever med tegnspråk er det samme faget "Norsk". Det gjør også at alle de ti matematikk-planene (Matematikk 1-10, Matematikk P, Matematikk 2P-Y osv) er "Matematikk. Hvis man godtar det, så må vi også nevne at kan komme opp i litt navnetrøbbel når vi kommer til programfagene i VGO. Ta f.eks "MDD"<br>
+- MDD01 - Musikk, dans og drama
+- MDD02 - Bevegelse
+- MDD03 - Lytting
+- MDD04 - Danseteknikker
+- MDD05 - Musikk
+- MDD06 - Teaterensemble
+Det skal en del programmering til (eller trylling i en spørring) for å bestemme hva fellesbetegnelsen for disse seks skal være for å si hvilket fag det dreier seg om. Vi vet at det er "Musikk, dans og drama", men vil det alltid være slik at XXX01 alltid bærer navnet til fellesnevneren?
+
+#### Eksperimentet i praksis (SPARQL)
+Siden dette er et eksperiment, og ikke må forstås som Udirs offisielle til liste over fag basert på kriteriene over, kan vi lage oss en spørring over dataene som lister opp alle læreplaner basert på de tre første tegnene i koden, og navngir det vi får som treff som "fagKortTittel" (du kan kalle det noe annet om du vil). Vi velger oss SPARQL som spørrespråk, siden vi har et eget SPARQL-endepunkt for Grep.
+```SPARQL
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+PREFIX d: <http://psi.udir.no/kl06/>
+
+SELECT ?fagKort ?fagKortTittel (GROUP_CONCAT(DISTINCT ?fomr; SEPARATOR=", ") AS ?fagomr) WHERE { 
+    {
+        SELECT ?fagKort (MIN(?rensetTittel) AS ?fagKortTittel) WHERE {
+            ?lp a u:laereplan_lk20 ;        
+                u:kode ?kode ;
+                u:fastsatt-spraak ?fastsattSpr ;
+                u:kortform ?tittel .
+            BIND(SUBSTR(?kode, 1, 3) AS ?fagKort)
+            BIND(SUBSTR(?kode, 4, 2) AS ?tallverdi) # Vi antar at de to neste tegnene representerer en tallverdi.
+            BIND(REPLACE(REPLACE(REPLACE(REPLACE(?tittel, "(?i)Vg1 ", ""), "(?i)Vg2 ", ""), "(?i)Vg3 ", ""), "1–10", "") AS ?tittelRenset)
+            BIND(CONCAT(UCASE(SUBSTR(?tittelRenset, 1, 1)), LCASE(SUBSTR(?tittelRenset, 2))) AS ?rensetTittel)
+            FILTER(IF(?fastsattSpr = d:sme, LANG(?tittel) = "nob", LANG(?tittel) = "default"))
+        }
+        GROUP BY ?fagKort
+    }
+    OPTIONAL {
+        ?lp a u:laereplan_lk20 ;        
+            u:kode ?kode ;
+            u:fastsatt-spraak ?fastsattSpr ;
+            u:kortform ?tittel .
+        BIND(SUBSTR(?kode, 1, 3) AS ?fagKort)
+        BIND(SUBSTR(?kode, 4, 2) AS ?tallverdi)
+        BIND(REPLACE(REPLACE(REPLACE(REPLACE(?tittel, "(?i)Vg1 ", ""), "(?i)Vg2 ", ""), "(?i)Vg3 ", ""), "1–10", "") AS ?tittelRenset)
+        BIND(CONCAT(UCASE(SUBSTR(?tittelRenset, 1, 1)), LCASE(SUBSTR(?tittelRenset, 2))) AS ?rensetTittel)
+        OPTIONAL {
+            ?lp u:kompetansemaalsett/u:etter-fag/u:fagomraade-referanser ?fomrKode .
+            ?fomrKode u:tittel ?fomr .
+            FILTER(LANG(?fomr) = "default")
+        }
+        FILTER(IF(?fastsattSpr = d:sme, LANG(?tittel) = "nob", LANG(?tittel) = "default"))
+    }
+} 
+GROUP BY ?fagKort ?fagKortTittel
+ORDER BY ?fagKort
+```
+**Noen forklaringer:**<br>
+- I denne spørringen tar vi utgangspunkt i læreplankoden `?kode`, som da er hele koden (som i "NOR01-06"). I linje 11 og 24 (for vi må lage to sub-spørringer for å få alt til å gå opp), binder vi de tre første tengene av koden til det vi har kalt ?fagKort (som da blir "NOR")
+- I linje 4 (i SELECT-delen) har vi for sikkerhets skyld gruppe-konkatinert fagområdene, siden egenskapen heter `u:fagomraade-referanser` og altså indikerer plural. Vi får disse bundet i `?fagomr`, kommaseparert.
+- Så har vi fjernet Vg1, Vg2 og Vg3 i tittelen (vi måtte bruke flagget `(?i)` fordi det var ett tilfelle av liten forbokstav i "vg3"). Se `BIND(REPLACE` i linje 13 og 26.
+- I linje 15 og 33 har vi en betinget filtrering, slik at vi i stedet for samiske titler, får titlene på bokmål
+  - "DDU", har "Duodji" også på bokmål. Duodji er en fellesbetegnelse på samenes tradisjonelle kunsthåndverk og husflid.
+- Merk at titlene tar utgangspunkt i kortformen av læreplantitlene (se linje 10 og 23), og at vi har tvunget alle titlene til å ha stor forbokstav (linje 14 og 17)
+
+**Utsnitt av resultatet:**<br>
+![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/c9a95bc8-23ea-47bd-a6a5-71e9cb97e506)<br>
+Her ser i at Matematikk heter "Matematikk" og ikke "Matematikk 1–10", og at faget Bevegelse er knyttet til flere fagområder. 
+Vi ser også at mange yrkesfag ikke er knyttet til noen fagområder, siden disse er mer spesifikke fag.
