@@ -8,7 +8,7 @@ Så rart det enn høres, så finnes det ikke noen egen type/klasse i Grep som he
 De to siste, hvis vi ser på en forekomst av hver og en av de to typene over, har et målgruppe-element i seg. De er f.eks. en fagkode for et bestemt trinn, eller en bestemt eksamensordning. Opplæringsfag er f.eks. et opplæringsfag for et bestemt trinn eller en definert målgruppe.
 
 ## Begrepet fag
-Hvis vi ser leksikalsk på det, så viser flere kilder at definisjonen kan være ganske vid. Vi slår eksempelvis opp i Det norske akademis ordbok (NAOB), og ser vi at de har [denne definisjonen](https://naob.no/ordbok/fag_1) (og vi hopper til betydning 6)<br>
+Hvis vi ser leksikalsk på det, så viser flere kilder at definisjonen kan være ganske vid. Vi slår eksempelvis opp i Det norske akademis ordbok (NAOB), og ser at de har [denne definisjonen](https://naob.no/ordbok/fag_1) (og vi hopper til betydning 6)<br>
 ![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/020b80f4-f8cb-4b66-8380-127bff18f4ef)<br>
 ![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/c1c5c875-ca39-40ee-afe6-9acd3301247f)<br>
 Fagene i skolen er det første eksempelet som listes opp. På tross av ganske presise definisjoner, kan vi likevel hevde at "Fagene i skolen" kan ha flere konnotasjoner:
