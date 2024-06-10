@@ -110,6 +110,7 @@ ORDER BY ?fagKort
 - I linje 33 har vi en betinget filtrering, slik at vi i stedet for samiske titler, får titlene på bokmål
   - "DDU", har "Duodji" også på bokmål. Duodji er en fellesbetegnelse på samenes tradisjonelle kunsthåndverk og husflid.
 - Merk at titlene tar utgangspunkt i kortformen av læreplantitlene (se linje 11 og 28), og at vi har tvunget alle titlene til å ha stor forbokstav (linje 25)
+- I avsnittet som begynner i 6 og 26 har vi sørget for at der vi får flere like ?fagKort, så er det den koden med lavest verdi som bærer tittelen. At "NOR01" kommer før "NOR05", og dermed får tittelen "Norsk". Det samme for matematikk ("MAT"), men der har vi som nevnt i tillegg tatt bort "1-10" i tittelen.
 
 **Utsnitt av resultatet:**<br>
 ![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/9d01f116-8345-46c8-b56b-7a58997c5c79)<br>
