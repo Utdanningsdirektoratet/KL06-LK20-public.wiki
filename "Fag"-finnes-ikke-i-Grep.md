@@ -32,6 +32,7 @@ Denne tilnærmingen gjør blant annet at f.eks fellesfaget "Norsk" og "Norsk for
 - MDD04 - Danseteknikker
 - MDD05 - Musikk
 - MDD06 - Teaterensemble
+
 Det skal en del programmering til (eller trylling i en spørring) for å bestemme hva fellesbetegnelsen for disse seks skal være for å si hvilket fag det dreier seg om. Vi vet at det er "Musikk, dans og drama", men vil det alltid være slik at XXX01 alltid bærer navnet til fellesnevneren? Testen nedenfor tyder på at det er slik. Se forklaringen etter den første spørringen nedenfro. 
 
 #### Eksperimentet i praksis (SPARQL)
