@@ -119,4 +119,6 @@ Her ser vi at Matematikk heter "Matematikk" og ikke "Matematikk 1–10", og at f
 
 <br><br>
 ### Fag, basert på læreplankodens tre første tegn
-<br><br>
+...artikkelen er ikke ferdigskrevet
+
+...<br><br>
