@@ -146,8 +146,52 @@ Derfor kan kanskje den neste tilnærmingen være en bedre løsning. Men da får 
 
 <br><br>
 ### Fag, basert på læreplankodens fem første tegn
-...
+En annen løsning, er å ta utgangspunkt i læreplanens fem første tegn. La oss gå rett til selve spørringen:
+```SPARQL
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+PREFIX d: <http://psi.udir.no/kl06/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
-artikkelen er ikke ferdigskrevet
+SELECT ?fagKort ?fagKortTittel (GROUP_CONCAT(DISTINCT ?fomr; SEPARATOR=", ") AS ?fagomr) WHERE {
+    # Finn fagKort basert på de første 5 tegnene av ?kode
+    {
+        SELECT ?fagKort (CONCAT(UCASE(SUBSTR(?tittel, 1, 1)), SUBSTR(?tittel, 2)) AS ?fagKortTittel) WHERE {
+            ?lp a u:laereplan_lk20 ;
+                u:kode ?kode ;
+                u:kortform ?tittel ;
+                u:fastsatt-spraak ?fastsattSpr .
+            BIND(SUBSTR(?kode, 1, 5) AS ?fagKort)
+            FILTER(
+                (?fastsattSpr = d:sme && LANG(?tittel) = "nob") ||
+                (?fastsattSpr != d:sme && LANG(?tittel) = "default")
+            )
+        }
+        GROUP BY ?fagKort ?tittel
+    }
+    # Hent fagomraade
+    OPTIONAL {
+        ?lp a u:laereplan_lk20 ;
+            u:kode ?kode ;
+            u:kortform ?tittel ;
+            u:fastsatt-spraak ?fastsattSpr .
+        BIND(SUBSTR(?kode, 1, 5) AS ?fagKort)
+        OPTIONAL {
+            ?lp u:kompetansemaalsett/u:etter-fag/u:fagomraade-referanser ?fomrKode .
+            ?fomrKode u:tittel ?fomr .
+            FILTER(LANG(?fomr) = "default")
+        }
+    }
+}
+GROUP BY ?fagKort ?fagKortTittel
+ORDER BY ?fagKort
+```
 
-...<br><br>
+Utsnintt av resulatet:<br>
+![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/61def3a6-4c76-4137-b1f7-854d52c1161e)<br>
+Her ser vi at alle matte-fagene og alle "MDD" (Musikk, dans og drama) er listet opp som egne fag. I denne spørringen har vi også valgt å beholde eventuelle henvisning til VGO-trinn i tittelen, som i Vg2 maritime fag".
+
+For ordens skyld – vi tar med disclameren en gang til:<br>
+> ⚠️**NB**⚠️<br>
+>  Vær obs på at denne listen over "fag" ikke er en offisiell liste fra Utdanningsdirektoratet.
+
+<br><br>
