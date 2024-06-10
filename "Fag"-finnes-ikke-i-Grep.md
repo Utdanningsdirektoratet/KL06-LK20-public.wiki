@@ -2,10 +2,17 @@
 
 Så rart det enn høres, så finnes det ikke noen egen type/klasse i Grep som heter fag. Vi har riktig nok flere typer som kretser rundt begrepet fag, slik som<br>
 - Læreplan (som jo er læreplan for fag)
+- Fagkategori (som brukes til statistikk. Denne er overordnet fagområde (se neste punkt)
+- Fagområde (som brukes til statistikk)
 - Fagkode (som er en identifikator for et fag eller del av et fag, for presist å kunne angi opplæring, eksamensgjennomføring, vurdering og dokumentasjon)
 - Opplæringsfag (som er en konstruksjon vi i Grep har laget for å lage en bro mellom læreplan og fagkode, programområde osv)
 
 De to siste, hvis vi ser på en forekomst av hver og en av de to typene over, har et målgruppe-element i seg. De er f.eks. en fagkode for et bestemt trinn, eller en bestemt eksamensordning. Opplæringsfag er f.eks. et opplæringsfag for et bestemt trinn eller en definert målgruppe.
+
+### Fagene i "Fag- og timefordeling"
+Rundskrivet [Fag- og timefordeling og tilbudsstruktur for Kunnskapsløftet Udir-1-2023](https://www.udir.no/regelverkstolkninger/opplaring/Innhold-i-opplaringen/udir-1-2023) angir blant annet hvilke fag som det skal undervises i grunnopplæringen, men hvis vi leser de ulike tabellene som beskriver bestemmelser for de ulike fagene, ser vi at det ikke er noe en-til-en-forhold mellom Fag- og timefordeling og de enkelte læreplanene. Se for eksempel [Tabell 1 Ordinær fag- og timefordeling for elever på 1.–10. trinn skoleåret 2023–2024](https://www.udir.no/regelverkstolkninger/opplaring/Innhold-i-opplaringen/udir-1-2023/vedlegg-1/2.-grunnskolen/#2.2ordinar-fag-og-timefordeling). Tabellen lister opp fag vi kjenner igjen i titlene til læreplanene, men noen ganger er flere fag slått sammen (eks.: "Fremmedspråk/fordypning/arbeidslivsfag" og "Valgfag"). Den lister også opp ting som ikke finnes i læreplanene, men hvor det likevel finnes bestemmelser om timefordeling ("Fleksibel time" og "Fysisk aktivitet"). Det samme ser vi i f.eks [Tabell 4 Fag- og timefordeling i utdanningsprogram for studiespesialisering, programområde for realfag og språk, samfunnsfag og økonomi](https://www.udir.no/regelverkstolkninger/opplaring/Innhold-i-opplaringen/udir-1-2023/vedlegg-1/3vgo/#3.3.2studiespesialisering)
+
+Rundskrivet kan leses på nettet og lastes ned som PDF, men er ikke digitalisert på en slik måte at vi kan bruke dataene maskinelt (API). Det nærmeste vi kommer fagene i rundskrivet i Grep, er kanskje Grep-typen "fagområde". I eksperimentene nedenfor har vi tatt med fagområde i tillegg til de "fagene" vi konstruerer der.
 
 ## Begrepet fag
 Hvis vi ser leksikalsk på det, så viser flere kilder at definisjonen kan være ganske vid. Vi slår eksempelvis opp i Det norske akademis ordbok (NAOB), og ser at de har [denne definisjonen](https://naob.no/ordbok/fag_1) <sup>lenke til det som vises i illustrasjonen nedenfor</sup> (og vi hopper til betydning 6)<br>
@@ -116,6 +123,23 @@ ORDER BY ?fagKort
 **Utsnitt av resultatet:**<br>
 ![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/9d01f116-8345-46c8-b56b-7a58997c5c79)<br>
 Her ser vi at Matematikk heter "Matematikk" og ikke "Matematikk 1–10", og at faget Musikk, dans og drama er fellesnevneren for alle MDD-planene og i tillegg er knyttet til flere fagområder.
+
+#### Noen problemstillinger med denne modellen
+VTR og VIK er begge viklerfag, f.eks., ditto der fag går fra å være særløp til 2+2 og omvendt.
+"samleplaner" som POL og ASK er også issue... 4 fag i den første, 3 i den siste
+
+"Samleplaner" som "POS" blir ikke riktig:<br>
+- POS02: Sosialkunnskap
+- POS03: Samfunnsgeografi
+- POS04: Sosiologi og sosialantropologi
+- POS05: Politikk og menneskerettigheter
+
+Det kan diskuteres at "POS" da blir "Sosialkunnskap", slik det blir etter reglene vi har satt opp i spørringen. Det samme gjelder "ASK" ("Antikkens kultur" og "Latin eller gresk" som samlet blir '"Antikkens kultur".
+
+Andre veien, kunne vi sagt at "DAO02", "Design og arkitektur" kunne vært det overordnede faget for "DOR01", "Design og redesign". Vi kunne kanskje funnet flere slike eksepler, leser vi resultatene nøye nok.
+
+Derfor kan kanskje den neste tilnærmingen være en bedre løsning. Men da får vi langt flere fag. I skivende stund får tilnærmingen vi har beskrevet 304 treff, mens den neste får ... treff.
+
 
 > ⚠️**NB**⚠️<br>
 >  Vær obs på at denne listen over "fag" ikke er en offisiell liste fra Utdanningsdirektoratet.
