@@ -136,7 +136,9 @@ Det kan diskuteres at "POS" da blir "Sosialkunnskap", slik det blir etter reglen
 
 Det samme gjelder "ASK" ("Antikkens kultur" og "Latin eller gresk" som samlet blir '"Antikkens kultur".
 
-Andre veien, kunne vi sagt at "DAO02", "Design og arkitektur" kunne vært det overordnede faget for "DOR01", "Design og redesign". Vi kunne kanskje funnet flere slike eksepler, leser vi resultatene nøye nok.
+Andre veien, kunne vi sagt at "DAO02", "Design og arkitektur" kunne vært det overordnede faget for "DOR01", "Design og redesign". 
+
+Leser vi resultatene nøye nok, kunne vi kanskje funnet flere slike eksempler.
 
 Derfor kan kanskje den neste tilnærmingen være en bedre løsning. Men da får vi langt flere fag. I skivende stund får tilnærmingen vi har beskrevet 304 treff, mens den neste får 428 treff.
 
