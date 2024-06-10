@@ -33,7 +33,7 @@ Denne tilnærmingen gjør blant annet at f.eks fellesfaget "Norsk" og "Norsk for
 - MDD05 - Musikk
 - MDD06 - Teaterensemble
 
-Det skal en del programmering til (eller trylling i en spørring) for å bestemme hva fellesbetegnelsen for disse seks skal være for å si hvilket fag det dreier seg om. Vi vet at det er "Musikk, dans og drama", men vil det alltid være slik at XXX01 alltid bærer navnet til fellesnevneren? Testen nedenfor tyder på at det er slik. Se forklaringen etter den første spørringen nedenfro. 
+Det skal en del programmering til (eller trylling i en spørring) for å bestemme hva fellesbetegnelsen for disse seks skal være for å si hvilket fag det dreier seg om. I eksempelet over, vet vi at fellesnevneren for disse er "Musikk, dans og drama", men vil det alltid være slik at "XXX02" og "XXX03" alltid bærer navnet til fellesnevneren som vi setter til "XXX01"? Testen nedenfor tyder på at det kanskje er slik. Se forklaringen etter den første spørringen nedenfor. 
 
 #### Eksperimentet i praksis (SPARQL)
 Siden dette er et eksperiment, og ikke må forstås som Udirs offisielle til liste over fag basert på kriteriene over, kan vi lage oss en spørring over dataene som lister opp alle læreplaner basert på de tre første tegnene i koden, og navngir det vi får som treff som "fagKortTittel" (du kan kalle det noe annet om du vil). Vi velger oss SPARQL som spørrespråk, siden vi har et eget SPARQL-endepunkt for Grep.
