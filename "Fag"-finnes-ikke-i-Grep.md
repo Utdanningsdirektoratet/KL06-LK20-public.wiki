@@ -51,6 +51,7 @@ SELECT ?fagKort ?fagKortTittel (GROUP_CONCAT(DISTINCT ?fomr; SEPARATOR=", ") AS 
                 u:fastsatt-spraak ?fastsattSpr .
             BIND(SUBSTR(?kode, 1, 3) AS ?fagKort)
             BIND(xsd:integer(SUBSTR(?kode, 4, 2)) AS ?tallverdi)
+            # Filter for oss som ikke kan samisk
             FILTER(
                 (?fastsattSpr = d:sme && LANG(?tittel) = "nob") ||
                 (?fastsattSpr != d:sme && LANG(?tittel) = "default")
@@ -103,12 +104,12 @@ GROUP BY ?fagKort ?fagKortTittel
 ORDER BY ?fagKort
 ```
 **Noen forklaringer:**<br>
-- I denne spørringen tar vi utgangspunkt i læreplankoden `?kode`, som da er hele koden (som i "NOR01-06"). I linje 13, 24 og 37 (for vi måtte lage flere lag med sub-spørringer for å få alt til å gå opp), binder vi de tre første tengene av koden til det vi har kalt ?fagKort (som da blir "NOR")
-- I linje 4 (i SELECT-delen) har vi for sikkerhets skyld gruppe-konkatinert fagområdene, siden egenskapen heter `u:fagomraade-referanser` og altså indikerer plural. Vi får disse bundet i `?fagomr`, kommaseparert. Fagområder har egentlig ikke noe å si for "prosjektet" men kan være en fin tilleggsopplysning.
-- Så har vi fjernet "Vg1", "Vg2" og "Vg3" i tittelen (vi måtte bruke flagget `(?i)` fordi det var ett tilfelle av liten forbokstav). Se `BIND(REPLACE` i linje 15,26 og 39.
-- I linje 16 og 45 har vi en betinget filtrering, slik at vi i stedet for samiske titler, får titlene på bokmål
+- I denne spørringen tar vi utgangspunkt i læreplankoden `?kode`, som da er hele koden (som i "NOR01-06"). I linje 13 og 30 (for vi måtte lage flere lag med sub-spørringer for å få alt til å gå opp), binder vi de tre første tengene av koden til det vi har kalt ?fagKort ("NOR01-06" blir da "NOR")
+- I linje 5 (i SELECT-delen) har vi for sikkerhets skyld gruppe-konkatinert fagområdene, siden egenskapen heter `u:fagomraade-referanser` og altså indikerer plural. Vi får disse bundet i `?fagomr`, kommaseparert. Fagområder har egentlig ikke noe å si for "prosjektet" men kan være en fin tilleggsopplysning (hvis flere læreplan-koder blir samlet til én, vil alle fagområdene bli listet opp (se "NOR" i resultatet).
+- Så har vi fjernet "Vg1 ", "Vg2 " og "Vg3 " og "1–10" i tittelen (vi måtte bruke flagget `(?i)` for "Vg2 " fordi det var ett tilfelle av liten forbokstav). Se `BIND(REPLACE` i linje 32.
+- I linje 33 har vi en betinget filtrering, slik at vi i stedet for samiske titler, får titlene på bokmål
   - "DDU", har "Duodji" også på bokmål. Duodji er en fellesbetegnelse på samenes tradisjonelle kunsthåndverk og husflid.
-- Merk at titlene tar utgangspunkt i kortformen av læreplantitlene (se linje 10 og 23), og at vi har tvunget alle titlene til å ha stor forbokstav (linje 14 og 17)
+- Merk at titlene tar utgangspunkt i kortformen av læreplantitlene (se linje 11 og 28), og at vi har tvunget alle titlene til å ha stor forbokstav (linje 25)
 
 **Utsnitt av resultatet:**<br>
 ![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/c9a95bc8-23ea-47bd-a6a5-71e9cb97e506)<br>
