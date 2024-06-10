@@ -25,61 +25,88 @@ Ja, kanskje – og her er det muligens to tilnærminger vi kan ta utgangspunkt i
 2. Læreplankodens fem første tegn (f.eks "NOR01"). Tegnene etter bindestreken i NOR01-06 viser til at det er den 6. revisjonen av NOR01.
 
 ### Fag, basert på læreplankodens tre første tegn
-Denne tilnærmingen gjør blant annet at f.eks fellesfaget "Norsk" og "Norsk for elever med tegnspråk er det samme faget "Norsk". Det gjør også at alle de ti matematikk-planene (Matematikk 1-10, Matematikk P, Matematikk 2P-Y osv) er "Matematikk. Hvis man godtar det, så må vi også nevne at kan komme opp i litt navnetrøbbel når vi kommer til programfagene i VGO. Ta f.eks "MDD"<br>
+Denne tilnærmingen gjør blant annet at f.eks fellesfaget "Norsk" og "Norsk for elever med tegnspråk er det samme faget "Norsk". Det gjør også at alle de ti matematikk-planene (Matematikk 1-10, Matematikk P, Matematikk 2P-Y osv) er "Matematikk. Hvis man godtar det, så må vi også nevne at vi kan komme opp i litt navnetrøbbel når vi kommer til programfagene i VGO. Ta f.eks "MDD":<br>
 - MDD01 - Musikk, dans og drama
 - MDD02 - Bevegelse
 - MDD03 - Lytting
 - MDD04 - Danseteknikker
 - MDD05 - Musikk
 - MDD06 - Teaterensemble
-Det skal en del programmering til (eller trylling i en spørring) for å bestemme hva fellesbetegnelsen for disse seks skal være for å si hvilket fag det dreier seg om. Vi vet at det er "Musikk, dans og drama", men vil det alltid være slik at XXX01 alltid bærer navnet til fellesnevneren?
+Det skal en del programmering til (eller trylling i en spørring) for å bestemme hva fellesbetegnelsen for disse seks skal være for å si hvilket fag det dreier seg om. Vi vet at det er "Musikk, dans og drama", men vil det alltid være slik at XXX01 alltid bærer navnet til fellesnevneren? Testen nedenfor tyder på at det er slik. Se forklaringen etter den første spørringen nedenfro. 
 
 #### Eksperimentet i praksis (SPARQL)
 Siden dette er et eksperiment, og ikke må forstås som Udirs offisielle til liste over fag basert på kriteriene over, kan vi lage oss en spørring over dataene som lister opp alle læreplaner basert på de tre første tegnene i koden, og navngir det vi får som treff som "fagKortTittel" (du kan kalle det noe annet om du vil). Vi velger oss SPARQL som spørrespråk, siden vi har et eget SPARQL-endepunkt for Grep.
 ```SPARQL
 PREFIX u: <http://psi.udir.no/ontologi/kl06/>
 PREFIX d: <http://psi.udir.no/kl06/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
-SELECT ?fagKort ?fagKortTittel (GROUP_CONCAT(DISTINCT ?fomr; SEPARATOR=", ") AS ?fagomr) WHERE { 
+SELECT ?fagKort ?fagKortTittel (GROUP_CONCAT(DISTINCT ?fomr; SEPARATOR=", ") AS ?fagomr) WHERE {
+    # Finn minimum tallverdi for hver fagKort
     {
-        SELECT ?fagKort (MIN(?rensetTittel) AS ?fagKortTittel) WHERE {
-            ?lp a u:laereplan_lk20 ;        
+        SELECT ?fagKort (MIN(xsd:integer(SUBSTR(?kode, 4, 2))) AS ?minTallverdi) WHERE {
+            ?lp a u:laereplan_lk20 ;
                 u:kode ?kode ;
-                u:fastsatt-spraak ?fastsattSpr ;
-                u:kortform ?tittel .
+                u:kortform ?tittel ;
+                u:fastsatt-spraak ?fastsattSpr .
             BIND(SUBSTR(?kode, 1, 3) AS ?fagKort)
-            BIND(SUBSTR(?kode, 4, 2) AS ?tallverdi) # Vi antar at de to neste tegnene representerer en tallverdi.
-            BIND(REPLACE(REPLACE(REPLACE(REPLACE(?tittel, "(?i)Vg1 ", ""), "(?i)Vg2 ", ""), "(?i)Vg3 ", ""), "1–10", "") AS ?tittelRenset)
-            BIND(CONCAT(UCASE(SUBSTR(?tittelRenset, 1, 1)), LCASE(SUBSTR(?tittelRenset, 2))) AS ?rensetTittel)
-            FILTER(IF(?fastsattSpr = d:sme, LANG(?tittel) = "nob", LANG(?tittel) = "default"))
+            BIND(xsd:integer(SUBSTR(?kode, 4, 2)) AS ?tallverdi)
+            FILTER(
+                (?fastsattSpr = d:sme && LANG(?tittel) = "nob") ||
+                (?fastsattSpr != d:sme && LANG(?tittel) = "default")
+            )
         }
         GROUP BY ?fagKort
     }
+    # Bruk minimum tallverdi til å finne riktig tittel og rense den
+    {
+        SELECT ?fagKort (CONCAT(UCASE(SUBSTR(?tittelRenset, 1, 1)), SUBSTR(?tittelRenset, 2)) AS ?fagKortTittel) WHERE {
+            ?lp a u:laereplan_lk20 ;
+                u:kode ?kode ;
+                u:kortform ?tittel ;
+                u:fastsatt-spraak ?fastsattSpr .
+            BIND(SUBSTR(?kode, 1, 3) AS ?fagKort)
+            BIND(xsd:integer(SUBSTR(?kode, 4, 2)) AS ?tallverdi)
+            BIND(REPLACE(REPLACE(REPLACE(REPLACE(?tittel, "Vg1 ", ""), "(?i)Vg2 ", ""), "Vg3 ", ""), "1–10", "") AS ?tittelRenset)
+            FILTER(
+                (?fastsattSpr = d:sme && LANG(?tittel) = "nob") ||
+                (?fastsattSpr != d:sme && LANG(?tittel) = "default")
+            )
+            {
+                SELECT ?fagKort (MIN(xsd:integer(SUBSTR(?kode, 4, 2))) AS ?minTallverdi) WHERE {
+                    ?lp a u:laereplan_lk20 ;
+                        u:kode ?kode .
+                    BIND(SUBSTR(?kode, 1, 3) AS ?fagKort)
+                    BIND(xsd:integer(SUBSTR(?kode, 4, 2)) AS ?tallverdi)
+                }
+                GROUP BY ?fagKort
+            }
+            FILTER(?tallverdi = ?minTallverdi)
+        }
+    }
+    # Hent fagomraade
     OPTIONAL {
-        ?lp a u:laereplan_lk20 ;        
+        ?lp a u:laereplan_lk20 ;
             u:kode ?kode ;
-            u:fastsatt-spraak ?fastsattSpr ;
-            u:kortform ?tittel .
+            u:kortform ?tittel ;
+            u:fastsatt-spraak ?fastsattSpr .
         BIND(SUBSTR(?kode, 1, 3) AS ?fagKort)
-        BIND(SUBSTR(?kode, 4, 2) AS ?tallverdi)
-        BIND(REPLACE(REPLACE(REPLACE(REPLACE(?tittel, "(?i)Vg1 ", ""), "(?i)Vg2 ", ""), "(?i)Vg3 ", ""), "1–10", "") AS ?tittelRenset)
-        BIND(CONCAT(UCASE(SUBSTR(?tittelRenset, 1, 1)), LCASE(SUBSTR(?tittelRenset, 2))) AS ?rensetTittel)
+        BIND(xsd:integer(SUBSTR(?kode, 4, 2)) AS ?tallverdi)
         OPTIONAL {
             ?lp u:kompetansemaalsett/u:etter-fag/u:fagomraade-referanser ?fomrKode .
             ?fomrKode u:tittel ?fomr .
             FILTER(LANG(?fomr) = "default")
         }
-        FILTER(IF(?fastsattSpr = d:sme, LANG(?tittel) = "nob", LANG(?tittel) = "default"))
     }
-} 
+}
 GROUP BY ?fagKort ?fagKortTittel
 ORDER BY ?fagKort
 ```
 **Noen forklaringer:**<br>
-- I denne spørringen tar vi utgangspunkt i læreplankoden `?kode`, som da er hele koden (som i "NOR01-06"). I linje 11 og 24 (for vi må lage to sub-spørringer for å få alt til å gå opp), binder vi de tre første tengene av koden til det vi har kalt ?fagKort (som da blir "NOR")
-- I linje 4 (i SELECT-delen) har vi for sikkerhets skyld gruppe-konkatinert fagområdene, siden egenskapen heter `u:fagomraade-referanser` og altså indikerer plural. Vi får disse bundet i `?fagomr`, kommaseparert.
-- Så har vi fjernet Vg1, Vg2 og Vg3 i tittelen (vi måtte bruke flagget `(?i)` fordi det var ett tilfelle av liten forbokstav i "vg3"). Se `BIND(REPLACE` i linje 13 og 26.
-- I linje 15 og 33 har vi en betinget filtrering, slik at vi i stedet for samiske titler, får titlene på bokmål
+- I denne spørringen tar vi utgangspunkt i læreplankoden `?kode`, som da er hele koden (som i "NOR01-06"). I linje 13, 24 og 37 (for vi måtte lage flere lag med sub-spørringer for å få alt til å gå opp), binder vi de tre første tengene av koden til det vi har kalt ?fagKort (som da blir "NOR")
+- I linje 4 (i SELECT-delen) har vi for sikkerhets skyld gruppe-konkatinert fagområdene, siden egenskapen heter `u:fagomraade-referanser` og altså indikerer plural. Vi får disse bundet i `?fagomr`, kommaseparert. Fagområder har egentlig ikke noe å si for "prosjektet" men kan være en fin tilleggsopplysning.
+- Så har vi fjernet "Vg1", "Vg2" og "Vg3" i tittelen (vi måtte bruke flagget `(?i)` fordi det var ett tilfelle av liten forbokstav). Se `BIND(REPLACE` i linje 15,26 og 39.
+- I linje 16 og 45 har vi en betinget filtrering, slik at vi i stedet for samiske titler, får titlene på bokmål
   - "DDU", har "Duodji" også på bokmål. Duodji er en fellesbetegnelse på samenes tradisjonelle kunsthåndverk og husflid.
 - Merk at titlene tar utgangspunkt i kortformen av læreplantitlene (se linje 10 og 23), og at vi har tvunget alle titlene til å ha stor forbokstav (linje 14 og 17)
 
