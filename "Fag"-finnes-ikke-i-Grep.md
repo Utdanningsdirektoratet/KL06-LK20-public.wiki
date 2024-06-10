@@ -115,5 +115,8 @@ ORDER BY ?fagKort
 
 **Utsnitt av resultatet:**<br>
 ![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/9d01f116-8345-46c8-b56b-7a58997c5c79)<br>
-Her ser vi at Matematikk heter "Matematikk" og ikke "Matematikk 1–10", og at faget Musikk, dans og drama er knyttet til flere fagområder. 
-Vi ser også at mange yrkesfag ikke er knyttet til noen fagområder, siden disse er mer spesifikke fag.
+Her ser vi at Matematikk heter "Matematikk" og ikke "Matematikk 1–10", og at faget Musikk, dans og drama er fellesnevneren for alle MDD-planene og i tillegg er knyttet til flere fagområder.
+
+<br><br>
+### Fag, basert på læreplankodens tre første tegn
+<br><br>
