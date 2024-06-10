@@ -196,4 +196,6 @@ For ordens skyld – vi tar med disclameren en gang til:<br>
 > ⚠️**NB**⚠️<br>
 >  Vær obs på at denne listen over "fag" ikke er en offisiell liste fra Utdanningsdirektoratet.
 
+En av grunnene til at vi ikke vil si at dette er Udirs liste over fag, er at vi ikke ønsker å opprette en bruk av disse tre- og fem-tegns-kodene som autorative koder. Læreplankoder skrives etter hvert som læreplanene opprettes, men syntaksen bestemmes ikke ut fra de kriteriene som vi har lekt oss med i denne artikkelen. Det kan fort bli feil. Det sikreste er kanskje å ta bort `?fagKort`fra SELECT-delen av spørringene. Det kan til og med hende, ut fra det vi ser av resultatet av spørringene, at konklusjonen blir at det beste kanskje er en håndskrevet liste ut fra en grundig gjennomgang av Fag- og timefordelingen og lista over læreplaner.
+
 <br><br>
