@@ -188,7 +188,7 @@ ORDER BY ?fagKort
 
 Utsnintt av resulatet:<br>
 ![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/61def3a6-4c76-4137-b1f7-854d52c1161e)<br>
-Her ser vi at alle matte-fagene og alle "MDD" (Musikk, dans og drama) er listet opp som egne fag. I denne spørringen har vi også valgt å beholde eventuelle henvisning til VGO-trinn i tittelen, som i Vg2 maritime fag".
+Her ser vi at alle matte-fagene og alle "MDD" (Musikk, dans og drama) er listet opp som egne fag. I denne spørringen har vi også valgt å beholde eventuelle henvisninger til VGO-trinn i tittelen, som i Vg2 maritime fag".
 
 For ordens skyld – vi tar med disclameren en gang til:<br>
 > ⚠️**NB**⚠️<br>
