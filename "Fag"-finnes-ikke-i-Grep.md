@@ -112,6 +112,6 @@ ORDER BY ?fagKort
 - Merk at titlene tar utgangspunkt i kortformen av læreplantitlene (se linje 11 og 28), og at vi har tvunget alle titlene til å ha stor forbokstav (linje 25)
 
 **Utsnitt av resultatet:**<br>
-![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/c9a95bc8-23ea-47bd-a6a5-71e9cb97e506)<br>
+![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/9d01f116-8345-46c8-b56b-7a58997c5c79)<br>
 Her ser i at Matematikk heter "Matematikk" og ikke "Matematikk 1–10", og at faget Bevegelse er knyttet til flere fagområder. 
 Vi ser også at mange yrkesfag ikke er knyttet til noen fagområder, siden disse er mer spesifikke fag.
