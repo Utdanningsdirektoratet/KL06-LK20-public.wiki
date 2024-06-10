@@ -125,8 +125,6 @@ ORDER BY ?fagKort
 Her ser vi at Matematikk heter "Matematikk" og ikke "Matematikk 1–10", og at faget Musikk, dans og drama er fellesnevneren for alle MDD-planene og i tillegg er knyttet til flere fagområder.
 
 #### Noen problemstillinger med denne modellen
-VTR og VIK er begge viklerfag, f.eks., ditto der fag går fra å være særløp til 2+2 og omvendt.
-"samleplaner" som POL og ASK er også issue... 4 fag i den første, 3 i den siste
 
 "Samleplaner" som "POS" blir ikke riktig:<br>
 - POS02: Sosialkunnskap
@@ -138,7 +136,7 @@ Det kan diskuteres at "POS" da blir "Sosialkunnskap", slik det blir etter reglen
 
 Andre veien, kunne vi sagt at "DAO02", "Design og arkitektur" kunne vært det overordnede faget for "DOR01", "Design og redesign". Vi kunne kanskje funnet flere slike eksepler, leser vi resultatene nøye nok.
 
-Derfor kan kanskje den neste tilnærmingen være en bedre løsning. Men da får vi langt flere fag. I skivende stund får tilnærmingen vi har beskrevet 304 treff, mens den neste får ... treff.
+Derfor kan kanskje den neste tilnærmingen være en bedre løsning. Men da får vi langt flere fag. I skivende stund får tilnærmingen vi har beskrevet 304 treff, mens den neste får 428 treff.
 
 
 > ⚠️**NB**⚠️<br>
