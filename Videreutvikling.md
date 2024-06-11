@@ -2,6 +2,11 @@ Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke di
 
 > Se også videreutvikling av [RDF/SPARQL-grensesninttet](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Videreutvikling)
 
+<!-- 
+- ✔️
+- 📅
+-->
+
 # Prosjekter vi jobber med:
 ## Større Epics
 - ✔️ [[Modulstrukturerte læreplaner]] (i samarbeid med HK-dir)
