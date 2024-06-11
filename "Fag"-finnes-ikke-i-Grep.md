@@ -215,17 +215,7 @@ OK - vi gjør et forsøk:<br>
 PREFIX u: <http://psi.udir.no/ontologi/kl06/>
 PREFIX st: <https://data.udir.no/kl06/v201906/status/status_>
 
-SELECT DISTINCT ?tittel
-WHERE { 
-  { # Først litt om å sortere slik at grunnskole kommer først osv.
-    SELECT ?s (MIN(?rekkefoelge) AS ?minRekkefoelge)
-    WHERE {
-      ?s a u:opplaeringsfag ;
-         u:for-aarstrinn ?tr .
-      ?tr u:rekkefoelge ?rekkefoelge .
-    }
-    GROUP BY ?s
-  }
+SELECT DISTINCT ?tittel WHERE {
 
   ?s a u:opplaeringsfag ;
      u:tittel ?orgTittel ;
@@ -242,7 +232,7 @@ WHERE {
   BIND(
     REPLACE(
       ?ttl,
-# OBS: Neste linje er veldig lang... Rull sidelengs for å se
+            # Neste linje er veldig lang... Rull sidelengs for å se
       "(, 1\\. årstrinn|, 10\\. årstrinn|, 2\\. årstrinn|, 3\\. årstrinn|, 4\\. årstrinn|, 5\\. årstrinn|, 6\\. årstrinn|, 7\\. årstrinn|, 8\\. årstrinn|, 9\\. årstrinn| 1\\. årstrinn| 2\\. årstrinn| 3\\. årstrinn| 4\\. årstrinn| 5\\. årstrinn| 6\\. årstrinn| 7\\. årstrinn| 8\\. årstrinn| 9\\. årstrinn| 10\\. årstrinn| 1\\.| 2\\.| 3\\.| 4\\.| 5\\.| 6\\.| 7\\.| 8\\.| 9\\.| 10\\.|, 1\\.|, 2\\.|, 2|, 3\\.|, 4\\.|, 5\\.|, 6\\.|, 7\\.|, 8\\.|, 9\\.|, 10\\.|, 1\\. år|, 2\\. år| 1\\. år| 2\\. år| vg1| vg2| vg3| år| 1 trinn| trinn)", 
       ""
     ) AS ?tittelRenset
@@ -261,10 +251,10 @@ WHERE {
     ) AS ?tittel
   )    
 }
-ORDER BY ?minRekkefoelge ?tittel
+ORDER BY ?tittel
 ```
-Som i skrivende stund gir 557 titler som vi kanskje kunne kalle fag. Her er et lite utsnitt:<br>
-![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/d5acb0bf-275c-41f4-a89b-ebec70a81fe3)<br>
+Som i skrivende stund gir 556 titler som vi kanskje kunne kalle fag. Her er et lite utsnitt:<br>
+![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/4164ec18-7534-4f79-9b67-8923633a10fd)<br>
 
 
 For ordens skyld – vi tar med disclameren en gang til:<br>
