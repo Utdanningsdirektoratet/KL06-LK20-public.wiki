@@ -45,7 +45,7 @@ Det skal en del programmering til (eller trylling i en spørring) for å bestemm
 #### Eksperimentet i praksis (SPARQL)
 Siden dette er et eksperiment, og ikke må forstås som Udirs offisielle til liste over fag basert på kriteriene over, kan vi lage oss en spørring over dataene som lister opp alle læreplaner basert på de tre første tegnene i koden, og navngir det vi får som treff som "fagKortTittel" (du kan kalle det noe annet om du vil). Vi velger oss SPARQL som spørrespråk, siden vi har et eget SPARQL-endepunkt for Grep.
 
-> _Du kan prøve ut disse spørringene selv hvis du har lyst. Les først oppskriften i [SPARQL-wikien vår](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#graphdb-workbench-for-mennesker), og gå til [Beta-miljøet](https://sparql-beta-data.udir.no/) vi bruker til testing og kjør spørringene der._
+> _Du kan prøve ut disse spørringene selv hvis du har lyst. Les først oppskriften i [SPARQL-wikien vår](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#graphdb-workbench-for-mennesker) <sup>(lenken går til et avsnitt på siden)</sup>, og gå til [Beta-miljøet](https://sparql-beta-data.udir.no/sparql) <sup>(velg repoet "201906" øverst til høyre på siden, og klikk på "sparql" i venstremenyen)</sup> vi bruker til testing og kjør spørringene der._
 
 
 ```SPARQL
