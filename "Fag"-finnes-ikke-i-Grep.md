@@ -210,6 +210,61 @@ Utfordringen med et slikt utgangspunkt er at hvis vi ser igjennom listen over al
 ![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/95d05fed-373c-49f4-bdd7-9eb06350f2db)<br>
 Men rent prinsipielt kunne kanskje opplæringsfag være det sikreste utgangspunktet, men vi vil fått en større rydde- og filtreringsjobb.
 
+OK - vi gjør et forsøk:<br>
+```SPARQL
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+PREFIX st: <https://data.udir.no/kl06/v201906/status/status_>
+
+SELECT DISTINCT ?tittel
+WHERE { 
+  { # Først litt om å sortere slik at grunnskole kommer først osv.
+    SELECT ?s (MIN(?rekkefoelge) AS ?minRekkefoelge)
+    WHERE {
+      ?s a u:opplaeringsfag ;
+         u:for-aarstrinn ?tr .
+      ?tr u:rekkefoelge ?rekkefoelge .
+    }
+    GROUP BY ?s
+  }
+
+  ?s a u:opplaeringsfag ;
+     u:tittel ?orgTittel ;
+     u:status st:publisert ; # Vi fjerner utgåtte fag
+     u:for-aarstrinn ?tr ;
+     u:kortform ?ttl .
+
+  FILTER(
+    (LANG(?ttl)="default") &&
+    (LANG(?orgTittel)="default") &&
+    NOT EXISTS { ?s u:erstattes-av [] }
+  )
+  # Så fjerner vi alt om årstrinn
+  BIND(
+    REPLACE(
+      ?ttl,
+      "(, 1\\. årstrinn|, 10\\. årstrinn|, 2\\. årstrinn|, 3\\. årstrinn|, 4\\. årstrinn|, 5\\. årstrinn|, 6\\. årstrinn|, 7\\. årstrinn|, 8\\. årstrinn|, 9\\. årstrinn| 1\\. årstrinn| 2\\. årstrinn| 3\\. årstrinn| 4\\. årstrinn| 5\\. årstrinn| 6\\. årstrinn| 7\\. årstrinn| 8\\. årstrinn| 9\\. årstrinn| 10\\. årstrinn| 1\\.| 2\\.| 3\\.| 4\\.| 5\\.| 6\\.| 7\\.| 8\\.| 9\\.| 10\\.|, 1\\.|, 2\\.|, 2|, 3\\.|, 4\\.|, 5\\.|, 6\\.|, 7\\.|, 8\\.|, 9\\.|, 10\\.|, 1\\. år|, 2\\. år| 1\\. år| 2\\. år| vg1| vg2| vg3| år| 1 trinn)", 
+      ""
+    ) AS ?tittelRenset
+  )
+  # og henter originaltittelen der det er forkortelser i kortformen som vi bruker som tittel
+  BIND(
+    STR(
+      IF(STR(?tittelRenset) = "Adm. og bærekr. drift", ?orgTittel,
+        IF(STR(?tittelRenset) = "No. og samf., språk. min., VOV", ?orgTittel,
+          IF(STR(?tittelRenset) = "Prod. av varer og tjenester", ?orgTittel,
+            IF(STR(?tittelRenset) = "Kompl., prod. og brønnvedl.h.", ?orgTittel, ?tittelRenset)
+          )
+        )
+      )
+    # Den endelige tittelen
+    ) AS ?tittel
+  )    
+}
+ORDER BY ?minRekkefoelge ?tittel
+```
+Som i skrivende stund gir 557 titler som vi kanskje kunne kalle fag. Her er et lite utsnitt:<br>
+![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/2fb8c814-7da8-4d85-ba15-37a6522f5f3c)<br>
+
 
 For ordens skyld – vi tar med disclameren en gang til:<br>
 > ⚠️**NB**⚠️<br>
