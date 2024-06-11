@@ -1,7 +1,7 @@
 > Denne siden er en del av [[videreutvikling]]<br>
 
 ---
-Vår referanse: GREPF-2317, release-dato: Dato ikke satt
+Vår referanse: GREPF-2317, release-dato: 2024.06.10
 
 # Endringer.html mangler LK20-oppdateringer
 
