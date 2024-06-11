@@ -44,6 +44,10 @@ Det skal en del programmering til (eller trylling i en spørring) for å bestemm
 
 #### Eksperimentet i praksis (SPARQL)
 Siden dette er et eksperiment, og ikke må forstås som Udirs offisielle til liste over fag basert på kriteriene over, kan vi lage oss en spørring over dataene som lister opp alle læreplaner basert på de tre første tegnene i koden, og navngir det vi får som treff som "fagKortTittel" (du kan kalle det noe annet om du vil). Vi velger oss SPARQL som spørrespråk, siden vi har et eget SPARQL-endepunkt for Grep.
+
+> _Du kan prøve ut disse spørringene selv hvis du har lyst. Les først oppskriften i [SPARQL-wikien vår](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#graphdb-workbench-for-mennesker), og gå til [Beta-miljøet](https://sparql-beta-data.udir.no/) vi bruker til testing og kjør spørringene der._
+
+
 ```SPARQL
 PREFIX u: <http://psi.udir.no/ontologi/kl06/>
 PREFIX d: <http://psi.udir.no/kl06/>
@@ -112,13 +116,13 @@ GROUP BY ?fagKort ?fagKortTittel
 ORDER BY ?fagKort
 ```
 **Noen forklaringer:**<br>
-- I denne spørringen tar vi utgangspunkt i læreplankoden `?kode`, som da er hele koden (som i "NOR01-06"). I linje 13 og 30 (for vi måtte lage flere lag med sub-spørringer for å få alt til å gå opp), binder vi de tre første tengene av koden til det vi har kalt ?fagKort ("NOR01-06" blir da "NOR")
-- I linje 5 (i SELECT-delen) har vi for sikkerhets skyld gruppe-konkatinert fagområdene, siden egenskapen heter `u:fagomraade-referanser` og altså indikerer plural. Vi får disse bundet i `?fagomr`, kommaseparert. Fagområder har egentlig ikke noe å si for "prosjektet" men kan være en fin tilleggsopplysning (hvis flere læreplan-koder blir samlet til én, vil alle fagområdene bli listet opp (se "NOR" i resultatet).
+- I denne spørringen tar vi utgangspunkt i læreplankoden `?kode`, som da er hele koden (som i "NOR01-06"). I linje 13 og 30 (for vi måtte lage flere lag med sub-spørringer for å få alt til å gå opp), binder vi de tre første tengene av koden til det vi har kalt `?fagKort` ("NOR01-06" blir da "NOR")
+- I linje 5 (i SELECT-delen) har vi for sikkerhets skyld gruppekonkatenert (samlet i én celle i resultattabellen) fagområdene, siden egenskapen heter `u:fagomraade-referanser` og altså indikerer plural. Vi får disse bundet i `?fagomr`, kommaseparert. Fagområder har egentlig ikke noe å si for "prosjektet" men kan være en fin tilleggsopplysning (hvis flere læreplankoder blir samlet til én, vil alle fagområdene bli listet opp (se "NOR" i resultatet).
 - Så har vi fjernet "Vg1 ", "Vg2 " og "Vg3 " og "1–10" i tittelen (vi måtte bruke flagget `(?i)` for "Vg2 " fordi det var ett tilfelle av liten forbokstav). Se `BIND(REPLACE` i linje 32.
 - I linje 33 har vi en betinget filtrering, slik at vi i stedet for samiske titler, får titlene på bokmål
   - "DDU", har "Duodji" også på bokmål. Duodji er en fellesbetegnelse på samenes tradisjonelle kunsthåndverk og husflid.
 - Merk at titlene tar utgangspunkt i kortformen av læreplantitlene (se linje 11 og 28), og at vi har tvunget alle titlene til å ha stor forbokstav (linje 25)
-- I avsnittet som begynner i 6 og 26 har vi sørget for at der vi får flere like ?fagKort, så er det den koden med lavest verdi som bærer tittelen. At "NOR01" kommer før "NOR05", og dermed får tittelen "Norsk". Det samme for matematikk ("MAT"), men der har vi som nevnt i tillegg tatt bort "1-10" i tittelen.
+- I avsnittet som begynner i 6 og 26 har vi sørget for at der vi får flere like `?fagKort`, så er det den koden med lavest verdi som bærer tittelen. Altså at "NOR01" kommer før "NOR05", og dermed får tittelen "Norsk". Det samme for matematikk ("MAT"), men der har vi som nevnt i tillegg tatt bort "1-10" i tittelen.
 
 **Utsnitt av resultatet:**<br>
 ![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/9d01f116-8345-46c8-b56b-7a58997c5c79)<br>
@@ -132,7 +136,7 @@ Her ser vi at Matematikk heter "Matematikk" og ikke "Matematikk 1–10", og at f
 - POS04: Sosiologi og sosialantropologi
 - POS05: Politikk og menneskerettigheter
 
-Det kan diskuteres at "POS" da blir "Sosialkunnskap", slik det blir etter reglene vi har satt opp i spørringen. De som har laget koden, har kanskje hatt "Politikk og samfunn" i tankene.
+Det kan diskuteres at "POS" da blir "Sosialkunnskap", slik det blir etter reglene vi har satt opp i spørringen. De som har laget koden, har kanskje hatt "Politikk og samfunn" i tankene. Les mer mot slutten av artikkelen om det å legge for mye semantikk i utformingen av koden.
 
 Det samme gjelder "ASK" ("Antikkens kultur" og "Latin eller gresk" som samlet blir "Antikkens kultur".
 
@@ -203,17 +207,17 @@ Vi kunne også tenke at opplæringsfag kunne vært et bedre utgangspunkt enn læ
 ![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/9ef8c9cb-2d2d-4c35-886b-cedc9499a87a)<br>
 Utfordringen med et slikt utgangspunkt er at hvis vi ser igjennom listen over alle 904 opplæringsfag, så har vi noen ganger lyst til å ta med de fire første tegnene (etter samme prinsipp som de fem første i læreplanen), men andre ganger hele koden (alle seks tegnene). Dette kan eksemplifiseres med "AKT2 i bildet over. Her kan vi tenke oss å ta med alle seks tegnene i opplæringsfag-koden for å få med alle AKT2-titlene. Andre ganger, kan vi tenke oss å bruke kun de første fem, som i "NAT1" i bildet under for å samle alle til "Naturfag". Men den fremgangsmåten krever en ganske halsbrekkende regex-øvelse (som i `BIND(REPLACE` i spørringen over) for å strippe her og der i tittelen for det som til slutt skal bli den endelige tittelen. Det er bare ta en rask titt på titlene for "NAT1" i bildet under. For noen kunne det også gitt mening og bare ta med de tre første tegnene, men da mister du de ulike fagene vi nevnte i bildet over.<br>
 
-![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/95d05fed-373c-49f4-bdd7-9eb06350f2db)
-
+![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/95d05fed-373c-49f4-bdd7-9eb06350f2db)<br>
+Men rent prinsipielt kunne kanskje opplæringsfag være det sikreste utgangspunktet, men vi vil fått en større rydde- og filtreringsjobb.
 
 
 For ordens skyld – vi tar med disclameren en gang til:<br>
 > ⚠️**NB**⚠️<br>
 >  Vær obs på at denne listen over "fag" ikke er en offisiell liste fra Utdanningsdirektoratet.
 
-En av grunnene til at vi ikke vil si at dette er Udirs liste over fag, er at vi ikke ønsker å opprette en bruk av disse tre- og fem-tegns-kodene som autorative koder. Læreplankoder skrives etter hvert som læreplanene opprettes, men syntaksen bestemmes ikke nødvendigvis ut fra de kriteriene som vi har lekt oss med i denne artikkelen. Det kan fort bli feil. Betrakt de de tre første tegnene som arbitrære koder, selv om det som som oftest ikke ser slik ut. De som skiver kodene, legger ofte inn en kombinasjon som gjør at de blir lette å huske. Men for ordens skyld – det sikreste er kanskje å ta bort `?fagKort` fra SELECT-delen av spørringene, slik at du kun sitter igjen med titlene. 
+En av grunnene til at vi ikke vil si at dette er Udirs liste over fag, er at vi ikke ønsker å opprette en bruk av disse tre- og fem-tegns-kodene som autorative koder. Læreplankoder skrives etter hvert som læreplanene opprettes, men syntaksen bestemmes ikke nødvendigvis ut fra de kriteriene som vi har lekt oss med i denne artikkelen. Det kan fort bli feil. Betrakt de de tre første tegnene som arbitrære koder, selv om det som som oftest ikke ser slik ut. De som skiver kodene, legger ofte inn en kombinasjon som gjør at de blir lette å huske. Det samme gjelder de som bruker læreplanene. Hele eller deler av læreplankoden brukes også aktivt på lærerværelset i noen tilfeller. Men for ordens skyld – det sikreste er kanskje å ta bort `?fagKort` fra SELECT-delen av spørringene, slik at du kun sitter igjen med titlene. 
 
-Men tilbake til det mer overordnede begrepet fag. Det kan til og med hende, ut fra det vi ser av resultatet av spørringene, at konklusjonen blir at det aller sikreste kanskje er en håndskrevet liste ut fra en grundig gjennomgang av Fag- og timefordelingen og lista over læreplaner. Det beror litt på hva du legger i termen "fag".
+Men tilbake til det mer overordnede begrepet fag. Det kan hende, basert på resultatene fra spørringene, at konklusjonen blir at det aller sikreste er en håndskrevet liste, utarbeidet etter en grundig gjennomgang av fag- og timefordelingen og lista over læreplaner. Det beror litt på hva du legger i termen "fag".
 
 <br><br>
 > [[Ta gjerne kontakt|Ta kontakt med oss]] om du har forslag til endringer i denne artikkelen.
