@@ -192,6 +192,12 @@ Utsnintt av resulatet:<br>
 ![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/61def3a6-4c76-4137-b1f7-854d52c1161e)<br>
 Her ser vi at alle matte-fagene og alle "MDD" (Musikk, dans og drama) er listet opp som egne fag. I denne spørringen har vi også valgt å beholde eventuelle henvisninger til VGO-trinn i tittelen, som i Vg2 maritime fag".
 
+Denne spørringen er litt enklere enn den forrige fordi vi ikke tar hensyn til tallverdier for de to første tallene etter de tre bokstavene for så å bestemme at tittelen skal komme fra den med lavest tall.
+
+Fordelen med denne metoden, er at vi får med oss alle læreplanene. Det eneste vi ikke bryr oss om er bindestreken, etterfulgt av de to siste tallene, altså det som angir hvilken revisjon vi er på i rekken av revisjoner for den spesifikke læreplanen.
+
+Ulempen er kanskje at vi får flere "fag" enn tilsiktet, men det er øyet som ser. Fag (for grunnopplæringen) er kanskje noe imellom det du finner (mellom linjene) i tabellene i Fag- og timefordeling, og det du finner i en av disse spørringene.
+
 For ordens skyld – vi tar med disclameren en gang til:<br>
 > ⚠️**NB**⚠️<br>
 >  Vær obs på at denne listen over "fag" ikke er en offisiell liste fra Utdanningsdirektoratet.
