@@ -198,6 +198,15 @@ Fordelen med denne metoden, er at vi får med oss alle læreplanene. Det eneste 
 
 Ulempen er kanskje at vi får flere "fag" enn tilsiktet, men det er øyet som ser. Fag (for grunnopplæringen) er kanskje noe imellom det du finner (mellom linjene) i tabellene i Fag- og timefordeling, og det du finner i en av disse spørringene.
 
+### Hva med å ta utgangpunkt i opplæringsfag?
+Vi kunne også tenke at opplæringsfag kunne vært et bedre utgangspunkt enn læreplan for dette "prosjektet". Da ville man også fått med oss programfagene som ligger i kompetansemålsettene i læreplanen.<br>
+![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/9ef8c9cb-2d2d-4c35-886b-cedc9499a87a)<br>
+Utfordringen med et slikt utgangspunkt er at hvis vi ser igjennom listen over alle 904 opplæringsfag, så har vi noen ganger lyst til å ta med de fire første tegnene (etter samme prinsipp som de fem første i læreplanen), men andre ganger hele koden (alle seks tegnene). Dette kan eksemplifiseres med "AKT2 i bildet over. Her kan vi tenke oss å ta med alle seks tegnene i opplæringsfag-koden for å få med alle AKT2-titlene. Andre ganger, kan vi tenke oss å bruke kun de første fem, som i "NAT1" i bildet under for å samle alle til "Naturfag". Men den fremgangsmåten krever en ganske halsbrekkende regex-øvelse (som i `BIND(REPLACE` i spørringen over) for å strippe her og der i tittelen for det som til slutt skal bli den endelige tittelen. Det er bare ta en rask titt på titlene for "NAT1" i bildet under. For noen kunne det også gitt mening og bare ta med de tre første tegnene, men da mister du de ulike fagene vi nevnte i bildet over.<br>
+
+![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/95d05fed-373c-49f4-bdd7-9eb06350f2db)
+
+
+
 For ordens skyld – vi tar med disclameren en gang til:<br>
 > ⚠️**NB**⚠️<br>
 >  Vær obs på at denne listen over "fag" ikke er en offisiell liste fra Utdanningsdirektoratet.
@@ -207,3 +216,4 @@ En av grunnene til at vi ikke vil si at dette er Udirs liste over fag, er at vi 
 Men tilbake til det mer overordnede begrepet fag. Det kan til og med hende, ut fra det vi ser av resultatet av spørringene, at konklusjonen blir at det aller sikreste kanskje er en håndskrevet liste ut fra en grundig gjennomgang av Fag- og timefordelingen og lista over læreplaner. Det beror litt på hva du legger i termen "fag".
 
 <br><br>
+> [[Ta gjerne kontakt|Ta kontakt med oss]] om du har forslag til endringer i denne artikkelen.
