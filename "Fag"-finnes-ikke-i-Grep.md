@@ -242,6 +242,7 @@ WHERE {
   BIND(
     REPLACE(
       ?ttl,
+# OBS: Neste linje er veldig lang... Rull sidelengs for å se
       "(, 1\\. årstrinn|, 10\\. årstrinn|, 2\\. årstrinn|, 3\\. årstrinn|, 4\\. årstrinn|, 5\\. årstrinn|, 6\\. årstrinn|, 7\\. årstrinn|, 8\\. årstrinn|, 9\\. årstrinn| 1\\. årstrinn| 2\\. årstrinn| 3\\. årstrinn| 4\\. årstrinn| 5\\. årstrinn| 6\\. årstrinn| 7\\. årstrinn| 8\\. årstrinn| 9\\. årstrinn| 10\\. årstrinn| 1\\.| 2\\.| 3\\.| 4\\.| 5\\.| 6\\.| 7\\.| 8\\.| 9\\.| 10\\.|, 1\\.|, 2\\.|, 2|, 3\\.|, 4\\.|, 5\\.|, 6\\.|, 7\\.|, 8\\.|, 9\\.|, 10\\.|, 1\\. år|, 2\\. år| 1\\. år| 2\\. år| vg1| vg2| vg3| år| 1 trinn)", 
       ""
     ) AS ?tittelRenset
