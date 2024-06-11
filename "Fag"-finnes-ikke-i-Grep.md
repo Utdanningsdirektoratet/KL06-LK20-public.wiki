@@ -256,7 +256,7 @@ GROUP BY ?tittel
 ORDER BY ?tittel
 ```
 Som i skrivende stund gir 556 titler som vi kanskje kunne kalle fag. Her er et lite utsnitt:<br>
-![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/ab740086-b6af-4f54-8540-460de6741960) <SUP>Vi hopper til linje 360:</SUP><br>
+![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/ab740086-b6af-4f54-8540-460de6741960) <SUB>Vi hopper til linje 360:</SUB><br>
 ![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/6b420e0e-439b-4431-959d-33944747e477)<br>
 _Her tar vi også med listen over opplæringsfag som ligger bak tittelen._
 
