@@ -134,11 +134,11 @@ Her ser vi at Matematikk heter "Matematikk" og ikke "Matematikk 1–10", og at f
 
 Det kan diskuteres at "POS" da blir "Sosialkunnskap", slik det blir etter reglene vi har satt opp i spørringen. De som har laget koden, har kanskje hatt "Politikk og samfunn" i tankene.
 
-Det samme gjelder "ASK" ("Antikkens kultur" og "Latin eller gresk" som samlet blir '"Antikkens kultur".
+Det samme gjelder "ASK" ("Antikkens kultur" og "Latin eller gresk" som samlet blir "Antikkens kultur".
 
 Andre veien, kunne vi sagt at "DAO02", "Design og arkitektur" kunne vært det overordnede faget for "DOR01", "Design og redesign". 
 
-Leser vi resultatene nøye nok, kunne vi kanskje funnet flere slike eksempler.
+Leser vi resultatene nøye, finner vi helt sikkert flere slike eksempler.
 
 Derfor kan kanskje den neste tilnærmingen være en bedre løsning. Men da får vi langt flere fag. I skivende stund får tilnærmingen vi har beskrevet 304 treff, mens den neste får 428 treff.
 
