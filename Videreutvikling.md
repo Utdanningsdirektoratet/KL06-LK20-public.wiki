@@ -17,7 +17,7 @@ Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke di
 > Fallende sortering
 
 
-- 📅 [[GREPF‐2316]] (2024.08.01) Fase ut gamle API ~~(:warning: høringsfrist: 31.05.2024)~~
+- 📅 [[GREPF‐2316]] (2024.08.01) Fase ut gamle API ~~( :warning: høringsfrist: 31.05.2024)~~
 - ✔️ [[GREPF‐2372]] (2024.06.10) Endringer.html mangler LK20-oppdateringer
 - ✔️ [[GREPF‐2317]] (2024.05.06) Nye vurderingsordninger for modulstrukturerte læreplaner
 - ✔️ [[GREPF‐2361]] (2024.04.24) Bug: Type-filter fungerer ikke på /endringer (/endringer?type=*)
