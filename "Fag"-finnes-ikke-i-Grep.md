@@ -210,17 +210,18 @@ Utfordringen med et slikt utgangspunkt er at hvis vi ser igjennom listen over al
 ![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/95d05fed-373c-49f4-bdd7-9eb06350f2db)<br>
 Men rent prinsipielt kunne kanskje opplæringsfag være det sikreste utgangspunktet, men vi vil fått en større rydde- og filtreringsjobb.
 
-OK - vi gjør et forsøk:<br>
+OK - vi gjør et forsøk, men tar denne gangen ikke med kode:<br>
 ```SPARQL
 PREFIX u: <http://psi.udir.no/ontologi/kl06/>
 PREFIX st: <https://data.udir.no/kl06/v201906/status/status_>
 
-SELECT DISTINCT ?tittel WHERE {
+SELECT DISTINCT ?tittel (GROUP_CONCAT(DISTINCT ?ofKode; SEPARATOR=", ") AS ?opplFag)WHERE {
 
   ?s a u:opplaeringsfag ;
      u:tittel ?orgTittel ;
      u:status st:publisert ; # Vi fjerner utgåtte fag
      u:for-aarstrinn ?tr ;
+     u:kode ?ofKode ;
      u:kortform ?ttl .
 
   FILTER(
@@ -251,11 +252,13 @@ SELECT DISTINCT ?tittel WHERE {
     ) AS ?tittel
   )    
 }
+GROUP BY ?tittel
 ORDER BY ?tittel
 ```
 Som i skrivende stund gir 556 titler som vi kanskje kunne kalle fag. Her er et lite utsnitt:<br>
-![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/4164ec18-7534-4f79-9b67-8923633a10fd)<br>
-
+![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/ab740086-b6af-4f54-8540-460de6741960) <SUP>Vi hopper til linje 360:</SUP><br>
+![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/6b420e0e-439b-4431-959d-33944747e477)<br>
+_Her tar vi også med listen over opplæringsfag som ligger bak tittelen._
 
 For ordens skyld – vi tar med disclameren en gang til:<br>
 > ⚠️**NB**⚠️<br>
