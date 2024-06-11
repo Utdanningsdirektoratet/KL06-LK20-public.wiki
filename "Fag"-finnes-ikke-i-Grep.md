@@ -243,7 +243,7 @@ WHERE {
     REPLACE(
       ?ttl,
 # OBS: Neste linje er veldig lang... Rull sidelengs for å se
-      "(, 1\\. årstrinn|, 10\\. årstrinn|, 2\\. årstrinn|, 3\\. årstrinn|, 4\\. årstrinn|, 5\\. årstrinn|, 6\\. årstrinn|, 7\\. årstrinn|, 8\\. årstrinn|, 9\\. årstrinn| 1\\. årstrinn| 2\\. årstrinn| 3\\. årstrinn| 4\\. årstrinn| 5\\. årstrinn| 6\\. årstrinn| 7\\. årstrinn| 8\\. årstrinn| 9\\. årstrinn| 10\\. årstrinn| 1\\.| 2\\.| 3\\.| 4\\.| 5\\.| 6\\.| 7\\.| 8\\.| 9\\.| 10\\.|, 1\\.|, 2\\.|, 2|, 3\\.|, 4\\.|, 5\\.|, 6\\.|, 7\\.|, 8\\.|, 9\\.|, 10\\.|, 1\\. år|, 2\\. år| 1\\. år| 2\\. år| vg1| vg2| vg3| år| 1 trinn)", 
+      "(, 1\\. årstrinn|, 10\\. årstrinn|, 2\\. årstrinn|, 3\\. årstrinn|, 4\\. årstrinn|, 5\\. årstrinn|, 6\\. årstrinn|, 7\\. årstrinn|, 8\\. årstrinn|, 9\\. årstrinn| 1\\. årstrinn| 2\\. årstrinn| 3\\. årstrinn| 4\\. årstrinn| 5\\. årstrinn| 6\\. årstrinn| 7\\. årstrinn| 8\\. årstrinn| 9\\. årstrinn| 10\\. årstrinn| 1\\.| 2\\.| 3\\.| 4\\.| 5\\.| 6\\.| 7\\.| 8\\.| 9\\.| 10\\.|, 1\\.|, 2\\.|, 2|, 3\\.|, 4\\.|, 5\\.|, 6\\.|, 7\\.|, 8\\.|, 9\\.|, 10\\.|, 1\\. år|, 2\\. år| 1\\. år| 2\\. år| vg1| vg2| vg3| år| 1 trinn| trinn)", 
       ""
     ) AS ?tittelRenset
   )
@@ -264,7 +264,7 @@ WHERE {
 ORDER BY ?minRekkefoelge ?tittel
 ```
 Som i skrivende stund gir 557 titler som vi kanskje kunne kalle fag. Her er et lite utsnitt:<br>
-![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/2fb8c814-7da8-4d85-ba15-37a6522f5f3c)<br>
+![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/d5acb0bf-275c-41f4-a89b-ebec70a81fe3)<br>
 
 
 For ordens skyld – vi tar med disclameren en gang til:<br>
