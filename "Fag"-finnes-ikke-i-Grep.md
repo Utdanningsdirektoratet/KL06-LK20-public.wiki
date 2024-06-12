@@ -2,7 +2,7 @@
 
 Så rart det enn høres, så finnes det ikke noen egen type/klasse i Grep som heter fag. Vi har riktig nok flere typer som kretser rundt begrepet fag, slik som<br>
 - Læreplan (som jo er læreplan for fag)
-- Fagkategori (som brukes til statistikk. Denne er overordnet fagområde (se neste punkt)
+- Fagkategori (som brukes til statistikk. Denne er overordnet fagområde (se neste punkt))
 - Fagområde (som brukes til statistikk)
 - Fagkode (som er en identifikator for et fag eller del av et fag, for presist å kunne angi opplæring, eksamensgjennomføring, vurdering og dokumentasjon)
 - Opplæringsfag (som er en konstruksjon vi i Grep har laget for å bygge en bro mellom læreplan og fagkode, programområde osv)
