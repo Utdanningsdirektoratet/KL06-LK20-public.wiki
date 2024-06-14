@@ -266,7 +266,7 @@ For ordens skyld – vi tar med disclameren en gang til:<br>
 
 En av grunnene til at vi ikke vil si at dette er Udirs liste over fag, er at vi ikke ønsker å opprette en bruk av disse tre- og fem-tegns-kodene som autorative koder. Læreplankoder skrives etter hvert som læreplanene opprettes, men syntaksen bestemmes ikke nødvendigvis ut fra de kriteriene som vi har lekt oss med i denne artikkelen. Det kan fort bli feil. Betrakt de de tre første tegnene som arbitrære koder, selv om det som som oftest ikke ser slik ut. De som skiver kodene, legger ofte inn en kombinasjon som gjør at de blir lette å huske. Det samme gjelder de som bruker læreplanene. Hele eller deler av læreplankoden brukes også aktivt på lærerværelset i noen tilfeller. Men for ordens skyld – det sikreste er kanskje å ta bort `?fagKort` fra SELECT-delen av spørringene, slik at du kun sitter igjen med titlene. 
 
-Men tilbake til det mer overordnede begrepet fag. Det kan hende, basert på resultatene fra spørringene, at konklusjonen blir at det aller sikreste er en håndskrevet liste, utarbeidet etter en grundig gjennomgang av fag- og timefordelingen og lista over læreplaner. Det beror litt på hva du legger i termen "fag".
+Men tilbake til det mer overordnede begrepet fag. Det kan hende, basert på resultatene fra spørringene, at konklusjonen blir at det aller sikreste er en håndskrevet liste, utarbeidet etter en grundig gjennomgang av fag- og timefordelingen og lista over læreplaner og tilhørende opplæringsfag. Det beror litt på hva du legger i termen "fag".
 
 <br><br>
 > [[Ta gjerne kontakt|Ta kontakt med oss]] om du har forslag til endringer i denne artikkelen.
