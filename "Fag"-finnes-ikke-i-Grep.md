@@ -1,11 +1,12 @@
 > Denne artikkelen er en del av artikkelserien [[Mer i dybden]]
 
 Så rart det enn høres, så finnes det ikke noen egen type/klasse i Grep som heter fag. Vi har riktig nok flere typer som kretser rundt begrepet fag, slik som<br>
+<img align="right" width="100" src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/skolelim.png">
 - Læreplan (som jo er læreplan for fag)
 - Fagkategori (som brukes til statistikk. Denne er overordnet fagområde (se neste punkt))
 - Fagområde (som brukes til statistikk)
 - Fagkode (som er en identifikator for et fag eller del av et fag, for presist å kunne angi opplæring, eksamensgjennomføring, vurdering og dokumentasjon)
-- Opplæringsfag (som er en konstruksjon vi i Grep har laget for å bygge en bro mellom læreplan og fagkode, programområde osv)
+- Opplæringsfag (som er en konstruksjon vi i Grep har laget som et lim som binder læreplan- og fagkode-sfæren (inkl. utdanningsprogram og programområdr osv)
 
 De to siste, hvis vi ser på en forekomst av hver og en av de to typene over, har et målgruppe-element i seg. De er f.eks. en fagkode for et bestemt trinn, eller en bestemt eksamensordning. Opplæringsfag er f.eks. et opplæringsfag for et bestemt trinn eller en definert målgruppe.
 
@@ -208,7 +209,7 @@ Vi kunne også tenke at opplæringsfag kunne vært et bedre utgangspunkt enn læ
 Utfordringen med et slikt utgangspunkt er at hvis vi ser igjennom listen over alle 904 opplæringsfag, så har vi noen ganger lyst til å ta med de fire første tegnene (etter samme prinsipp som de fem første i læreplanen), men andre ganger hele koden (alle seks tegnene). Dette kan eksemplifiseres med "AKT2 i bildet over. Her kan vi tenke oss å ta med alle seks tegnene i opplæringsfag-koden for å få med alle AKT2-titlene. Andre ganger, kan vi tenke oss å bruke kun de første fem, som i "NAT1" i bildet under for å samle alle til "Naturfag". Men den fremgangsmåten krever en ganske halsbrekkende regex-øvelse (som i `BIND(REPLACE` i spørringen over) for å strippe her og der i tittelen for det som til slutt skal bli den endelige tittelen. Det er bare ta en rask titt på titlene for "NAT1" i bildet under. For noen kunne det også gitt mening og bare ta med de tre første tegnene, men da mister du de ulike fagene vi nevnte i bildet over.<br>
 
 ![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/95d05fed-373c-49f4-bdd7-9eb06350f2db)<br>
-Men rent prinsipielt kunne kanskje opplæringsfag være det sikreste utgangspunktet, men vi vil fått en større rydde- og filtreringsjobb.
+Men rent prinsipielt kunne kanskje opplæringsfag være det sikreste utgangspunktet, men vi ville fått en større rydde- og filtreringsjobb.
 
 OK - vi gjør et forsøk, men tar denne gangen ikke med kode:<br>
 ```SPARQL
