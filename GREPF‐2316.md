@@ -12,7 +12,7 @@ I dag er følgende versjoner tilgjengelige via [REST](https://data.udir.no/kl06/
 - v201802: [Swagger-definisjoner for v201802](https://data.udir.no/swagger/docs/201802)
 - v201604: [Swagger-definisjoner for v201604](https://data.udir.no/swagger/docs/201604)
 
-**Etter 1. august 2024 er det _kun_ v201906 som vil være tilgjengelig.**
+⚠️**Etter 1. august 2024 er det _kun_ v201906 som vil være tilgjengelig.**⚠️
 
 Hensikten med å kjøre parallelle versjoner av Grep, har vært å gi datakonsumentene våre tid til å kunne skrive seg over til å bruke siste versjon. Så vidt vi kan se, har de aller aller fleste skrevet seg over og har kjørt v201906 en god stund allerede. I august vil nåværende versjon ha kjørt stabilt i fem år, og det er kun v201906 som har både LK06- og LK20-innhold. Denne utfasingen vil føre til at ressurser som til nå har vært brukt på å drifte og forvalte de gamle versjonene, frigis til drift, videreutvikling og forvaltning av gjeldende versjon.
 
