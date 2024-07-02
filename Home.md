@@ -26,7 +26,7 @@ Grep består i hovedsak av to hoveddeler.
 I artikkelen [[Grafer om Grep]] vil du få se en litt mer detaljert modell som beskriver innholdet i Grep, og lese om hvordan disse delene henger sammen, slik at det forhåpentligvis blir lettere å sette i gang med å bruke data fra Grep.
 
 ## Gjeldende versjon av Grep: v201906
-<img  align="left" width="100" src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/kontinuerlig_arbeid_hv_bg.png" /> Vi jobber kontinuerlig med videreutvikling og å forbedre Grep. Den gjeldende versjonen inkluderer både de gamle læreplanene i LK06 og de nye som kom med LK20 (også kalt fagfornyelsen), samt øvrig kodeverk for både LK06 og LK20. For den forrige versjonen som kun har LK06-innhold, se [dokumentasjonen om v201802](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Om-forrige-versjon-(v201802)).
+<img  align="left" width="100" src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/kontinuerlig_arbeid_hv_bg.png" /> Vi jobber kontinuerlig med videreutvikling og å forbedre Grep. Den gjeldende versjonen inkluderer både de gamle læreplanene i LK06 og de nye som kom med LK20 (også kalt fagfornyelsen), samt øvrig kodeverk for både LK06 og LK20.
 
 Husk at versjoner av Grep ikke må forveksles med versjoner av innholdselementer, f.eks. versjoner av de ulike læreplanene.
 
