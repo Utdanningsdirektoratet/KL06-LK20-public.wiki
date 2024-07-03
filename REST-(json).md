@@ -45,6 +45,8 @@ I en REST-kontekst, anbefaler vi egenskapen "url-data". På den måten er det en
 |`i` | For brukere av [SPARQL-tjenesten vår](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki), er det "uri" som er nøkkelen for videre traversering/spørring, ikke "url-data"|
 |-|:-|
 
+<a name="NS4180"></a>
+
 |`i` |For de som bruker koder fra Grep i arbeid med metadatatagging av læringsressurser etter [standarden NS4180](https://github.com/Utdanningsdirektoratet/ns4180), anbefaler vi å bruke "uri"-verdier, nettopp fordi de er permalenker/"permaidentifikatorer". Som nevnt over, resolver disse med "grep-type" og "url-data"-referase.|
 |-|:-|
 
