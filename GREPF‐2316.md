@@ -1,10 +1,10 @@
 > - Denne siden er en del av [[videreutvikling]]<br>
-> - Saken handler om at vi planlegger å fase ut gamle API 01.08.2024. Vi varsler om dette nå, slik at dere som er brukere av Grep kan ha tid til å komme til oss med eventuelle problemstillinger og innsigelser. ⚠️ Slike tilbakemeldinger vil vi ha innen utgangen av mai 2024 til e-postadressen [teknisk.grep@udir.no](mailto:teknisk.grep@udir.no).
+> - Saken handler om at vi planlegger å fase ut gamle API 26.08.2024 mellom 16:00 og 18:00. Vi varsler om dette nå, slik at dere som er brukere av Grep kan ha tid til å komme til oss med eventuelle problemstillinger og innsigelser. ~~⚠️ Slike tilbakemeldinger vil vi ha innen utgangen av mai 2024 til e-postadressen [teknisk.grep@udir.no](mailto:teknisk.grep@udir.no).~~ <sup>(fristen er utløpt)</sup>
 > 
-> - Våre teknikere vil utføre dette etter at ferieavviklingen er over, dvs. medio august.
+
 
 ---
-Vår referanse: GREPF-2316, release-dato: 2024.08.01
+Vår referanse: GREPF-2316, release-dato: 2024.08.26
 
 # Utfasing av gamle API
 
