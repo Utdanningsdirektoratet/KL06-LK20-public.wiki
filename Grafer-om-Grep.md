@@ -1,4 +1,3 @@
-# Grafer om Grep
 > **– En liten cheat sheet om hvordan Grep henger sammen**<br>
 > I denne artikkelen presenterer vi en forenklet modell som beskriver innholdet i Grep, og du får lese litt om hvordan disse delene henger sammen, slik at det forhåpentligvis blir lettere å sette i gang med å bruke data fra Grep.
 
