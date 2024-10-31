@@ -1,7 +1,7 @@
 > **– En liten cheat sheet om hvordan Grep henger sammen**<br>
 > I denne artikkelen presenterer vi en forenklet modell som beskriver innholdet i Grep, og du får lese litt om hvordan disse delene henger sammen, slik at det forhåpentligvis blir lettere å sette i gang med å bruke data fra Grep.
 
-<img align="left" src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/grep_som_grafer_s_trsp.png"><br>
+<img align="left" src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/grep_som_grafer_s_trsp2.png"><br>
 <SUP>_Se også [en variant av grafen som også tar med egneskapene som binder typene sammen](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/d93d48f6-32b1-4385-851f-4989333d64f5)_</SUP>
 
 
