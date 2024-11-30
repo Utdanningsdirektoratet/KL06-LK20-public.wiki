@@ -16,7 +16,7 @@ Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke di
 > _"GREPF-nnnn"_ nedenfor kan ses på som "vår referanse"<br>
 > Fallende sortering
 
-- ✔️ [[GREPF‐1983]] (dato ikke satt) Ny sluttvurdering, "modulvurdering" (boolsk egenskap på fagkode)
+- 📅 [[GREPF‐1983]] (2024.12.02) Ny sluttvurdering, "modulvurdering" (boolsk egenskap på fagkode)
 - ✔️ [[GREPF‐2316]] (2024.08.26) Fase ut gamle API ~~( :warning: høringsfrist: 31.05.2024)~~
 - ✔️ INNHOLD (2024.06.34) Redaksjonelt innhold: [[Numerisk verdi for aarstrinn tatt i bruk]]
 - ✔️ [[GREPF‐2372]] (2024.06.10) Endringer.html mangler LK20-oppdateringer
