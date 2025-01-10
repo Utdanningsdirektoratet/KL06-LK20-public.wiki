@@ -3,7 +3,7 @@
 ---
 Vår referanse: GREPF-2475, release-dato: 2025.01.14
 
-# GREPF-2475 – Nye vannmerker/stempel på utgåtte nedlastbare læreplaner + PDF/A
+# GREPF-2475 – Nye vannmerker og stempel på utgåtte nedlastbare læreplaner + PDF/A (alle)
 
 ## Bakgrunn
 I APIet leverer vi læreplaner i HTML-versjon, og konverterer disse til ulike dokumentformater. Vi har gått igjennom gjengivelsesmotoren vi bruker til dette, og har gjort følgende endringer:
