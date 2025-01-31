@@ -15,7 +15,7 @@ Mer detaljert: Vi har sjekket litt via SPARQL og funnet at vi har 21 utgåtte LK
 Oppgaven som utviklerne våre har fått er todelt, siden dette både handler om kompetansemål og kjerneelementer og deres forhold til tilhørende læreplans status "utgått". Da skal vi altså løpe igjennom alle _kompetansemaal_lk20_ og _kjerneelement_lk20_ som har "tilhoerer-laereplan" med status "utgaatt", og i tankingen ut mot APIet sette til utgått disse kompetansemålene og kjerneelementene.
 
 ## Testing
-### Test-regime 1: Sjekke de berørte elementene
+### Test-regime 1: Sjekke alle de berørte elementene
 Den enkleste måten å teste alle elementene på, er å kjøre to SPARQL-spørringer, én for kompetansemål, og én for kjerneelementer. Kjør følgende spørring i det miljøet du skal teste i (her har vi [Beta](https://sparql-beta-data.udir.no/sparql) og [Prod](https://sparql-data.udir.no/sparql)):
 ``` SPARQL
 PREFIX u: <http://psi.udir.no/ontologi/kl06/>
@@ -33,7 +33,7 @@ ORDER BY ?lp
 ```
 Testen feiler hvis du får noen resultater på en av typene (KM/KE).
 
-### Test-regime 2: Ta noen stikkprøver, og sjekk disse
+### Test-regime 2: Sjekke noen stikkprøver:
 Man kan selvfølgelig også ta stikkprøver via json, og da er disse gode kandidater å sjekke:
 - [KM62](https://data.udir.no/kl06/v201906/kompetansemaal-lk20/KM62)
 - [KM8319](https://data.udir.no/kl06/v201906/kompetansemaal-lk20/KM8319)
