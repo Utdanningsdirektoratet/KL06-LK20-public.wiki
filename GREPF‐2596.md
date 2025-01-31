@@ -6,7 +6,7 @@ Vår referanse: GREPF-2596, release-dato: Så raskt som mulig
 # GREPF-2596 – Bug: Status på kompetansemål og kjerneelementer settes ikke til utgått i utgått LK20-plan
 
 ## Bakgrunn
-Det har nå vist seg at det finnes mange kompetansemål og kjerneelementer som nå står som publisert, men som tilhører utgått læreplan. 
+Vi har nå fått en melding fra en av våre datakonsumenter om at det finnes mange kompetansemål og kjerneelementer som nå står som publisert, men som tilhører utgått læreplan. 
 
 Dette gjelder kun LK20, siden vi hadde mange av de som ble revidert nå rundt jul, og vi ikke har så mye erfaring med å sette disse utgått tidligere. I LK06 hadde vi fenomenet gjenbruk av kompetansemål på tvers av læreplaner og revisjoner.
 
