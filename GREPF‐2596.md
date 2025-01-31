@@ -21,7 +21,7 @@ Den enkleste måten å teste alle elementene på, er å kjøre to SPARQL-spørri
 PREFIX u: <http://psi.udir.no/ontologi/kl06/>
 PREFIX st: <https://data.udir.no/kl06/v201906/status/status_>
 select ?lp ?element ?urlData where {
-    ?element a u:kompetansemaal_lk20 ; #veksle mellom Ã¥ kjÃ¸re denne og neste linje
+    ?element a u:kompetansemaal_lk20 ; # veksle mellom å kjøre denne og neste linje for å teste begge typene
         # ?element a u:kjerneelement_lk20 ;
         u:status st:publisert ;
         u:url-data ?urlData ;
