@@ -1,7 +1,7 @@
 > Denne siden er en del av [[videreutvikling]]<br>
 
 ---
-Vår referanse: GREPF-2596, release-dato: Så raskt som mulig
+Vår referanse: GREPF-2596, release-dato: ASAP
 
 # GREPF-2596 – Bug: Status på kompetansemål og kjerneelementer settes ikke til utgått i utgått LK20-plan
 
