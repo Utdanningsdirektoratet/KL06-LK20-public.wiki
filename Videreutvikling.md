@@ -16,6 +16,7 @@ Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke di
 > _"GREPF-nnnn"_ nedenfor kan ses på som "vår referanse"<br>
 > Fallende sortering
 
+<!-- - 📅 [[GREPF‐2601]] (til sommeren(dato kommmer)) Utvide opplæringsnivå med ny verdi for FOV -->
 - 📅 [[GREPF‐2596]] (ASAP) Bug: Status på kompetansemål og kjerneelementer settes ikke til utgått i utgått LK20-plan
 - ✔️ [[GREPF‐2475]] (2025.01.14) Nye vannmerker/stempel på utgåtte nedlastbare læreplaner + PDF/A
 - ✔️ [[GREPF‐1983]] (2024.12.02) Ny sluttvurdering, "modulvurdering" (boolsk egenskap på fagkode)
