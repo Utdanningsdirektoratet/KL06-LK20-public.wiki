@@ -29,7 +29,7 @@ For å få fram alle dataene til en forekomst, må du følge/slå opp/traversere
 Vi har ingen list of lists i APIet vårt, men vi har hardkodet en som du finner i kodebiblioteket her i dette github-repoet. Se fila [lol.json](https://raw.githubusercontent.com/Utdanningsdirektoratet/KL06-LK20-public/master/lol.json). Dette er altså en liste over alle lister av alle  forekomster pr. grep-type.<br> Men ta da også hensyn til det siste avsnittet under forrige overskrift – dette med å bruke 'url-data' for å parse videre hvis du vil få ut alt pr. type.
 Det som kan være praktisk med denne lista, er at den viser forskjellen på URIen til 'grep-type' og liste-URLen (verdien til 'url-data' i json-dokumentet).
 
-## Her er tabell over alle grep-typene:
+## Tabell over alle grep-typene:
 (røde lenker = artikkelenen er ikke skrevet ennå)
 
 <table>
