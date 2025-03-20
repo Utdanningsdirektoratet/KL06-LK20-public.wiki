@@ -1,5 +1,7 @@
 > Denne siden er en del av [[Ofte stilte spørsmål]]
 
+# KL06, LK06 og LK20 – hva er greia???
+
 ## Spørsmål:
 
 > "_I den versjonen vi har brukt tidligere, v201802, har pathen vært https://data.udir.no/kl06..._<br>
