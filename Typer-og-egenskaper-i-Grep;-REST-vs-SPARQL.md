@@ -42,11 +42,14 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 
 \[INNLEDNINGEN ER IKKE FERDIGSKREVET\]
 
-<a name="bNode"></a>
-<a name="toppen"></a>
 
+<a name="typer"></a>
 ## Referansetabell, typer og deres egenskaper, JSON vs JSONLD
 \[TODO: legge inn vurderingsordning og annet med elev/priviatist som er ulikt løst i RDF\]
+
+
+<a name="bNode"></a>
+> Noen steder i tabellene nedenfor står det "bNode": Se egen artikkel: [Blanke noder for gyldighetsinformasjon i referanseobjekter](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Blanke-noder-for-gyldighetsinformasjon-i-referanseobjekter) (lenke til SPARQL-wikien)
 
 | [aarstrinn](#aarstrinn) | [dokumenttype](#dokumenttype) | [eksamensform](#eksamensform) | [eksamensordning](#eksamensordning) | [fagkategori](#fagkategori) | [fagkode](#fagkode) | [fagomraade](#fagomraade) | [fagtype](#fagtype) | [grunnleggende_ferdighet_lk20](#grunnleggende_ferdighet_lk20) | [hovedomraade](#hovedomraade) | [karakter](#karakter) | [kjerneelement_lk20](#kjerneelement_lk20) | [kompetansemaal](#kompetansemaal) | [kompetansemaal_lk20](#kompetansemaal_lk20) | [kompetansemaalsett](#kompetansemaalsett) | [kompetansemaalsett_lk20](#kompetansemaalsett_lk20) | [laereplan](#laereplan) | [laereplan_lk20](#laereplan_lk20) | [laereplanstruktur](#laereplanstruktur) | [loepstype](#loepstype) | [merkelapp](#merkelapp) | [merknad](#merknad) | [merknadstype](#merknadstype) | [oppgave](#oppgave) | [opplaeringsfag](#opplaeringsfag) | [opplaeringsnivaa](#opplaeringsnivaa) | [opplaeringssted](#opplaeringssted) | [ordforklaring_lk20](#ordforklaring_lk20) | [programfag](#programfag) | [programomraade](#programomraade) | [programomraadetype](#programomraadetype) | [semester](#semester) | [sensur](#sensur) | [sluttkompetanse](#sluttkompetanse) | [spraak](#spraak) | [spraaknivaa](#spraaknivaa) | [status](#status) | [tidligere_navn](#tidligere_navn) | [trekkordning](#trekkordning) | [tverrfaglig_tema_lk20](#tverrfaglig_tema_lk20) | [utdanningsprogram](#utdanningsprogram) | [utdanningsprogramtype](#utdanningsprogramtype) | [verb_lk20](#verb_lk20) | [vurderingsuttrykk](#vurderingsuttrykk) | 
 
@@ -71,7 +74,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### dokumenttype
 <a name="dokumenttype"></a>
@@ -93,7 +96,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### eksamensform
 <a name="eksamensform"></a>
@@ -114,7 +117,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### eksamensordning
 <a name="eksamensordning"></a>
@@ -132,7 +135,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### fagkategori
 <a name="fagkategori"></a>
@@ -150,7 +153,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### fagkode
 <a name="fagkode"></a>
@@ -372,7 +375,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | vurderingsordning.vurderingsuttrykk.uri | - |
 | vurderingsordning.vurderingsuttrykk.url-data | - |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### fagomraade
 <a name="fagomraade"></a>
@@ -400,7 +403,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### fagtype
 <a name="fagtype"></a>
@@ -431,7 +434,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### grunnleggende_ferdighet_lk20
 <a name="grunnleggende_ferdighet_lk20"></a>
@@ -451,7 +454,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### hovedomraade
 <a name="hovedomraade"></a>
@@ -481,7 +484,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### karakter
 <a name="karakter"></a>
@@ -502,7 +505,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### kjerneelement_lk20
 <a name="kjerneelement_lk20"></a>
@@ -538,7 +541,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### kompetansemaal
 <a name="kompetansemaal"></a>
@@ -576,7 +579,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### kompetansemaal_lk20
 <a name="kompetansemaal_lk20"></a>
@@ -686,7 +689,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### kompetansemaalsett
 <a name="kompetansemaalsett"></a>
@@ -786,7 +789,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### kompetansemaalsett_lk20
 <a name="kompetansemaalsett_lk20"></a>
@@ -889,7 +892,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### laereplan
 <a name="laereplan"></a>
@@ -1218,7 +1221,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | vurdering-kapittel.tekst.spraak | - |
 | vurdering-kapittel.tekst.verdi | - |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### laereplan_lk20
 <a name="laereplan_lk20"></a>
@@ -1478,7 +1481,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | vurderingsordninger-kapittel.vurderingsordninger.overskrift.tekst.spraak | - |
 | vurderingsordninger-kapittel.vurderingsordninger.overskrift.tekst.verdi | - |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### laereplanstruktur
 <a name="laereplanstruktur"></a>
@@ -1500,7 +1503,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### loepstype
 <a name="loepstype"></a>
@@ -1524,7 +1527,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### merkelapp
 <a name="merkelapp"></a>
@@ -1575,7 +1578,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### merknad
 <a name="merknad"></a>
@@ -1649,7 +1652,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### merknadstype
 <a name="merknadstype"></a>
@@ -1671,7 +1674,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### oppgave
 <a name="oppgave"></a>
@@ -1693,7 +1696,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### opplaeringsfag
 <a name="opplaeringsfag"></a>
@@ -1845,7 +1848,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### opplaeringsnivaa
 <a name="opplaeringsnivaa"></a>
@@ -1864,7 +1867,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### opplaeringssted
 <a name="opplaeringssted"></a>
@@ -1888,7 +1891,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### ordforklaring_lk20
 <a name="ordforklaring_lk20"></a>
@@ -1919,7 +1922,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### programfag
 <a name="programfag"></a>
@@ -1949,7 +1952,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### programomraade
 <a name="programomraade"></a>
@@ -2083,7 +2086,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | yrkestittel.spraak | - |
 | yrkestittel.verdi | - |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### programomraadetype
 <a name="programomraadetype"></a>
@@ -2105,7 +2108,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### semester
 <a name="semester"></a>
@@ -2127,7 +2130,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### sensur
 <a name="sensur"></a>
@@ -2149,7 +2152,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### sluttkompetanse
 <a name="sluttkompetanse"></a>
@@ -2173,7 +2176,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### spraak
 <a name="spraak"></a>
@@ -2192,7 +2195,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### spraaknivaa
 <a name="spraaknivaa"></a>
@@ -2215,7 +2218,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### status
 <a name="status"></a>
@@ -2233,7 +2236,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### tidligere_navn
 <a name="tidligere_navn"></a>
@@ -2260,7 +2263,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### trekkordning
 <a name="trekkordning"></a>
@@ -2278,7 +2281,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### tverrfaglig_tema_lk20
 <a name="tverrfaglig_tema_lk20"></a>
@@ -2298,7 +2301,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### utdanningsprogram
 <a name="utdanningsprogram"></a>
@@ -2367,7 +2370,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### utdanningsprogramtype
 <a name="utdanningsprogramtype"></a>
@@ -2391,7 +2394,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### verb_lk20
 <a name="verb_lk20"></a>
@@ -2424,7 +2427,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 ### vurderingsuttrykk
 <a name="vurderingsuttrykk"></a>
@@ -2455,7 +2458,7 @@ Her ser vi at gyldig-fra og gyldig-til er direkte på rotnivå, uten å være in
 | uri | uri |
 | url-data | url-data |
 
-[Til toppen av siden](#toppen)
+[Til listen over typer](#typer)
 
 <a name='toppen'></a>
 
