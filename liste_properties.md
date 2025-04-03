@@ -57,7 +57,7 @@ I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med e
 * **Defininsjon@no:**<br>Egenskap for programområde for å angi hvor mange timer (60 min.-enheter) det er tildelt for et undervisningsår for elever som følger Kunnskapsløftet samisk
 * **Definition@en:**<br>Attribute for "programomraade" (program area) to specify how many hours (60 min-units) allocated for one school year for students who follow the Knowledge Promotion - Sami
 * **Domain:** [[programomraade|type_programomraade]]
-* **Range:** xsd:intieger
+* **Range:** xsd:integer
 
 ### [[aarstimer-formgivningsfag|http://psi.udir.no/ontologi/kl06/aarstimer-formgivningsfag]]
 * **@no:** årstimer-formgivningsfag
