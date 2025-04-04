@@ -114,7 +114,6 @@ Resten av siden er ganske lang, men den er ment som en referansetabell for de 44
 
 <a name="typer"></a>
 ## Referansetabell, typer og deres egenskaper, JSON vs JSONLD
-\[TODO: legge inn vurderingsordning og annet med elev/priviatist som er ulikt løst i RDF\]
 
 
 <a name="bNode"></a>
