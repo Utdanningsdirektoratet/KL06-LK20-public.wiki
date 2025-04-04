@@ -7,8 +7,8 @@ I Grep er dataene tilgjengelige både gjennom et REST-API og via SPARQL-spørrin
 
 Når du henter data fra Grep via REST, får du dataene som JSON-objekter. Denne strukturen er ofte hierarkisk, med objekter som kan inneholde andre objekter, noe som betyr at du må navigere gjennom flere nivåer for å hente ut den informasjonen du trenger.
 
-#### **Eksempel: Læreplan i JSON (REST)**
-Vi viser bare en utvalgt del av eksemplene nedenfor.
+#### **Eksempel: Et kompetansemålsett i JSON (REST)**
+Utsnittet av fila nedenfor er hentet fra [KV917.json](https://data.udir.no/kl06/v201906/kompetansemaalsett-lk20/KV917).
 ```json
 {
   "kode": "KV917",
@@ -54,7 +54,8 @@ I motsetning til REST, er dataene som kommer ut av SPARQL i en flatt struktur. N
 
 Det er egentlig litt kunstig å vise jsonld-filer som ligger til grunn for graf-databasen/"triplestore" i SPARQL-endepunktet, men det viser klart den strukturelle forskjellen mellom de to måtene å hente data fra Grep på. Alle jsonld-filer fra Grep finner du i "API/Dump" i menyen til høyre. Det betyr at du kan laste disse inn i din egen SPARQL-løsning om du ønsker (duggfriske filer hver natt).
 
-Eksempelet nedenfor starter med @context; se hele @context-objektet og forklaring i [[faktasnutt om context i jsonld]].
+Utsnittet av fila nedenfor er jsonld-varianten av det som vises i det forrige eksempelet. Dette kan du hente fra vår [nattlige dump](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Dump) <sub>(last ned jsonld-zip-fila, pakk ut, og finn KV917.jsonld)</sub>.<br>
+Fila starter med @context – se hele @context-objektet og forklaring i [[faktasnutt om context i jsonld]].
  ```json
 {
   "@context ... se egen faktasnutt om @context i jsonld"
@@ -81,7 +82,7 @@ Eksempelet nedenfor starter med @context; se hele @context-objektet og forklarin
     }
   ],
 ```
-Her ser vi at etter-fag-referansen er direkte på rotnivå, uten at vi trenger å gå til "kode" eller egenskapen "uri" spesifikt, vi får URIen til det objektet vi refererer til, rett på, og det er den vi går til for å traversere videre (ikke "url-data" som i JSON).
+Når SPARQL-motoren importerer jsonld-filene, sørger den for at vi i SPARQL-spørringer kan gå rett på etter-fag-referansen direkte. Dermed kan denne egenskapen leses slik: "etter-fag": "http\:\/\/psi.udir.no/kl06/NOR1Z47" på rotnivå, uten at vi trenger å gå "uri" spesifikt, vi får URIen til det objektet vi refererer til, rett på, og det er den vi går til for å traversere videre (ikke "url-data" som i JSON).
 
 
 Da blir en SPARQL-spørring seende slik ut for å hente akkurat den informasjonen som vises i eksempelet:
