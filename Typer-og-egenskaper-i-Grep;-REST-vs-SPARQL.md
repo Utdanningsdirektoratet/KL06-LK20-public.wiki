@@ -104,9 +104,9 @@ I ditt produksjonssystem vil spørringen over bli seende slik ut hvis du f.eks b
 ```Curl
 curl -H "Accept:application/json" https://sparql-beta-data.udir.no/repositories/201906?query=PREFIX%20u%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fontologi%2Fkl06%2F%3E%0APREFIX%20d%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fkl06%2F%3E%0Aselect%20*%20where%20%7B%20%0A%09d%3AKV917%20u%3Atittel%20%3Ftittel%20%3B%0A%20%20%20%20%20%20%20%20%20u%3Aetter-fag%20%3FetterFag%20.%0A%20%20%20%20FILTER%20(LANG(%3Ftittel)%3D%22nob%22)%0A%7D
 ```
-Spørringen (etter "?query=") er URL-enkodet, og curl-kommandoen sier at Curl skal returnere resultatet som json.
+Spørringen (etter "?query=") er URL-enkodet, og curl-kommandoen sier at Curl skal returnere resultatet som json. Test gjerne selv og kjør denne koden i kommandovinduet eller Terminal, så ser du hvordan resultatet ser ut.
 
-Resten av siden er ganske lang, men den er ment som en referansetabell for de 44 typene (Classes) i Grep, og viser konkret det som kommer fram i eksemplene ovenfor. Når det f.eks. står "tittel.spraak" eller "tittel.verdi", så reflekterer det den hierarkiske dokumentstrukturen i json. I slike tilfeller ser vi at jsonld i den høyre kolonnen ikke har noe data her ("-"), den har bare data på "tittel". Det gjør at vi i SPARQL bare skriver "u:tittel" (alle egenskaper er URIer, ref prefiksen øverst i spørringen. "u:tittel" forstås av SPARQL-motoren som "http\:\/\/psi.udir.no/ontologi/kl06/tittel".
+Resten av siden er ganske lang, men den er ment som en referansetabell for de 44 typene (Classes) i Grep, og viser konkret det som kommer fram i eksemplene ovenfor. Når det f.eks. står "tittel.spraak" eller "tittel.verdi", så reflekterer det den hierarkiske dokumentstrukturen i json. I slike tilfeller ser vi at jsonld i den høyre kolonnen ikke har noe data her ("-"), den har bare data på "tittel". Det gjør at vi i SPARQL bare skriver "u:tittel". Alle egenskaper er URIer, ref prefiksen øverst i spørringen. "u:tittel" forstås av SPARQL-motoren som "http\:\/\/psi.udir.no/ontologi/kl06/tittel".
 <br><br><br><br>
 
 
