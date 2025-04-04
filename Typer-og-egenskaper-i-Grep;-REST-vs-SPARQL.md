@@ -1,5 +1,3 @@
-> Denne artikkelen er under arbeid
-
 ## To valg når du skal hente data fra Grep
 I Grep er dataene tilgjengelige både gjennom et REST-API og via SPARQL-spørringer. De samme dataene er tilgjengelige i begge formater, men strukturen på dataene er ganske forskjellig, noe som kan påvirke hvordan man henter og bruker informasjonen.
 
