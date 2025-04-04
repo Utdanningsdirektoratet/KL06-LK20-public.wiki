@@ -101,7 +101,7 @@ Resultat:<br>
 ![{0D47F203-1C1F-41D8-82B0-A0803CB8ABB7}](https://github.com/user-attachments/assets/291a2cf4-5ffb-4c15-91d4-678b6c67ea7a)<br>
 Her ser du også at språk er annerledes løst i SPARQL. Vi kaller på egenskapen med literaler, og filtrerer eventuelt på språk (i dette tilfellet "nob" i filteret). Dette vises som <sup>@nob</sup> i resultatet
 
-I ditt produksjonssystem blir dette seende slik ut hvis du f.eks bruker Curl:
+I ditt produksjonssystem vil spørringen over bli seende slik ut hvis du f.eks bruker Curl:
 ```Curl
 curl -H "Accept:application/json" https://sparql-beta-data.udir.no/repositories/201906?query=PREFIX%20u%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fontologi%2Fkl06%2F%3E%0APREFIX%20d%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fkl06%2F%3E%0Aselect%20*%20where%20%7B%20%0A%09d%3AKV917%20u%3Atittel%20%3Ftittel%20%3B%0A%20%20%20%20%20%20%20%20%20u%3Aetter-fag%20%3FetterFag%20.%0A%20%20%20%20FILTER%20(LANG(%3Ftittel)%3D%22nob%22)%0A%7D
 ```
