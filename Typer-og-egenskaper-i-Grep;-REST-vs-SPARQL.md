@@ -100,18 +100,19 @@ Denne spørringen kan du kjøre på https://sparql-beta-data.udir.no/sparql elle
 <a name="implicit"></a>
 Resultat:<br>
 ![{0D47F203-1C1F-41D8-82B0-A0803CB8ABB7}](https://github.com/user-attachments/assets/291a2cf4-5ffb-4c15-91d4-678b6c67ea7a)<br>
-Her ser du også at språk er annerledes løst i SPARQL. Vi kaller på egenskapen med literaler, og filtrerer eventuelt på språk (i dette tilfellet "nob" i filteret). Dette vises som <sup>@nob</sup> i resultatet
+Her ser du også at språk er annerledes løst i SPARQL. Vi kaller på egenskapen med literaler, og filtrerer eventuelt på språk (i dette tilfellet "nob" i filteret). Dette vises som <sup>@nob</sup> i resultatet.
 
 I ditt produksjonssystem vil spørringen over bli seende slik ut hvis du f.eks bruker Curl:
 ```Curl
 curl -H "Accept:application/json" https://sparql-beta-data.udir.no/repositories/201906?query=PREFIX%20u%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fontologi%2Fkl06%2F%3E%0APREFIX%20d%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fkl06%2F%3E%0Aselect%20*%20where%20%7B%20%0A%09d%3AKV917%20u%3Atittel%20%3Ftittel%20%3B%0A%20%20%20%20%20%20%20%20%20u%3Aetter-fag%20%3FetterFag%20.%0A%20%20%20%20FILTER%20(LANG(%3Ftittel)%3D%22nob%22)%0A%7D
 ```
 Spørringen (etter "?query=") er URL-enkodet, og curl-kommandoen sier at Curl skal returnere resultatet som json.
+
+Resten av siden er ganske lang, men den er ment som en referansetabell for de 44 typene (Classes) i Grep, og viser konkret det som kommer fram i eksemplene ovenfor. Når det f.eks. står "tittel.spraak" eller "tittel.verdi", så reflekterer det den hierarkiske dokumentstrukturen i json. I slike tilfeller ser vi at jsonld i den høyre kolonnen ikke har noe data her ("-"), den har bare data på "tittel". Det gjør at vi i SPARQL bare skriver "u:tittel" (alle egenskaper er URIer, ref prefiksen øverst i spørringen. "u:tittel" forstås av SPARQL-motoren som "http\:\/\/psi.udir.no/ontologi/kl06/tittel".
 <br><br><br><br>
 
 
 
-Resten av siden er ganske lang, men den er ment som en referansetabell for de 44 typene (Classes) i Grep, og viser konkret det som kommer fram i eksemplene ovenfor. Når det f.eks. står "tittel.spraak" eller "tittel.verdi", så reflekterer det den hierarkiske dokumentstrukturen i json. I slike tilfeller ser vi at jsonld i den høyre kolonnen ikke har noe data her ("-"), den har bare data på "tittel". Det gjør at vi i SPARQL bare skriver "u:tittel" (alle egenskaper er URIer, ref prefiksen øverst i spørringen. "u:tittel" forstås av SPARQL-motoren som "http\:\/\/psi.udir.no/ontologi/kl06/tittel".
 
 <a name="typer"></a>
 ## Referansetabell, typer og deres egenskaper, JSON vs JSONLD
