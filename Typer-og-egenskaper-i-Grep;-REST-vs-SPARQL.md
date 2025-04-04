@@ -53,6 +53,7 @@ I motsetning til REST, er dataene som kommer ut av SPARQL i en flatt struktur. N
 Det er egentlig litt kunstig å vise jsonld-filer som ligger til grunn for graf-databasen/"triplestore" i SPARQL-endepunktet, men det viser klart den strukturelle forskjellen mellom de to måtene å hente data fra Grep på. Alle jsonld-filer fra Grep finner du i "API/Dump" i menyen til høyre. Det betyr at du kan laste disse inn i din egen SPARQL-løsning om du ønsker (duggfriske filer hver natt).
 
 Utsnittet av fila nedenfor er jsonld-varianten av det som vises i det forrige eksempelet. Dette kan du hente fra vår [nattlige dump](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Dump) <sub>(last ned jsonld-zip-fila, pakk ut, og finn KV917.jsonld)</sub>.<br>
+
 Fila starter med @context – se hele @context-objektet og forklaring i [[faktasnutt om context i jsonld]].
  ```json
 {
@@ -98,7 +99,7 @@ Denne spørringen kan du kjøre på https://sparql-beta-data.udir.no/sparql elle
 <a name="implicit"></a>
 Resultat:<br>
 ![{0D47F203-1C1F-41D8-82B0-A0803CB8ABB7}](https://github.com/user-attachments/assets/291a2cf4-5ffb-4c15-91d4-678b6c67ea7a)<br>
-Her ser du også at språk er annerledes løst i SPARQL. Vi kaller på egenskapen med literaler, og filtrerer eventuelt på språk (i dette tilfellet "nob" i filteret). Dette vises som <sup>@nob</sup> i resultatet.
+Her ser du også at språk er annerledes løst i SPARQL. Vi kaller på egenskapen med literaler, og filtrerer eventuelt på språk (i dette tilfellet "nob" i filteret). Dette vises som <sup>@nob</sup> i resultatet. Se også [[om språk i Grep]].
 
 I ditt produksjonssystem vil spørringen over bli seende slik ut hvis du f.eks bruker Curl:
 ```Curl
