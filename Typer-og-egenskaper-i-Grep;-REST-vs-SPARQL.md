@@ -82,7 +82,7 @@ Fila starter med @context – se hele @context-objektet og forklaring i [[faktas
     }
   ],
 ```
-Når SPARQL-motoren importerer jsonld-filene, sørger den for at vi i SPARQL-spørringer kan gå rett på etter-fag-referansen direkte. Dermed kan denne egenskapen leses slik: "etter-fag": "http\:\/\/psi.udir.no/kl06/NOR1Z47" på rotnivå, uten at vi trenger å gå "uri" spesifikt, vi får URIen til det objektet vi refererer til, rett på, og det er den vi går til for å traversere videre (ikke "url-data" som i JSON).
+Når SPARQL-motoren importerer jsonld-filene, sørger den for at vi i SPARQL-spørringer kan gå rett på etter-fag-referansen direkte. Dermed kan denne egenskapen leses slik: "etter-fag": "http\:\/\/psi.udir.no/kl06/NOR1Z47". Vi får URIen til det objektet vi refererer til, rett på, og det er den vi går til for å traversere videre (ikke "url-data" som i JSON).
 
 
 Da blir en SPARQL-spørring seende slik ut for å hente akkurat den informasjonen som vises i eksempelet:
