@@ -1,9 +1,8 @@
 ## To valg når du skal hente data fra Grep
-I Grep er dataene tilgjengelige både gjennom et REST-API og via SPARQL-spørringer. De samme dataene er tilgjengelige i begge formater, men strukturen på dataene er ganske forskjellig, noe som kan påvirke hvordan man henter og bruker informasjonen.
+I Grep er dataene tilgjengelige både gjennom et REST-API og via SPARQL-spørringer. Begge metodene gir tilgang til de samme dataene, men strukturen og tilgangsmåten varierer betydelig. Valget mellom REST og SPARQL bør derfor baseres på hva som passer best til formålet ditt og hvilken type databehandling du trenger.
 
 ### **REST-API: Hierarkisk JSON-struktur**
-
-Når du henter data fra Grep via REST, får du dataene som JSON-objekter. Denne strukturen er ofte hierarkisk, med objekter som kan inneholde andre objekter, noe som betyr at du må navigere gjennom flere nivåer for å hente ut den informasjonen du trenger.
+Når du henter data fra Grep via REST, får du dataene som JSON-objekter. Denne strukturen er hierarkisk, med objekter som kan inneholde andre objekter. Dette gjør det lettere å navigere gjennom dataene på ett nivå av gangen.
 
 #### **Eksempel: Et kompetansemålsett i JSON (REST)**
 Utsnittet av fila nedenfor er hentet fra [KV917.json](https://data.udir.no/kl06/v201906/kompetansemaalsett-lk20/KV917).
@@ -43,21 +42,23 @@ Utsnittet av fila nedenfor er hentet fra [KV917.json](https://data.udir.no/kl06/
     }
   ],
 ```
-I dette eksempelet er etter-fag-referansen et array av objekter, og vi må gå videre til hvert objekt i arrayet sin "url-data"-verdi for å traversere videre. I JSONLD-eksempelet går vi direkte til referansen, rett på "etter-fag", men først litt om hvordan JSONLD er strukturert.
+I dette eksempelet er "etter-fag" et array med objekter, og for å hente mer informasjon om disse, må du navigere videre til hvert objekt i arrayet og hente ut "url-data" verdien. Dette viser hvordan du kan hente dypt strukturerte data.
 
+Som du vil se i eksempelet nedenfor, går vi i JSON-LD (og dermed også SPARQL) direkte til referansen, rett på "etter-fag", og vi må "gå til" eller slå opp det vi refererer til for å finne resten av dataene til det vi refererer til.
 
 
 ### SPARQL: Forflatet JSON-LD-struktur
-I motsetning til REST, er dataene som kommer ut av SPARQL i en flatt struktur. Når dataene konverteres til JSON-LD, blir de forflatede, og dataene blir presentert på rotnivå, uten at du trenger å navigere gjennom flere objektnivåer.
+I motsetning til REST, er dataene som kommer ut av SPARQL i en flat struktur. Når dataene konverteres til JSON-LD, blir de forflatede, og dataene blir presentert på rotnivå, uten at du trenger å navigere gjennom flere objektnivåer.
 
-Det er egentlig litt kunstig å vise jsonld-filer som ligger til grunn for graf-databasen/"triplestore" i SPARQL-endepunktet, men det viser klart den strukturelle forskjellen mellom de to måtene å hente data fra Grep på. Alle jsonld-filer fra Grep finner du i "API/Dump" i menyen til høyre. Det betyr at du kan laste disse inn i din egen SPARQL-løsning om du ønsker (duggfriske filer hver natt).
+Det er viktig å merke seg at JSON-LD i eksempelet nedenfor bare representerer strukturen til datagrunnlaget som brukes av SPARQL-motoren til å hente og presentere dataene. SPARQL spørringer kan brukes til å hente data basert på disse JSON-LD-filene, men du henter ikke dataene direkte i JSON-LD-formatet.
+Derfor er det egentlig litt kunstig å vise JSON-LD-filer som ligger til grunn for graf-databasen/"triplestore" i SPARQL-endepunktet, men det viser likevel klart den strukturelle forskjellen mellom de to måtene å hente data fra Grep på. Alle JSON-LD-filer fra Grep finner du i "API/Dump" i menyen til høyre. Det betyr at du kan laste disse inn i din egen SPARQL-løsning om du ønsker (duggfriske filer hver natt).
 
-Utsnittet av fila nedenfor er jsonld-varianten av det som vises i det forrige eksempelet. Dette kan du hente fra vår [nattlige dump](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Dump) <sub>(last ned jsonld-zip-fila, pakk ut, og finn KV917.jsonld)</sub>.<br>
+Utsnittet av fila nedenfor er JSON-LD-varianten av det som vises i det forrige eksempelet. Dette kan du hente fra vår [nattlige dump](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Dump) <sub>(last ned JSON-LD-zip-fila, pakk ut, og finn KV917.jsonld)</sub>.<br>
 
-Fila starter med @context – se hele @context-objektet og forklaring i [[faktasnutt om context i jsonld]].
+Fila starter med @context – se hele @context-objektet og forklaring i [[faktasnutt om context i JSON-LD]].
  ```json
 {
-  "@context ... se egen faktasnutt om @context i jsonld"
+  "@context ... se egen faktasnutt om @context i JSON-LD"
 },
 {
   "kode": "KV917",
@@ -81,7 +82,7 @@ Fila starter med @context – se hele @context-objektet og forklaring i [[faktas
     }
   ],
 ```
-Når SPARQL-motoren importerer jsonld-filene, sørger den for at vi i SPARQL-spørringer kan gå rett på etter-fag-referansen direkte. Dermed kan denne egenskapen leses slik: "etter-fag": "http\:\/\/psi.udir.no/kl06/NOR1Z47". Vi får URIen til det objektet vi refererer til, rett på, og det er den vi går til for å traversere videre (ikke "url-data" som i JSON).
+Når SPARQL-motoren importerer JSON-LD-filene, sørger den for at vi i SPARQL-spørringer går rett på etter-fag-referansen direkte. Dermed kan denne egenskapen + verdi leses slik: "etter-fag": "http\:\/\/psi.udir.no/kl06/NOR1Z47". Vi får URIen til det objektet vi refererer til, rett på, og det er den vi går til for å traversere videre (ikke "url-data" som i JSON).
 
 
 Da blir en SPARQL-spørring seende slik ut for å hente akkurat den informasjonen som vises i eksempelet:
@@ -107,14 +108,14 @@ curl -H "Accept:application/json" https://sparql-beta-data.udir.no/repositories/
 ```
 Spørringen (etter "?query=") er URL-enkodet, og curl-kommandoen sier at Curl skal returnere resultatet som json. Test gjerne selv og kjør denne koden i kommandovinduet eller Terminal, så ser du hvordan resultatet ser ut.
 
-Resten av siden er ganske lang, men den er ment som en referansetabell for de 44 typene (Classes) i Grep, og viser konkret det som kommer fram i eksemplene ovenfor. Når det f.eks. står "tittel.spraak" eller "tittel.verdi", så reflekterer det den hierarkiske dokumentstrukturen i json. I slike tilfeller ser vi at jsonld i den høyre kolonnen ikke har noe data her ("-"), den har bare data på "tittel". Det gjør at vi i SPARQL bare skriver "u:tittel". Alle egenskaper er URIer, ref prefiksen øverst i spørringen. "u:tittel" forstås av SPARQL-motoren som "http\:\/\/psi.udir.no/ontologi/kl06/tittel".
+Resten av siden er ganske lang, men den er ment som en referansetabell for de 44 typene (Classes) i Grep, og viser konkret det som kommer fram i eksemplene ovenfor. Når det f.eks. står "tittel.spraak" eller "tittel.verdi", så reflekterer det den hierarkiske dokumentstrukturen i json. I slike tilfeller ser vi at JSON-LD i den høyre kolonnen ikke har noe data her ("-"), den har bare data på "tittel". Det gjør at vi i SPARQL bare skriver "u:tittel". Alle egenskaper er URIer, ref prefiksen øverst i spørringen. "u:tittel" forstås av SPARQL-motoren som "http\:\/\/psi.udir.no/ontologi/kl06/tittel".
 <br><br><br><br>
 
 
 
 
 <a name="typer"></a>
-## Referansetabell, typer og deres egenskaper, JSON vs JSONLD
+## Referansetabell, typer og deres egenskaper, JSON vs JSON-LD
 
 
 <a name="bNode"></a>
