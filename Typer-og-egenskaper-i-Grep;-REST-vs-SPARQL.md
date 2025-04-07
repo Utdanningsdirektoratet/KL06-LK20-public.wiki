@@ -55,7 +55,7 @@ Derfor er det egentlig litt kunstig å vise JSON-LD-filer som ligger til grunn f
 
 Utsnittet av fila nedenfor er JSON-LD-varianten av det som vises i det forrige eksempelet. Dette kan du hente fra vår [nattlige dump](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Dump) <sub>(last ned JSON-LD-zip-fila, pakk ut, og finn KV917.jsonld)</sub>.<br>
 
-Fila starter med @context – se hele @context-objektet og forklaring i [[faktasnutt om context i JSON-LD]].
+Fila starter med @context – se hele @context-objektet og forklaring i [[Faktasnutt om context i JSON‐LD]]
  ```json
 {
   "@context ... se egen faktasnutt om @context i JSON-LD"
