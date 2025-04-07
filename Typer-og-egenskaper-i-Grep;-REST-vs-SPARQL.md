@@ -50,8 +50,9 @@ Som du vil se i eksempelet nedenfor, går vi i JSON-LD (og dermed også SPARQL) 
 ### SPARQL: Forflatet JSON-LD-struktur
 I motsetning til REST, er dataene som kommer ut av SPARQL i en flat struktur. Når dataene konverteres til JSON-LD, blir de forflatede, og dataene blir presentert på rotnivå, uten at du trenger å navigere gjennom flere objektnivåer.
 
-Det er viktig å merke seg at JSON-LD i eksempelet nedenfor bare representerer strukturen til datagrunnlaget som brukes av SPARQL-motoren til å hente og presentere dataene. SPARQL spørringer kan brukes til å hente data basert på disse JSON-LD-filene, men du henter ikke dataene direkte i JSON-LD-formatet.
-Derfor er det egentlig litt kunstig å vise JSON-LD-filer som ligger til grunn for graf-databasen/"triplestore" i SPARQL-endepunktet, men det viser likevel klart den strukturelle forskjellen mellom de to måtene å hente data fra Grep på. Alle JSON-LD-filer fra Grep finner du i "API/Dump" i menyen til høyre. Det betyr at du kan laste disse inn i din egen SPARQL-løsning om du ønsker (duggfriske filer hver natt).
+> _Det er viktig å merke seg at JSON-LD i eksempelet nedenfor bare representerer strukturen til datagrunnlaget som brukes av SPARQL-motoren til å hente og presentere dataene. SPARQL spørringer kan brukes til å hente data basert på disse JSON-LD-filene, men du henter ikke dataene direkte i JSON-LD-formatet._
+_Derfor er det egentlig litt kunstig å vise JSON-LD-filer som ligger til grunn for graf-databasen/"triplestore" i SPARQL-endepunktet, men det viser likevel klart den strukturelle forskjellen mellom de to måtene å hente data fra Grep på.<br>
+> Alle JSON-LD-filer fra Grep finner du i "API/Dump" i menyen til høyre. Det betyr at du kan laste disse inn i din egen SPARQL-løsning om du ønsker det._
 
 Utsnittet av fila nedenfor er JSON-LD-varianten av det som vises i det forrige eksempelet. Dette kan du hente fra vår [nattlige dump](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Dump) <sub>(last ned JSON-LD-zip-fila, pakk ut, og finn KV917.jsonld)</sub>.<br>
 
