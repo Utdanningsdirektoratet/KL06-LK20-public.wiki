@@ -100,7 +100,8 @@ Denne spørringen kan du kjøre på https://sparql-beta-data.udir.no/sparql elle
 
 <a name="implicit"></a>
 Resultat:<br>
-![{0D47F203-1C1F-41D8-82B0-A0803CB8ABB7}](https://github.com/user-attachments/assets/291a2cf4-5ffb-4c15-91d4-678b6c67ea7a)<br>
+![{82338C53-70A4-4967-8137-AA35210C2808}](https://github.com/user-attachments/assets/44a22dd9-dab7-425c-a461-7e35c03e182e)
+<br>
 Her ser du også at språk er annerledes løst i SPARQL. Vi kaller på egenskapen med literaler, og filtrerer eventuelt på språk (i dette tilfellet "nob" i filteret). Dette vises som <sup>@nob</sup> i resultatet. Se også [[om språk i Grep]].
 
 I ditt produksjonssystem vil spørringen over bli seende slik ut hvis du f.eks bruker Curl:
