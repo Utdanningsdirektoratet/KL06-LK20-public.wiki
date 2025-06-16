@@ -1,0 +1,46 @@
+> ⚠️⚠️⚠️ <b>Denne siden erstatter [[GREPF‐2601]]</b>⚠️⚠️⚠️<br>
+> Høringen er avluttet, og her gjør vi rede for hva vi landet på for å kunne identifisere forberedende opplæring for voksne.
+> Denne siden er en del av [[videreutvikling]]<br>
+
+---
+Vår referanse: GREPF-2601, release-dato: 2025.06.12 (data kommer i uke 26 (fra 16. juni))
+
+# GREPF-2601: Utvide opplæringsnivå med ny verdi for forberedende opplæring for voksne (FOV)
+
+## Bakgrunn og løsningsbeskrivelse
+Vi ønsker å legge til opplæringsnivå for FOV for å bedre kunne skille ut FOV fra de øvrige kodeverket. I dag gjøres dette ved å kombinere fagtypen "fagtype_grunnskolefag" med merkelappen "for_voksenopplaering". 
+
+Det vi ønsker, er å kunne identifisere FOV ved hjelp av
+- den nye fagtypen "fagtype_fov" med kortform: "FV" og
+- det nye opplæringsnivået "opplaeringsnivaa_fov"
+Disse innføres etter eksamensrushet, og vi starter arbeidet 16. juni 2025.
+
+Typen "opplaeringsnivaa" brukes av følgende typer elementer, og disse blir dermed berørt av denne endringen:
+- "merknad" (fag- og vitnemålsmerknader)
+- "laereplan_lk20"
+- "opplaeringsfag"
+- "fagtype"
+
+Alle disse vi da ha et referanseobjekt "opplaeringsnivaa" der verdien for de berørte vil være "opplaeringsnivaa_fov" der de i dag har verdien "opplaeringsnivaa_grunnskole"
+
+Noen eksempler pr type element:
+
+### Merknad
+Fagmerknad med koden FAM60 "Karakter gitt som modulvurdering". Denne har i tillegg "merknad-bruksomraade" "Brukes på kompetansebevis for forberedende opplæring for voksne, der læreplanen ikke angir standpunktkarakter på modulen."
+
+### Læreplan (LK20)
+Gjelder læreplaner i LK20 som i dag har kombinasjonen 
+- "opplaeringsnivaa": "opplaeringsnivaa_grunnskole"
+- "merkelapper": "for_voksenopplaering"
+
+### Fagkode
+Gjelder fagkoder som i dag har kombinasjonen 
+- "opplaeringsnivaa": "opplaeringsnivaa_grunnskole"
+- "merkelapper": "for_voksenopplaering"
+
+### Opplæringsfag
+Gjelder opplæringsfag som i dag har kombinasjonen 
+- "opplaeringsnivaa": "opplaeringsnivaa_grunnskole"
+- "merkelapper": "for_voksenopplaering"
+
+
