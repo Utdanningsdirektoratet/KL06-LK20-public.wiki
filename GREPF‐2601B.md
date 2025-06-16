@@ -14,6 +14,8 @@ Løsningen gjør at vi skal kunne identifisere FOV ved hjelp av
 - den nye fagtypen "fagtype_fov" med kortform: "FV" og
 - det nye opplæringsnivået "opplaeringsnivaa_fov"
 
+Merkelapper beholdes som i dag.
+
 Disse innføres etter eksamensrushet, og vi starter arbeidet mot innholdet 16. juni 2025.
 
 Typen "opplaeringsnivaa" brukes av følgende typer elementer, og disse blir dermed berørt av denne endringen:
