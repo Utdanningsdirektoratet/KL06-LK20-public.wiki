@@ -1,4 +1,4 @@
-> ⚠️⚠️⚠️ <b>Under arbeid (skal anses som ikke publisert, siden deler av innholdet ikke er avklart ennå)</b>⚠️⚠️⚠️<br>
+> ⚠️⚠️⚠️ <b>Under arbeid (skal anses som ikke publisert siden deler av innholdet ikke er avklart ennå)</b>⚠️⚠️⚠️<br>
 > Denne siden er en del av [[videreutvikling]]<br>
 
 ---
