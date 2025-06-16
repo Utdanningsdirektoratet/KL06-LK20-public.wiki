@@ -43,4 +43,4 @@ Gjelder opplæringsfag som i dag har kombinasjonen
 - "opplaeringsnivaa": "opplaeringsnivaa_grunnskole"
 - "merkelapper": "for_voksenopplaering"
 
-Her er en [full liste over elementer som blir berørt](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/dokumentasjon/Koder_for_forberedende_oppl%C3%A6ring_for_voksne.xlsx) (Excel)
+Her er en [full liste over elementer som blir berørt](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/raw/refs/heads/master/dokumentasjon/Koder_for_forberedende_oppl%C3%A6ring_for_voksne.xlsx) (Excel)
