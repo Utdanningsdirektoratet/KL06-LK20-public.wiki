@@ -13,6 +13,7 @@ Vi ønsker å legge til opplæringsnivå for FOV for å bedre kunne skille ut FO
 Det vi ønsker, er å kunne identifisere FOV ved hjelp av
 - den nye fagtypen "fagtype_fov" med kortform: "FV" og
 - det nye opplæringsnivået "opplaeringsnivaa_fov"
+
 Disse innføres etter eksamensrushet, og vi starter arbeidet 16. juni 2025.
 
 Typen "opplaeringsnivaa" brukes av følgende typer elementer, og disse blir dermed berørt av denne endringen:
