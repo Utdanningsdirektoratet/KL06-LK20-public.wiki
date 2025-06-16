@@ -1,5 +1,5 @@
 > ⚠️⚠️⚠️ <b>Denne siden erstatter [[GREPF‐2601]]</b>⚠️⚠️⚠️<br>
-> Høringen er avluttet, og her gjør vi rede for hva vi landet på for å kunne identifisere forberedende opplæring for voksne.
+> Høringen er avluttet, og her gjør vi rede for hva vi landet på for å kunne identifisere forberedende opplæring for voksne.<br><br>
 > Denne siden er en del av [[videreutvikling]]<br>
 
 ---
@@ -23,10 +23,10 @@ Typen "opplaeringsnivaa" brukes av følgende typer elementer, og disse blir derm
 
 Alle disse vi da ha et referanseobjekt "opplaeringsnivaa" der verdien for de berørte vil være "opplaeringsnivaa_fov" der de i dag har verdien "opplaeringsnivaa_grunnskole"
 
-Noen eksempler pr type element:
+## Elementer som blir berørt:
 
 ### Merknad
-Fagmerknad med koden FAM60 "Karakter gitt som modulvurdering". Denne har i tillegg "merknad-bruksomraade" "Brukes på kompetansebevis for forberedende opplæring for voksne, der læreplanen ikke angir standpunktkarakter på modulen."
+Fagmerknad med koden FAM60 "Karakter gitt som modulvurdering". Denne har i tillegg "merknad-bruksomraade" med verdien "Brukes på kompetansebevis for forberedende opplæring for voksne, der læreplanen ikke angir standpunktkarakter på modulen."
 
 ### Læreplan (LK20)
 Gjelder læreplaner i LK20 som i dag har kombinasjonen 
@@ -43,4 +43,4 @@ Gjelder opplæringsfag som i dag har kombinasjonen
 - "opplaeringsnivaa": "opplaeringsnivaa_grunnskole"
 - "merkelapper": "for_voksenopplaering"
 
-
+Her er en [full liste over elementer som blir berørt](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/dokumentasjon/Koder_for_forberedende_oppl%C3%A6ring_for_voksne.xlsx) (Excel)
