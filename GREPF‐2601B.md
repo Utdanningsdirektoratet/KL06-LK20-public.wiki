@@ -25,6 +25,7 @@ Typen "opplaeringsnivaa" brukes av følgende typer elementer, og disse blir derm
 Alle disse vi da ha et referanseobjekt "opplaeringsnivaa" der verdien for de berørte vil være "opplaeringsnivaa_fov" der de i dag har verdien "opplaeringsnivaa_grunnskole"
 
 ## Elementer som blir berørt:
+Lenke til full liste over koder nederst på siden.
 
 ### Merknad
 Fagmerknad med koden FAM60 "Karakter gitt som modulvurdering". Denne har i tillegg "merknad-bruksomraade" med verdien "Brukes på kompetansebevis for forberedende opplæring for voksne, der læreplanen ikke angir standpunktkarakter på modulen."
@@ -44,4 +45,10 @@ Gjelder opplæringsfag som i dag har kombinasjonen
 - "opplaeringsnivaa": "opplaeringsnivaa_grunnskole"
 - "merkelapper": "for_voksenopplaering"
 
+#### Liste over berørte koder
 Her er en [full liste over elementer som blir berørt](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/raw/refs/heads/master/dokumentasjon/Koder_for_forberedende_oppl%C3%A6ring_for_voksne.xlsx) (Excel)
+
+Merk at url-data-lenke for de ulike typene i excel-arket følger følgende mønster:
+- laereplan_lk20: https://data.udir.no/kl06/v201906/laereplaner-lk20/[kode]
+- opplaeringsfag: https://data.udir.no/kl06/v201906/opplaeringsfag/[kode]
+- fagkode: https://data.udir.no/kl06/v201906/fagkoder/[kode]
