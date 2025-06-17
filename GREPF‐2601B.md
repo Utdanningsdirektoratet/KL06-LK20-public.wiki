@@ -22,9 +22,10 @@ Typen "opplaeringsnivaa" brukes av følgende typer elementer, og disse blir derm
 - "merknad" (fag- og vitnemålsmerknader)
 - "laereplan_lk20"
 - "opplaeringsfag"
+- "fagkode"
 - "fagtype" (den nye fagtypen)
 
-Alle disse vi da ha et referanseobjekt "opplaeringsnivaa" der verdien for de berørte vil være "opplaeringsnivaa_fov" der de i dag har verdien "opplaeringsnivaa_grunnskole". De aktuelle kodene som blir berørt av dette arbeidet vil få begge de nevnte opplæringsnivåene (grunnskole og FOV).
+Alle disse vi da ha et referanseobjekt "opplaeringsnivaa" der verdien for de berørte vil være "opplaeringsnivaa_fov" der de i dag har verdien "opplaeringsnivaa_grunnskole". Merknader og læreplaner som blir berørt av dette arbeidet vil få begge de nevnte opplæringsnivåene (grunnskole og FOV).
 
 ## Elementer som blir berørt:
 Lenke til full liste over koder nederst på siden.
