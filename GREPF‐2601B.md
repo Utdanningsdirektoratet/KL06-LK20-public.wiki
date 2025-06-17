@@ -23,6 +23,7 @@ Typen "opplaeringsnivaa" brukes av følgende typer elementer, og disse blir derm
 - "laereplan_lk20"
 - "opplaeringsfag"
 - "fagtype" (ny fagtype)
+- "opplaeringsnivaa (nytt opplæringsnivå)
 
 Alle disse vi da ha et referanseobjekt "opplaeringsnivaa" der verdien for de berørte vil være "opplaeringsnivaa_fov" der de i dag har verdien "opplaeringsnivaa_grunnskole"
 
