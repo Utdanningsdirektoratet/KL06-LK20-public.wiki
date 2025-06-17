@@ -50,7 +50,7 @@ Gjelder opplæringsfag som i dag har kombinasjonen
 #### Liste over berørte koder
 Her er en [full liste over elementer som blir berørt](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/raw/refs/heads/master/dokumentasjon/Koder_for_forberedende_oppl%C3%A6ring_for_voksne.xlsx) (Excel)
 
-Merk at url-data-lenke for de ulike typene i excel-arket følger følgende mønster:
+Merk at url-data-lenke for de ulike kodene i excel-arket kan skapes etter følgende mønster:
 - laereplan_lk20: https://data.udir.no/kl06/v201906/laereplaner-lk20/[kode]
 - opplaeringsfag: https://data.udir.no/kl06/v201906/opplaeringsfag/[kode]
 - fagkode: https://data.udir.no/kl06/v201906/fagkoder/[kode]
