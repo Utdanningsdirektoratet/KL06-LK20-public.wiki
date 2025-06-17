@@ -22,16 +22,15 @@ Typen "opplaeringsnivaa" brukes av følgende typer elementer, og disse blir derm
 - "merknad" (fag- og vitnemålsmerknader)
 - "laereplan_lk20"
 - "opplaeringsfag"
-- "fagtype" (ny fagtype)
-- "opplaeringsnivaa (nytt opplæringsnivå)
+- "fagtype" (den nye fagtypen)
 
-Alle disse vi da ha et referanseobjekt "opplaeringsnivaa" der verdien for de berørte vil være "opplaeringsnivaa_fov" der de i dag har verdien "opplaeringsnivaa_grunnskole"
+Alle disse vi da ha et referanseobjekt "opplaeringsnivaa" der verdien for de berørte vil være "opplaeringsnivaa_fov" der de i dag har verdien "opplaeringsnivaa_grunnskole". De aktuelle kodene som blir berørt av dette arbeidet vil få begge de nevnte opplæringsnivåene (grunnskole og FOV).
 
 ## Elementer som blir berørt:
 Lenke til full liste over koder nederst på siden.
 
 ### Merknad
-Fagmerknad med koden FAM60 "Karakter gitt som modulvurdering". Denne har i tillegg "merknad-bruksomraade" med verdien "Brukes på kompetansebevis for forberedende opplæring for voksne, der læreplanen ikke angir standpunktkarakter på modulen."
+Fagmerknad med koden FAM60 "Karakter gitt som modulvurdering". Denne har i tillegg "merknad-bruksomraade" med verdien "Brukes på kompetansebevis for forberedende opplæring for voksne, der læreplanen ikke angir standpunktkarakter på modulen.". Se også lenke til Excel-ark nederst med full liste over berørte koder.
 
 ### Læreplan (LK20)
 Gjelder læreplaner i LK20 som i dag har kombinasjonen 
