@@ -10,7 +10,7 @@ Vår referanse: GREPF-2601, release-dato: 2025.06.12 (data kommer i uke 26 (fra 
 ## Bakgrunn og løsningsbeskrivelse
 Vi ønsker å legge til opplæringsnivå for FOV for å bedre kunne skille ut FOV fra de øvrige kodeverket. I dag gjøres dette ved å kombinere fagtypen "fagtype_grunnskolefag" med merkelappen "for_voksenopplaering". 
 
-Løsningen gjør at vi skal kunne identifisere FOV ved hjelp av
+Løsningen gjør at vi skal kunne identifisere FOV ved hjelp av:
 - den nye fagtypen "fagtype_fov" med kortform: "FV" og
 - det nye opplæringsnivået "opplaeringsnivaa_fov"
 
