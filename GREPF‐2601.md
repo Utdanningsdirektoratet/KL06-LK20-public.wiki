@@ -1,4 +1,4 @@
-> ⚠️⚠️⚠️ <b>Under arbeid (skal anses som ikke publisert siden deler av innholdet ikke er avklart ennå)</b>⚠️⚠️⚠️<br>
+> ⚠️⚠️⚠️ <b>Denne siden erstattes av [[GREPF‐2601B]]</b><br>
 > Denne siden er en del av [[videreutvikling]]<br>
 
 ---
@@ -36,6 +36,4 @@ Gjelder fagkoder som i dag har kombinasjonen
 Gjelder opplæringsfag som i dag har kombinasjonen 
 - "opplaeringsnivaa": "opplaeringsnivaa_grunnskole"
 - "merkelapper": "for_voksenopplaering"
-
-### Fagtype
 
