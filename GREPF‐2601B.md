@@ -30,13 +30,17 @@ Alle disse vi da ha et referanseobjekt "opplaeringsnivaa" der verdien for de ber
 ## Elementer som blir berørt:
 Lenke til full liste over koder nederst på siden.
 
-### Merknad
-Fagmerknad med koden FAM60 "Karakter gitt som modulvurdering". Denne har i tillegg "merknad-bruksomraade" med verdien "Brukes på kompetansebevis for forberedende opplæring for voksne, der læreplanen ikke angir standpunktkarakter på modulen.". Se også lenke til Excel-ark nederst med full liste over berørte koder.
-
 ### Læreplan (LK20) og tilhørende koder
 - Gjelder læreplaner i LK20 for forberedende opplæring for voksne (FOV) som ble innført 1.8.2024
 - Gjelder fagkoder knyttet til læreplaner for forberedende opplæring for voksne (FOV) som ble innført 1.8.2024 (ikke de "gamle" forsøkskodene)
 - Gjelder opplæringsfag som er knyttet til læreplaner for forberedende opplæring for voksne (FOV) som ble innført 1.8.2024
+
+#### Fag- og vitnemålsmerknader (merknad)
+Berørte fag- og vitnemålsmerknader er ikke med i uttrekket i Excel-fila nedenfor, men er listet opp her:
+- FAM18:Fagmerknad med tittel, "Realkompetansevurdert". Denne har i tillegg "merknad-bruksomraade: "Brukes for de som er blitt realkompetansevurdert i faget"
+- FAM60: Fagmerknad med tittel, "Karakter gitt som modulvurdering". Denne har i tillegg "merknad-bruksomraade" med verdien "Brukes på kompetansebevis for forberedende opplæring for voksne, der læreplanen ikke angir standpunktkarakter på modulen.".
+- FAM61: Fagmerknad med tittel, "Karakter gitt som midtveisvurdering". Denne har i tillegg "merknad-bruksomraade", "Brukes på kompetansebevis for moduler i videregående opplæring for voksne, der det ikke skal settes standpunktkarakter".
+- VMM44: Vitnemålsmerknad med tittelen, "Forberedende opplæring for voksne etter opplæringsloven § 18-2". Denne har i tillegg "merknad-bruksomraade", "Brukes på vitnemål i forberedende opplæring for voksne".
 
 #### Liste over berørte koder
 Her er en [full liste over elementer som blir berørt](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/raw/refs/heads/master/dokumentasjon/Koder_for_forberedende_oppl%C3%A6ring_for_voksne.xlsx) (Excel)
