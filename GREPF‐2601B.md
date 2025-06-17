@@ -3,7 +3,7 @@
 > Denne siden er en del av [[videreutvikling]]<br>
 
 ---
-Vår referanse: GREPF-2601, release-dato: 2025.06.12 (data kommer i uke 26 (fra 16. juni))
+Vår referanse: GREPF-2601, release-dato: 2025.06.12 (data kommer i uke 26 (fra 23. juni))
 
 # GREPF-2601: Utvide opplæringsnivå med ny verdi for forberedende opplæring for voksne (FOV)
 
