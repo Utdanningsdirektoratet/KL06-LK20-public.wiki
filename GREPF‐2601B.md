@@ -33,18 +33,10 @@ Lenke til full liste over koder nederst på siden.
 ### Merknad
 Fagmerknad med koden FAM60 "Karakter gitt som modulvurdering". Denne har i tillegg "merknad-bruksomraade" med verdien "Brukes på kompetansebevis for forberedende opplæring for voksne, der læreplanen ikke angir standpunktkarakter på modulen.". Se også lenke til Excel-ark nederst med full liste over berørte koder.
 
-### Læreplan (LK20)
-Gjelder læreplaner i LK20 som i dag har kombinasjonen 
-- "opplaeringsnivaa": "opplaeringsnivaa_grunnskole"
-- "merkelapper": "for_voksenopplaering"
-
-### Fagkode
-Gjelder fagkoder som i dag har kombinasjonen 
-- "opplaeringsnivaa": "opplaeringsnivaa_grunnskole"
-- "merkelapper": "for_voksenopplaering"
-
-### Opplæringsfag
-Gjelder opplæringsfag som i dag har kombinasjonen 
+### Læreplan (LK20) og tilhørende koder
+- Gjelder læreplaner i LK20 for forberedende opplæring fro voksne (FOV) som ble innført 1.8.2024
+- Gjelder fagkoder for knyttet til læreplaner for forberedende opplæring fro voksne (FOV) som ble innført 1.8.2024
+- Gjelder opplæringsfag som er knyttet til læreplaner for forberedende opplæring fro voksne (FOV) som ble innført 1.8.2024
 - "opplaeringsnivaa": "opplaeringsnivaa_grunnskole"
 - "merkelapper": "for_voksenopplaering"
 
