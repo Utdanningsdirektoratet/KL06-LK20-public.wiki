@@ -16,7 +16,7 @@ Løsningen gjør at vi skal kunne identifisere FOV ved hjelp av:
 
 Merkelapper beholdes som i dag.
 
-Disse innføres etter eksamensrushet, og vi starter arbeidet mot innholdet 16. juni 2025.
+Disse innføres etter eksamensrushet, og vi starter arbeidet mot innholdet 23. juni 2025.
 
 Typen "opplaeringsnivaa" brukes av følgende typer elementer, og disse blir dermed berørt av denne endringen:
 - "merknad" (fag- og vitnemålsmerknader)
