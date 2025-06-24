@@ -5,7 +5,7 @@
 ---
 Vår referanse: GREPF-2601, release-dato: 2025.06.12 (data kommer i uke 26 (fra 23. juni))
 
-# GREPF-2601: Utvide opplæringsnivå med ny verdi for forberedende opplæring for voksne (FOV)
+# GREPF-2601: Utvide opplæringsnivå og fagtype med nye verdier for forberedende opplæring for voksne (FOV)
 
 ## Bakgrunn og løsningsbeskrivelse
 Vi ønsker å legge til opplæringsnivå for FOV for å bedre kunne skille ut FOV fra de øvrige kodeverket. I dag gjøres dette ved å kombinere fagtypen "fagtype_grunnskolefag" med merkelappen "for_voksenopplaering". 
