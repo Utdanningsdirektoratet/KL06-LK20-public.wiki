@@ -26,7 +26,7 @@ _Skrive mer om {filter} og {format}_
 <!--
 - UI: https://data.udir.no/kl06/v201906/swagger/ui/index
 - Definisjoner: https://data.udir.no/kl06/201906/swagger
--->
+
 
 ## GET-requests:
 > **Beskrivelse:**
@@ -136,3 +136,5 @@ _Skrive mer om {filter} og {format}_
 - /kl06/v{version}/verb-lk20.{format}
 - /kl06/v{version}/vurderingsuttrykk
 - /kl06/v{version}/vurderingsuttrykk.{format}
+
+-->
