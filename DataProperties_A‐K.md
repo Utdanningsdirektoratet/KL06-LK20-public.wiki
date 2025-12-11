@@ -1,7 +1,5 @@
 > [Tilbake til oversikten](liste_properties)
 
-# DataProperties A-K
-
 ### [[aarstimer|http://psi.udir.no/ontologi/kl06/aarstimer]]
 * **@no:** årstimer
 * **@en:** school year hours
