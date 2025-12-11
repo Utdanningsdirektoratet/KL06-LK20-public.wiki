@@ -201,7 +201,7 @@ Gjelder RDF/SPARQL og viser "vurderingsordning-kapittel/beskrivelse/tekst" i RES
 
 
 ### vurderingsordning/halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO
-Denne egenskapen gjelder json. For json-ld/RDF-SPARQL, se [vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-elev](#vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-elev) og [vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-privatist](#vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-privatist)
+Denne egenskapen gjelder json. For json-ld/RDF-SPARQL, se [vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-elev](DataProperties_L-Z#vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-vigo-elev) og [vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-privatist](DataProperties_L-Z#vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-vigo-privatist)
 * **@no:** halvaarsvurdering 2, benyttes ved inntak til høyere trinn, VIGO
 * **@en:** half year-assessment 2, used for admission to higher level in upper scondary school, VIGO
 * **Defininsjon@no:**<br>Egenskap for vurderingsordning uten standpunktvurdering for å angi om halvårsvurdering benyttes ved inntak til høyere trinn i videregående skole (http://vigo.no)
@@ -231,7 +231,7 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/hal
 
 
 ### [[vurderingsordning-hoeyeste-nivaa-elev|http://psi.udir.no/ontologi/kl06/vurderingsordning-hoeyeste-nivaa-elev]]
-Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [hoeyeste-nivaa](#hoeyeste-nivaa)
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [hoeyeste-nivaa](DataProperties_A-K#hoeyeste-nivaa)
 * **@no:** vurderingsordning, høeyeste nivå, elev
 * **@en:** examination and assessments, highest level, pupil
 * **Defininsjon@no:**<br>Boolsk egenskap for fagkode for å angi om vurderingsordningen er høyeste nivå for eleven
@@ -240,7 +240,7 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [hoeyeste-nivaa](#hoey
 * **Range:** xsd:boolean
 
 ### [[vurderingsordning-hoeyeste-nivaa-privatist|http://psi.udir.no/ontologi/kl06/vurderingsordning-hoeyeste-nivaa-privatist]]
-Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [hoeyeste-nivaa](#hoeyeste-nivaa)
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [hoeyeste-nivaa](DataProperties_A-K#hoeyeste-nivaa)
 * **@no:** vurderingsordning, høeyeste nivå, privatist
 * **@en:** examination and assessments, highest level, external candidate
 * **Defininsjon@no:**<br>Boolsk egenskap for fagkode for å angi om vurderingsordningen er høyeste nivå for privatisten
@@ -249,7 +249,7 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [hoeyeste-nivaa](#hoey
 * **Range:** xsd:boolean
 
 ### vurderingsordning/standpunktvurdering
-Denne egenskapen gjelder egenskapen standpunktvurdering i json-objektet vurderingsordning for fagkoder. For json-ld/RDF-SPARQL. For json, se [vurderingsordning-standpunktvurdering-elev](#vurderingsordning-standpunktvurdering-elev) og [vurderingsordning-standpunktvurdering-privatist](#vurderingsordning-standpunktvurdering-privatist)
+Denne egenskapen gjelder egenskapen standpunktvurdering i json-objektet vurderingsordning for fagkoder. For json-ld/RDF-SPARQL. For json, se [vurderingsordning-standpunktvurdering-elev](DataProperties_L-Z#vurderingsordning-standpunktvurdering-elev) og [vurderingsordning-standpunktvurdering-privatist](DataProperties_L-Z#vurderingsordning-standpunktvurdering-privatist)
 * **@no:** standpunktvurdering
 * **@en:** overall achievement grade
 * **Defininsjon@no:**<br>Egenskap for fagkode for å angi om det gis standpunktvurdering
@@ -325,7 +325,7 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/sta
 * **Range:** xsd:boolean
 
 ### vurderingsordning/trekkordning
-Denne egenskapen gjelder egenskapen trekkordning i json-objektet vurderingsordning. For json-ld/RDF/SPARQL, se [vurderingsordning-trekkordning-elev](#vurderingsordning-trekkordning-elev) og [vurderingsordning-trekkordning-privatist](#vurderingsordning-trekkordning-privatist)
+Denne egenskapen gjelder egenskapen trekkordning i json-objektet vurderingsordning. For json-ld/RDF/SPARQL, se [vurderingsordning-trekkordning-elev](DataProperties_L-Z#vurderingsordning-trekkordning-elev) og [vurderingsordning-trekkordning-privatist](DataProperties_L-Z#vurderingsordning-trekkordning-privatist)
 * **@no:** vurderingsordning - trekkordning, elev
 * **@en:** examination-and-assesment - draw-system, pupil
 * **Defininsjon@no:**<br>Egenskap for fagkode, for å angi om faget er trekkfag eller om det er obligatorisk eksamen for elever
@@ -367,7 +367,7 @@ Vi har valgt å bruke singularis-form av termen i REST-objektet "vurderingsordni
 * **Definition@en:**<br>Property for curriculum (LK20) to hold the examination-and-assesment chapter (object with more properties)
 * **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** xsd:anyURI
-* **Se også** egen artikkel om [[vurderingsordninger-kapittel]]
+* **Se også** egen artikkel om [vurderingsordninger-kapittel](DataProperties_L-Z#vurderingsordninger-kapittel)
 
 ### [[yrkestittel|http://psi.udir.no/ontologi/kl06/yrkestittel]]
 * **@no:** yrkestittel
@@ -378,4 +378,8 @@ Vi har valgt å bruke singularis-form av termen i REST-objektet "vurderingsordni
 * **Range:** rdf:langString
 ---
 <br><br>
+## ObjectProperties
+
+> Noen av lenkene i "Range" eller "Se også/See also" er [[røde|denne artikkelen er ikke laget ennå]]. Det handler da om artikler om typer som er under produksjon. Se artikkelen _[Typing av en rekke objekter som ikke er typer i dag](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Typing-av-en-rekke-objekter-som-ikke-er-typer-i-dag)_ for å lese mer om disse. Vi oppdaterer disse utover våren 2023.
+
 
