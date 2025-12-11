@@ -1,4 +1,7 @@
-> [Tilbake til oversikten](liste_properties)
+> [Tilbake til oversikten](liste_properties)<br>
+> [[L-Z|DataProperties_L‐Z]]
+
+# A-K
 
 ### [[aarstimer|http://psi.udir.no/ontologi/kl06/aarstimer]]
 * **@no:** årstimer
