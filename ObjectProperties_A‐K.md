@@ -1,5 +1,5 @@
 > [Tilbake til oversikten](liste_properties)<br>
-> A‐K | [[B-K|ObjectProperties_B‐K]] |[[L‐Z|ObjectProperties_L‐Z]] 
+> A‐K | [[L-R|ObjectProperties_B‐K]] |[[L‐Z|ObjectProperties_S‐Z]] 
 
 # A-K
 
