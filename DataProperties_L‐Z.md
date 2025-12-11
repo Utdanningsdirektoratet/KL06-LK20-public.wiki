@@ -1,4 +1,7 @@
-> [Tilbake til oversikten](liste_properties)
+> [Tilbake til oversikten](liste_properties)<br>
+> [[A-K|DataProperties_A‐K]]
+
+# L-Z
 
 ### [[landsdekkende-linje|http://psi.udir.no/ontologi/kl06/landsdekkende-linje]]
 * **@no:** landsdekkende linje
