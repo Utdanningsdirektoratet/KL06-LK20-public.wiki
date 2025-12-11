@@ -376,10 +376,5 @@ Vi har valgt å bruke singularis-form av termen i REST-objektet "vurderingsordni
 * **Definition@en:**<br>Attribute for "programomraade" (program area) to specify which "yrkestittel" (professional title) this causes
 * **Domain:** [[programomraade|type_programomraade]]
 * **Range:** rdf:langString
----
-<br><br>
-## ObjectProperties
-
-> Noen av lenkene i "Range" eller "Se også/See also" er [[røde|denne artikkelen er ikke laget ennå]]. Det handler da om artikler om typer som er under produksjon. Se artikkelen _[Typing av en rekke objekter som ikke er typer i dag](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Typing-av-en-rekke-objekter-som-ikke-er-typer-i-dag)_ for å lese mer om disse. Vi oppdaterer disse utover våren 2023.
 
 
