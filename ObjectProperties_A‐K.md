@@ -1,7 +1,4 @@
-> [Tilbake til oversikten](liste_properties)<br>
-> A‐K | [[L-R|ObjectProperties_L‐R]] |[[L‐Z|ObjectProperties_S‐Z]] 
-
-# A-K
+﻿> [Tilbake til oversikten](liste_properties)
 
 ### [[benyttes-paa-aarstrinn|http://psi.udir.no/ontologi/kl06/benyttes-paa-aarstrinn]]
 * **@no:** benyttes på årstrinn

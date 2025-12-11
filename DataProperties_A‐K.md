@@ -1,7 +1,4 @@
-> [Tilbake til oversikten](liste_properties)<br>
-> A-K | [[L-Z|DataProperties_L‐Z]]
-
-# A-K
+﻿> [Tilbake til oversikten](liste_properties)
 
 ### [[aarstimer|http://psi.udir.no/ontologi/kl06/aarstimer]]
 * **@no:** årstimer
@@ -173,7 +170,7 @@
 * **Range:** xsd:dateTime
 
 ### [[hoeyeste-nivaa|http://psi.udir.no/ontologi/kl06/hoeyeste-nivaa]]
-Denne forekommer kun i REST. For RDF/SPARQL, se [vurderingsordning-hoeyeste-nivaa-elev](DataProperties_L-Z#vurderingsordning-hoeyeste-nivaa-elev) og [vurderingsordning-hoeyeste-nivaa-privatist](DataProperties_L-Z#vurderingsordning-hoeyeste-nivaa-privatist)
+Denne forekommer kun i REST. For RDF/SPARQL, se [vurderingsordning-hoeyeste-nivaa-elev](DataProperties_L‐Z#vurderingsordning-hoeyeste-nivaa-elev) og [vurderingsordning-hoeyeste-nivaa-privatist](DataProperties_L‐Z#vurderingsordning-hoeyeste-nivaa-privatist)
 * **@no:** høyeste nivå
 * **@en:** highest-level
 * **Defininsjon@no:**<br>Egenskap for fagkode, og objektet vurderingsordning for å angi om den representerer høyeste nivå

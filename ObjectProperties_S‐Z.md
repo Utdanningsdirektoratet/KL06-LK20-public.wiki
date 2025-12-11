@@ -1,7 +1,4 @@
-> [Tilbake til oversikten](liste_properties)<br>
-> [[A-K|ObjectProperties_A‐K]] | [[L-R|ObjectProperties_L‐R]] | S-Z
-
-# S-Z
+﻿> [Tilbake til oversikten](liste_properties)
 
 ### [[sensur|http://psi.udir.no/ontologi/kl06/sensur]]
 * **@no:** Sensur
@@ -184,7 +181,7 @@
 
 
 ### vurderingsordning/eksamensform-paa-vitnemaalet
-Dette er en egenskap for json-objektet vurderingsordning for fagkoder. For json-ld/RDF-SPARQL, se [vurderingsordning-eksamensform-paa-vitnemaalet-elev](ObjectProperties_S-Z#vurderingsordning-eksamensform-paa-vitnemaalet-elev) og [vurderingsordning-eksamensform-paa-vitnemaalet-privatist](ObjectProperties_S-Z#vurderingsordning-eksamensform-paa-vitnemaalet-privatist)
+Dette er en egenskap for json-objektet vurderingsordning for fagkoder. For json-ld/RDF-SPARQL, se [vurderingsordning-eksamensform-paa-vitnemaalet-elev](ObjectProperties_S‐Z#vurderingsordning-eksamensform-paa-vitnemaalet-elev) og [vurderingsordning-eksamensform-paa-vitnemaalet-privatist](ObjectProperties_S‐Z#vurderingsordning-eksamensform-paa-vitnemaalet-privatist)
 * **@no:** Vurderingsordning - eksamensform på vitnemålet
 * **@en:** examination-and-assesment - examination-form-to-certificate
 * **Defininsjon@no:**<br>Egenskap for fagkode for å angi hvilken eksamensform som skal påføres vitnemålet
@@ -211,7 +208,7 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/eks
 * **Range:** [[eksamensform|type_eksamensform]]
 
 ### vurderingsordning/type-eksamensordning
-Dette er en egenskap i json-objektet "vurderingsordning" for fagkoder. For json-ld/RDF-SPARQL, se [vurderingsordning-type-eksamensordning-elev](ObjectProperties_S-Z#vurderingsordning-type-eksamensordning-elev) og [vurderingsordning-type-eksamensordning-privatist](ObjectProperties_S-Z#vurderingsordning-type-eksamensordning-privatist)
+Dette er en egenskap i json-objektet "vurderingsordning" for fagkoder. For json-ld/RDF-SPARQL, se [vurderingsordning-type-eksamensordning-elev](ObjectProperties_S‐Z#vurderingsordning-type-eksamensordning-elev) og [vurderingsordning-type-eksamensordning-privatist](ObjectProperties_S‐Z#vurderingsordning-type-eksamensordning-privatist)
 * **@no:** vurderingsordning - type eksamensordning
 * **@en:** examination-and-assesment - type-of-examination-arrangement
 * **Defininsjon@no:**<br>Egenskap for fagkode for å angi hvilken eksamensordning som gjelder
@@ -229,7 +226,7 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning-typ
 * **Range:** [[eksamensordning|type_eksamensordning]]
 
 ### [[vurderingsordning-type-eksamensordning-privatist|http://psi.udir.no/ontologi/kl06/vurderingsordning-type-eksamensordning-privatist]]
-Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/type-eksamensordning](#vurderingsordningtype-eksamensordning)
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/type-eksamensordning)(#vurderingsordningtype-eksamensordning)
 * **@no:** vurderingsordning - type eksamensordning, privatist
 * **@en:** examination-and-assesment - type-of-examination-arrangement, external candidate
 * **Defininsjon@no:**<br>Egenskap for fagkode for å angi hvilken eksamensordning som gjelder for elever
@@ -238,7 +235,7 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/typ
 * **Range:** [[eksamensordning|type_eksamensordning]]
 
 ### vurderingsordning/vurderingsuttrykk
-Dette er en egenskap for json-objektet vurderingsordning for fagkoder. For json-ld/RDF-SPARQL, se [vurderingsordning-vurderingsuttrykk-elev](ObjectProperties_S-Z#vurderingsordning-vurderingsuttrykk-elev) og [vurderingsordning-vurderingsuttrykk-privatist](ObjectProperties_S-Z#vurderingsordning-vurderingsuttrykk-privatist)
+Dette er en egenskap for json-objektet vurderingsordning for fagkoder. For json-ld/RDF-SPARQL, se [vurderingsordning-vurderingsuttrykk-elev](ObjectProperties_S‐Z#vurderingsordning-vurderingsuttrykk-elev) og [vurderingsordning-vurderingsuttrykk-privatist](ObjectProperties_S‐Z#vurderingsordning-vurderingsuttrykk-privatist)
 * **@no:** vurderingsordning - vurderingsuttrykk
 * **@en:** examination-and-assesment - expression-of-assessment
 * **Defininsjon@no:**<br>Egenskap for fagkode for å angi om det skal gis tallkarakterer eller om det skal benyttes andre uttrykk for vurderingen
@@ -263,3 +260,7 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL, for json, se [vurderingsordning/vur
 * **Definition@en:**<br>Property for "fagkode" (subject code) to specify whether it should be given numerical grades or whether to use other expressions of assessment for external candidates
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** [[vurderingsuttrykk|type_vurderingsuttrykk]]
+
+
+
+
