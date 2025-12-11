@@ -1,5 +1,5 @@
 > [Tilbake til oversikten](liste_properties)<br>
-> [[A-K|ObjectProperties_A-K]] | L-R | [[S-Z|ObjectProperties_S-Z]]
+> [[A-K|ObjectProperties_A‐K]] | L-R | [[S-Z|ObjectProperties_S‐Z]]
 
 ### [[laereplan-referanse|http://psi.udir.no/ontologi/kl06/laereplan-referanse]]
 * **@no:** læreplan-referanse
