@@ -19,9 +19,9 @@ In addition, you are welcome to use [our open Slack channel](https://join.slack.
 [<img align="left" width="300" src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/grep_som_grafer_l_trsp.png">](../wiki/Grafer-om-Grep)
 Grep mainly consists of two main parts.
 
-1. The Curriculum Sphere <br>The first can be called the "curriculum sphere," i.e., everything related to the curricula in LK06 and LK20 and their content, such as competence goal sets and competence goals.
+1. The Curriculum Sphere (Læreplan-sfæren)<br>The first can be called the "curriculum sphere," i.e., everything related to the curricula in LK06 and LK20 and their content, such as competence goal sets and competence goals.
 
-2. The Administrative Sphere<br>The second part consists of administrative data, such as subject codes (including those typically related to assessment, diplomas, and other documentation), grade levels, and the educational structure with education programs and underlying program areas.
+2. The Administrative Sphere (fagkoder og tilbudsstruktur)<br>The second part consists of administrative data, such as subject codes (including those typically related to assessment, diplomas, and other documentation), grade levels, and the educational structure with education programs and underlying program areas.
 
 In the article [[Grafer om Grep]], you will see a slightly more detailed model describing the content of Grep and read about how these parts are connected, which will hopefully make it easier to start using data from Grep.
 
@@ -32,7 +32,7 @@ Remember that versions of Grep must not be confused with versions of content ele
 
 > See also:
 > * [[Versjoneringspolicy]] (with list of available versions)<br>
-> * [[KL06, LK06 og LK20 – hva er greia???]]
+<!-- * [[KL06, LK06 og LK20 – hva er greia???]] -->
 
 ## A good place to start
 A good place to start is to get an overview of all classes/types in Grep's data model and their descriptions. You can find this on the page [[Liste over alle typene i Grep]].
