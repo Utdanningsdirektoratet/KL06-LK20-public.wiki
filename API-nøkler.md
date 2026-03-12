@@ -43,4 +43,4 @@ Vi følger en trinnvis plan med overgangsperiode i sommer for å sikre at alle b
 * **Sikkerhet:** Beskyttelse mot misbruk og sikring av tjenestekvalitet for alle.
 
 ---
-*Vår ref: GREPF-2838)*
+*Vår ref: GREPF-2653 og GREPF-2838)*
