@@ -43,4 +43,4 @@ Vi følger en trinnvis plan med overgangsperiode i sommer for å sikre at alle b
 * **Sikkerhet:** Beskyttelse mot misbruk og sikring av tjenestekvalitet for alle.
 
 ---
-*Sist oppdatert: mars 2026 av Grep-teamet (Ref: GREPF-2838)*
+*Vår ref: GREPF-2838)*
