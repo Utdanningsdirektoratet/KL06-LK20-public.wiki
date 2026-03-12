@@ -11,9 +11,9 @@ Alle brukere, av REST-APIet, må registrere seg og generere en nøkkel via vår 
 
 ### Fremgangsmåte:
 1. Logg inn eller registrer en ny bruker i portalen.
-2. Velg produktet "Customer" (Vi kommer bare til å ha ett "produkt").
+2. Velg produktet "[navn kommer]" (Vi kommer bare til å ha ett "produkt").
 3. Opprett et abonnement ("Subscription").
-4. Du vil få tildelt en **Primary Key** og en **Secondary Key**. Begge kan brukes.
+4. Du vil få tildelt en **Primary Key** og en **Secondary Key** (begge kan brukes) etter en manuell godkjenning hos oss.
 
 ## Implementering
 Nøkkelen skal inkluderes som en HTTP-header i alle forespørsler.
@@ -22,10 +22,8 @@ Nøkkelen skal inkluderes som en HTTP-header i alle forespørsler.
 * **Verdi:** `din_api_nøkkel_her`
 
 ### Eksempel (REST):
-`GET https://data.udir.no/apim/kl06/v201906/aarstrinn/aarstrinn1`  
+`GET https://data.udir.no/kl06/v201906/aarstrinn/aarstrinn1`  
 `Header: x-api-key: 123456789abcdef...`
-
-NB: Legg merke til "/apim/" i URL-en. Det betyr at vi går fra front door via API-management for å få tak i dataene. Bruker du data.udir.no/kl06/v201906/ (altså uten "/apim/" henter du data anonymt.
 
 
 ---
