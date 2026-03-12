@@ -7,7 +7,7 @@ Fra og med høsten 2026 innfører Utdanningsdirektoratet API-nøkler for tilgang
 ## Slik skaffer du API-nøkkel
 Alle brukere, av REST-APIet, må registrere seg og generere en nøkkel via vår portal:
 
-👉 **[Portal for API-håndtering (Azure API Management)](https://apim-grep-prod-nwe-01.developer.azure-api.net/)**
+👉 **Portal for API-håndtering (Azure API Management) (lenke kommer)**
 
 ### Fremgangsmåte:
 1. Logg inn eller registrer en ny bruker i portalen.
