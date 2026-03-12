@@ -1,6 +1,6 @@
 # API-nøkler i Grep
 
-Fra og med høsten 2026 innfører Utdanningsdirektoratet krav om API-nøkler for tilgang til Grep-data (REST, ikke SPARQL). Dette gjøres for å sikre stabil drift, gi bedre innsikt i bruksmønstre og forenkle teknisk støtte til våre brukere.
+Fra og med høsten 2026 innfører Utdanningsdirektoratet API-nøkler for tilgang til Grep-data (REST, ikke SPARQL). Dette gjøres for å sikre stabil drift, gi bedre innsikt i bruksmønstre og forenkle teknisk støtte til våre brukere.
 
 > [Se tidsplan lenger nede på denne siden](#tidsplan-for-innf%C3%B8ring)
 
