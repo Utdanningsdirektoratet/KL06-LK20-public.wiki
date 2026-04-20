@@ -12,7 +12,7 @@ Alle brukere, av REST-APIet, må registrere seg og generere en nøkkel via vår 
 👉 **Portal for API-håndtering (Azure API Management) (lenke kommer)**
 
 ### Fremgangsmåte:
-1. Logg inn eller registrer en ny bruker i portalen.
+1. Logg inn eller registrer en ny bruker i portalen (lenke kommer når portalen er ferdig. Status: Vi tester).
 2. Velg produktet "[navn kommer]" (Vi kommer bare til å ha ett "produkt").
 3. Opprett et abonnement ("Subscription").
 4. Du vil få tildelt en **Primary Key** og en **Secondary Key** (begge kan brukes) etter en manuell godkjenning hos oss.
