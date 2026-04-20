@@ -9,6 +9,7 @@ Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke di
 
 # Dette jobber vi med:
 ## Større epics
+- ⚠️ Høsten 2026 innfører vi [API-nøkler](API%20n%C3%B8kler) for REST-API-et vårt
 - ✔️ [[Modulstrukturerte læreplaner]] (i samarbeid med HK-dir)
 - 📅 Ontologi/Terminologi med definisjoner (under utprøving, [se artilkkel i SPARQL-wikien vår](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Ontologi-for-Grep). Det er også mulig vi også går for [SKOS](https://data.norge.no/specification/skos-ap-no-begrep/))
 
