@@ -1,5 +1,7 @@
 # API Keys in Grep
 
+> På norsk, se [API keys](API%20n%C3%B8kler)
+
 Starting in the fall of 2026, the Norwegian Directorate for Education and Training (Utdanningsdirektoratet) will introduce API keys for accessing Grep data (REST API, does not apply to SPARQL). This is being implemented to ensure stable operations, provide better insight into usage patterns, and simplify technical support for our users.
 
 > [See the implementation schedule below](#implementation-schedule)
