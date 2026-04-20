@@ -10,7 +10,7 @@ All users of the REST API must register and generate a key through our developer
 👉 **API Management Portal (Azure API Management) (link coming soon)**
 
 ### Procedure:
-1. Log in or register a new user in the portal.
+1. Log in or register a new user in the portal (link will be provided when the portal is ready. Status: We are testing).
 2. Select the product "[name coming soon]" (we will only offer one "product").
 3. Create a subscription.
 4. You will be assigned a **Primary Key** and a **Secondary Key** (both are valid) following a manual approval process by our team.
