@@ -79,8 +79,8 @@
 ### [[sist-endret|http://psi.udir.no/ontologi/kl06/sist-endret]]
 * **@no:** sist endret
 * **@en:** last modified
-* **Defininsjon@no:**<br>Egenskap for flere typer elementer for å angi når det sist er endret
-* **Definition@en:**<br>Property for multiple types of element to specify when it was last modified
+* **Defininsjon@no:**<br>Egenskap for flere typer elementer for å angi når det sist er endret (angitt i norsk tid)
+* **Definition@en:**<br>Property for multiple types of element to specify when it was last modified (Norway time)
 * **Domain:** [[verb_lk20|type_verb_lk20]], [[tidligere_navn|type_tidligere_navn]], [[fagkode|type_fagkode]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[fagomraade|type_fagomraade]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[utdanningsprogram|type_utdanningsprogram]], [[programomraade|type_programomraade]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[ordforklaring_lk20|type_ordforklaring_lk20]], [[opplaeringsfag|type_opplaeringsfag]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[merkelapp|type_merkelapp]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[laereplan|type_laereplan]], [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** xsd:dateTime
 
