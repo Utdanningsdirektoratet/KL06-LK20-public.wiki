@@ -9,11 +9,11 @@ Fra og med høsten 2026 innfører Utdanningsdirektoratet API-nøkler for tilgang
 ## Slik skaffer du API-nøkkel
 Alle brukere, av REST-APIet, må registrere seg og generere en nøkkel via vår portal:
 
-👉 **Portal for API-håndtering (Azure API Management) (lenke kommer)**
+👉 **[Portal for API-håndtering (Azure API Management)](https://grep-apikeys.udir.no/)**
 
 ### Fremgangsmåte:
-1. Logg inn eller registrer en ny bruker i portalen (lenke kommer når portalen er ferdig. Status: Vi tester).
-2. Velg produktet "[navn kommer]" (Vi kommer bare til å ha ett "produkt").
+1. [Logg inn eller registrer en ny bruker i portalen](https://grep-apikeys.udir.no/).
+2. Velg produktet "Ubegrenset tilgang" (Vi kommer bare til å ha ett "produkt").
 3. Opprett et abonnement ("Subscription").
 4. Du vil få tildelt en **Primary Key** og en **Secondary Key** (begge kan brukes) etter en manuell godkjenning hos oss.
 
