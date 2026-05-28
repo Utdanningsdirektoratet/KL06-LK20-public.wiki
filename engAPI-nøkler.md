@@ -9,11 +9,11 @@ Starting in the fall of 2026, the Norwegian Directorate for Education and Traini
 ## How to Obtain an API Key
 All users of the REST API must register and generate a key through our developer portal:
 
-👉 **API Management Portal (Azure API Management) (link coming soon)**
+👉 **[API Management Portal (Azure API Management)](https://grep-apikeys.udir.no/)**
 
 ### Procedure:
-1. Log in or register a new user in the portal (link will be provided when the portal is ready. Status: We are testing).
-2. Select the product "[name coming soon]" (we will only offer one "product").
+1. [Log in or register a new user in the portal](https://grep-apikeys.udir.no/).
+2. Select the product "Ubegrenset tilgang" (we will only offer one "product").
 3. Create a subscription.
 4. You will be assigned a **Primary Key** and a **Secondary Key** (both are valid) following a manual approval process by our team.
 
