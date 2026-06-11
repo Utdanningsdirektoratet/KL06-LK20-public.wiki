@@ -14,7 +14,7 @@ Alle brukere, av REST-APIet, må registrere seg og generere en nøkkel via vår 
 ### Fremgangsmåte:
 1. [Logg inn eller registrer en ny bruker i portalen](https://grep-apikeys.udir.no/).
 2. Velg produktet "Ubegrenset tilgang" (Vi kommer bare til å ha ett "produkt").
-3. Opprett et abonnement ("Subscription").
+3. Opprett et abonnement ("Subscription"), og skriv gjerne firmanavn/navn på poduktet ditt e.l.
 4. Du vil få tildelt en **Primary Key** og en **Secondary Key** (begge kan brukes) etter en manuell godkjenning hos oss.
 
 ## Implementering
