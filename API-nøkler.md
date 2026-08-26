@@ -37,7 +37,7 @@ Vi følger en trinnvis plan med overgangsperiode i sommer for å sikre at alle b
 | :--- | :--- | :--- |
 | **1. juni 2026** | **Lansering** | API-nøkler blir tilgjengelige. Bruk er valgfritt, men anbefales sterkt. |
 | **3. august 2026** | **Varsling** | Direkte oppfølging for å fange opp og identifiserte storkonsumenter som fortsatt kjører anonymt. |
-| **1. september 2026** | **Håndheving** | Anonyme kall (uten nøkkel) blir begrenset via **Rate Limiting** (typisk (og ca.) 100/60 sek. eller 1,6 pr sek.). |
+| **1. ~~september~~ oktober 2026** | **Håndheving** | Anonyme kall (uten nøkkel) blir begrenset via **Rate Limiting** (typisk (og ca.) 100/60 sek. eller 1,6 pr sek.). |
 
 ## Hvorfor innfører vi dette?
 * **Bedre støtte:** Vi kan identifisere hvem som sender forespørselen og gi målrettet hjelp ved feil.
