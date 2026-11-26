@@ -17,8 +17,8 @@ Rundskrivet kan leses på nettet og lastes ned som PDF, men er ikke digitalisert
 
 ## Begrepet fag
 Hvis vi ser leksikalsk på det, så viser flere kilder at definisjonen kan være ganske vid. Vi slår eksempelvis opp i Det norske akademis ordbok (NAOB), og ser at de har [denne definisjonen](https://naob.no/ordbok/fag_1) <sup>lenke til det som vises i illustrasjonen nedenfor</sup> (og vi hopper til betydning 6)<br>
-![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/020b80f4-f8cb-4b66-8380-127bff18f4ef)<br>
-![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/c1c5c875-ca39-40ee-afe6-9acd3301247f)<br>
+![image](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/Fag-finnes-ikke-i-Grep_1.png)<br>
+![image](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/Fag-finnes-ikke-i-Grep_2.png)<br>
 Fagene i skolen er det første eksempelet som listes opp. På tross av ganske presise definisjoner, kan vi likevel hevde at "Fagene i skolen" kan ha flere konnotasjoner:
 - det som på timeplanen som henger på kjøleskapet står som det jeg skal ha i 4. time på tirsdag – "Matte"
 - det jeg skal ta eksamen i en vakker vårdag: "Norsk sidemål, vg3 studieforberedende utdanningsprogram, skriftlig" (fagkode: NOR1268). Men faget er norsk, og læreplanen er Norsk (NOR01-06).
@@ -126,7 +126,7 @@ ORDER BY ?fagKort
 - I avsnittet som begynner i 6 og 26 har vi sørget for at der vi får flere like `?fagKort`, så er det den koden med lavest verdi som bærer tittelen. Altså at "NOR01" kommer før "NOR05", og dermed får tittelen "Norsk". Det samme for matematikk ("MAT"), men der har vi som nevnt i tillegg tatt bort "1-10" i tittelen.
 
 **Utsnitt av resultatet:**<br>
-![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/9d01f116-8345-46c8-b56b-7a58997c5c79)<br>
+![image](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/Fag-finnes-ikke-i-Grep_3.png)<br>
 Her ser vi at Matematikk heter "Matematikk" og ikke "Matematikk 1–10", og at faget Musikk, dans og drama er fellesnevneren for alle MDD-planene og i tillegg er knyttet til flere fagområder.
 
 #### Noen problemstillinger med denne modellen
@@ -194,7 +194,7 @@ ORDER BY ?fagKort
 ```
 
 Utsnintt av resulatet:<br>
-![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/61def3a6-4c76-4137-b1f7-854d52c1161e)<br>
+![image](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/Fag-finnes-ikke-i-Grep_4.png)<br>
 Her ser vi at alle matte-fagene og alle "MDD" (Musikk, dans og drama) er listet opp som egne fag. I denne spørringen har vi også valgt å beholde eventuelle henvisninger til VGO-trinn i tittelen, som i Vg2 maritime fag".
 
 Denne spørringen er litt enklere enn den forrige fordi vi ikke tar hensyn til tallverdier for de to første tallene etter de tre bokstavene for så å bestemme at tittelen skal komme fra den med lavest tall.
@@ -205,10 +205,10 @@ Ulempen er kanskje at vi får flere "fag" enn tilsiktet, men det er øyet som se
 
 ### Hva med å ta utgangpunkt i opplæringsfag?
 Vi kunne også tenke at opplæringsfag kunne vært et bedre utgangspunkt enn læreplan for dette "prosjektet". Da ville man også fått med oss programfagene som ligger i kompetansemålsettene i læreplanen.<br>
-![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/9ef8c9cb-2d2d-4c35-886b-cedc9499a87a)<br>
+![image](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/Fag-finnes-ikke-i-Grep_5.png)<br>
 Utfordringen med et slikt utgangspunkt er at hvis vi ser igjennom listen over alle 904 opplæringsfag, så har vi noen ganger lyst til å ta med de fire første tegnene (etter samme prinsipp som de fem første i læreplanen), men andre ganger hele koden (alle seks tegnene). Dette kan eksemplifiseres med "AKT2 i bildet over. Her kan vi tenke oss å ta med alle seks tegnene i opplæringsfag-koden for å få med alle AKT2-titlene. Andre ganger, kan vi tenke oss å bruke kun de første fem, som i "NAT1" i bildet under for å samle alle til "Naturfag". Men den fremgangsmåten krever en ganske halsbrekkende regex-øvelse (som i `BIND(REPLACE` i spørringen over) for å strippe her og der i tittelen for det som til slutt skal bli den endelige tittelen. Det er bare ta en rask titt på titlene for "NAT1" i bildet under. For noen kunne det også gitt mening og bare ta med de tre første tegnene, men da mister du de ulike fagene vi nevnte i bildet over.<br>
 
-![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/95d05fed-373c-49f4-bdd7-9eb06350f2db)<br>
+![image](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/Fag-finnes-ikke-i-Grep_6.png)<br>
 Men rent prinsipielt kunne kanskje opplæringsfag være det sikreste utgangspunktet, men vi ville fått en større rydde- og filtreringsjobb.
 
 OK - vi gjør et forsøk, men tar denne gangen ikke med kode:<br>
@@ -257,8 +257,8 @@ GROUP BY ?tittel
 ORDER BY ?tittel
 ```
 Som i skrivende stund gir 556 titler som vi kanskje kunne kalle fag. Her er et lite utsnitt:<br>
-![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/ab740086-b6af-4f54-8540-460de6741960) <SUB>Vi hopper til linje 360:</SUB><br>
-![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/6b420e0e-439b-4431-959d-33944747e477)<br>
+![image](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/Fag-finnes-ikke-i-Grep_7.png) <SUB>Vi hopper til linje 360:</SUB><br>
+![image](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/Fag-finnes-ikke-i-Grep_8.png)<br>
 _Her tar vi også med listen over opplæringsfag som ligger bak tittelen._
 
 For ordens skyld – vi tar med disclameren en gang til:<br>

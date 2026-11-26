@@ -9,5 +9,5 @@ Egenskapen "numerisk-verdi" for grep-typen "aarstrinn" har lenge ligget med verd
 Tanken bak denne egenskapen, er å tilby en rekkefølge, basert på nivå. Denne skiller seg fra egenskapen "rekkefoelge" som kun handler om rekkefølge ved opplisting av årstrinn uten nødvendigvis å handle om nivå. I hvert fall prinsipielt.
 
 Her er alle årstrinn, først sortert etter "numerisk verdi", deretter "rekkefoelge":<br>
-![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/24b11d0a-f1e9-4850-9dc3-f1efbf038d8c)
+![image](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/Numerisk-verdi-for-aarstrinn-tatt-i-bruk_1.png)
 

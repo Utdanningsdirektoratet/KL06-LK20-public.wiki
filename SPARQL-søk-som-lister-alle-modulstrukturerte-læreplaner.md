@@ -24,11 +24,11 @@ select * where {
 ORDER BY ?opplaeringsnivaa ?lpKode
 ```
 Resultat (i skrivende stund):<br>
-![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/67df0dc4-ef62-442f-afef-858ea2823361)<br>
+![image](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/SPARQL-sk-som-lister-alle-modulstrukture_1.png)<br>
 <sup>*utsnitt av resultatet av spørringen*</sup>
 
 <br><br>
 **Tips:**<br>
 Du kan også hente resultatet i flere formater:<br>
-![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/7ef83730-cf29-4734-b11f-13ddf3ff4f64)<br>
+![image](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/SPARQL-sk-som-lister-alle-modulstrukture_2.png)<br>
 <sup>*Hvis du vil kjøre spørringer maskinelt, se [endepunkt for maskiner](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#endepunkt-for-maskiner)*</sup>
