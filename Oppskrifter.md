@@ -1,0 +1,280 @@
+# Oppskrifter for REST-APIet
+Her er noen vanlige oppgaver, med kall du kan kopiere og svar du kan sammenligne med. Alle eksemplene er kjørt mot `https://data.udir.no/kl06/v201906`. Svarene er forkortet med «…».
+
+Du trenger en API-nøkkel, se [[API-nøkler]]. Eksemplene bruker `$GREP_API_KEY` som plassholder for nøkkelen din. Se [[REST (json)]] for URL-syntaks og identifikatorer, og [[Liste over alle typene i Grep]] for hva feltene betyr.
+
+**Innhold**
+1. [Slå opp en fagkode](#1-slå-opp-en-fagkode)
+2. [Finn gjeldende læreplan](#2-finn-gjeldende-læreplan)
+3. [Fra læreplan til kompetansemål](#3-fra-læreplan-til-kompetansemål)
+4. [Se hva et kompetansemål henger sammen med](#4-se-hva-et-kompetansemål-henger-sammen-med)
+5. [Hent bare ett språk med `?lang=`](#5-hent-bare-ett-språk-med-lang)
+6. [Samme traversering i Python](#6-samme-traversering-i-python)
+7. [Finn riktig listeadresse](#finn-riktig-listeadresse)
+8. [Fallgruver](#fallgruver)
+
+---
+
+## 1. Slå opp en fagkode
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/fagkoder/NOR1204
+```
+Svaret (forkortet):
+```json
+{
+  "id": "uuid:76ca56d2-6bcd-47ff-9d89-3d3f873df136",
+  "kode": "NOR1204",
+  "uri": "http://psi.udir.no/kl06/NOR1204",
+  "url-data": "https://data.udir.no/kl06/v201906/fagkoder/NOR1204",
+  "tittel": [
+    { "spraak": "default", "verdi": "Norsk, vg1 yrkesfaglige utdanningsprogram" },
+    { "spraak": "eng", "verdi": "Norwegian" },
+    { "spraak": "nno", "verdi": "Norsk, vg1 yrkesfaglege utdanningsprogram" },
+    { "spraak": "nob", "verdi": "Norsk, vg1 yrkesfaglige utdanningsprogram" },
+    { "spraak": "sme", "verdi": "Dárogiella" }
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/fagkode",
+  "status": "https://data.udir.no/kl06/v201906/status/status_utgaatt",
+  "sist-endret": "2020-08-04T13:51:12.9680747",
+  "vurderingsordning": [ … ],
+  …
+}
+```
+Merk at `status` her er `status_utgaatt`: Grep beholder også utgåtte koder. Hvis du bare vil ha det som gjelder nå, er ikke `status_publisert` nok. Sjekk også at dagens dato ligger innenfor `gyldig-fra` og `gyldig-til`. Mangler `gyldig-til` (`null`), gjelder objektet inntil videre.
+
+## 2. Finn gjeldende læreplan
+Listen over alle LK20-læreplaner gir deg en referanse til hver plan. Hent den, og velg plan ut fra tittel og `gyldig-til`:
+```
+curl -H "x-api-key: $GREP_API_KEY" "https://data.udir.no/kl06/v201906/laereplaner-lk20?lang=nob"
+```
+Hvert element i listen ser slik ut:
+```json
+{
+  "id": "dcc60b9d-4c9b-4898-b8f7-79bbe64f5848",
+  "kode": "MDD02-02",
+  "uri": "http://psi.udir.no/kl06/MDD02-02",
+  "url-data": "https://data.udir.no/kl06/v201906/laereplaner-lk20/MDD02-02",
+  "tittel": [ { "spraak": "nob", "verdi": "Læreplan i bevegelse" } ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/laereplan_lk20",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "sist-endret": "2021-02-09T13:30:41.9479714",
+  "gyldig-fra": "2020-08-01T00:00:00",
+  "gyldig-til": null
+}
+```
+**Slik leser du læreplankodene.** Ta Norsk-planen som eksempel. Tre bokstaver først i koden viser hvilket fag det gjelder (`NOR` = norsk). Deretter kommer to tall som angir *varianten* av faget, og så, etter en bindestrek, to tall som angir *revisjonen*:
+
+| Kode | Betydning |
+|---|---|
+| `NOR01-…` | Fellesfaget norsk |
+| `NOR03-…` | Norsk for elever med samisk som førstespråk |
+| `NOR04-…` | Norsk tegnspråk |
+| `NOR05-…` | Norsk for elever med tegnspråk |
+
+Det finnes flere varianter enn dette. Varianten står alltid *før* bindestreken, revisjonen *etter* den. Ikke forveksle de to:
+- `NOR01-08` er revisjon 8 av `NOR01` (fellesfaget norsk).
+- `NOR06-02` er revisjon 2 av en helt annen plan, `NOR06` (fordypning i norsk). Den har ingenting med `NOR01-06` å gjøre, selv om «06» står i begge kodene.
+
+Så `NOR01-06`, `NOR01-07` og `NOR01-08` er tre revisjoner av samme plan, mens `NOR01`, `NOR03`, `NOR04` og `NOR06` er ulike planer.
+
+Læreplaner fra LK06 skrives med bare ett tall før bindestreken. LK06-planen `NOR1-05` ble erstattet av `NOR01-06` i LK20. Du ser koblingen i egenskapene `erstattes-av` og `erstatter` på planen. `NOR1-05` finner du på `/laereplaner/NOR1-05`, mens LK20-planene ligger på `/laereplaner-lk20`.
+
+**Det finnes dermed flere versjoner av samme plan.** For «Læreplan i norsk» (fellesfaget) finnes for eksempel `NOR01-06`, `NOR01-07` og `NOR01-08`. Bare den siste (`NOR01-08`) gjelder nå:
+
+| Kode | `status` | `gyldig-fra` | `gyldig-til` |
+|---|---|---|---|
+| `NOR01-06` | `status_utgaatt` | 2020-08-01 | 2024-12-31 |
+| `NOR01-07` | `status_utgaatt` | 2025-01-01 | 2026-07-31 |
+| `NOR01-08` | `status_publisert` | 2026-08-01 | `null` (gyldig inntil videre) |
+
+En plan gjelder nå når `status` er `status_publisert` **og** dagens dato ligger fra og med `gyldig-fra` og før `gyldig-til`. `gyldig-til: null` betyr ingen sluttdato. Velg derfor ikke bare den første planen som har riktig tittel.
+
+Listen har ingen søke- eller filterparametre (et `?filter=` blir ignorert), så filtrer i din egen kode.
+
+## 3. Fra læreplan til kompetansemål
+Slå opp planen via `url-data`:
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/laereplaner-lk20/NOR01-08
+```
+I svaret ligger kompetansemålsettene under `kompetansemaal-kapittel`:
+```json
+"kompetansemaal-kapittel": {
+  "overskrift": { "tekst": [ … ], "forskrift": true },
+  "kompetansemaalsett": [
+    {
+      "kode": "KV1107",
+      "uri": "http://psi.udir.no/kl06/KV1107",
+      "url-data": "https://data.udir.no/kl06/v201906/kompetansemaalsett-lk20/KV1107",
+      "tittel": "Kompetansemål og vurdering 2. trinn",
+      "grep-type": "http://psi.udir.no/ontologi/kl06/kompetansemaalsett_lk20",
+      "status": "https://data.udir.no/kl06/v201906/status/status_publisert"
+    },
+    …
+  ]
+}
+```
+Andre deler av planen finner du på tilsvarende måte: kjerneelementene under `om-faget-kapittel` → `kjerneelementer-i-faget` → `kjerneelementer`, og vurderingsordningene under `vurderingsordninger-kapittel`.
+
+Følg så `url-data` til et kompetansemålsett:
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/kompetansemaalsett-lk20/KV1109
+```
+Svaret (forkortet) har `kompetansemaal` som en liste av referanser, og gir deg dessuten hvilke årstrinn og fag settet gjelder for:
+```json
+{
+  "kode": "KV1109",
+  "tittel": { "tekst": [ { "spraak": "nob", "verdi": "Kompetansemål og vurdering 7. trinn" }, … ] },
+  "kompetansemaal": [
+    {
+      "kode": "KM14176",
+      "url-data": "https://data.udir.no/kl06/v201906/kompetansemaal-lk20/KM14176",
+      "tittel": "lese lyrikk, noveller, fagtekster og annen skjønnlitteratur og sakprosa …"
+    },
+    … 17 stk. i alt
+  ],
+  "etter-aarstrinn": [ { "kode": "aarstrinn7", … } ],
+  "tilhoerer-laereplan": { "kode": "NOR01-08", … }
+}
+```
+Et enkelt kompetansemål slår du opp slik:
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/kompetansemaal-lk20/KM14176
+```
+
+> Som forklart i [[REST (json)]]: referansene i listene har bare grunnleggende informasjon (kode, tittel, status). Slå alltid opp `url-data` for å få med hele innholdet.
+
+## 4. Se hva et kompetansemål henger sammen med
+Svaret for `kompetansemaal-lk20/KM14176` har relasjoner til andre typer. Utdrag (forkortet):
+```json
+{
+  "kode": "KM14176",
+  "tilknyttede-kjerneelementer": [
+    { "referanse": { "kode": "KE1812", "tittel": "Tekst i kontekst", … } }
+  ],
+  "tilknyttede-grunnleggende-ferdigheter": [
+    { "referanse": { "kode": "GF1", "tittel": "Muntlige ferdigheter", … } },
+    …
+  ],
+  "tilknyttede-tverrfaglige-temaer": [],
+  "bygger-paa": [
+    { "referanse": { "kode": "KM14153", … } },
+    …
+  ],
+  "tilhoerer-kompetansemaalsett": { "kode": "KV1109", … },
+  "tilhoerer-laereplan": { "kode": "NOR01-08", … },
+  "gjenbruk-av": { "kode": "KM12038", … }
+}
+```
+Du kan dermed gå begge veier: ned fra en læreplan til målene, og opp fra et mål til planen via `tilhoerer-laereplan`. Hva relasjonene betyr, står på sidene om [[bygger paa|property_bygger-paa]] og [[gjenbruk av|property_gjenbruk-av]], og i [[Grafer om Grep]].
+
+## 5. Hent bare ett språk med `?lang=`
+Mange felt kommer på flere språk, og svarene blir store. Legg til `?lang=` med en språkkode (`nob`, `nno`, `eng`, `sme`) for å få bare det språket:
+```
+curl -H "x-api-key: $GREP_API_KEY" "https://data.udir.no/kl06/v201906/fagkoder/NOR1204?lang=nno"
+```
+```json
+"tittel": [ { "spraak": "nno", "verdi": "Norsk, vg1 yrkesfaglege utdanningsprogram" } ]
+```
+Det virker både på lister og enkeltoppslag. For hele listen over LK20-læreplaner går svaret fra ca. 308 kB til ca. 253 kB med `?lang=nob`. Merk at `?lang=` bare filtrerer språkvariantene. Det er ikke et søk.
+
+### Språk i læreplaner: `fastsatt-spraak` og `tilgjengelige-spraak`
+For læreplaner er språk mer enn oversettelser. Læreplanene er forskrifter, og hver plan er *fastsatt* på ett språk (bokmål, nynorsk eller nordsamisk). Det er den juridiske versjonen. Andre språkversjoner er hjelpemidler. To egenskaper forteller deg dette:
+
+| Egenskap | Betyr | Hvor |
+|---|---|---|
+| `fastsatt-spraak` | Språket planen er fastsatt på (den juridiske versjonen). Én verdi. | `fastsettelsesinformasjon.fastsatt-spraak` |
+| `tilgjengelige-spraak` | Alle språk planen finnes på. Kan være flere. Bruk den til en språkvelger. | På toppnivå i planen |
+
+Eksempler hentet fra APIet:
+
+| Plan | `fastsatt-spraak` | `tilgjengelige-spraak` |
+|---|---|---|
+| `NOR01-08` (norsk) | `nob` | `eng`, `nno`, `nob` |
+| `MAT01-06` (matematikk 1.–10. trinn) | `nno` | `eng`, `nno`, `nob`, `sme` |
+| `NOR03-06` (norsk for elever med samisk som førstespråk) | `nob` | `nob` |
+
+Det er altså ikke gitt at fastsatt språk er bokmål, og `tilgjengelige-spraak` kan inneholde det fastsatte språket pluss andre.
+
+Vil du ha planen på språket den er fastsatt på, trenger du ikke slå opp `fastsatt-spraak` først. Be om språket `default`:
+```
+curl -H "x-api-key: $GREP_API_KEY" "https://data.udir.no/kl06/v201906/laereplaner-lk20/MAT01-06?lang=default"
+```
+Du får da tittelen på det fastsatte språket (her nynorsk). Merk at verdien i svaret er merket med det faktiske språket (`"spraak": "nno"`), ikke med `default`:
+```json
+"tittel": { "tekst": [ { "spraak": "nno", "verdi": "Læreplan i matematikk 1.–10. trinn" } ], "forskrift": true }
+```
+Du kan støte på nordsamisk når du ber om `default`. Et lite knippe læreplaner er fastsatt på nordsamisk (`sme`), for eksempel `SFS01-06` (samisk som førstespråk), `SHS01-03` (samisk historie og samfunn) og de samiske duodji-planene. Da får du tittel og tekst på nordsamisk, og ikke på norsk. For alle disse planene står `nob` alltid med i `tilgjengelige-spraak`, så du kan falle tilbake på bokmål hvis du trenger det. Det gjelder bare de nordsamiske planene. Planer som er fastsatt på nynorsk, har ikke alltid `nob` i listen (enkelte finnes bare på nynorsk).
+
+Uten `?lang=` får du alle språkene, og da ligger `default` ved siden av de andre (som en kopi av det fastsatte språket). Les mer om bakgrunnen på [[Om språk i Grep]] og på siden om [[fastsatt-spraak|property_fastsatt-spraak]].
+
+## 6. Samme traversering i Python
+Eksempelet under gjør trinn 2 og 3 i ett: finner gjeldende norskplan, følger `url-data` til første kompetansemålsett og skriver ut de tre første målene. Det bruker bare standardbiblioteket.
+```python
+import json, os, urllib.request
+from datetime import datetime
+
+BASE = "https://data.udir.no/kl06/v201906"
+
+def hent(url):
+    req = urllib.request.Request(url, headers={"x-api-key": os.environ["GREP_API_KEY"]})
+    with urllib.request.urlopen(req) as svar:
+        return json.load(svar)
+
+naa = datetime.now().isoformat()
+
+def gjelder_naa(p):
+    return (p["status"].endswith("status_publisert")
+            and (p["gyldig-fra"] or "") <= naa
+            and (p["gyldig-til"] is None or naa < p["gyldig-til"]))
+
+# 1. Finn gjeldende læreplan i norsk i lista
+liste = hent(f"{BASE}/laereplaner-lk20?lang=nob")
+norsk = [p for p in liste
+         if p["tittel"][0]["verdi"] == "Læreplan i norsk" and gjelder_naa(p)]
+
+# 2. Slå opp planen via "url-data"
+plan = hent(norsk[0]["url-data"])
+
+# 3. Gå videre til kompetansemålsettene og deretter kompetansemålene
+for ref in plan["kompetansemaal-kapittel"]["kompetansemaalsett"][:1]:
+    sett = hent(ref["url-data"])
+    print(sett["kode"], "-", ref["tittel"])
+    for mref in sett["kompetansemaal"][:3]:
+        print("  ", mref["kode"], "-", mref["tittel"][:70])
+```
+Utskrift:
+```
+KV1107 - Kompetansemål og vurdering 2. trinn
+   KM14139 - lytte til og samtale om skjønnlitteratur og sakprosa på bokmål og nyno
+   KM14151 - låne og lese bøker fra biblioteket
+   KM14141 - uttrykke tekstopplevelser gjennom lek, sang, tegning, skriving og andr
+```
+
+---
+
+## Finn riktig listeadresse
+APIet har ingen «list of lists», og navnet på listen for en type er ikke alltid enkelt å gjette (se fallgruven om listenavn under). Derfor ligger det en håndlaget fil i repoet: [lol.json](https://raw.githubusercontent.com/Utdanningsdirektoratet/KL06-LK20-public/master/lol.json). Den er et godt utgangspunkt når du utforsker. Den er også omtalt på [[Liste over alle typene i Grep]].
+```
+curl https://raw.githubusercontent.com/Utdanningsdirektoratet/KL06-LK20-public/master/lol.json
+```
+Filen er en liste med ett element per `grep-type` (44 på det tidspunktet siden ble skrevet), uten at du trenger nøkkel for å hente den. Elementene ser slik ut:
+```json
+{
+  "grep-type": "http://psi.udir.no/ontologi/kl06/eksamensform",
+  "label": [
+    { "language": "nob", "value": "eksamensform" },
+    { "language": "eng", "value": "Examination-form to certificate" }
+  ],
+  "url-data": "https://data.udir.no/kl06/v201906/eksamensformer"
+}
+```
+`url-data` er adressen til listen over alle forekomster av typen. Bruk så `url-data` i hver forekomst (se punkt 2) for å gå videre. Filen er hardkodet, så den kan ligge etter hvis det kommer nye typer. Men – vi etterstreber å holde den oppdatert.
+
+---
+
+## Fallgruver
+- **`tittel` har ulik form.** I lister og i mange referanser er `tittel` en liste av `{spraak, verdi}`. I en læreplan, et kompetansemålsett eller et kompetansemål er `tittel` et objekt med `tekst` (listen) og `forskrift`. I referanser til andre objekter er `tittel` ofte bare en tekststreng. Sjekk formen før du parser.
+- **Listenavnet i URL-en er ikke alltid på formen «entall + er».** De fleste listene bruker en regelmessig flertallsform (`fagkoder`, `laereplaner-lk20`). Men «utdanningsprogram» er flertall også på norsk (obligatorisk på nynorsk, valgfritt på bokmål), og da er listen `https://data.udir.no/kl06/v201906/utdanningsprogram`, mens enkeltoppslag er `…/utdanningsprogram/IM`. `…/utdanningsprogrammer` gir 404. Noen lister har derimot samme navn som typen i entall, for eksempel `…/dokumenttype`. Gjett derfor ikke listeadressen. Slå den opp i «list of lists», se [Finn riktig listeadresse](#finn-riktig-listeadresse) under.
+- **Læreplaner har versjon i koden** (`NOR01-08`), se punkt 2.
+- **Bruk `url-data`, ikke `uri`, for oppslag.** `uri` (`http://psi.udir.no/kl06/NOR1204`) er den permanente identifikatoren, men den omdirigerer (HTTP 301) i stedet for å gi data direkte. Se [[REST (json)]] for forskjellen.
+- **Utgåtte objekter finnes også.** Se på `status`, `gyldig-fra` og `gyldig-til`, ikke bare `status`. For eksempel er utdanningsprogrammet `MK` (Medier og kommunikasjon) `status_utgaatt`, og `erstattes-av` peker på `IM`.
