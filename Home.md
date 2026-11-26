@@ -13,7 +13,7 @@
    ```
    curl -H "x-api-key: <din nøkkel>" https://data.udir.no/kl06/v201906/fagkoder/NOR1204
    ```
-3. **Finn ut hva du fikk.** Svaret er et JSON-objekt. Se [[Liste over alle typene i Grep]] for å lese hva feltene betyr, og [[REST (json)]] for hvordan du lister og slår opp forekomster. Prøv gjerne kallene i [[Swagger]].
+3. **Finn ut hva du fikk.** Svaret er et JSON-objekt. Se [[Liste over alle typene i Grep]] for å lese hva feltene betyr, og [[REST (json)]] for hvordan du lister og slår opp forekomster. Prøv gjerne kallene i [[Swagger]]. Se også [[Oppskrifter]] for ferdige eksempler (fagkode, gjeldende læreplan, kompetansemål, språk).
 
 > Anonyme kall er begrenset med *rate limiting* (ca. 100 kall per 60 sekunder) fra 1. oktober 2026. Med nøkkel slipper du dette.
 

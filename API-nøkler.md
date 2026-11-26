@@ -45,5 +45,7 @@ Vi fulgte en trinnvis plan med overgangsperiode i sommer for å sikre at alle br
 * **Stabilitet:** Vi kan begrense (throttle) trafikk fra enkeltaktører som utilsiktet overbelaster tjenesten.
 * **Sikkerhet:** Beskyttelse mot misbruk og sikring av tjenestekvalitet for alle.
 
+Har du fått nøkkel? Prøv kallene i [[Oppskrifter]].
+
 ---
 *Vår ref: GREPF-2653 og GREPF-2838*

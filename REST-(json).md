@@ -1,3 +1,5 @@
+> **Ferdige eksempler:** Se [[Oppskrifter]] for kall du kan kopiere (fagkode, gjeldende læreplan, kompetansemål, språk).
+>
 > **Tips om læreplaner:**
 > Ta utgangspunkt i 
 > - https://data.udir.no/kl06/v201906/laereplaner-lk20 for de nye planene (som gjelder fra 1.8.2020), og 
