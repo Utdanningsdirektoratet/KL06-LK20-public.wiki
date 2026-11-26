@@ -7,13 +7,28 @@
 > _Grep er ikke et eget nettsted, men en database som nettjenester og andre kan hente data fra og presentere videre for sluttbrukere. Eksempler på dette er [direktoratets egne presentasjon av innholdet](https://www.udir.no/laring-og-trivsel/lareplanverket/), og [vilbli.no](https://www.vilbli.no), som er en ekstern tjeneste. På den måten er vi vår egen datakonsument på linje med hvem som helst av våre eksterne brukere._
 
 
-## Dokumentasjonen er fordelt på to github-wikier
-- **Denne** som handler om det vi ofte refererer til som "det vanlige APIet"
-- **[SPARQL](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki)** som handler om de samme dataene som i REST, men her som RDF/SPARQL (semantisk graf-søk).
+## Kom i gang på fem minutter
+1. **Skaff API-nøkkel.** Registrer deg i [portalen for API-håndtering](https://grep-apikeys.udir.no/), velg produktet «Ubegrenset tilgang» og opprett et abonnement. Se [[API-nøkler]] for fremgangsmåte.
+2. **Gjør et første kall.** Send nøkkelen i headeren `x-api-key`:
+   ```
+   curl -H "x-api-key: <din nøkkel>" https://data.udir.no/kl06/v201906/fagkoder/NOR1204
+   ```
+3. **Finn ut hva du fikk.** Svaret er et JSON-objekt. Se [[Liste over alle typene i Grep]] for å lese hva feltene betyr, og [[REST (json)]] for hvordan du lister og slår opp forekomster. Prøv gjerne kallene i [[Swagger]].
 
-Vi har valgt å skille disse to siden de representerer to ganske forskjellige måter å behandle dataene på.
+> Anonyme kall er begrenset med *rate limiting* (ca. 100 kall per 60 sekunder) fra 1. oktober 2026. Med nøkkel slipper du dette.
 
-I tillegg er du velkommen til å bruke [den åpne Slack-kanalen vår](https://join.slack.com/t/data-udir-no-kl06/shared_invite/zt-6i746mfa-9UZ66SuquKrFYEvWvK~0Eg). Her kan du følge med på varslinger, samt stille spørsmål.
+## Hvilken vei skal jeg velge?
+Alle veiene gir de samme dataene. Velg etter hva du skal gjøre:
+
+| Du vil … | Bruk | Start her |
+|---|---|---|
+| bygge en nettjeneste eller app som henter læreplaner og kodeverk | **REST (json)** | [[REST (json)]] |
+| laste hele datasettet til din egen database | **Dump** (zip, oppdatert hver natt) | [[Dump]] |
+| stille spørsmål på tvers av data og finne sammenhenger (semantisk graf-søk) | **RDF/SPARQL** | [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) |
+
+Dokumentasjonen ligger i to GitHub-wikier: **denne** handler om det vanlige APIet (REST), og **[SPARQL-wikien](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki)** handler om de samme dataene som RDF. Kommer du fra SPARQL-wikien og vil se hvordan en egenskap heter i JSON, finner du det i [[Typer og egenskaper i Grep; REST vs SPARQL]].
+
+Du er også velkommen til å bruke [den åpne Slack-kanalen vår](https://join.slack.com/t/data-udir-no-kl06/shared_invite/zt-4gyicqzjm-exGfMhF0R7P5gZg1zvn8wA) for å følge med på varslinger og stille spørsmål. Du kan også skrive til [teknisk.grep@udir.no](mailto:teknisk.grep@udir.no).
 
 ## Hva inneholder Grep?
 [<img align="left" width="300" src="https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/grep_som_grafer_l_trsp.png">](../wiki/Grafer-om-Grep)
@@ -34,5 +49,9 @@ Husk at versjoner av Grep ikke må forveksles med versjoner av innholdselementer
 > * [[Versjoneringspolicy]] (med liste over tilgjengelige versjoner)<br>
 > * [[KL06, LK06 og LK20 – hva er greia???|KL06, LK06 og LK20 – hva er greia]]
 
-## Et bra sted å starte
-Et bra sted å starte, er å skaffe seg oversikt over alle klassene/typene i Greps datamodell, og beskrivelse av disse. Dette finner du på siden [[Liste over alle typene i Grep]].
+## Videre lesing
+- [[Liste over alle typene i Grep]]: alle klassene/typene i datamodellen, med beskrivelse
+- [[Grafer om Grep]]: hvordan delene henger sammen
+- [[Ordliste]]: begrepene vi bruker
+- [[Ofte stilte spørsmål]]
+- [[Mer i dybden]]: utvalgte temaer
