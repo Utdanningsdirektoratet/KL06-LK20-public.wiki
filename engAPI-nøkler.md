@@ -2,20 +2,21 @@
 
 > Se norsk versjon: [API-nøkler](API%20n%C3%B8kler)
 
-Starting in the fall of 2026, the Norwegian Directorate for Education and Training (Utdanningsdirektoratet) will introduce API keys for accessing Grep data (REST API, does not apply to SPARQL). This is being implemented to ensure stable operations, provide better insight into usage patterns, and simplify technical support for our users.
+Starting autumn 2026, the Norwegian Directorate for Education and Training (Udir) is introducing API keys for access to Grep data (REST, not SPARQL). This is done to ensure stable operations, give better insight into usage patterns, and simplify technical support for our users.
 
-> [See the implementation schedule below](#implementation-schedule)
+> [See the timeline further down on this page](#timeline-for-introduction)
 
-## How to Obtain an API Key
-All users of the REST API must register and generate a key through our developer portal:
+## How to get an API key
+All users of the REST API must register and generate a key via our portal:
 
-👉 **[API Management Portal (Azure API Management)](https://grep-apikeys.udir.no/)**
+👉 **[API management portal (Azure API Management)](https://grep-apikeys.udir.no/)**
 
-### Procedure:
-1. [Log in or register a new user in the portal](https://grep-apikeys.udir.no/).
-2. Select the product "Ubegrenset tilgang" (we will only offer one "product").
-3. Create a subscription.
-4. You will be assigned a **Primary Key** and a **Secondary Key** (both are valid) following a manual approval process by our team.
+### Steps:
+1. [Sign in or register a new user in the portal](https://grep-apikeys.udir.no/).
+2. Select the product "Ubegrenset tilgang" (Unlimited access). We will only have one "product".
+3. Create a subscription, and preferably enter your company name or the name of your product.<br>
+Naming tip: "Grep" is a bad name, "Lånekassen prod" is a good name. The point is that we can easily recognise you and know who to contact if we need to.
+4. You will be assigned a **Primary Key** and a **Secondary Key** (both can be used) after manual approval by us.
 
 ## Implementation
 The key must be included as an HTTP header in all requests.
@@ -27,21 +28,22 @@ The key must be included as an HTTP header in all requests.
 `GET https://data.udir.no/kl06/v201906/aarstrinn/aarstrinn1`  
 `Header: x-api-key: 123456789abcdef...`
 
+
 ---
 
-## Implementation Schedule
-We are following a phased rollout with a transition period during the summer to ensure all users have sufficient time to update their systems:
+## Timeline for introduction
+We are following a phased plan with a transition period over the summer, so that all users have time to adapt their systems:
 
 | Date | Phase | Effect |
 | :--- | :--- | :--- |
-| **June 1, 2026** | **Launch** | API keys become available. Use is optional but strongly recommended. |
-| **August 3, 2026** | **Notification** | Direct follow-up with identified high-volume consumers still running anonymously. |
-| **Sept. 1, 2026** | **Enforcement** | Anonymous calls (without a key) will be restricted via **Rate Limiting** (typically approx. 100/60 sec. or 1.6 per sec.). |
+| **1 June 2026** | **Launch** | API keys become available. Use is optional, but strongly recommended. |
+| **3 August 2026** | **Notification** | Direct follow-up to identify heavy consumers who are still running anonymously. |
+| **1 ~~September~~ October 2026** | **Enforcement** | Anonymous calls (without a key) will be restricted via **rate limiting** (typically, and approximately, 100 per 60 seconds, or 1.6 per second). |
 
 ## Why are we introducing this?
-* **Better Support:** We can identify the requester and provide targeted assistance in case of errors.
-* **Stability:** We can throttle traffic from individual actors who unintentionally overload the service.
-* **Security:** Protection against misuse and ensuring quality of service for all users.
+* **Better support:** We can identify who is sending a request and provide targeted help when errors occur.
+* **Stability:** We can limit (throttle) traffic from individual consumers who unintentionally overload the service.
+* **Security:** Protection against misuse and safeguarding service quality for everyone.
 
 ---
-*Ref: GREPF-2653 and GREPF-2838*
+*Our ref: GREPF-2653 and GREPF-2838*
