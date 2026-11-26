@@ -20,7 +20,7 @@ _Skrive mer om {filter} og {format}_
 * Definisjoner: 
   * v201906: https://data.udir.no/swagger/docs/201906
 
-Husk at anonyme REST-kall er begrenset (rate limiting); bruk en API-nøkkel, sendt som HTTP-headeren `x-api-key`. Se [[API-nøkler]].
+Husk at anonyme REST-kall er begrenset (rate limiting); bruk en API-nøkkel, sendt som HTTP-headeren `x-api-key`. Se [[API-nøkler]] og [[Feilsøking]].
  <!-- * v201802: https://data.udir.no/swagger/docs/201802
   * v201604: https://data.udir.no/swagger/docs/201604 -->
 
