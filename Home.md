@@ -32,7 +32,7 @@ Husk at versjoner av Grep ikke må forveksles med versjoner av innholdselementer
 
 > Se også:
 > * [[Versjoneringspolicy]] (med liste over tilgjengelige versjoner)<br>
-> * [[KL06, LK06 og LK20 – hva er greia???]]
+> * [[KL06, LK06 og LK20 – hva er greia]]???
 
 ## Et bra sted å starte
 Et bra sted å starte, er å skaffe seg oversikt over alle klassene/typene i Greps datamodell, og beskrivelse av disse. Dette finner du på siden [[Liste over alle typene i Grep]].
