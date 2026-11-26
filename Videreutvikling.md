@@ -21,6 +21,8 @@ Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke di
 > _"GREPF-nnnn"_ nedenfor kan ses på som "vår referanse"<br>
 > Fallende sortering
 
+> Sidene bak hver GREPF-referanse er **datert historikk**. De beskriver hva som ble besluttet og hvordan det ble løst da saken ble prodsatt, og er ikke oppdatert til dagens tilstand. For gjeldende dokumentasjon, se [[Liste over alle typene i Grep]], [[Liste over properties/egenskaper i Grep|liste_properties]] og [[REST (json)]].
+
 - ✔️ [[GREPF‐2601B]] (2025.06.24 (data/innhold)) Utvide opplæringsnivå og fagtype med nye verdier for FOV
 - ✔️ [[GREPF‐2596]] (2025.02.24) Bug: Status på kompetansemål og kjerneelementer settes ikke til utgått i utgått LK20-plan
 - ✔️ [[GREPF‐2475]] (2025.01.14) Nye vannmerker/stempel på utgåtte nedlastbare læreplaner + PDF/A
