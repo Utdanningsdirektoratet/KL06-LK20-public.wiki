@@ -22,7 +22,7 @@
 - **Om Grep**
   - [[KL06, LK06 og LK20 – hva er greia|KL06,-LK06-og-LK20-–-hva-er-greia]]
   - [[Versjoneringspolicy]]
-  - [[Hva er nytt med v201906]]
+  - [[Hva er nytt i Grep]]
   - [[Om forrige versjon (v201802)]]
   - [[Videreutvikling]]
 - **Kontakt**

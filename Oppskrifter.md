@@ -10,8 +10,9 @@ Du trenger en API-nøkkel, se [[API-nøkler]]. Eksemplene bruker `$GREP_API_KEY`
 4. [Se hva et kompetansemål henger sammen med](#4-se-hva-et-kompetansemål-henger-sammen-med)
 5. [Hent bare ett språk med `?lang=`](#5-hent-bare-ett-språk-med-lang)
 6. [Samme traversering i Python](#6-samme-traversering-i-python)
-7. [Finn riktig listeadresse](#finn-riktig-listeadresse)
-8. [Fallgruver](#fallgruver)
+7. [Følg med på endringer i dataene](#7-følg-med-på-endringer-i-dataene)
+8. [Finn riktig listeadresse](#finn-riktig-listeadresse)
+9. [Fallgruver](#fallgruver)
 
 ---
 
@@ -249,6 +250,44 @@ KV1107 - Kompetansemål og vurdering 2. trinn
    KM14151 - låne og lese bøker fra biblioteket
    KM14141 - uttrykke tekstopplevelser gjennom lek, sang, tegning, skriving og andr
 ```
+
+---
+
+## 7. Følg med på endringer i dataene
+APIet har en endringsfeed som viser de siste endringene i Grep. Den er nyttig hvis du holder en egen kopi av dataene oppdatert, eller bare vil se hva som er nytt, uten å hente alt på nytt.
+```
+curl -H "x-api-key: $GREP_API_KEY" "https://data.udir.no/kl06/v201906/endringer?type=fagkode&antall=1"
+```
+Svaret er en liste (forkortet):
+```json
+[
+  {
+    "endrings-id": "e4d0af5e-e1ca-4b2d-ae6b-0b9ab81cff72",
+    "kode": "FLF3001",
+    "kommentar": "Fagkode til forsøksfag.",
+    "uri": "http://psi.udir.no/kl06/FLF3001",
+    "tidspunkt": "2026-11-26T14:13:11.8441676",
+    "url-data": "https://data.udir.no/kl06/v201906/fagkoder/FLF3001",
+    "tittel": [ { "spraak": "default", "verdi": "FLF3001 - Forskningslære med fordypningsoppgave  : Fagkode til forsøksfag." } ],
+    "visningstittel": "Forskningslære med fordypningsoppgave ",
+    "grep-type": "http://psi.udir.no/ontologi/kl06/fagkode",
+    "status": "https://data.udir.no/kl06/v201906/status/status_publisert"
+  }
+]
+```
+`tidspunkt` er når endringen ble registrert, og `kommentar` er en kort kommentar til den. Følg `url-data` for å hente selve objektet.
+
+| Parameter | Betyr |
+|---|---|
+| `antall` | Hvor mange endringer du vil ha. Uten `antall` får du 100. |
+| `type` | Begrenser til én type. Bruk typen slik den står i `grep-type` (den du bruker i SPARQL): enten siste del (`fagkode`, `laereplan_lk20`) eller hele URIen (`http://psi.udir.no/ontologi/kl06/fagkode`). |
+
+Pass på at `type` ikke er den samme som listenavnet i URL-en. `type=fagkode` gir treff, mens `type=fagkoder` (flertall) og `type=FAGKODE` (store bokstaver) gir en tom liste, uten feilmelding. En tom liste kan altså bety feil typenavn, og ikke bare at ingenting er endret.
+
+Du kan også se endringene i nettleseren, med de samme parameterne:
+[https://data.udir.no/kl06/v201906/endringer.html?type=fagkode&antall=50](https://data.udir.no/kl06/v201906/endringer.html?type=fagkode&antall=50)
+
+Skal du ha en full kopi av dataene, er [[Dump]] et bedre valg. Varsler om større endringer i APIet sendes også i Slack-kanalen `#varslinger`, se [[Ta kontakt med oss]]. En oversikt over nye funksjoner finner du i [[Hva er nytt i Grep]].
 
 ---
 
