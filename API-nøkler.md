@@ -15,7 +15,7 @@ Alle brukere, av REST-APIet, må registrere seg og generere en nøkkel via vår 
 1. [Logg inn eller registrer en ny bruker i portalen](https://grep-apikeys.udir.no/).
 2. Velg produktet "Ubegrenset tilgang" (Vi kommer bare til å ha ett "produkt").
 3. Opprett et abonnement ("Subscription"), og skriv gjerne firmanavn/navn på poduktet ditt e.l.<br>
-Tips til navn: "Grep" er et dårlig navn, "Lånekassen prod" er et bra navn. Husk at meningen er at v lett kan gjenkjenne dere for å finne ut hvem vi skal ta kontak med om vi trenger det.
+Tips til navn: "Grep" er et dårlig navn, "Lånekassen prod" er et bra navn. Husk at meningen er at vi lett kan gjenkjenne dere for å finne ut hvem vi skal ta kontak med om vi trenger det.
 4. Du vil få tildelt en **Primary Key** og en **Secondary Key** (begge kan brukes) etter en manuell godkjenning hos oss.
 
 ## Implementering
