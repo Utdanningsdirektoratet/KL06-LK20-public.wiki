@@ -1,6 +1,6 @@
 # Cheat sheet for Swagger-løsningen vår
 
-> Denne artikkelen er under arbeid. Foreslå gjerne endringer og forbedringer
+> Foreslå gjerne endringer og forbedringer
 
 Enkelte av GET-forespørslene i Greps Swagger-løsning er ikke like intuitive når det kommer til hvilke verdier kan legges inn i feltene {type}, {kode}, {format} osv. Derfor har vi nedenfor listet opp alle typer GET-forespørsler med et hint om hva som er forventet verdi for de enkelte. 
 
