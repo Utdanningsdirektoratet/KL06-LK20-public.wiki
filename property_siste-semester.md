@@ -3,10 +3,12 @@
 # "siste-semester"
 
 ### Definisjon, "siste-semester" | Definition, "determination-text"
--  @nob: "siste-semester": _Egenskap som brukes av flere grep-typer for å angi siste mulige semester elementet gjelder for_
-- @eng: "determination-text": _Property used by several grep-types to enter the last possible "semester" the element applies_
+-  @nob: "siste-semester": _siste mulige semester et element gjelder for_
+- @eng: "determination-text": _last possible semester that an element applies to_
 
 
+
+**Merknad:** Brukes av flere typer.
 ##### Egenskap for:
 - utdanningsprogram
 - programomraade

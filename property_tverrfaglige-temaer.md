@@ -6,8 +6,8 @@ På denne siden har vi slått sammen egenskapene "tverrfaglige-temaer-i-faget" (
 Når du leser en læreplan som dokument, er tverrfaglige temaer en del av kapittelet "Om faget". Vi kan si at dette kapittlet er læreplanens materialisering av "Overordnet del", som er ett av grunnlagsdokumentene for <a href="https://www.udir.no/laring-og-trivsel/lareplanverket/">Læreplanverket</a> (Kunnskapsløftet).
 
 ### Definisjon, "tverrfaglige-temaer" | Definition, "cross-curriculum-priorities"
--  @nob: "tverrfaglige-temaer": _Egenskap for laereplan_lk20 for å angi og beskrive hvilke(n) tverrfaglige tema(er) som er mest aktuelle for læreplanen_
-- @eng: "cross-curriculum-priorities": _Attribute for laereplan_lk20 to indicate and describe which cross-curriculum-priorities are most relevant for the curriculum_
+-  @nob: "tverrfaglige-temaer": _tverrfaglige temaer en læreplan (LK20) inneholder_
+- @eng: "cross-curriculum-priorities": _interdisciplinary topics that a curriculum (LK20) contains_
 
 Den engelske "labelen" har vi lånt fra termen for <a href="https://www.australiancurriculum.edu.au/f-10-curriculum/cross-curriculum-priorities/">det konseptet som ligner mest på tverrfaglige temaer i de australske læreplanene, "cross curriculum priorities"</a>. De tre tverrfaglige temaene i Kunnskapsløftet er ikke den totale megnden temaer man kan jobbe tverrfaglig med, men tre prioriterte temaer.
 
@@ -119,4 +119,4 @@ GROUP BY ?s ?tittel
 ORDER BY ?antTt
 ```
 -->
-Ukjent med SPARQL? <a href="https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#graphdb-workbench-for-mennesker">Ta en kjapp titt her om hvordan du kjører spørringer</a>
+Ukjent med SPARQL? <a href="https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#workbench-for-mennesker">Ta en kjapp titt her om hvordan du kjører spørringer</a>

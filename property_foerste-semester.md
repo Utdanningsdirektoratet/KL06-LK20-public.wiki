@@ -3,10 +3,12 @@
 # "foerste-semester"
 
 ### Definisjon, "foerste-semester" | Definition, "first-semester"
--  @nob: "foerste-semester": _Egenskap som brukes av flere grep-typer for å angi første mulige semester elementet gjelder for_
-- @eng: "determination-text": _Property used by several grep-types to enter the first possible "semester" the element applies_
+-  @nob: "foerste-semester": _første mulige semester et element gjelder for_
+- @eng: "determination-text": _first possible semester that an element applies to_
 
 
+
+**Merknad:** Brukes av flere typer.
 ##### Egenskap for:
 - utdanningsprogram
 - programomraade

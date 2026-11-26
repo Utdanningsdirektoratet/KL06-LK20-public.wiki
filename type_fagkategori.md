@@ -6,7 +6,9 @@
 <a name="fagkategori"></a>
 # 1. fagkategori
 ###### Beskrivelse 
-Overordnet gruppering av opplæringsfag i faglige innholdskategorier for statistisk bruk.
+faglig innholdskategori for statistisk bruk, som grupperer fagområder
+
+**Merknad:** Eksempel: Estetiske fag. Fagområdene ligger under fagkategoriene (se egenskapen «fagkategori»).
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/fagkategorier">json-array</a>.
 
@@ -24,12 +26,10 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/f
     <td>Globalt unik identifikator for fagkategorien</td>
     <td>1</td>
 </tr>
-</tr>
 <tr><td>kode</td>
     <td>String</td>
     <td>Lokalt unik identifikator for fagkategorien</td>
     <td>1</td>
-</tr>
 </tr>
 <tr><td>url-data</td>
     <td>URI</td>
@@ -46,18 +46,15 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/f
     <td>Fagkategoriens tittel</td>
     <td>1..*</td>
 </tr>
-</tr>
 <tr><td>grep-type</td>
     <td>URI</td>
     <td>Angir typen til "fagkategori"</td>
     <td>1</td>
 </tr>
-</tr>
 <tr><td>status</td>
     <td>URI</td>
     <td>Angir om fagkategorien er "publisert" (er gjeldende/gyldig) eller "utgått"</td>
     <td>1</td>
-</tr>
 </tr>
 <tr><td>sist-endret</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>

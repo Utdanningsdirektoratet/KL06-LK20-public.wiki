@@ -1,12 +1,15 @@
 > Denne siden er en del av [[Ordliste]]
+> Overbegrep (Greps forslag, ikke implementert teknisk): [[udir:Kompetansemaal|udir_Kompetansemaal]]
 ## Definisjon | Definition (LK06-variant)
--  @nob: "kompetansemaal": _Kompetanse en elev skal ha oppnådd etter endt opplæring på et gitt nivå/trinn (etter Kunnskapsløftet LK06)_
-- @eng: "competance_aim": _Competende a student shall have attained after completing training at a given level/step (by model of the Knowledge Promotion Reform LK06)_
+-  @nob: "kompetansemaal": _digital representasjon i Grep av et kompetansemål i en læreplan etter Kunnskapsløftet (LK06)_
+- @eng: "competence_aim": _digital representation in Grep of a competence aim in a curriculum according to the Knowledge Promotion (LK06)_
 
 ## Definisjon | Definition (LK20-variant)
--  @nob: "kompetansemaal_lk20": _Kompetanse en elev skal ha oppnådd etter endt opplæring på et gitt nivå/trinn (etter Kunnskapsløftet LK20)_
-- @eng: "competance_aim_lk20": _Competende a student shall have attained after completing training at a given level/step (by model of the Knowledge Promotion Reform LK20)_
+-  @nob: "kompetansemaal_lk20": _digital representasjon i Grep av et kompetansemål i en læreplan etter Kunnskapsløftet (LK20)_
+- @eng: "competence_aim_lk20": _digital representation in Grep of a competence aim in a curriculum according to the Knowledge Promotion (LK20)_
 
+
+**Merknad:** Begge klassene er tekniske utgaver i Grep av overbegrepet [[udir:Kompetansemaal|udir_Kompetansemaal]] (Greps forslag).
 ## Koder for kompetansemål
 - Mønster for LK06: K[løpenummer], f.eks. K1
 - Mønster for LK20: KM[løpenummer], f.eks. KM1
@@ -28,10 +31,10 @@ Merk at du kan bruke verdiene til både "url-data" og "uri" som globalt unike id
 
 #### Moddellendring fra LK06 til LK20
 **Forenklet modell for LK06-planer:**<br>
-![Modell LK06](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/laereplangraf_lk06.png)<br>
+![Modell LK06](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/laereplangraf_lk06.png)<br>
 
 Forenklet modell for LK20-planer:<br>
-![Modell LK20](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/laereplangraf_lk20.png)<br>
+![Modell LK20](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/laereplangraf_lk20.png)<br>
 
 ### Artikler som omtaler kompetansemål:
 - [[Videreutvikling]]

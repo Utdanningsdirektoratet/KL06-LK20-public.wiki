@@ -3,8 +3,8 @@
 # "for-aarstrinn"
 
 ### Definisjon, "for-aarstrinn" | Definition, "for-year-level"
--  @nob: "for-aarstrinn": _Egenskap for opplæringsfag for å angi hvilket årstrinn det gjelder for_
-- @eng: "for-year-level": _Property for "opplæringsfag" (teaching subject) to specify which teaching level it applies_
+-  @nob: "for-aarstrinn": _årstrinn et opplæringsfag gjelder for_
+- @eng: "for-year-level": _year level that a teaching subject applies to_
 
 ##### Se også
 [[etter-aarstrinn|property_etter-aarstrinn]] (som er en egenskap for [[kometansemaalsett|type_kompetansemaalsett]] og [[kometansemaalsett_lk20|type_kompetansemaalsett_lk20]])
@@ -58,7 +58,7 @@ Array av objekter av typen [[aarstrinn|type_aarstrinn]]
 ##### Litt research: (kjør i beta)
 ```sparql
 PREFIX u: <http://psi.udir.no/ontologi/kl06/>
-PREFIX st: <https://beta-grep4-rest.azurewebsites.net/kl06/v201906/status/status_>
+PREFIX st: <https://data.udir.no/kl06/v201906/status/status_>
 PREFIX d: <http://psi.udir.no/kl06/>
 select distinct ?s ?ofTittel (COUNT(DISTINCT ?o ) AS ?ant)  where { 
  ?s a u:opplaeringsfag ;

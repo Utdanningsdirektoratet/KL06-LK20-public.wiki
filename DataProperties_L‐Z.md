@@ -3,8 +3,8 @@
 ### [[landsdekkende-linje|http://psi.udir.no/ontologi/kl06/landsdekkende-linje]]
 * **@no:** landsdekkende linje
 * **@en:** nationwide programme
-* **Defininsjon@no:**<br>Om programområdet representerer en landsdekkende linje/tilbud, finansiert av fylket
-* **Definition@en:**<br>If the program area represents a nationwide programme/offer, financed by the county authorities
+* **Defininsjon@no:**<br>angivelse av om et programområde representerer en landsdekkende linje eller et tilbud finansiert av fylket
+* **Definition@en:**<br>indication of whether a programme area represents a nationwide line or offering funded by the county
 * **Domain:** [[programomraade|type_programomraade]]
 * **Range:** xsd:boolean
 * **Se også:** https://www.vilbli.no/nb/nb/no/landslinjer-og-landsdekkende-tilbud/a/034930
@@ -13,8 +13,8 @@
 ### [[landslinje|http://psi.udir.no/ontologi/kl06/landslinje]]
 * **@no:** landslinje
 * **@en:** national course
-* **Defininsjon@no:**<br>Om programområdet representerer et statsfinansiert utdanningstilbud for søkere fra hele landet
-* **Definition@en:**<br>If the programme-area represents a state-financed educational offer for applicants from all over the country
+* **Defininsjon@no:**<br>angivelse av om et programområde representerer et statsfinansiert utdanningstilbud for søkere fra hele landet
+* **Definition@en:**<br>indication of whether a programme area represents a state-funded education offering for applicants from the whole country
 * **Domain:** [[programomraade|type_programomraade]]
 * **Range:** xsd:boolean
 * **Se også:** https://www.vilbli.no/nb/nb/no/landslinjer-og-landsdekkende-tilbud/a/034930
@@ -23,88 +23,94 @@
 ### [[merknad-bruksomraade|http://psi.udir.no/ontologi/kl06/merknad-bruksomraade]]
 * **@no:** merknad bruksomraade
 * **@en:** note usage
-* **Defininsjon@no:**<br>Egenskap for fagmerknad (se merknad) for å beskrive når den skal benyttes
-* **Definition@en:**<br>Property for subject note (see "merknad" (note)) which describes when to apply the note on documentation
+* **Defininsjon@no:**<br>beskrivelse av når en fagmerknad skal brukes
+* **Definition@en:**<br>description of when a subject note is to be used
 * **Domain:** [[merknad|type_merknad]]
-* **Range:** rdf:langString
+* **Range:** xsd:string
 
 ### [[numerisk-verdi|http://psi.udir.no/ontologi/kl06/numerisk-verdi]]
 * **@no:** numerisk verdi
 * **@en:** numerical value
-* **Defininsjon@no:**<br>Denne egenskapen er foreløpig ikke i bruk (elle forekomster er satt til "0")
-* **Definition@en:**<br>This property is currently not in use (all occurrences are set to "0")
+* **Defininsjon@no:**<br>tall som angir et årstrinns plass i en rekkefølge etter nivå
+* **Definition@en:**<br>number that indicates the position of a year level in an order by level
+* **Merknad@no:**<br>Skiller seg fra rekkefoelge, som gjelder rekkefølgen ved opplisting av årstrinn. Eksempel: aarstrinn1 = 1, aarstrinn10 = 10, vg1 = 11, vg2 = 12, vg3 = 13. Flere årstrinn kan ha samme verdi.
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** xsd:integer
 
 ### [[omfang-til-naa|http://psi.udir.no/ontologi/kl06/omfang-til-naa]]
 * **@no:** omfang til nå
 * **@en:** extent so far
-* **Defininsjon@no:**<br>Egenskap for fagkode for å angi hvor mange timer (60 min.-enheter) som eleven hittil har oppnådd ved avbrutt flerårig fag.
-* **Definition@en:**<br>Attribute for "fagkode" (subject code) to specify how many hours (units of 60 minutes) which the student has so far obtained by interrupted multiannual subjects
+* **Defininsjon@no:**<br>antall timer (60 min.-enheter) en elev hittil har oppnådd ved et avbrutt flerårig fag
+* **Definition@en:**<br>number of hours (60-minute units) that a pupil has so far achieved in an interrupted multi-year subject
+* **Merknad@no:**<br>Egenskapen er ikke lenger i bruk, men finnes for noen tidligere fagkoder.
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** xsd:integer
 
 ### [[omfang-totalt|http://psi.udir.no/ontologi/kl06/omfang-totalt]]
 * **@no:** omfang totalt
 * **@en:** extent total
-* **Defininsjon@no:**<br>Egenskap for fagkode for å angi hvor mange årstimer (60 min.-enheter) den er tildelt for et helt undervisningsår
-* **Definition@en:**<br>Attribute for "fagkode" (subject code) to specify how many hours (units of 60 minutes) it is allocated for an entire school year
+* **Defininsjon@no:**<br>antall årstimer (60 min.-enheter) som er tildelt en fagkode for et helt undervisningsår
+* **Definition@en:**<br>number of annual hours (60-minute units) allocated to a subject code for a whole school year
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** xsd:integer
 
-### [[omfang-vitnemål|http://psi.udir.no/ontologi/kl06/omfang-vitnemål]]
+### [[omfang-vitnemaal|http://psi.udir.no/ontologi/kl06/omfang-vitnemaal]]
 * **@no:** omfang vitnemål
 * **@en:** extent diploma
-* **Defininsjon@no:**<br>Egenskap for fagkode for å angi hvor mange timer (60 min.-enheter) som skal benyttes på dokumentasjon, og tilsvarer timer for ett år for ettårige fag, og akkumulert for flerårige fag
-* **Definition@en:**<br>Attribute for "fagkode" (subject code) to specify how many hours (units of 60 minutes) which is applied to the documentation, and corresponds to one-year hours for one-year subjects, and accumulated for multi-year subjects
+* **Defininsjon@no:**<br>antall timer (60 min.-enheter) som skal føres på vitnemålet for en fagkode
+* **Definition@en:**<br>number of hours (60-minute units) that are to be entered on the diploma for a subject code
+* **Merknad@no:**<br>Tilsvarer timer for ett år for ettårige fag, og akkumulert for flerårige fag.
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** xsd:integer
 
 ### [[opplaeringstid|http://psi.udir.no/ontologi/kl06/opplaeringstid]]
 * **@no:** opplæringstid
 * **@en:** training period
-* **Defininsjon@no:**<br>Egenskap for programområde for å angi hvor mange år av læretiden lærlingen er under opplæring, evt. hvor mange år en opplæring i skole er for en elev
-* **Definition@en:**<br>Attribute for "programomraade" (programme area) to specify how many years of apprenticeship the apprentice is being trained, or how many years an education in school is for a pupil
+* **Defininsjon@no:**<br>antall år av læretiden lærlingen er under opplæring, eller antall år en opplæring i skole varer for en elev, i et programområde
+* **Definition@en:**<br>number of years of the apprenticeship that the apprentice is in training, or number of years that training in school lasts for a pupil, in a programme area
 * **Domain:** [[programomraade|type_programomraade]]
 * **Range:** xsd:float
 
 ### [[rekkefoelge|http://psi.udir.no/ontologi/kl06/rekkefoelge]]
 * **@no:** rekkefølge
 * **@en:** order
-* **Defininsjon@no:**<br>Egenskap for flere typer objekter for å angi hvilken rekkefølge det opprer i, sammen med andre av samme type objekt
-* **Definition@en:**<br>Property for multiple types of objects to specify the order it appears, along with others of the same type of object
+* **Defininsjon@no:**<br>plass i rekkefølgen når et element listes sammen med andre av samme type
+* **Definition@en:**<br>position in the order when an element is listed together with others of the same type
+* **Merknad@no:**<br>Brukes av flere typer objekter.
 * **Domain:** [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[spraaknivaa|type_spraaknivaa]], [[verb_lk20|type_verb_lk20]], [[opplaeringsnivaa|type_opplaeringsnivaa]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[spraak|type_spraak]], [[ordforklaring_lk20|type_ordforklaring_lk20]], [[semester|type_semester]], [[fagtype|type_fagtype]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[aarstrinn|type_aarstrinn]] 
 * **Range:** xsd:integer
 
 ### [[sist-endret|http://psi.udir.no/ontologi/kl06/sist-endret]]
 * **@no:** sist endret
 * **@en:** last modified
-* **Defininsjon@no:**<br>Egenskap for flere typer elementer for å angi når det sist er endret (angitt i norsk tid)
-* **Definition@en:**<br>Property for multiple types of element to specify when it was last modified (Norway time)
+* **Defininsjon@no:**<br>tidspunktet et element sist ble endret
+* **Definition@en:**<br>time at which an element was last changed
+* **Merknad@no:**<br>Brukes av flere typer elementer. Tidspunktet er angitt i norsk tid.
 * **Domain:** [[verb_lk20|type_verb_lk20]], [[tidligere_navn|type_tidligere_navn]], [[fagkode|type_fagkode]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[fagomraade|type_fagomraade]], [[fagkategori|type_fagkategori]], [[kompetansemaal|type_kompetansemaal]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[utdanningsprogram|type_utdanningsprogram]], [[programomraade|type_programomraade]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[ordforklaring_lk20|type_ordforklaring_lk20]], [[opplaeringsfag|type_opplaeringsfag]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[merkelapp|type_merkelapp]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[laereplan|type_laereplan]], [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** xsd:dateTime
 
 ### [[siste-eksamen|http://psi.udir.no/ontologi/kl06/siste-eksamen]]
 * **@no:** siste eksamen
 * **@en:** last examination
-* **Defininsjon@no:**<br>Egenskap for læreplan for å angi siste mulige dato det kan tas eksamen
-* **Definition@en:**<br>Attribute for "laereplan" (curriculum) to enter the latest possible date that can be taken exam
+* **Defininsjon@no:**<br>siste mulige dato det kan tas eksamen i en læreplan
+* **Definition@en:**<br>last possible date on which an examination can be taken in a curriculum
 * **Domain:** [[laereplan|type_laereplan]], [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** xsd:dateTime
 
 ### [[soekehjelp-navn-motsatt-maalform|http://psi.udir.no/ontologi/kl06/soekehjelp-navn-motsatt-maalform]]
 * **@no:** søkehjelp, navn på motsatt målform
 * **@en:** search-aid, name in opposite language-variant
-* **Defininsjon@no:**<br>Egenskap for læreplan for å angi læreplanens tittel på motsatt målform enn den som er fastsatt - dette for å gjøre den lettere tilgjengelig for søk
-* **Definition@en:**<br>Attribute for "laereplan" (curriculum) to specify the curriculum title on the opposite language variant (@nob or @nno) than the one established - this to make it more accessible to search
+* **Defininsjon@no:**<br>tittel på en læreplan på motsatt målform av den som er fastsatt
+* **Definition@en:**<br>title of a curriculum in the opposite written standard to the one adopted
+* **Merknad@no:**<br>Gjør læreplanen lettere å finne ved søk.
 * **Domain:** [[laereplan|type_laereplan]]
 * **Range:** rdf:langString
 
 ### [[standpunktvurdering|http://psi.udir.no/ontologi/kl06/standpunktvurdering]]
 * **@no:** standpunktvurdering
 * **@en:** overall achievement-grades
-* **Defininsjon@no:**<br>Egenskap for fagkode for å angi om det gis standpunktvurdering
-* **Definition@en:**<br>Attribute for "fagkode" (subject code) to specify whether pupil or the apprentice will be given overall achievement grades
+* **Defininsjon@no:**<br>underkapittel om standpunktvurdering i et kompetansemålsett (LK20)
+* **Definition@en:**<br>sub-chapter on overall achievement assessment in a set of competence aims (LK20)
 * **Domain:** [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]]
 * **Range:** xsd:langString
 
@@ -113,80 +119,85 @@
 ### [[struktur|http://psi.udir.no/ontologi/kl06/struktur]]
 * **@no:** struktur-kapittel
 * **@en:** structure-chapter
-* **Defininsjon@no:**<br>Fritekstfelt for læreplan for strukturkapittelet i læreplanen (i de tilfellene læreplanen er for et programfag)
-* **Definition@en:**<br>Freetext field for "laereplan" (curriculum) to hold the "struktur" (structure) chapter of the curriculum
+* **Defininsjon@no:**<br>strukturkapittel i en læreplan for et programfag
+* **Definition@en:**<br>structure chapter in a curriculum for a programme subject
 * **Domain:** [[laereplan|type_laereplan]]
 * **Range:** rdf:langString
 
 ### [[tilleggsopplysninger|http://psi.udir.no/ontologi/kl06/tilleggsopplysninger]]
 * **@no:** tilleggsopplysninger
 * **@en:** comments and annotations
-* **Defininsjon@no:**<br>Egenskap for flere elementer for å angi administrativ tilleggsinformasjon
-* **Definition@en:**<br>Attribute for sveral elements to set administrative additional information
+* **Defininsjon@no:**<br>administrativ tilleggsinformasjon om et element
+* **Definition@en:**<br>additional administrative information about an element
+* **Merknad@no:**<br>Brukes av flere typer elementer.
 * **Domain:** [[opplaeringsfag|type_opplaeringsfag]], [[laereplan|type_laereplan]], [[laereplan_lk20|type_laereplan_lk20]], [[utdanningsprogram|type_utdanningsprogram]], [[programomraade|type_programomraade]], [[fagkode|type_fagkode]]
 * **Range:** rdf:langString
 
 ### [[timetall|http://psi.udir.no/ontologi/kl06/timetall]]
 * **@no:** timetall-kapittel
 * **@en:** teaching-hours-chapter
-* **Defininsjon@no:**<br>Fritekstfelt(HTML) for læreplan (LK06) for å lagre timetallskapittelet i læreplanen
-* **Definition@en:**<br>Freetext field for "laereplan" (curriculum, LK06) to hold the chapter on number of teaching hours in the curriculum
+* **Defininsjon@no:**<br>timetallskapittel i en læreplan (LK06)
+* **Definition@en:**<br>hours chapter in a curriculum (LK06)
+* **Merknad@no:**<br>Verdien er HTML.
 * **Domain:** [[laereplan|type_laereplan]]
 * **Range:** rdf:langString
 
 ### [[tittel|http://psi.udir.no/ontologi/kl06/tittel]]
 * **@no:** tittel
 * **@en:** 
-* **Defininsjon@no:**<br>Egenskap for flere typer elementer for å gi det en benevnelse eller et navn/etikett
-* **Definition@en:**<br>Attribute for several types of elements to give it a term or a name/label
+* **Defininsjon@no:**<br>benevnelse, navn eller etikett for et element
+* **Definition@en:**<br>designation, name or label for an element
+* **Merknad@no:**<br>Brukes av flere typer elementer.
 * **Domain:** [[kompetansemaalsett|type_kompetansemaalsett]], [[programomraade|type_programomraade]], [[laereplan|type_laereplan]], [[fagkategori|type_fagkategori]], [[fagtype|type_fagtype]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kompetansemaal|type_kompetansemaal]], [[karakter|type_karakter]], [[spraaknivaa|type_spraaknivaa]], [[opplaeringsfag|type_opplaeringsfag]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[merkelapp|type_merkelapp]], [[aarstrinn|type_aarstrinn]], [[tdiligere_navn|type_tidligere_navn]], [[hovedomraade|type_hovedomraade]], [[verb_lk20|type_verb_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[ordforklaring_lk20|type_ordforklaring_lk20]], [[fagomraade|type_fagomraade]], [[merknad|type_merknad]], [[spraak|type_spraak]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[utdanningsprogram|type_utdanningsprogram]], [[semester|type_semester]], [[laereplan_lk20|type_laereplan_lk20]], [[status|type_status]], [[fagkode|type_fagkode]], [[programfag|type_programfag]]
 * **Range:** rdf:langString
 
 ### [[underveisvurdering|http://psi.udir.no/ontologi/kl06/underveisvurdering]]
 * **@no:** underveisvurdering
 * **@en:** formative assessment
-* **Defininsjon@no:**<br>Egenskap for kompetansemålsett (LK20) for å holde på underkapittelet om underveisvurdering
-* **Definition@en:**<br>Property for competence aim set (LK20) to hold the sub-chapter on mid-term assessment
+* **Defininsjon@no:**<br>underkapittel om underveisvurdering i et kompetansemålsett (LK20)
+* **Definition@en:**<br>sub-chapter on periodic assessment in a set of competence aims (LK20)
 * **Domain:** [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]]
 * **Range:** rdf:langString
 
 ### [[uri|http://psi.udir.no/ontologi/kl06/uri]]
 * **@no:** URI
 * **@en:** URI
-* **Defininsjon@no:**<br>Egenskap for alle typer elementer for å angi en unik URL-basert identifikator
-* **Definition@en:**<br>Attribute for all types of elements to provide a unique identifier
+* **Defininsjon@no:**<br>unik URL-basert identifikator for et element
+* **Definition@en:**<br>unique URL-based identifier for an element
+* **Merknad@no:**<br>Brukes av alle typer elementer.
 * **Domain:** [[ALLE TYPER|liste-over-alle-typene-i-Grep]]
 * **Range:** xsd:anyURI
 
 ### [[url-data|http://psi.udir.no/ontologi/kl06/url-data]]
 * **@no:** url-data
 * **@en:** url-data
-* **Defininsjon@no:**<br>Egenskap for alle typer elementer for å angi en unik, URL-basert lenke til detaljert informasjon om elementet
-* **Definition@en:**<br>Attribute for all types of elements to set a unique URL based link for detailed information about the element
+* **Defininsjon@no:**<br>unik URL-basert lenke til detaljert informasjon om et element
+* **Definition@en:**<br>unique URL-based link to detailed information about an element
+* **Merknad@no:**<br>Brukes av flere typer elementer.
 * **Domain:** [[ALLE TYPER|liste-over-alle-typene-i-Grep]]
 * **Range:** xsd:anyURI
 
 ### [[verdier-og-prinsipper|http://psi.udir.no/ontologi/kl06/verdier-og-prinsipper]]
 * **@no:** verdier og prinsipper
 * **@en:** values and principles
-* **Defininsjon@no:**<br>Egenskap for læreplan (LK20) for å holde på avsnittet om verdier og prinsipper i kapittelet "Fagets relevans og sentrale verdier"
-* **Definition@en:**<br>Property for curriculum (LK20) to hold the section on central values ​​and principles in the chapter "Relevance and central values"
+* **Defininsjon@no:**<br>avsnitt om verdier og prinsipper i kapittelet «Fagets relevans og sentrale verdier» i en læreplan (LK20)
+* **Definition@en:**<br>section on values and principles in the chapter "Fagets relevans og sentrale verdier" in a curriculum (LK20)
 * **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** rdf:langString
 
 ### [[verdiskapingstid|http://psi.udir.no/ontologi/kl06/verdiskapingstid]]
 * **@no:** verdiskapingstid
 * **@en:** productive-work-period
-* **Defininsjon@no:**<br>Egenskap for programområde for å angi hvor mange år av læretiden lærlingen skaper produkter eller tjenester som bedriften kan selge eller tilby sine kunder eller brukere
-* **Definition@en:**<br>Attribute for "programomraade" (programme area) to specify how many years of the apprenticeship apprentice creates products or services the company/enterprise may sell or offer their customers or users
+* **Defininsjon@no:**<br>antall år av læretiden lærlingen skaper produkter eller tjenester som bedriften kan selge eller tilby sine kunder eller brukere, i et programområde
+* **Definition@en:**<br>number of years of the apprenticeship in which the apprentice creates products or services that the company can sell or offer to its customers or users, in a programme area
 * **Domain:** [[programomraade|type_programomraade]]
 * **Range:** xsd:decimal
 
 ### [[vurdering|http://psi.udir.no/ontologi/kl06/vurdering]]
 * **@no:** vurdering
 * **@en:** assesment-chapter
-* **Defininsjon@no:**<br>Egenskap for læreplan (LK06) for å holde på vurderingskapittelet i læreplanen
-* **Definition@en:**<br>Property for curriculum (LK06) to hold the assessment-chapter
+* **Defininsjon@no:**<br>vurderingskapittel i en læreplan (LK06)
+* **Definition@en:**<br>assessment chapter in a curriculum (LK06)
 * **Domain:** [[laereplan|type_laereplan]]
 * **Range:** rdf:langString
 
@@ -214,8 +225,8 @@ Denne egenskapen gjelder json. For json-ld/RDF-SPARQL, se [vurderingsordning-hal
 Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO](#vurderingsordninghalvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO)
 * **@no:** vurderingsordning - halvaarsvurdering 2, benyttes ved inntak til høyere trinn, VIGO, for elever
 * **@en:** examination-and-assesment - half year-assessment 2, used for admission to higher level in upper scondary school, VIGO, for pupils/students
-* **Defininsjon@no:**<br>Egenskap for vurderingsordning uten standpunktvurdering for å angi om halvårsvurdering benyttes ved inntak til høyere trinn i videregående skole (http://vigo.no)
-* **Definition@en:**<br>Property for "fagkode" (subject code) without "standpunktvurdering" (overall-achievement-grades) to indicate whether half-year assessment is used for admission to higher level in upper secondary school (http://vigo.no), for pupils/studens
+* **Defininsjon@no:**<br>angivelse av om halvårsvurdering benyttes ved inntak til høyere trinn i videregående skole (vigo.no) for elever, i en vurderingsordning uten standpunktvurdering
+* **Definition@en:**<br>indication of whether mid-year assessment is used for admission to a higher level in upper secondary school (vigo.no) for pupils, in an examination and assessment scheme without overall achievement assessment
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** xsd:boolean
 
@@ -223,8 +234,8 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/hal
 Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO](#vurderingsordninghalvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO)
 * **@no:** vurderingsordning - halvaarsvurdering 2, benyttes ved inntak til høyere trinn, VIGO, for privatister
 * **@en:** examination-and-assesment - half year-assessment 2, used for admission to higher level in upper scondary school, VIGO, for pupils/students
-* **Defininsjon@no:**<br>Egenskap for vurderingsordning uten standpunktvurdering for å angi om halvårsvurdering benyttes ved inntak til høyere trinn i videregående skole (http://vigo.no), for elever
-* **Definition@en:**<br>Property for "fagkode" (subject code) without "standpunktvurdering" (overall-achievement-grades) to indicate whether half-year assessment is used for admission to higher level in upper secondary school (http://vigo.no), for for external candidates
+* **Defininsjon@no:**<br>angivelse av om halvårsvurdering benyttes ved inntak til høyere trinn i videregående skole (vigo.no) for privatister, i en vurderingsordning uten standpunktvurdering
+* **Definition@en:**<br>indication of whether mid-year assessment is used for admission to a higher level in upper secondary school (vigo.no) for external candidates, in an examination and assessment scheme without overall achievement assessment
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** xsd:boolean
 
@@ -234,8 +245,8 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/hal
 Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [hoeyeste-nivaa](DataProperties_A‐K#hoeyeste-nivaa)
 * **@no:** vurderingsordning, høeyeste nivå, elev
 * **@en:** examination and assessments, highest level, pupil
-* **Defininsjon@no:**<br>Boolsk egenskap for fagkode for å angi om vurderingsordningen er høyeste nivå for eleven
-* **Definition@en:**<br>Boolean property for subject code to indicate if the examination and assessments is the highest level for the pupil
+* **Defininsjon@no:**<br>angivelse av om vurderingsordningen i en fagkode er høyeste nivå for eleven
+* **Definition@en:**<br>indication of whether the examination and assessment scheme in a subject code is the highest level for the pupil
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** xsd:boolean
 
@@ -243,8 +254,8 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [hoeyeste-nivaa](DataP
 Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [hoeyeste-nivaa](DataProperties_A‐K#hoeyeste-nivaa)
 * **@no:** vurderingsordning, høeyeste nivå, privatist
 * **@en:** examination and assessments, highest level, external candidate
-* **Defininsjon@no:**<br>Boolsk egenskap for fagkode for å angi om vurderingsordningen er høyeste nivå for privatisten
-* **Definition@en:**<br>Boolean property for subject code to indicate if the examination and assessments is the highest level for the external candidate
+* **Defininsjon@no:**<br>angivelse av om vurderingsordningen i en fagkode er høyeste nivå for privatisten
+* **Definition@en:**<br>indication of whether the examination and assessment scheme in a subject code is the highest level for the external candidate
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** xsd:boolean
 
@@ -310,8 +321,8 @@ Denne egenskapen gjelder egenskapen standpunktvurdering i json-objektet vurderin
 Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/standpunktvurdering](#vurderingsordning/standpunktvurdering)
 * **@no:** vurderingsordning, standpunktvurdering elev
 * **@en:** overall achievement grade, pupil
-* **Defininsjon@no:**<br>Egenskap for fagkode for å angi om det gis standpunktvurdering for elever
-* **Definition@en:**<br>Attribute for "fagkode" (subject code) to specify whether pupil will be given overall achievement grades
+* **Defininsjon@no:**<br>angivelse av om det gis standpunktvurdering for elever i en fagkode
+* **Definition@en:**<br>indication of whether overall achievement assessment is given for pupils in a subject code
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** xsd:boolean
 
@@ -319,8 +330,8 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/sta
 Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/standpunktvurdering](#vurderingsordningstandpunktvurdering)
 * **@no:** vurderingsordning, standpunktvurdering privatist
 * **@en:** overall achievement grade, apprentices
-* **Defininsjon@no:**<br>Egenskap for fagkode for å angi om det gis standpunktvurdering for privatister
-* **Definition@en:**<br>Attribute for "fagkode" (subject code) to specify whether the apprentices will be given overall achievement grade
+* **Defininsjon@no:**<br>angivelse av om det gis standpunktvurdering for privatister i en fagkode
+* **Definition@en:**<br>indication of whether overall achievement assessment is given for external candidates in a subject code
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** xsd:boolean
 
@@ -337,8 +348,8 @@ Denne egenskapen gjelder egenskapen trekkordning i json-objektet vurderingsordni
 Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/trekkordning](#vurderingsordningtrekkordning)
 * **@no:** vurderingsordning - trekkordning, elev
 * **@en:** examination-and-assesment - draw-system, pupil
-* **Defininsjon@no:**<br>Egenskap for fagkode, for å angi om faget er trekkfag eller om det er obligatorisk eksamen for elever
-* **Definition@en:**<br>Property for "fagkode" (subject code) to determine whether the subject is "trekkfag" (subject which examination you were drawn out in) or whether it is "obligatorsik" (mandatory) exam for pupils
+* **Defininsjon@no:**<br>trekkordning som gjelder for elever i en fagkode
+* **Definition@en:**<br>draw arrangement that applies to pupils in a subject code
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** xsd:anyURI
 
@@ -346,8 +357,8 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/tre
 Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/trekkordning](#vurderingsordningtrekkordning)
 * **@no:** vurderingsordning - trekkordning, privatist
 * **@en:** examination-and-assesment - draw-system, external candidate
-* **Defininsjon@no:**<br>Egenskap for fagkode, for å angi om faget er trekkfag eller om det er obligatorisk eksamen for privatister
-* **Definition@en:**<br>Property for "fagkode" (subject code) to determine whether the subject is "trekkfag" (subject which examination you were drawn out in) or whether it is "obligatorsik" (mandatory) exam for external candidates
+* **Defininsjon@no:**<br>trekkordning som gjelder for privatister i en fagkode
+* **Definition@en:**<br>draw arrangement that applies to external candidates in a subject code
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** xsd:anyURI
 
@@ -372,8 +383,8 @@ Vi har valgt å bruke singularis-form av termen i REST-objektet "vurderingsordni
 ### [[yrkestittel|http://psi.udir.no/ontologi/kl06/yrkestittel]]
 * **@no:** yrkestittel
 * **@en:** professional title
-* **Defininsjon@no:**<br>Egenskap for programområde for å angi hvilken yrkestittel dette fører til
-* **Definition@en:**<br>Attribute for "programomraade" (program area) to specify which "yrkestittel" (professional title) this causes
+* **Defininsjon@no:**<br>yrkestittel et programområde fører til
+* **Definition@en:**<br>occupational title that a programme area leads to
 * **Domain:** [[programomraade|type_programomraade]]
 * **Range:** rdf:langString
 ---

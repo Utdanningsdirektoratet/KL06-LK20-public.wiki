@@ -9,7 +9,7 @@
 <a name="programomraade"></a>
 # 1. programomraade
 ###### Beskrivelse 
-Fastsatt pakke av fag, med et gitt samlet årstimetall, og som tas under et utdanningsprogram.
+fastsatt pakke av fag med et gitt samlet årstimetall, som tas under et utdanningsprogram
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/programomraader">json-array</a>.
 
@@ -66,7 +66,7 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/p
 <tr>
     <td>tidligere-navn</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
-    <td>Referanse(r) til objekt(er) (av typen [[tidligere-navn|type_tidligere-navn]]) for å angi tidligere versjon av "tittel"</td>
+    <td>Referanse(r) til objekt(er) (av typen [[tidligere-navn|type_tidligere_navn]]) for å angi tidligere versjon av "tittel"</td>
     <td>0..*</td>
 </tr>
 <tr>
@@ -78,20 +78,20 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/p
 <tr>
     <td>merkelapper</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
-    <td>Referanse(r) til objekte(r) (av typen [[merkelapp|type_merkelapp]]) for å angi spesifikke egenskaper for programområdet</td>
+    <td>Referanse(r) til objekt(er) (av typen [[merkelapp|type_merkelapp]]) for å angi spesifikke egenskaper for programområdet</td>
     <td>0..*</td>
 </tr>
 <tr>
     <td>utdanningsprogram-referanse</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
-    <td>Referanse(r) til objekte(r) (av typen [[merkelapp|type_merkelapp]]) for å angi spesifikke egenskaper for programområdet</td>
+    <td>Referanse(r) til objekt(er) (av typen [[merkelapp|type_merkelapp]]) for å angi spesifikke egenskaper for programområdet</td>
     <td>0..*</td>
 </tr>
 <tr>
     <td>kortform</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
     <td>Kortform av programområdets tittel</td>
-    <td>1..*</td>
+    <td>0..*</td>
 </tr>
 <tr>
     <td>landslinje</td>
@@ -100,35 +100,41 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/p
     <td>1</td>
 </tr>
 <tr>
+    <td>landsdekkende-linje</td>
+    <td>Boolean</td>
+    <td>Egenskap for programområde for å angi om programområdet representerer en landsdekkende linje/tilbud, finansiert av fylket</td>
+    <td>1</td>
+</tr>
+<tr>
     <td>programomraade-type</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#251-referansevariant-uten-egentlig-type">Referanseobjekt</a></td>
     <td>Egenskap for programområde for å angi om opplæringen skjer i skole eller bedrift, eller om det tas som særløp.<br>
-    Se <a href="https://sparql-data.udir.no/sparql?name=&infer=true&sameAs=true&query=PREFIX%20u%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fontologi%2Fkl06%2F%3E%0APREFIX%20d%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fkl06%2F%3E%0Aselect%20distinct%20%3Fo%20where%20%7B%20%0A%20%20%20%20%3Fs%20u%3Aprogramomraade-type%20%3Fo%0A%7D">sparql-spørring med tilgjengelige uri-verdier</a></td>
+    Se <a href="https://sparql-data.udir.no/repositories/201906?query=PREFIX%20u%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fontologi%2Fkl06%2F%3E%0APREFIX%20d%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fkl06%2F%3E%0Aselect%20distinct%20%3Fo%20where%20%7B%20%0A%20%20%20%20%3Fs%20u%3Aprogramomraade-type%20%3Fo%0A%7D">sparql-spørring med tilgjengelige uri-verdier</a></td>
     <td>1</td>
 </tr>
 <tr>
     <td>aarstimer</td>
     <td>Int</td>
     <td>Egenskap for programområde for å angi hvor mange timer (60 min.-enheter) det er tildelt for et undervisningsår</td>
-    <td>1</td>
+    <td>0..1</td>
 </tr>
 <tr>
     <td>aarstimer-samisk</td>
     <td>Int</td>
     <td>Egenskap for programområde for å angi hvor mange timer (60 min.-enheter) det er tildelt for et undervisningsår for elever som følger Kunnskapsløftet samisk</td>
-    <td>1</td>
+    <td>0..1</td>
 </tr>
 <tr>
     <td>aarstimer-doeve-og-tunghoerte</td>
     <td>Int</td>
     <td>Egenskap for programområde for å angi hvor mange timer (60 min.-enheter) det er tildelt for et undervisningsår for døve og tunghørte</td>
-    <td>1</td>
+    <td>0..1</td>
 </tr>
 <tr>
-    <td>aarstimer-aarstimer-formgivningsfag</td>
+    <td>aarstimer-formgivningsfag</td>
     <td>Int</td>
     <td>Egenskap for programområde for å angi årstimer (60 min.-enheter) på programområder under studiespesialisering (uten formgivningsfag) for elever som har tatt Vg1, studiespesialisering med formgivningsfag</td>
-    <td>1</td>
+    <td>0..1</td>
 </tr>
 <tr>
     <td>tilleggsopplysninger</td>
@@ -146,7 +152,7 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/p
     <td><a href="siste-semester">siste-semester</a></td>
     <td>Objekt</a></td>
     <td>Referanse til objekt (av typen [[semester|type_semester]]) for å angi til når programområdet er gyldig</td>
-    <td>1</td>
+    <td>0..1</td>
 </tr>
 <tr>
     <td>aarstrinn</td>
@@ -176,34 +182,34 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/p
     <td>yrkestittel</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
     <td>Egenskap for programområde for å angi hvilken yrkestittel dette fører til</td>
-    <td>1..*</td>
+    <td>0..*</td>
 </tr>
 <tr>
     <td>opplaeringssted</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#251-referansevariant-uten-egentlig-type">Referanseobjekt</a></td>
     <td>Egenskap for programområde for å angi hvor opplæringen foregår, enten i "Skole" eller i "Bedrift".<br>
-    Se <a href="https://sparql-data.udir.no/sparql?name=&infer=true&sameAs=true&query=PREFIX%20u%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fontologi%2Fkl06%2F%3E%0APREFIX%20d%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fkl06%2F%3E%0Aselect%20distinct%20%3Fo%20where%20%7B%20%0A%20%20%20%20%3Fs%20u%3Aopplaeringssted%20%3Fo%0A%7D">sparql-spørring med tilgjengelige uri-verdier</a></td>
+    Se <a href="https://sparql-data.udir.no/repositories/201906?query=PREFIX%20u%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fontologi%2Fkl06%2F%3E%0APREFIX%20d%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fkl06%2F%3E%0Aselect%20distinct%20%3Fo%20where%20%7B%20%0A%20%20%20%20%3Fs%20u%3Aopplaeringssted%20%3Fo%0A%7D">sparql-spørring med tilgjengelige uri-verdier</a></td>
     <td>0..*</td>
 </tr>
 <tr>
     <td>sluttkompetanse</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#251-referansevariant-uten-egentlig-type">Referanseobjekt</a></td>
-    <td>EEgenskap for programområde for å angi om eleven/lærlingen eller praksiskandidaten oppnår studiekompetanse, yrkeskompetanse eller et fag- eller svennebrev etter endt utdanning<br>
-    Se <a href="https://sparql-data.udir.no/sparql?name=&infer=true&sameAs=true&query=PREFIX%20u%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fontologi%2Fkl06%2F%3E%0APREFIX%20d%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fkl06%2F%3E%0Aselect%20distinct%20%3Fo%20where%20%7B%20%0A%20%20%20%20%3Fs%20u%3Asluttkompetanse%20%3Fo%20.%0A%7D">sparql-spørring med tilgjengelige uri-verdier</a></td>
+    <td>Egenskap for programområde for å angi om eleven/lærlingen eller praksiskandidaten oppnår studiekompetanse, yrkeskompetanse eller et fag- eller svennebrev etter endt utdanning<br>
+    Se <a href="https://sparql-data.udir.no/repositories/201906?query=PREFIX%20u%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fontologi%2Fkl06%2F%3E%0APREFIX%20d%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fkl06%2F%3E%0Aselect%20distinct%20%3Fo%20where%20%7B%20%0A%20%20%20%20%3Fs%20u%3Asluttkompetanse%20%3Fo%20.%0A%7D">sparql-spørring med tilgjengelige uri-verdier</a></td>
     <td>0..*</td>
 </tr>
 <tr>
     <td>opplaeringstid</td>
     <td>String</td>
     <td>Egenskap for programområde for å angi hvor mange år av læretiden lærlingen er under opplæring, evt. hvor mange år en opplæring i skole er for en elev.<br>
-    Se <a href="https://sparql-data.udir.no/sparql?name=&infer=true&sameAs=true&query=PREFIX%20u%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fontologi%2Fkl06%2F%3E%0APREFIX%20d%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fkl06%2F%3E%0Aselect%20distinct%20%3Fo%20where%20%7B%20%0A%20%20%20%20%3Fs%20u%3Aopplaeringstid%20%3Fo%20.%0A%7D">sparql-spørring med tilgjengelige verdier</a></td>
+    Se <a href="https://sparql-data.udir.no/repositories/201906?query=PREFIX%20u%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fontologi%2Fkl06%2F%3E%0APREFIX%20d%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fkl06%2F%3E%0Aselect%20distinct%20%3Fo%20where%20%7B%20%0A%20%20%20%20%3Fs%20u%3Aopplaeringstid%20%3Fo%20.%0A%7D">sparql-spørring med tilgjengelige verdier</a></td>
     <td>0..1</td>
 </tr>
 <tr>
     <td>verdiskapingstid</td>
     <td>String</td>
     <td>Egenskap for programområde for å angi hvor mange år av læretiden lærlingen skaper produkter eller tjenester som bedriften kan selge eller tilby sine kunder eller brukere.<br>
-    Se <a href="https://sparql-data.udir.no/sparql?name=&infer=true&sameAs=true&query=PREFIX%20u%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fontologi%2Fkl06%2F%3E%0APREFIX%20d%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fkl06%2F%3E%0Aselect%20distinct%20%3Fo%20where%20%7B%20%0A%20%20%20%20%3Fs%20u%3Averdiskapingstid%20%3Fo%20.%0A%7D">sparql-spørring med tilgjengelige verdier</a></td>
+    Se <a href="https://sparql-data.udir.no/repositories/201906?query=PREFIX%20u%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fontologi%2Fkl06%2F%3E%0APREFIX%20d%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fkl06%2F%3E%0Aselect%20distinct%20%3Fo%20where%20%7B%20%0A%20%20%20%20%3Fs%20u%3Averdiskapingstid%20%3Fo%20.%0A%7D">sparql-spørring med tilgjengelige verdier</a></td>
     <td>0..1</td>
 </tr>
 

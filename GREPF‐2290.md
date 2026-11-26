@@ -26,7 +26,7 @@ Gjelder følgende oppslag:
 Spør mot detaljvisning av forekomster av oppslagselementene over og se at de inneholder "status":<br>
 URL: .../v201906/[oppslag]/[kode]<br>
 Eksempel: https://data.udir.no/kl06/v201906/merknadstype/merknadstype_fagmerknad<br>
-![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/a72d53fc-ae40-4794-9d39-e2ca861e7107)
+![image](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/GREPF-2290_1.png)
 
 
 

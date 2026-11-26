@@ -3,8 +3,8 @@
 # "fagets-relevans"
 
 ### Definisjon, "fagets-relevans" | Definition, "the-subject's relevance"
--  @nob: "fagets-relevans": _Fritekstfelt for objektet "fagets-relevans-og-verdier" i (LK20) læreplanens "om-faget-kapittel"_
-- @eng: "the-subject's relevance": _Free text field for the object "subject-relevance-and-values" in the (LK20) curriculum's  "about-the-subject-chapter"_
+-  @nob: "fagets-relevans": _avsnitt om fagets relevans i kapittelet om faget i en læreplan (LK20)_
+- @eng: "the-subject's relevance": _section on the relevance of the subject in the chapter on the subject in a curriculum (LK20)_
 
 ##### Egenskap for:
 - laereplan_lk20

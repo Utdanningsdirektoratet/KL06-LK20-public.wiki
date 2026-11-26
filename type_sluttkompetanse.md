@@ -6,8 +6,8 @@
 <a name="sluttkompetanse"></a>
 # 1. sluttkompetanse
 ###### Beskrivelse | Description
-- @no Egenskap for programområde for å angi om eleven/lærlingen eller praksiskandidaten oppnår studiekompetanse, yrkeskompetanse eller et fag- eller svennebrev etter endt utdanning
-- @en Egenskap for programområde for å angi om eleven/lærlingen eller praksiskandidaten oppnår studiekompetanse, yrkeskompetanse eller et fag- eller svennebrev etter endt utdanning
+- @no kompetanse en elev, lærling eller praksiskandidat oppnår etter endt utdanning: studiekompetanse, yrkeskompetanse, fagbrev eller svennebrev
+- @en qualification a pupil, apprentice or practice candidate obtains after graduation: general university admissions certification, vocational qualification, trade or journeyman certificate
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/sluttkompetanse">json-array</a>.
 
@@ -25,12 +25,10 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/s
     <td>Globalt unik identifikator for sluttkompetanse-forekomsten</td>
     <td>1</td>
 </tr>
-</tr>
 <tr><td>kode</td>
     <td>String</td>
     <td>Lokalt unik identifikator for sluttkompetanse-forekomsten</td>
     <td>1</td>
-</tr>
 </tr>
 <tr><td>uri</td>
     <td>URI</td>
@@ -41,7 +39,6 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/s
     <td>URI</td>
     <td>Unik URL-basert lenke til detaljert informasjon om sluttkompetanse-forekomsten</td>
     <td>1</td>
-</tr>
 </tr>
 <tr><td>beskrivelse</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
@@ -58,7 +55,6 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/s
     <td>Angir typen til "sluttkompetanse"</td>
     <td>1</td>
 </tr>
-</tr>
 <tr><td>sist-endret</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
     <td>Angir når det sist ble gjort endringer i datagrunnlaget til sluttkompetanse-forekomsten</td>
@@ -73,6 +69,12 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/s
     <td>rekkefoelge</td>
     <td>Int</td>
     <td>Angir plass i rekkefølgen når elementet listes sammen med andre av samme type</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>status</td>
+    <td>URI</td>
+    <td>Angir om sluttkompetanse er "publisert" (er gjeldende/gyldig) eller "utgått"</td>
     <td>1</td>
 </tr>
 </table>

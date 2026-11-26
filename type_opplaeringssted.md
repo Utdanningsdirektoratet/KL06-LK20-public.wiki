@@ -6,8 +6,8 @@
 <a name="opplaeringssted"></a>
 # 1. opplaeringssted
 ###### Beskrivelse | Description
-- @no Egenskap for programområde for å angi hvor opplæringen skjer, enten i “Skole” eller “Bedrift”
-- @en Property for programomraade (programme area) to specify where the training takes place either in "skole" (school) or "bedrift" (company/enterprice)
+- @no sted der opplæringen i et programområde skjer: skole eller bedrift
+- @en place where the training in a programme area takes place: school or company
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/opplaeringssted">json-array</a>.
 
@@ -25,12 +25,10 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/o
     <td>Globalt unik identifikator for opplaeringssted-forekomsten</td>
     <td>1</td>
 </tr>
-</tr>
 <tr><td>kode</td>
     <td>String</td>
     <td>Lokalt unik identifikator for opplaeringssted-forekomsten</td>
     <td>1</td>
-</tr>
 </tr>
 <tr><td>uri</td>
     <td>URI</td>
@@ -41,7 +39,6 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/o
     <td>URI</td>
     <td>Unik URL-basert lenke til detaljert informasjon om opplaeringssted-forekomsten</td>
     <td>1</td>
-</tr>
 </tr>
 <tr><td>beskrivelse</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
@@ -58,7 +55,6 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/o
     <td>Angir typen til "opplaeringssted"</td>
     <td>1</td>
 </tr>
-</tr>
 <tr><td>sist-endret</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
     <td>Angir når det sist ble gjort endringer i datagrunnlaget til opplaeringssted-forekomsten</td>
@@ -73,6 +69,12 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/o
     <td>rekkefoelge</td>
     <td>Int</td>
     <td>Angir plass i rekkefølgen når elementet listes sammen med andre av samme type</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>status</td>
+    <td>URI</td>
+    <td>Angir om opplaeringssted er "publisert" (er gjeldende/gyldig) eller "utgått"</td>
     <td>1</td>
 </tr>
 </table>

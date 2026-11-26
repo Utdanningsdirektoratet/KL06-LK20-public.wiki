@@ -4,8 +4,8 @@
 # "gjenbruk-av"
 
 ### Definisjon, "gjenbruk-av" | Definition, "reuse-of"
--  @nob: "globalt-verb": _Egenskap for kompetansemaal_lk20 for å angi hvilket kompetansemål (LK20) fra forrige læreplanrevisjon dette er gjenbruk av_
-- @eng: "global-verb": _Property for competence aims in lk20 to indicate which competence aim (LK20) from the previous curriculum revision this is reuse of_
+-  @nob: "globalt-verb": _kompetansemål (LK20) fra forrige læreplanrevisjon som et kompetansemål er gjenbruk av_
+- @eng: "global-verb": _competence aim (LK20) from the previous curriculum revision that a competence aim is a reuse of_
 
 
 ##### Egenskap for:

@@ -27,7 +27,7 @@ der BA, EL FD osv refererer til utdanningsprogram - altså et eget kompetansemå
 
 I bildet nedenfor, har vi stilt to kompetansemålsett ved siden av hverandre, og da ser du at flere av kompetansemålene er likelydende, og det siste som bare nesten er likelydende.<br>
 
-![Illustrasjon: diff mellom to kompetansemålsett](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/diff_to_km.png)<br>
+![Illustrasjon: diff mellom to kompetansemålsett](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/diff_to_km.png)<br>
 
 Så til den siste delen av spørsmålet - om norsk på 2. og 4. trinn.<br>
 Nei, innenfor samme læreplan, og samme årstrinn, vil det ikke forekomme likelydende kompetansemål i flere kompetansemålsett. Et lite tips kan være å se på kompetansemålsettets "benyttes-paa-aarstrinn" i kildekoden.

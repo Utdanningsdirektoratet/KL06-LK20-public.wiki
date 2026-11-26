@@ -2,7 +2,7 @@
 
 > Denne artikkelen er under arbeid. Foreslå gjerne endringer og forbedringer
 
-Enkelte av GET-forspørslene i Greps Swagger-løsning er ikke like intuitive når det kommer til hvilke verdier kan legges inn i feltene {type}, {kode}, {format} osv. Derfor har vi nedenfor listet opp alle typer GET-forespørsler med et hint om hva som er forventet verdi for de enkelte. 
+Enkelte av GET-forespørslene i Greps Swagger-løsning er ikke like intuitive når det kommer til hvilke verdier kan legges inn i feltene {type}, {kode}, {format} osv. Derfor har vi nedenfor listet opp alle typer GET-forespørsler med et hint om hva som er forventet verdi for de enkelte. 
 
 Legg merke til forskjellen på forventet {type} i en URL-request, og "grep-type" som attributt i alle forekomster.
 - **NOR1211** forekommer i arrayet http://data.udir.no/kl06/v201906/fagkoder (plur.)
@@ -19,6 +19,8 @@ _Skrive mer om {filter} og {format}_
 * UI: https://data.udir.no/kl06/swagger/ui/
 * Definisjoner: 
   * v201906: https://data.udir.no/swagger/docs/201906
+
+Husk at anonyme REST-kall er begrenset (rate limiting); bruk en API-nøkkel, sendt som HTTP-headeren `x-api-key`. Se [[API-nøkler]].
  <!-- * v201802: https://data.udir.no/swagger/docs/201802
   * v201604: https://data.udir.no/swagger/docs/201604 -->
 

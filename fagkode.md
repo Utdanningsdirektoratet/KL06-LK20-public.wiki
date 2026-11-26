@@ -1,10 +1,12 @@
 > Denne siden er en del av [[Ordliste]]
 ## Definisjon | Definition (LK06-variant)
--  @nob: "fagkode": _Element som fungerer som identifikator for et fag eller del av et fag, for presist å kunne angi opplæring, eksamensgjennomføring, vurdering og dokumentasjon, for eksempel MAT0011 "Matematikk 10.årstrinn, muntlig"_
-- @eng: "subject-code": _Element that acts as an identifier for a subject or single part of a subject, for precisely to enter training, examination implementation, evaluation and documentation, such as MAT0011 "Mathematics 10. year level, orally exam"_
+-  @nob: "fagkode": _identifikator for et fag eller en del av et fag, brukt til å angi opplæring, eksamensgjennomføring, vurdering og dokumentasjon_
+- @eng: "subject-code": _identifier for a subject or part of a subject, used to specify training, examination, assessment and documentation_
 
 
 
+
+**Merknad:** Eksempel: MAT0011 «Matematikk 10. årstrinn, muntlig».
 ## Koder for fagkoder
 - Mønster: ABCnnnn, der ABC er en trebokstavskombinasjon som representerer et fag, n (i posisjonene 4 til 7) er tall mellom 1 og 9, f.eks. MAT0011
 
@@ -24,10 +26,10 @@ Merk at du kan bruke verdiene til både "url-data" og "uri" som globalt unike id
 Fagkoder hører til i den delen av Grep vi kan kalle administrativt kodeverk sammen med tilbudsstrukturen (Utdanningsprogrammer med sine tilhørende programområder). I modellene nedenfor ser du forenklet hvor fagkoder ligger i forhold til læreplan-sfæren som handler om innholdet i opplæringen. Modellen gir også en idé om hvordan du kan traversere mellom f.eks fagkode og kompetansemål (se [[egen artikkel om nettopp det|Hvordan traversere fra fagkode til kompetansemål, og omvendt i REST?]]).
 
 **Forenklet modell for LK06-planer:**<br>
-![Modell LK06](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/grep_som_graf_lk06-variant_fagkode-ring.png)<br>
+![Modell LK06](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/grep_som_graf_lk06-variant_fagkode-ring.png)<br>
 
 **Forenklet modell for LK20-planer:**<br>
-![Modell LK20](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/grep_som_graf_lk20-variant_fagkode-ring.png)<br>
+![Modell LK20](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/grep_som_graf_lk20-variant_fagkode-ring.png)<br>
 > **NB:** Husk at selv om modellene over handler om hhv KL06- og LK20-planer, er alle involverte koder å finne på ```data.udir.no/kl06/``` (se artikkelen [[KL06, LK06 og LK20 – hva er greia???]])
 
 ### Artikler som omtaler fagkoder:

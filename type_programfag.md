@@ -9,7 +9,9 @@
 <a name="programfag"></a>
 # 1. programfag
 ###### Beskrivelse 
-Delmengde av læreplan (LK06) for inndeling av det faglige innholdet i logiske blokker (gjelder læreplaner som har programfag i stedet for hovedområder).
+faglig del av en læreplan (LK06) som beskriver ett av flere fag i læreplanen, brukt i stedet for hovedområder
+
+**Merknad:** Ingen LK06-læreplan har både programfag og hovedområder: 179 av 594 har programfag-kapittel («Beskrivelse av programfagene»), og de øvrige 415 har hovedområder. En læreplan med programfag har typisk to til tre (f.eks. «Nyanlegg» og «Drift og vedlikehold» i ADI2-01). Typen har 454 forekomster.
 
 Merk at programfag kan ha underliggende hovedområder.
 
@@ -76,7 +78,7 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/p
 <a name="underliggende-hovedomraader"></a>
 ## 1.1 underliggende-hovedomraader
 ###### Beskrivelse 
-xxx.
+Referanse(r) til hovedområdene som ligger under programfaget.
 
 ###### Attributter, underliggende-hovedomraader
 <table>
@@ -114,6 +116,7 @@ xxx.
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
     <td>Hovedområdets tittel</td>
     <td>1..*</td>
+</tr>
 <tr>
     <td><a href="gyldighet">gyldighet</a></td>
     <td>Objekt</td>
@@ -129,7 +132,7 @@ xxx.
 <tr>
     <td>grep-type</td>
     <td>URI</td>
-    <td>Angir typen til "hovedomraaade"</td>
+    <td>Angir typen til "hovedomraade"</td>
     <td>1</td>
 </tr>
 <tr>
@@ -143,7 +146,7 @@ xxx.
 <a name="gyldighet"></a>
 ### 1.1.1. gyldighet
 ###### Beskrivelse 
-Egenskap for merknad for å angi når den er gyldig.
+Egenskap for referansen til hovedområdet for å angi når den er gyldig.
 
 ###### Attributter, gyldighet
 <table>

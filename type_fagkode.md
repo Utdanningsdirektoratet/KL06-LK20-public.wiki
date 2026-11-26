@@ -6,7 +6,9 @@
 <a name="fagkode"></a>
 # 1. fagkode
 ###### Beskrivelse 
-Element som fungerer som identifikator for et fag eller del av et fag, for presist å kunne angi opplæring, eksamensgjennomføring, vurdering og dokumentasjon, for eksempel MAT0011 "Matematikk 10.årstrinn, muntlig".
+identifikator for et fag eller en del av et fag, brukt til å angi opplæring, eksamensgjennomføring, vurdering og dokumentasjon
+
+**Merknad:** Eksempel: MAT0011 «Matematikk 10. årstrinn, muntlig».
 
 ###### Attributter, fagkode
 
@@ -42,11 +44,11 @@ Referanse(r) til objekter (av typen [[merkelapp|type_merkelapp]]) som tilknytter
 
 <tr><td>erstattes-av</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td><td>Angir hvilke(n) fagkode(r) dette erstattes av</td><td>0..*</td></tr>
 
-<tr><td>omfang-totalt</td><td>Int</td><td>Egenskap for fagkode for å angi hvor mange timer (60 min.-enheter) den er tildelt for et undervisningsår</td><td>1</td></tr>
+<tr><td>omfang-totalt</td><td>Int</td><td>Egenskap for fagkode for å angi hvor mange timer (60 min.-enheter) den er tildelt for et undervisningsår</td><td>0..1</td></tr>
 
-<tr><td>omfang-vitnemaal</td><td>Int</td><td>Egenskap for fagkode for å angi hvor mange timer (60 min.-enheter) som blir påført vitnemålet</td><td>1</td></tr>
+<tr><td>omfang-vitnemaal</td><td>Int</td><td>Egenskap for fagkode for å angi hvor mange timer (60 min.-enheter) som blir påført vitnemålet</td><td>0..1</td></tr>
 
-<tr><td>&#128721  <i>omfang-til-naa</i></td><td><i>Int</i></td><td><i>Egenskap som ikke lenger er i bruk, men finnes for noen tidligere fagkoder. Denne ble brukt til å angi hvor mange timer (60 min.-enheter) eleven hittil har oppnådd ved avbrutt flerårig fag. I dag gjelder fagkoder for ett årstrinn av gangen, og vi bruker heller "omfang-totalt" og "omfang-vitnemaal" til å uttrykke det samme.</i></td><td><i>1</i></td></tr>
+<tr><td>&#128721  <i>omfang-til-naa</i></td><td><i>Int</i></td><td><i>Egenskap som ikke lenger er i bruk, men finnes for noen tidligere fagkoder. Denne ble brukt til å angi hvor mange timer (60 min.-enheter) eleven hittil har oppnådd ved avbrutt flerårig fag. I dag gjelder fagkoder for ett årstrinn av gangen, og vi bruker heller "omfang-totalt" og "omfang-vitnemaal" til å uttrykke det samme.</i></td><td><i>0..1</i></td></tr>
 
 <tr><td><a href="#naar-kan-man-ta-eksamen">naar-kan-man-ta-eksamen</a></td><td>Objekt</td><td>Egenskap for fagkode for å angi første og eventuelt siste mulige semester det kan tas eksamen</td><td>0..1</td></tr>
 
@@ -74,7 +76,11 @@ Referanse(r) til objekter (av typen [[merkelapp|type_merkelapp]]) som tilknytter
 (<a href="https://data.udir.no/kl06/v201906/opplaeringsnivaa">liste over opplæringsnivå</a>)
 </td><td>0..*</td></tr>
 
-<tr><td>kortform</td><td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td><td>Kortform av tittel</td><td>1</td></tr>
+<tr><td>spraaknivaa</td><td>Objekt</td><td>Egenskap for fagkoder som er språkfag, og som angir nivå etter CEFR-rammeverket. Objekt av grep-typen [[spraaknivaa|type_spraaknivaa]]. Verdien er <code>null</code> for fagkoder som ikke er språkfag</td><td>0..1</td></tr>
+
+<tr><td>tilleggseksamen-ikke-normalt-loep</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td><td>Egenskap for fagkode for å angi tilleggseksamen(er) for alle som ikke har fulgt normalt opplæringsløp (se [[GREPF-1939]]). Hver referanse er til en annen fagkode. Tomt array hvis fagkoden ikke er koblet mot noen tilleggseksamen</td><td>0..*</td></tr>
+
+<tr><td>kortform</td><td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td><td>Kortform av tittel</td><td>0..*</td></tr>
 
 </table>
 
@@ -83,7 +89,7 @@ Referanse(r) til objekter (av typen [[merkelapp|type_merkelapp]]) som tilknytter
 
 ###### Beskrivelse 
 Beskriver vurdering for elev og/eller privatist.<br>
-Arrayet kan maksimalt bestå av to forekomster av trekkordninger, én for hver av "elevtypene" elevtype_elev og elevtype_privatist. 
+Arrayet kan maksimalt bestå av to forekomster av vurderingsordninger, én for hver av "elevtypene" elevtype_elev og elevtype_privatist. 
 ###### Verdt å merke seg om elevtyper
 Vi har bare to målgrupper/kandidat-typer i dag; elev og privatist. For fagkoder som har opplæring i bedrift, må elev tolkes som "lærling" og privatist som "praksiskandidat eller andre som ikke følger normalt løp". I tillegg må elev i fagkoder for voksenopplæring (fagkoder med merkelappen "for_voksenopplaering") tolkes som "deltaker".
 
@@ -91,7 +97,7 @@ Vi har bare to målgrupper/kandidat-typer i dag; elev og privatist. For fagkoder
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
 <tr><td>elevtype</td><td>URI</td><td>Angir målgruppen for vurderingsordningen, enten "http://psi.udir.no/ontologi/eksamen_vurdering_elev" eller "http://psi.udir.no/ontologi/eksamen_vurdering_privatist"</td><td>1</td></tr>
-<tr><td>trekkordning</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Referanseobjekt</a></td><td>Referanse til objekt (grep-typen trekkordning (se <a href="https://data.udir.no/kl06/v201906/trekkordninger">liste</a>)) som angir hvilken trekkordning som gjelder for fagkoden for den gitte målgruppen (elev/privatist), etter forskrift til opplæringslova – § 3-26. Trekk til eksamen (<a href="https://www.udir.no/regelverkstolkninger/opplaring/eksamen/trekkordning-ved-eksamen-for-grunnskole-og-videregaende-opplaring-udir-2-2018/">se oversikt på udir.no</a>).</td><td>0..1</td></tr>
+<tr><td>trekkordning</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Referanseobjekt</a></td><td>Referanse til objekt (grep-typen trekkordning (se <a href="https://data.udir.no/kl06/v201906/trekkordninger">liste</a>)) som angir hvilken trekkordning som gjelder for fagkoden for den gitte målgruppen (elev/privatist), etter opplæringsforskrifta § 9-28 (<a href="https://www.udir.no/regelverkstolkninger/opplaring/forskrift-om-grunnskoleopplaringa-og-den-vidaregaande-opplaringa-opplaringsforskrifta/tredje-delen--fellesreglar-for-grunnskoleopplaringa-og-den-vidaregaande-opplaringa-for-barn-og-unge/kapittel-9-individuell-vurdering/v.-eksamen/-9-28-eksamensformer-tidsramme-og-trekk-av-elevar-til-eksamen">Eksamensformer, tidsramme og trekk av elevar til eksamen, med Udirs tolking</a>).</td><td>0..1</td></tr>
 
 <tr><td>type-eksamensordning</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Referanseobjekt</a></td><td>Referanse til objekt (grep-typen eksamensordning (se <a href="https://data.udir.no/kl06/v201906/eksamensordninger">liste</a>)) som angir hvilken type eksamensordning som gjelder for målgruppen angitt i vurderingsordningen</td><td>0..1</td></tr>
 
@@ -113,7 +119,7 @@ Vi har bare to målgrupper/kandidat-typer i dag; elev og privatist. For fagkoder
 Egenskap for fagkode for å angi første og eventuelt siste mulige semester det kan tas eksamen. <br>
 I RDF/SPARQL er objektene nedenfor forflatet/sammenslått slik:
 - <a href="http://psi.udir.no/ontologi/kl06/naar-kan-man-ta-eksamen-foerste-semester">naar-kan-man-ta-eksamen-foerste-semester</a> med verdi, f.eks. <a href="http://psi.udir.no/kl06/semester_hoest_2008">semester_hoest_2008</a>
-- <a href="http://psi.udir.no/ontologi/kl06/naar-kan-man-ta-eksamen-foerste-semester">naar-kan-man-ta-eksamen-siste-semester</a> med verdi, f.eks. <a href="http://psi.udir.no/kl06/semester_hoest_2008">semester_hoest_2008</a>
+- <a href="http://psi.udir.no/ontologi/kl06/naar-kan-man-ta-eksamen-siste-semester">naar-kan-man-ta-eksamen-siste-semester</a> med verdi, f.eks. <a href="http://psi.udir.no/kl06/semester_hoest_2008">semester_hoest_2008</a>
 
 ###### Attributter, naar-kan-man-ta-eksamen
 <table>
@@ -122,7 +128,7 @@ I RDF/SPARQL er objektene nedenfor forflatet/sammenslått slik:
 foerste-semester</a></td><td>Referanse til objekt</td><td>Referanse og beskrivelse på første semester det kan tas eksamen </td><td>0..1</td></tr>
 
 <tr><td><a href="#naar-kan-man-ta-eksamen-siste-semester">
-foerste-semester</a></td><td>Referanse til objekt</td><td>Referanse og beskrivelse på siste semester det kan tas eksamen </td><td>0..1</td></tr>
+siste-semester</a></td><td>Referanse til objekt</td><td>Referanse og beskrivelse på siste semester det kan tas eksamen </td><td>0..1</td></tr>
 </table>
 
 <a name="naar-kan-man-ta-eksamen-foerste-semester"></a>
@@ -162,7 +168,7 @@ Egenskap for fagkode for å angi siste semester det kan tas eksamen
 Egenskap for fagkode for å angi første og eventuelt siste semester det kan gis undervisning.<br>
 I RDF/SPARQL er objektene nedenfor forflatet/sammenslått slik:
 - <a href="http://psi.udir.no/ontologi/kl06/naar-gis-det-undervisning-foerste-semester">naar-gis-det-undervisning-foerste-semester</a> med verdi, f.eks. <a href="http://psi.udir.no/kl06/semester_hoest_2008">semester_hoest_2008</a>
-- <a href="http://psi.udir.no/ontologi/kl06/naar-gis-det-undervisning-foerste-semester">naar-gis-det-undervisning-siste-semester</a> med verdi, f.eks. <a href="http://psi.udir.no/kl06/semester_hoest_2008">semester_hoest_2008</a>
+- <a href="http://psi.udir.no/ontologi/kl06/naar-gis-det-undervisning-siste-semester">naar-gis-det-undervisning-siste-semester</a> med verdi, f.eks. <a href="http://psi.udir.no/kl06/semester_hoest_2008">semester_hoest_2008</a>
 
 ###### Attributter, naar-gis-det-undervisning
 <table>
@@ -218,14 +224,14 @@ Egenskap for fagkode for å angi om sensuren er administrert sentralt eller loka
 <tr><td>uri</a></td><td>URI</td><td>Unik URL-basert identifikator for aktuell sensur.<br>Enten "http://psi.udir.no/kl06/sensur_lokal" eller "http://psi.udir.no/kl06/sensur_sentral"
 </td><td>1</td></tr>
 
-<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen "[[sensur|type_sensur]]" (ingen liste)</td><td>1</td></tr>
+<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuell sensur til grep-typen "[[sensur|type_sensur]]" (ingen liste)</td><td>1</td></tr>
 </table>
 
 <a name="oppgave"></a>
 ## 1.5 oppgave
 ###### Beskrivelse 
 Egenskap for fagkode for å angi om eksamen er sentralt gitt, eller lokalt gitt
-###### Attributter, sensur
+###### Attributter, oppgave
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
 <tr><td>beskrivelse</a></td><td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td><td>Eksempel: "Lokal" eller "Sentral"</td><td>1</td></tr>
@@ -233,5 +239,5 @@ Egenskap for fagkode for å angi om eksamen er sentralt gitt, eller lokalt gitt
 <tr><td>uri</a></td><td>URI</td><td>Unik URL-basert identifikator for aktuell oppgave.<br>Enten "http://psi.udir.no/kl06/oppgave_lokal" eller "http://psi.udir.no/kl06/oppgave_sentral"
 </td><td>1</td></tr>
 
-<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuelt semester til grep-typen "[[oppgave|type_oppgave]]" (ingen liste)</td><td>1</td></tr>
+<tr><td>grep-type</a></td><td>URI</td><td>Angir typen til aktuell oppgave til grep-typen "[[oppgave|type_oppgave]]" (ingen liste)</td><td>1</td></tr>
 </table>

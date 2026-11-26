@@ -3,9 +3,11 @@
 # "fagtype"
 
 ### Definisjon, "fagtype" | Definition, "subject-type"
--  @nob: "fagtype": _Egenskap for flere typer elementer for å angi hvilken type fag det er_
-- @eng: "subject-type": _Attribute for several types of elements to specify what type of subject it is_
+-  @nob: "fagtype": _fagtype en fagkode, et opplæringsfag eller en læreplan tilhører_
+- @eng: "subject-type": _subject type that a subject code, teaching subject or curriculum belongs to_
 
+
+**Merknad:** Fagtype er en gruppering av fag etter Rundskriv Udir-1 for et gitt år. Brukes både på læreplaner i LK06 og LK20.
 > Se også definisjonen av grep-typen [[fagtype|type_fagtype]] som gir et mer presist svar på selve konseptet "fagtype".
 
 ##### Egenskap for:

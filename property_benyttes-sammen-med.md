@@ -3,9 +3,11 @@
 # "benyttes-sammen-med"
 
 ## Definisjon, "benyttes-sammen-med" | Definition, "used-together-with"
--  @nob: "benyttes-sammen-med": _Egenskap for fagkode for å angi andre fagkoder denne som hører sammener som hører sammen (der det finnes finnes flere innenfor samme opplæringsfag)_
-- @eng: "used-together-with": _Attribute for "fagkode" (subject code) that shows which other subject codes that are part of the overall assessment of the same subject (where there are several within the same "opplaeringsfag" (teaching subject))_
+-  @nob: "benyttes-sammen-med": _fagkode som inngår i helhetsvurderingen av samme fag sammen med en annen fagkode_
+- @eng: "used-together-with": _subject code that is part of the overall assessment of the same subject together with another subject code_
 
+
+**Merknad:** Gjelder der det er flere fagkoder innenfor samme opplæringsfag. Fagkoden benyttes sammen med minst én av de tilkoblede og kan ikke stå alene i en helhetsvurdering.
 <a name="eksempel_json"></a>
 ##### Eksempel, json:
 Eksempelet nedenfor er hentet fra fagkoden <a href="https://data.udir.no/kl06/v201906/fagkoder/ADI2003">ADI2003</a>.

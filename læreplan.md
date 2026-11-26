@@ -1,12 +1,15 @@
 > Denne siden er en del av [[Ordliste]]
+> Overbegrep (Greps forslag, ikke implementert teknisk): [[udir:Laereplan|udir_Laereplan]]
 ## Definisjon | Definition (LK06-variant)
--  @nob: "laereplan": _Element som uttrykker den samlede kompetansen en elev, lærling eller lærekandidat skal ha etter endt opplæring på et gitt nivå/trinn i ett eller flere fag (etter Kunnskapsløftet LK06)_
-- @eng: "curriculum": _The overall competence a student, apprentice or training candidate should have after completing their training at a given level/step in one or more subjects (by model of the Knowledge Promotion Reform LK06)_
+-  @nob: "laereplan": _digital representasjon i Grep av en læreplan etter Kunnskapsløftet (LK06)_
+- @eng: "curriculum": _digital representation in Grep of a curriculum according to the Knowledge Promotion (LK06)_
 
 ## Definisjon | Definition (LK20-variant)
--  @nob: "laereplan_lk20": _Element som uttrykker den samlede kompetansen en elev, lærling eller lærekandidat skal ha etter endt opplæring på et gitt nivå/trinn i ett eller flere fag (etter Kunnskapsløftet LK20)_
-- @eng: "curriculum_lk20": _The overall competence a student, apprentice or training candidate should have after completing their training at a given level/step in one or more subjects (by model of the Knowledge Promotion Reform LK20)_
+-  @nob: "laereplan_lk20": _digital representasjon i Grep av en læreplan etter Kunnskapsløftet (LK20)_
+- @eng: "curriculum_lk20": _digital representation in Grep of a curriculum according to the Knowledge Promotion (LK20)_
 
+
+**Merknad:** Begge klassene er tekniske utgaver i Grep av overbegrepet [[udir:Laereplan|udir_Laereplan]] (Greps forslag). LK20 kalles også fagfornyelsen.
 ## Koder for læreplaner
 - Mønster for LK06: ABCn-nn, der ABC er en trebokstavskombinasjon som representerer et fag, n (i posisjon 4) er et tall mellom 1 og 9, og nn (i posisjon 6 og 7) er et tall mellom 01 og 99, f.eks. NOR1-01
 - Mønster for LK20: ABCnn-nn, der ABC er en trebokstavskombinasjon som representerer et fag, nn (i posisjon 4-5) er et tall mellom 01 og 99, og nn (i posisjon 6 og 7) er et tall mellom 01 og 99, f.eks. NOR01-06
@@ -33,10 +36,10 @@ Merk at du kan bruke verdiene til både "url-data" og "uri" som globalt unike id
 
 #### Moddellendring fra LK06 til LK20
 **Forenklet modell for LK06-planer:**<br>
-![Modell LK06](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/laereplangraf_lk06.png)<br>
+![Modell LK06](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/laereplangraf_lk06.png)<br>
 
 Forenklet modell for LK20-planer:<br>
-![Modell LK20](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/laereplangraf_lk20.png)<br>
+![Modell LK20](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/laereplangraf_lk20.png)<br>
 
 ### Artikler som omtaler læreplan:
 -  [[type_laereplan_lk20]] (fra [[Mer i dybden]])

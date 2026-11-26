@@ -1,10 +1,12 @@
 > Denne siden er en del av [[Ordliste]]
 
 ## Definisjon | Definition
--  @nob: "kjerneelement_lk20": _Element som sammen med de andre i samme læreplan, uttrykker hva som er det viktigste i faget og hva elevene/lærlingene/praksiskandidatene må lære for å mestre og bruke faget (kan være kunnskapsområder, metoder, begreper, tenkemåter og uttrykksformer)_
-- @eng: "basic_skill_lk20": _Element that, together with the others in the same curriculum, express what is the most important in the subject and what the students / apprentices / practice candidates must learn to master and use the subject (can be knowledge areas, methods, concepts, ways of thinking and forms of expression)_
+-  @nob: "kjerneelement_lk20": _del av en læreplan som sammen med de andre i samme læreplan uttrykker hva som er det viktigste i faget og hva elevene, lærlingene og praksiskandidatene må lære for å mestre og bruke faget_
+- @eng: "core_element_lk20": _part of a curriculum that, together with the others in the same curriculum, expresses what is most important in the subject and what pupils, apprentices and practice candidates must learn to master and use the subject_
 
 
+
+**Merknad:** Kjerneelementer kan være kunnskapsområder, metoder, begreper, tenkemåter og uttrykksformer. Begrepet finnes bare i LK20, og har derfor ikke noe felles overbegrep.
 ## Koder for kjerneelementer
 - Mønster: KE[løpenummer], f.eks. KE1
 
@@ -26,8 +28,8 @@ Merk at du kan bruke verdiene til både "url-data" og "uri" som globalt unike id
 
 #### Forenklet modell for LK20-planer:
 Modellen nedenfor viser konteksten til kjerneelementene i læreplanen.
-<br>![Modell LK20](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/laereplangraf_lk20.png)<br>
+<br>![Modell LK20](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/laereplangraf_lk20.png)<br>
 
 ### Artikler som omtaler kjerneelementer:
-- [[Er kjerneelementer unike innenfor hvert fag eller kan ulike fag ha felles/tilsvarende kjerneelementer?]] (fra [[Ofte stilte spørsmål]])
+- [[Er kjerneelementer unike innenfor hvert fag eller kan ulike fag ha felles/tilsvarende kjerneelementer?|Er-kjerneelementer-unike-innenfor-hvert-fag-eller-kan-ulike-fag-ha-felles-tilsvarende-kjerneelementer]] (fra [[Ofte stilte spørsmål]])
 - [[Hvorfor er ikke kjerneelementet "Matematiske kunnskapsområder" koblet til noen kompetansemål?]] (fra [[Ofte stilte spørsmål]])

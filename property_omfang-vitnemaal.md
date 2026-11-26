@@ -3,9 +3,11 @@
 # "omfang-vitnemaal"
 
 ### Definisjon, "omfang-vitnemaal" | Definition, "extent-diploma"
--  @nob: "omfang-vitnemaal": _Egenskap for fagkode for å angi hvor mange timer (60 min.-enheter) som skal benyttes på dokumentasjon, og tilsvarer timer for ett år for ettårige fag, og akkumulert for flerårige fag_
-- @eng: "extent-diploma": _Attribute for "fagkode" (subject code) to specify how many hours (units of 60 minutes) which is applied to the documentation, and corresponds to one-year hours for one-year subjects, and accumulated for multi-year subjects_
+-  @nob: "omfang-vitnemaal": _antall timer (60 min.-enheter) som skal føres på vitnemålet for en fagkode_
+- @eng: "extent-diploma": _number of hours (60-minute units) that are to be entered on the diploma for a subject code_
 
+
+**Merknad:** Tilsvarer timer for ett år for ettårige fag, og akkumulert for flerårige fag.
 ### Presisering av definisjonen for "omfang-vitnemaal"
 Omfang-vitnemål er omfanget som benyttes på dokumentasjon (ikke bare vitnemål), og tilsvarer ett år for ettårige fag, og akkumulert for flerårige fag. 
 

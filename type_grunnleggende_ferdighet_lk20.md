@@ -1,12 +1,14 @@
 > - Denne siden er en del av 
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
-> - Se også ordliste-oppslag på [[grunnleggende ferdigheter]]
+> - Se også ordliste-oppslag på [[grunnleggende ferdighet]]
 
 <a name="grunnleggende_ferdighet_lk20"></a>
 # 1. grunnleggende_ferdighet_lk20
 ###### Beskrivelse 
-Type element som beskriver hver av de fem ferdighetene lesing, skriving, regning, muntlige ferdigheter og digitale ferdigheter (forekommer i de enkelte læreplanene der de er ansett som mest aktuelle for faget, og har der sin egen fagspesifikke beskrivelse).
+del av den samlede kompetansen i et fag som består i én av de fem ferdighetene lesing, skriving, regning, muntlige ferdigheter og digitale ferdigheter
+
+**Merknad:** Kilde: Udirs rammeverk for grunnleggende ferdigheter. De grunnleggende ferdighetene forekommer i de læreplanene der de er aktuelle for faget, og har da en egen fagspesifikk beskrivelse. Begrepet finnes bare i LK20, og har derfor ikke noe felles overbegrep.
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/grunnleggende-ferdigheter-lk20">json-array</a>.
 
@@ -36,7 +38,6 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/g
     <td>Globalt unik identifikator for den grunnleggende ferdigheten</td>
     <td>1</td>
 </tr>
-</tr>
 <tr><td>kode</td>
     <td>String</td>
     <td>Lokalt unik identifikator for den grunnleggende ferdigheten</td>
@@ -52,25 +53,21 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/g
     <td>Unik URL-basert lenke til detaljert informasjon om den grunnleggende ferdigheten</td>
     <td>1</td>
 </tr>
-</tr>
 <tr><td>tittel</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
     <td>Tittelen til den grunnleggende ferdigheten</td>
     <td>1..*</td>
-</tr>
 </tr>
 <tr><td>grep-type</td>
     <td>URI</td>
     <td>Angir typen til "grunnleggende_ferdighet_lk20"</td>
     <td>1</td>
 </tr>
-</tr>
 <tr>
     <td>status</td>
     <td>URI</td>
     <td>Angir om den grunnleggende ferdigheten er "publisert" (er gjeldende/gyldig) eller "utgått"</td>
     <td>1</td>
-</tr>
 </tr>
 <tr><td>sist-endret</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>

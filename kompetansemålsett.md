@@ -1,12 +1,15 @@
 > Denne siden er en del av [[Ordliste]]
+> Overbegrep (Greps forslag, ikke implementert teknisk): [[udir:Kompetansemaalsett|udir_Kompetansemaalsett]]
 ## Definisjon | Definition (LK06-variant)
--  @nob: "kompetansemaalsett": _Et sett med kompetansemål, gruppert under hovedområder, som gjelder for et angitt sett med trinn eller nivå_
-- @eng: "competence_aim_set": _A set of competence aims, grouped under the main areas, applies to a specified set of steps or levels_
+-  @nob: "kompetansemaalsett": _digital representasjon i Grep av et kompetansemålsett i en læreplan etter Kunnskapsløftet (LK06)_
+- @eng: "competence_aim_set": _digital representation in Grep of a set of competence aims in a curriculum according to the Knowledge Promotion (LK06)_
 
 ## Definisjon | Definition (LK20-variant)
--  @nob: "kompetansemaalsett_lk20": _Et sett med kompetansemål som gjelder for et angitt sett med trinn eller nivå_
-- @eng: "competence_aim_set_lk20": _A set of competence aims that applies to a specified set of steps or levels_
+-  @nob: "kompetansemaalsett_lk20": _digital representasjon i Grep av et kompetansemålsett i en læreplan etter Kunnskapsløftet (LK20)_
+- @eng: "competence_aim_set_lk20": _digital representation in Grep of a set of competence aims in a curriculum according to the Knowledge Promotion (LK20)_
 
+
+**Merknad:** Begge klassene er tekniske utgaver i Grep av overbegrepet [[udir:Kompetansemaalsett|udir_Kompetansemaalsett]] (Greps forslag). I LK06 er kompetansemålene i et sett gruppert under hovedområder.
 ## Koder for kompetansemålsett
 - Mønster for LK06: KMS<løpenummer>, f.eks. KMS123 (KMS er her forkortelse for kompetansemålsett)
 - Mønster for LK20: KV<løpenummer>, f.eks. KV1 (KV er her forkortelse for kapittelet "Kompetansemål og vurdering" i læreplanen)
@@ -26,7 +29,7 @@ Legg spesielt merke til forskjellen i definisjonen til henholdsvis LK06- og LK20
 
 I praktiske anvendelser er det likevel mange av våre datakonsumenter som strukturerer [[kompetansemaal_lk20|kompetansemål]] under de nye elementene som laereplan_lk20 har; [[kjerneelement_lk20|kjerneelement]], [[tverrfaglig_tema_lk20|tverrfaglig tema]] og [[grunnleggende_ferdighet_lk20|grunnleggende ferdighet]]. Kjerneelement er nok det elementet som ligner mest på hovedområdene i LK06, og flere bruker disse som et strukturerende element. Vær da obs på at det ikke er et en-til-en-forhold mellom kompetansemål og kjerneelement. Ett kompetansemål kan være tilknyttet flere kjerneelementer i samme læreplan.
 
-Kompetansemålsett er ikke et offisielt begrep i Kunnskapsløftet, men et konsept vi i Grep-teamet har oppfunnet/konstruert for å kunne bruke det som et strukturelt "lim" i datamodellen. Kort sagt limer det sammen læreplan-sfæren med det administrative kodeverket, slikt som [[tilbudsstrukturen]] (med [[utdanningsprogram]] og [[programområder|programområde]]), [[fagkoder|fagkode]] og [[vitnemålsmerknader|merknad]]. Denne limefunksjonen har kompetansemålsett sammen med [[opplaeringsfag|opplæringsfag]].
+Kompetansemålsett er ikke et offisielt begrep i Kunnskapsløftet, men et konsept vi i Grep-teamet har oppfunnet/konstruert for å kunne bruke det som et strukturelt "lim" i datamodellen. Kort sagt limer det sammen læreplan-sfæren med det administrative kodeverket, slikt som [[tilbudsstrukturen|tilbudsstruktur]] (med [[utdanningsprogram]] og [[programområder|programområde]]), [[fagkoder|fagkode]] og [[vitnemålsmerknader|merknad]]. Denne limefunksjonen har kompetansemålsett sammen med [[opplaeringsfag|opplæringsfag]].
 
 #### 
 

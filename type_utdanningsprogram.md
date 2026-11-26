@@ -9,7 +9,9 @@
 <a name="utdanningsprogram"></a>
 # 1. utdanningsprogram
 ###### Beskrivelse 
-Utdanningsløp i videregående utdanning som fører fram til studie- og eller yrkeskompetanse/fag- eller svennebrev jf. [Rundskriv Udir-1-[et gitt årstall]](https://sokeresultat.udir.no/?query=rundskriv+udir-1).
+utdanningsløp i videregående opplæring som fører fram til studiekompetanse eller yrkeskompetanse, fagbrev eller svennebrev
+
+**Merknad:** Kilde: Rundskriv Udir-1 for et gitt år.
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/utdanningsprogram">json-array</a>.
 
@@ -66,7 +68,7 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/u
 <tr>
     <td>tidligere-navn</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
-    <td>Referanse(r) til objekt(er) (av typen [[tidligere-navn|type_tidligere-navn]]) for å angi tidligere versjon av "tittel"</td>
+    <td>Referanse(r) til objekt(er) (av typen [[tidligere-navn|type_tidligere_navn]]) for å angi tidligere versjon av "tittel"</td>
     <td>0..*</td>
 </tr>
 <tr>
@@ -78,14 +80,14 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/u
 <tr>
     <td>kortform</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
-    <td>Kortform av utdanningsprogrammetS tittel</td>
+    <td>Kortform av utdanningsprogrammets tittel</td>
     <td>1..*</td>
 </tr>
 <tr>
     <td>type-utdanningsprogram</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#251-referansevariant-uten-egentlig-type">Referanseobjekt</a></td>
     <td>Egenskap for utdanningsprogram for å angi om utdanningsprogrammet enten er Studieforberedende utdanningsprogram eller Yrkesfaglig utdanningsprogram.<br>
-    Se <a href="https://sparql-data.udir.no/sparql?name=&infer=true&sameAs=true&query=PREFIX%20u%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fontologi%2Fkl06%2F%3E%0APREFIX%20d%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fkl06%2F%3E%0Aselect%20distinct%20%3Fo%20where%20%7B%20%0A%20%20%20%20%3Fs%20u%3Atype-utdanningsprogram%20%3Fo%0A%7D">sparql-spørring med tilgjengelige uri-verdier</a></td>
+    Se <a href="https://sparql-data.udir.no/repositories/201906?query=PREFIX%20u%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fontologi%2Fkl06%2F%3E%0APREFIX%20d%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fkl06%2F%3E%0Aselect%20distinct%20%3Fo%20where%20%7B%20%0A%20%20%20%20%3Fs%20u%3Atype-utdanningsprogram%20%3Fo%0A%7D">sparql-spørring med tilgjengelige uri-verdier</a></td>
     <td>1</td>
 </tr>
 <tr>
@@ -116,6 +118,6 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/u
     <td><a href="siste-semester">siste-semester</a></td>
     <td>Objekt</a></td>
     <td>Referanse til objekt (av typen [[semester|type_semester]]) for å angi til når utdanningsprogram er gyldig</td>
-    <td>1</td>
+    <td>0..1</td>
 </tr>
 </table>

@@ -3,8 +3,8 @@
 # "omfang-totalt"
 
 ### Definisjon, "omfang-totalt" | Definition, "extent-total"
--  @nob: "omfang-totalt": _Egenskap for fagkode for å angi hvor mange årstimer (60 min.-enheter) den er tildelt for et helt undervisningsår_
-- @eng: "extent-total": _Attribute for "fagkode" (subject code) to specify how many hours (units of 60 minutes) it is allocated for an entire school year_
+-  @nob: "omfang-totalt": _antall årstimer (60 min.-enheter) som er tildelt en fagkode for et helt undervisningsår_
+- @eng: "extent-total": _number of annual hours (60-minute units) allocated to a subject code for a whole school year_
 
 ##### Egenskap for:
 - fagkode

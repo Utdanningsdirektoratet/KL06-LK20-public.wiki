@@ -1,8 +1,8 @@
 > **– En liten cheat sheet om hvordan Grep henger sammen**<br>
 > I denne artikkelen presenterer vi en forenklet modell som beskriver innholdet i Grep, og du får lese litt om hvordan disse delene henger sammen, slik at det forhåpentligvis blir lettere å sette i gang med å bruke data fra Grep.
 
-<img align="left" src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/grep_som_grafer_s_trsp_4.png"><br>
-<SUP>_Se også [en variant av grafen som også tar med egneskapene som binder typene sammen](https://raw.githubusercontent.com/Utdanningsdirektoratet/KL06-LK20-public/refs/heads/master/wiki-img/grep_som_grafer_s_trsp_4_med_detaljer.png)_</SUP>
+<img align="left" src="https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/grep_som_grafer_s_trsp_4.png"><br>
+<SUP>_Se også [en variant av grafen som også tar med egneskapene som binder typene sammen](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/grep_som_grafer_s_trsp_4_med_detaljer.png)_</SUP>
 
 
 Om vi skulle lage en grafisk fremstilling av Grep, vil det være naturlig å dele dette inn i to grafer:
@@ -11,7 +11,7 @@ Om vi skulle lage en grafisk fremstilling av Grep, vil det være naturlig å del
 
 2. Graf for administrativt kodeverk<br>Den andre delen består av administrative data, slik som fagkoder (med flere som typisk har med vurdering og vitnemål og annen dokumentasjon å gjøre), årstrinn og tilbudsstruktur med utdanningsprogram og underliggende programområder.
 
-Listen over typer elementer i denne modellen er ikke uttømmende – dette er bare en forenklet illustrasjon som skal gi et hovedinntrykk over innholdet i Grep og hvordan disse elementene er relatert til hverandre. For å få en full oversikt over typene, kan du gå til [liste over alle typene i Grep](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/liste-over-alle-typene-i-Grep)). Alle disse typene har også en rekke properties/egenskaper, og beskrivelse av dem finner du på siden [Liste over properties/egenskaper i Grep](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/liste_properties).
+Listen over typer elementer i denne modellen er ikke uttømmende – dette er bare en forenklet illustrasjon som skal gi et hovedinntrykk over innholdet i Grep og hvordan disse elementene er relatert til hverandre. For å få en full oversikt over typene, kan du gå til [liste over alle typene i Grep](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/liste-over-alle-typene-i-Grep). Alle disse typene har også en rekke properties/egenskaper, og beskrivelse av dem finner du på siden [Liste over properties/egenskaper i Grep](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/liste_properties).
 
 På denne siden nøyer vi oss med å beskrive noen hovedprinsipper for hvordan du kan navigere rundt i Grep og hvilke prinsipper du bør vite om når du vil få oversikt over, hente og traversere data.
 

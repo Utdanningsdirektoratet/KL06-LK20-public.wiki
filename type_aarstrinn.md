@@ -9,9 +9,11 @@
 <a name="aarstrinn"></a>
 # 1. aarstrinn
 ###### Beskrivelse 
-Utdanningsnivå som angir progresjon for det 13-årige utdanningsløpet. <a href="https://data.udir.no/kl06/v201906/aarstrinn/">Se liste over forekomster av årstrinn</a>.
+utdanningsnivå som angir progresjon i det 13-årige utdanningsløpet <a href="https://data.udir.no/kl06/v201906/aarstrinn/">Se liste over forekomster av årstrinn</a>.
 
-###### Attributter, semester
+**Merknad:** Et årstrinn er et nivå i utdanningen, ikke nødvendigvis hvilket år eleven er i løpet. Eksempel: vg3 kan tas over flere år.
+
+###### Attributter, aarstrinn
 
 <table>
 <tr><th>Attributt</th>
@@ -70,13 +72,31 @@ Utdanningsnivå som angir progresjon for det 13-årige utdanningsløpet. <a href
 <tr>
     <td>numerisk-verdi</td>
     <td>Int</td>
-    <td>foreløpig ikke i bruk (alle er satt til 0)</td>
+    <td>Tall som angir årstrinnets plass i en rekkefølge etter nivå (se [[Numerisk verdi for aarstrinn tatt i bruk|Numerisk-verdi-for-aarstrinn-tatt-i-bruk]])</td>
     <td>1</td>
 </tr>
 <tr>
     <td>rekkefoelge</td>
     <td>Int</td>
     <td>Angir plass i rekkefølgen når elementet listes sammen med andre av samme type</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>gyldig-fra</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
+    <td>Egenskap for aarstrinn for å angi fra hvilken dato den er gyldig</td>
+    <td>0..1</td>
+</tr>
+<tr>
+    <td>gyldig-til</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
+    <td>Egenskap for aarstrinn for å angi siste dato den er gyldig</td>
+    <td>0..1</td>
+</tr>
+<tr>
+    <td>sist-endret</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
+    <td>Angir når det sist ble gjort endringer i datagrunnlaget til aarstrinn</td>
     <td>1</td>
 </tr>
 </table>

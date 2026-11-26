@@ -9,7 +9,7 @@ OpenAI lar betalende brukere opprette egne GPT-er som kan tilpasses med spesifik
 
 ## Treningsdata
 
-<img align="right" width="150" src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/grepGPT.png">Vår versjon av GPT er fylt med dokumenter om læreplanverket, inkludert grunnlagsdokumenter, forskrifter og fag- og timefordeling. I tillegg inneholder den mye informasjon om hvordan man bruker Grep-data.
+<img align="right" width="150" src="https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/grepGPT.png">Vår versjon av GPT er fylt med dokumenter om læreplanverket, inkludert grunnlagsdokumenter, forskrifter og fag- og timefordeling. I tillegg inneholder den mye informasjon om hvordan man bruker Grep-data.
 
 Begge Grep-wikiene – denne og den som dekker SPARQL – er konvertert til PDF-er og lagt til i kunnskapsgrunnlaget. Vi har også en egen fil med instruksjoner for å rette opp feil, som for eksempel misforståelser av synonymer eller oppdiktede konsepter.
 

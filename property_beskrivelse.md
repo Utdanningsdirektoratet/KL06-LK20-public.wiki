@@ -3,9 +3,11 @@
 # "beskrivelse"
 
 ## Definisjon, "beskrivelse" | Definition, "disclosures"
--  @nob: "beskrivelse": _Fritekstfelt for flere typer for å angi en beskrivelse av elementet_
-- @eng: "disclosures": _Freetext field for several types used to decribe the object_
+-  @nob: "beskrivelse": _beskrivelse av en ressurs, ofte som enkel HTML-streng_
+- @eng: "disclosures": _description of a resource, often as a simple HTML string_
 
+
+**Merknad:** For hovedområder, programfag og kjerneelementer er det teksten i læreplanen, for verb og ordforklaringer forklaringen, og for kodeverdier som sensur og oppgave navnet.
 ##### Egenskap for:
 - programfag
 - hovedomraade

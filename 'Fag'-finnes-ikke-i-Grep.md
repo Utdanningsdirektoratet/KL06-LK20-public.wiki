@@ -1,7 +1,7 @@
 > Denne artikkelen er en del av artikkelserien [[Mer i dybden]]
 
 Så rart det enn høres, så finnes det ikke noen egen type/klasse i Grep som heter fag. Vi har riktig nok flere typer som kretser rundt begrepet fag, slik som<br>
-<img align="right" width="100" src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/skolelim.png">
+<img align="right" width="100" src="https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/skolelim.png">
 - Læreplan (som jo er læreplan for fag)
 - Fagkategori (som brukes til statistikk. Denne er overordnet fagområde (se neste punkt))
 - Fagområde (som brukes til statistikk)
@@ -46,7 +46,7 @@ Det skal en del programmering til (eller trylling i en spørring) for å bestemm
 #### Eksperimentet i praksis (SPARQL)
 Siden dette er et eksperiment, og ikke må forstås som Udirs offisielle til liste over fag basert på kriteriene over, kan vi lage oss en spørring over dataene som lister opp alle læreplaner basert på de tre første tegnene i koden, og navngir det vi får som treff som "fagKortTittel" (du kan kalle det noe annet om du vil). Vi velger oss SPARQL som spørrespråk, siden vi har et eget SPARQL-endepunkt for Grep.
 
-> _Du kan prøve ut disse spørringene selv hvis du har lyst. Les først oppskriften i [SPARQL-wikien vår](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#graphdb-workbench-for-mennesker), og gå til [Beta-miljøet](https://sparql-beta-data.udir.no/sparql) vi bruker til testing og kjør spørringene der. <sup>(velg repoet "201906" øverst til høyre på siden, og klikk på "sparql" i venstremenyen)</sup>_
+> _Du kan prøve ut disse spørringene selv hvis du har lyst. Les først oppskriften i [SPARQL-wikien vår](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#workbench-for-mennesker), og gå til [Beta-miljøet](https://sparql-beta-data.udir.no/#/dataset/repositories/query) vi bruker til testing og kjør spørringene der. <sup>(du trenger ikke velge repo; lim inn spørringen i spørrevinduet og klikk kjør-knappen ▶)</sup>_
 
 
 ```SPARQL

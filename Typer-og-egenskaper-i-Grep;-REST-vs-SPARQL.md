@@ -1,6 +1,8 @@
 ## To valg når du skal hente data fra Grep
 I Grep er dataene tilgjengelige både gjennom et REST-API og via SPARQL-spørringer. Begge metodene gir tilgang til de samme dataene, men strukturen og tilgangsmåten varierer betydelig. Valget mellom REST og SPARQL bør derfor baseres på hva som passer best til formålet ditt og hvilken type databehandling du trenger.
 
+> Greps ontologi (klasser og egenskaper, med definisjoner) finnes som Turtle-fil: [grep.ttl](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/ontologi/grep.ttl). Den beskriver typene og egenskapene slik de brukes i dataene, og er nyttig når du skal forstå hvordan REST-feltene og SPARQL-egenskapene henger sammen.
+
 ### **REST-API: Hierarkisk JSON-struktur**
 Når du henter data fra Grep via REST, får du dataene som JSON-objekter. Denne strukturen er hierarkisk, med objekter som kan inneholde andre objekter. Dette gjør det lettere å navigere gjennom dataene på ett nivå av gangen.
 
@@ -131,6 +133,7 @@ Resten av siden er ganske lang, men den er ment som en referansetabell for de 44
 | REST (JSON) | JSON-LD (SPARQL) |
 | ------------ | ----------------- |
 | grep-type | grep-type |
+| gyldig-fra | gyldig-fra |
 | id | id |
 | kode | kode |
 | kortform | - |
@@ -181,6 +184,7 @@ Resten av siden er ganske lang, men den er ment som en referansetabell for de 44
 | kortform | - |
 | kortform.spraak | [- *](#implicit) |
 | kortform.verdi | kortform |
+| rekkefoelge | rekkefoelge |
 | sist-endret | sist-endret |
 | status | status |
 | tittel | - |
@@ -199,6 +203,7 @@ Resten av siden er ganske lang, men den er ment som en referansetabell for de 44
 | grep-type | grep-type |
 | id | id |
 | kode | kode |
+| rekkefoelge | rekkefoelge |
 | sist-endret | sist-endret |
 | status | status |
 | tittel | - |
@@ -499,6 +504,7 @@ Resten av siden er ganske lang, men den er ment som en referansetabell for de 44
 | REST (JSON) | JSON-LD (SPARQL) |
 | ------------ | ----------------- |
 | grep-type | grep-type |
+| gyldig-fra | gyldig-fra |
 | id | id |
 | kode | kode |
 | kortform | - |
@@ -580,11 +586,13 @@ Resten av siden er ganske lang, men den er ment som en referansetabell for de 44
 | REST (JSON) | JSON-LD (SPARQL) |
 | ------------ | ----------------- |
 | grep-type | grep-type |
+| gyldig-fra | gyldig-fra |
 | id | id |
 | kode | kode |
 | kortform | - |
 | kortform.spraak | [- *](#implicit) |
 | kortform.verdi | kortform |
+| rekkefoelge | rekkefoelge |
 | sist-endret | sist-endret |
 | status | status |
 | tittel | - |
@@ -701,7 +709,16 @@ Resten av siden er ganske lang, men den er ment som en referansetabell for de 44
 | gjenbruk-av.uri | gjenbruk-av |
 | gjenbruk-av.url-data | - |
 | grep-type | grep-type |
-| hentet-fra (IKKE BRUKT) | - |
+| hentet-fra | - |
+| hentet-fra.grep-type | - |
+| hentet-fra.gyldighet.gyldig-fra (IKKE BRUKT) | - |
+| hentet-fra.gyldighet.gyldig-til (IKKE BRUKT) | - |
+| hentet-fra.id | - |
+| hentet-fra.kode | - |
+| hentet-fra.status | - |
+| hentet-fra.tittel | - |
+| hentet-fra.uri | hentet-fra |
+| hentet-fra.url-data | - |
 | id | id |
 | kode | kode |
 | rekkefoelge | rekkefoelge |
@@ -1625,17 +1642,22 @@ Resten av siden er ganske lang, men den er ment som en referansetabell for de 44
 | REST (JSON) | JSON-LD (SPARQL) |
 | ------------ | ----------------- |
 | grep-type | grep-type |
+| gyldig-fra | gyldig-fra |
 | id | id |
 | kan-knyttes-til-fag | kan-knyttes-til-fag |
 | kan-knyttes-til-laereplan | kan-knyttes-til-laereplan |
 | kan-knyttes-til-programomraade | kan-knyttes-til-programomraade |
 | kode | kode |
+| kortform | - |
+| kortform.spraak | [- *](#implicit) |
+| kortform.verdi | kortform |
+| rekkefoelge | rekkefoelge |
 | sist-endret | sist-endret |
 | status | status |
 | tilknyttede-fag | - |
 | tilknyttede-fag.grep-type | - |
-| tilknyttede-fag.gyldighet.gyldig-fra (IKKE BRUKT) | - |
-| tilknyttede-fag.gyldighet.gyldig-til (IKKE BRUKT) | - |
+| tilknyttede-fag.gyldighet.gyldig-fra | [bNode](#bNode) |
+| tilknyttede-fag.gyldighet.gyldig-til | [bNode](#bNode) |
 | tilknyttede-fag.id | - |
 | tilknyttede-fag.kode | - |
 | tilknyttede-fag.status | - |
@@ -1644,8 +1666,8 @@ Resten av siden er ganske lang, men den er ment som en referansetabell for de 44
 | tilknyttede-fag.url-data | - |
 | tilknyttede-laereplaner | - |
 | tilknyttede-laereplaner.grep-type | - |
-| tilknyttede-laereplaner.gyldighet.gyldig-fra (IKKE BRUKT) | - |
-| tilknyttede-laereplaner.gyldighet.gyldig-til (IKKE BRUKT) | - |
+| tilknyttede-laereplaner.gyldighet.gyldig-fra | [bNode](#bNode) |
+| tilknyttede-laereplaner.gyldighet.gyldig-til | [bNode](#bNode) |
 | tilknyttede-laereplaner.id | - |
 | tilknyttede-laereplaner.kode | - |
 | tilknyttede-laereplaner.status | - |
@@ -2318,6 +2340,7 @@ Resten av siden er ganske lang, men den er ment som en referansetabell for de 44
 | grep-type | grep-type |
 | id | id |
 | kode | kode |
+| rekkefoelge | rekkefoelge |
 | sist-endret | sist-endret |
 | status | status |
 | tittel | - |
@@ -2363,6 +2386,7 @@ Resten av siden er ganske lang, men den er ment som en referansetabell for de 44
 | grep-type | grep-type |
 | id | id |
 | kode | kode |
+| rekkefoelge | rekkefoelge |
 | sist-endret | sist-endret |
 | status | status |
 | tittel | - |

@@ -6,8 +6,8 @@
 <a name="programomraadetype"></a>
 # 1. programomraadetype
 ###### Beskrivelse | Description
-- @no Instans av programområdetype, enten Bedrift(Lærling), Skole(Elev) eller Særløp
-- @en Instance of "programomraadetype" (programme area type), either "Bedrift(Lærling)" (company/enterprise (Apprentice)), "Skole(Elev)" (School (Pupil)) or "Særløp" (special pathway)
+- @no kategori av programområde: bedrift (lærling), skole (elev) eller særløp
+- @en category of programme area: company (apprentice), school (pupil) or special pathway (særløp)
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/programomraadetype">json-array</a>.
 
@@ -25,12 +25,10 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/p
     <td>Globalt unik identifikator for programomraadetype-forekomsten</td>
     <td>1</td>
 </tr>
-</tr>
 <tr><td>kode</td>
     <td>String</td>
     <td>Lokalt unik identifikator for programomraadetype-forekomsten</td>
     <td>1</td>
-</tr>
 </tr>
 <tr><td>uri</td>
     <td>URI</td>
@@ -42,7 +40,6 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/p
     <td>Unik URL-basert lenke til detaljert informasjon om programomraadetype-forekomsten</td>
     <td>1</td>
 </tr>
-</tr>
 <tr><td>beskrivelse</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
     <td>programomraadetype-forekomstens tittel</td>
@@ -51,13 +48,12 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/p
 <tr><td>kortform</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
     <td>programomraadetype-forekomstens kortform av tittel (foreløpig ikke i bruk)</td>
-    <td>1..*</td>
+    <td>0..*</td>
 </tr>
 <tr><td>grep-type</td>
     <td>URI</td>
     <td>Angir typen til "programomraadetype"</td>
     <td>1</td>
-</tr>
 </tr>
 <tr><td>sist-endret</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
@@ -73,6 +69,12 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/p
     <td>rekkefoelge</td>
     <td>Int</td>
     <td>Angir plass i rekkefølgen når elementet listes sammen med andre av samme type</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>status</td>
+    <td>URI</td>
+    <td>Angir om programomraadetype er "publisert" (er gjeldende/gyldig) eller "utgått"</td>
     <td>1</td>
 </tr>
 </table>

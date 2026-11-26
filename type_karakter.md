@@ -9,7 +9,9 @@
 <a name="karakter"></a>
 # 1. karakter
 ###### Beskrivelse 
-Grep-type som brukes av andre systemer som autoritetsregister (men ikke Grep selv) til å angi lovlige karakteruttrykk i dokumentasjon (vitnemål o.l), f.eks. "BESTÅTT", "FEM", "IKKE BESTÅTT".
+enkeltuttrykk innenfor et vurderingsuttrykk som kan føres i dokumentasjon av opplæringen
+
+**Merknad:** Kilde: opplæringsforskrifta § 9-3 («Det skal brukast heile talkarakterar på ein skala frå 1 til 6», der 6 er «framifrå kompetanse» og 1 «svært låg kompetanse»; læreplanen kan i stedet fastsette «bestått»/«ikkje bestått» eller «deltatt»/«ikkje deltatt»). Eksempler på instanser: tallkarakterene 1–6, bestått, bestått meget godt, godkjent, fritatt, ikke vurderingsgrunnlag. Typen brukes av andre systemer, som autoritetsregisteret, og ikke av Grep selv. Vurderingsuttrykk angir hvilken type uttrykk som brukes i et fag (egenskapen «tillatte-uttrykk» peker på karakterene).
 
 ###### Attributter, karakter
 
@@ -58,7 +60,37 @@ Grep-type som brukes av andre systemer som autoritetsregister (men ikke Grep sel
 <tr>
     <td>kortform</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
-    <td>Karakteruttrykkets kotform av tittel</td>
+    <td>Karakteruttrykkets kortform av tittel</td>
     <td>1..*</td>
+</tr>
+<tr>
+    <td>gyldig-fra</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
+    <td>Egenskap for karakter for å angi fra hvilken dato den er gyldig</td>
+    <td>0..1</td>
+</tr>
+<tr>
+    <td>gyldig-til</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
+    <td>Egenskap for karakter for å angi siste dato den er gyldig</td>
+    <td>0..1</td>
+</tr>
+<tr>
+    <td>sist-endret</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
+    <td>Angir når det sist ble gjort endringer i datagrunnlaget til karakter</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>status</td>
+    <td>URI</td>
+    <td>Angir om karakter er "publisert" (er gjeldende/gyldig) eller "utgått"</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>rekkefoelge</td>
+    <td>Int</td>
+    <td>Angir plass i rekkefølgen når elementet listes sammen med andre av samme type</td>
+    <td>1</td>
 </tr>
 </table>

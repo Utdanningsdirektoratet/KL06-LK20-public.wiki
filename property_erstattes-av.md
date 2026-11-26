@@ -5,9 +5,11 @@
 # "erstattes-av"
 
 ### Definisjon, "erstattes-av" | Definition, "replaces-by"
--  @nob: "erstattes-av": _Egenskap for flere typer elementer for å angi hvilke(t) element(er) som erstatter dette elementet_
-- @eng: "replaces-by": _Property for several types of elements to specify which element(s) replaces this element_
+-  @nob: "erstattes-av": _element av samme type som erstatter et element_
+- @eng: "replaces-by": _element of the same type that replaces an element_
 
+
+**Merknad:** Brukes av flere typer elementer.
 ##### Egenskap for:
 - fagkode
 - laereplan

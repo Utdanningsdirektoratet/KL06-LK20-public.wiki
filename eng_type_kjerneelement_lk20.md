@@ -9,12 +9,14 @@
 <a name="kjerneelement_lk20"></a>
 # 1. kjerneelement_lk20 (core_element_lk20<sup>@eng</sup>)
 ###### Description 
-Element that, together with the others in the same curriculum, expresses what is most important in the subject and what the pupils / apprentices / trainees must learn to master and use the subject (can be areas of knowledge, methods, concepts, ways of thinking and forms of expression)
+part of a curriculum that, together with the others in the same curriculum, expresses what is most important in the subject and what pupils, apprentices and practice candidates must learn to master and use the subject
+
+**Note:** Core elements can be areas of knowledge, methods, concepts, ways of thinking and forms of expression. The concept exists only in LK20.
 
 ###### Properties, kjerneelement_lk20
 
 <table>
-<tr><th>Proprty</th>
+<tr><th>Property</th>
     <th>Type</th>
     <th>Description</th>
     <th>Multiplicity</th>
@@ -51,13 +53,13 @@ Element that, together with the others in the same curriculum, expresses what is
 </tr>
 <tr>
     <td>tittel (title<sup>@eng</sup>)</td>
-    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">language versioned regulatory text</a></td>
-    <td>Title of the core element</td><td>1..*</td></tr>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">Regulatory text (Forskriftstekst)</a></td>
+    <td>Title of the core element</td><td>1</td></tr>
 <tr>
-<tr>
+
     <td>beskrivelse (description<sup>@eng</sup>)</td>
-    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">language versioned regulatory text</a></td>
-    <td>The description of the core element</td><td>1..*</td></tr>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">Regulatory text (Forskriftstekst)</a></td>
+    <td>The description of the core element</td><td>1</td></tr>
 <tr>
     <td>grep-type</td>
     <td>URI</td>
@@ -78,13 +80,13 @@ Element that, together with the others in the same curriculum, expresses what is
 <tr>
     <td>sist-endret (last-modified<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Timestamp</a><sup>@nob</sup></td>
-    <td>Indicates when last changes were made to the data base for the core element</td>
+    <td>Indicates when changes were last made to the data basis for the core element</td>
     <td>1</td>
 </tr>
 <tr>
     <td>tilhoerer-laereplan (belongs to the curriculum<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Reference object</a></td>
-    <td>Reference to object (of type [[laereplan_lk20|type_laereplan_lk20]] (curriculum_lk20)) to indicate which curriculum the core element belongs to</td>
+    <td>Reference to object (of type [[laereplan_lk20|eng_type_laereplan_lk20]] (curriculum_lk20)) to indicate which curriculum the core element belongs to</td>
     <td>1</td>
 </tr>
 </table>

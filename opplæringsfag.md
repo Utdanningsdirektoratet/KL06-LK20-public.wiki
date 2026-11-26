@@ -1,8 +1,10 @@
 > Denne siden er en del av [[Ordliste]]
 ## Definisjon | Definition
--  @nob: "opplaeringsfag": _Strukturelt element for å angi hva en gruppe elever på et gitt årstrinn skal undervises i_
-- @eng: "teaching-subject": _Structural element to define what a group of learners at a given grade should be taught_
+-  @nob: "opplaeringsfag": _fag på et gitt årstrinn som kobler læreplanens kompetansemålsett til fagkoder og programområde, og som angir hva en gruppe elever, lærlinger, praksiskandidater eller deltakere skal undervises i_
+- @eng: "teaching-subject": _subject at a given year level that links the curriculum's competence aim sets to subject codes and programme area, and that specifies what a group of pupils, apprentices, practice candidates or participants is to be taught_
 
+
+**Merknad:** Opplæringsfag er ikke et offisielt begrep i Kunnskapsløftet, men et konsept Grep-teamet har laget som strukturelt «lim» mellom læreplansfæren og det administrative kodeverket. Eksempel fra dataene: ADI2Z01 «Nyanlegg», vg2, fagtype felles programfag, programområde NAAID2----, kompetansemålsett KMS354 og to fagkoder. Koden har mønsteret ABCnZnn (Z-koder).
 ### "opplaeringsfag" i Grep
 - "opplaeringsfag" er en egen type (grep-type) i datamodellen vår med URIen: "http://psi.udir.no/ontologi/kl06/opplaeringsfag"
 - liste over opplæringsfag: https://data.udir.no/kl06/v201906/opplaeringsfag

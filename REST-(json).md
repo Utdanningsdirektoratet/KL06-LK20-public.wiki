@@ -32,12 +32,12 @@ De dataene du får i json-objektene i arrayet (pr. type) er kun ment for referan
 
 
 ### Litt om identifikatorer
-REST-API-ene våre viser ikke tydelig hva som er primær- eller fremmednøkler. Men alle elementene i Grep har fire ulike identifikatorer som kan brukes (og historisk har vært brukt) til ulike formål/settinger - og da som idetifikatorer (og dermed kan brukes som primærnøkler):
+REST-API-ene våre viser ikke tydelig hva som er primær- eller fremmednøkler. Men alle elementene i Grep har fire ulike identifikatorer som kan brukes (og historisk har vært brukt) til ulike formål/settinger - og da som identifikatorer (og dermed kan brukes som primærnøkler):
 
 Ta for eksempel fagkoden https://data.udir.no/kl06/v201906/fagkoder/NOR1204:
 - "id": "uuid:76ca56d2-6bcd-47ff-9d89-3d3f873df136" (UUID, globalt unik)
 - "kode": "NOR1204" (unik kode i Grep-sammenheng)
-- "uri": "http://psi.udir.no/kl06/NOR1204": Globalt unik, URL-basert identifikator, brukt i ontologi-sammenheng (Hvis du slår opp http://psi.udir.no/kl06/NOR120 i nettleseren ser du hvilken grep-type elementet er, og viser videre til de ulike formatene elementet er tilgjengelig på. Legg på .json, så har du en versjon av URLen du kan parse fra (http://psi.udir.no/kl06/NOR120.json).
+- "uri": "http://psi.udir.no/kl06/NOR1204": Globalt unik, URL-basert identifikator, brukt i ontologi-sammenheng (Hvis du slår opp http://psi.udir.no/kl06/NOR1204 i nettleseren ser du hvilken grep-type elementet er, og viser videre til de ulike formatene elementet er tilgjengelig på. Legg på .json, så har du en versjon av URLen du kan parse fra (http://psi.udir.no/kl06/NOR1204.json).
 - "url-data": "https://data.udir.no/kl06/v201906/fagkoder/NOR1204" (globalt unik, URL-basert identifikator, brukt for oppslag (og traversering) av data som elementet har)
 
 I en REST-kontekst, anbefaler vi egenskapen "url-data". På den måten er det enklere å få tak i innholdet bak referansen, samtidig som den kan brukes som en identifikator. Vær likevel obs på at "url-data" er versjonsensitiv (se /v201906/ i stien). Vil du ha en permanent URL, bruk heller "uri" - men da er det en lengre vei for å slå opp dataene (slå opp "uri" for derfra å gå videre til "url-data"-verdien til et URI-oppslag).
@@ -47,7 +47,7 @@ I en REST-kontekst, anbefaler vi egenskapen "url-data". På den måten er det en
 
 <a name="NS4180"></a>
 
-|`i` |For de som bruker koder fra Grep i arbeid med metadatatagging av læringsressurser etter [standarden NS4180](https://github.com/Utdanningsdirektoratet/ns4180), anbefaler vi å bruke "uri"-verdier, nettopp fordi de er permalenker/"permaidentifikatorer". Som nevnt over, resolver disse med "grep-type" og "url-data"-referase.|
+|`i` |For de som bruker koder fra Grep i arbeid med metadatatagging av læringsressurser etter [standarden NS4180](https://github.com/Utdanningsdirektoratet/ns4180), anbefaler vi å bruke "uri"-verdier, nettopp fordi de er permalenker/"permaidentifikatorer". Som nevnt over, resolver disse med "grep-type" og "url-data"-referanse.|
 |-|:-|
 
 

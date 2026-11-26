@@ -9,7 +9,7 @@ Vår referanse: GREPF-2041, release: 2023-05-31
 # "Hentet fra" i KL06
 
 ## Brukerhistorie
-Som konsument av data fra KL06, skal jeg kunne se at et kompetansemål i en [modulstrukturert læreplan](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Modulstrukturerte-læreplaner-for) er hentet fra en annen læreplan.
+Som konsument av data fra KL06, skal jeg kunne se at et kompetansemål i en [modulstrukturert læreplan](Modulstrukturerte-læreplaner) er hentet fra en annen læreplan.
 
 ## Løsningsbeskrivelse
 Hentet-fra' er en ny kobling/referanse på kompetansemål som angir original-kompetansemålet som er kopiert. Dette ligner mye på "gjenbruk-av", og selv om det som regel for mottaker er mest interessant å vite hvilken læreplan og hvilket kompetansemålsett dette er hentet fra, så kan man få denne informasjonen ved å slå opp detaljvisning av original-kompetansemålet. Vi nøyer oss derfor med vanlig referanse (id, url-data, type, etc). 

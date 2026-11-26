@@ -2,10 +2,12 @@
 
 ## Definisjon | Definition
 - NB: Definisjonene nedenfor må trolig skrives noe "rundere" etter at praksis er endret fra at de enkelte grunnleggende ferdighetene i læreplanene, kun skal forekomme  der de er ansett som mest aktuelle for faget (dette gjelder særlig i grunnskole- og fellesfag). Vi kommer tilbake med endelig definisjon, etter at vi har satt i gang et mer omfattende terminologi-arbeid.
--  @nob: "grunnleggende_ferdighet_lk20": _Type element som beskriver hver av de fem ferdighetene lesing, skriving, regning, muntlige ferdigheter og digitale ferdigheter (forekommer i de enkelte læreplanene der de er ansett som mest aktuelle for faget, og har der sin egen fagspesifikke beskrivelse)_
-- @eng: "basic_skill_lk20": _Type elements that describe each of the five skills of reading, writing, numeracy, oral skills and digital skills (appear in the individual curricula where they are considered most relevant to the subject, and have their own subject-specific description)_
+-  @nob: "grunnleggende_ferdighet_lk20": _del av den samlede kompetansen i et fag som består i én av de fem ferdighetene lesing, skriving, regning, muntlige ferdigheter og digitale ferdigheter_
+- @eng: "basic_skill_lk20": _part of the overall competence in a subject that consists of one of the five skills: reading, writing, numeracy, oral skills and digital skills_
 
 
+
+**Merknad:** Kilde: Udirs rammeverk for grunnleggende ferdigheter. De grunnleggende ferdighetene forekommer i de læreplanene der de er aktuelle for faget, og har da en egen fagspesifikk beskrivelse. Begrepet finnes bare i LK20, og har derfor ikke noe felles overbegrep.
 ## Koder for grunnleggende ferdigheter
 - Mønster: GF[løpenummer], f.eks. GF1
 
@@ -27,7 +29,7 @@ Merk at du kan bruke verdiene til både "url-data" og "uri" som globalt unike id
 
 #### Forenklet modell for LK20-planer:
 Modellen nedenfor viser konteksten til grunnleggende ferdihgeter i læreplanen.
-<br>![Modell LK20](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/laereplangraf_lk20.png)<br>
+<br>![Modell LK20](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/laereplangraf_lk20.png)<br>
 
 ### Artikler som omtaler grunnleggende ferdigheter:
 - [[Vil alle læreplaner ha kompetansemål knyttet opp til alle 5 grunnleggende ferdigheter eller de tre tverrfaglige temaene?]] (fra [[Ofte stilte spørsmål]])

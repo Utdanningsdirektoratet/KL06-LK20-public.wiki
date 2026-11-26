@@ -3,7 +3,6 @@
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[merknad]]
 <!-- 
-> - Se også ordliste-oppslag på [[merknad]]
 -->
 <!-- <br>&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
 -->
@@ -11,12 +10,14 @@
 <a name="merknad"></a>
 # 1. merknad
 ###### Beskrivelse 
-Fag- og vitnemålsmerknader som kan benyttes ved dokumentasjon av opplæringen, angitt i retningslinjer for føring av vitnemål og kompetansebevis fra Utdanningsdirektoratet.
+merknad gitt av Utdanningsdirektoratet som føres på vitnemål eller kompetansebevis, enten som fagmerknad om et fag eller som vitnemålsmerknad om opplæringen eller hele dokumentet
 Se liste over mulige <a href="https://data.udir.no/kl06/v201906/merknader">merknader</a>.
+
+**Merknad:** Kilde: Udirs føring av vitnemål og kompetansebevis for videregående opplæring 2026, kap. 3. Fagmerknad: gir opplysninger om faget som ikke går fram av karakterer eller eksamensform, utdyper karakterer eller eksamensform, eller henviser til vedlegg. Vitnemålsmerknad: gir opplysninger om opplæringen generelt eller hele vitnemålet/kompetansebeviset, henviser til vedlegg, eller utdyper en fagmerknad. Det er plass til én fagmerknad per fag.
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/merknader">json-array</a>.
 
-###### Attributter, merkelapp
+###### Attributter, merknad
 
 <table>
 <tr>
@@ -47,6 +48,7 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/m
     <td>Merknadens tittel</td>
     <td>1..*</td>
 </tr>
+<tr>
     <td>uri</td>
     <td>URI</td>
     <td>Globalt unik URL-basert identifikator for merknaden</td>
@@ -67,7 +69,7 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/m
 <tr>
     <td>tidligere-navn</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
-    <td>Referanse(r) til objekt(er) (av typen [[tidligere-navn|type_tidligere-navn]]) for å angi tidligere versjon av "tittel"</td>
+    <td>Referanse(r) til objekt(er) (av typen [[tidligere-navn|type_tidligere_navn]]) for å angi tidligere versjon av "tittel"</td>
     <td>0..*</td>
 </tr>
 <tr>
@@ -79,32 +81,32 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/m
 <tr>
 <td>relaterte-aarstrinn</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
-    <td>Referanse(r) til objekter (av typen [[aarstrinn|type_aarstrinn]]) som angir hvilke årstrrinn den er aktuell for</td>
+    <td>Referanse(r) til objekter (av typen [[aarstrinn|type_aarstrinn]]) som angir hvilke årstrinn den er aktuell for</td>
     <td>0..*</td>
 </tr>
+<tr>
 <td>opplaeringsnivaa</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
-    <td>Referanse(r) til objekter (av typen [[opplaeringsnivaa|type_opplaeiringsnivaa]]) som angir hvilke opplæringsnivå den er aktuell for</td>
-    <td>0..*</td>
+    <td>Referanse(r) til objekter (av typen [[opplaeringsnivaa|type_opplaeringsnivaa]]) som angir hvilke opplæringsnivå den er aktuell for</td>
+    <td>1..*</td>
 </tr>
 <tr>
     <td>kortform</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
     <td>Kortform av tittel</td>
-    <td>1..*</td>
+    <td>0..*</td>
 </tr>
 <tr>
     <td>merknads-type</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Referanseobjekt</a></td>
-    <td>Referanse til objekt (av typen [[merknadstype|type_merknadstype]]) for å angi om den enten er en "Fagmerknad" eller "Vitnemålsmerknad"<br>
-    Note to self: her burde det jo ikke vært bindestrek! (glipp, men vi gjør ikke noe med det nå...)</td>
+    <td>Referanse til objekt (av typen [[merknadstype|type_merknadstype]]) for å angi om den enten er en "Fagmerknad" eller "Vitnemålsmerknad"<br> Merk: navnet har bindestrek (merknads-type), noe det strengt tatt ikke burde ha. Det er en glipp som vi ikke endrer nå.</td>
     <td>1</td>
 </tr>
 <tr>
-    <td><a href="dokumenttype">dokumenttype</a></td>
-    <td>Objekt</td>
-    <td>Referanse til objekt (av typen [[dokumenttype|type_dokumenttype]]) for å angi om merknaden enten gjelder dokumenttypen "kompetansebevis" eller "Vitnemål"</td>
-    <td>1</td>
+    <td><a href="#dokumenttype">dokumenttype</a></td>
+    <td>Array av objekter</td>
+    <td>Referanse(r) til objekt(er) (av typen [[dokumenttype|type_dokumenttype]]) for å angi om merknaden gjelder dokumenttypen "Kompetansebevis", "Vitnemål" eller begge</td>
+    <td>0..*</td>
 </tr>
 <tr>
 <td>relaterte-fag</td>
@@ -112,25 +114,22 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/m
     <td>Referanse(r) til objekter (av typen [[fagkode|type_fagkode]]) som angir hvilke fagkoder denne merknaden gjelder for</td>
     <td>0..*</td>
 </tr>
-<tr><td><a href="gyldighetsperiode">gyldighetsperiode</a></td>
+<tr>
+    <td>krav-om-vedlegg</td>
+    <td>Boolean</td>
+    <td>Egenskap for merknad (fag- og vitnemålsmerknader) for å angi om det er krav til vedlegg til vitnemålet knyttet til informasjonen i merknaden</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>merknad-bruksomraade</td>
+    <td>String</td>
+    <td>Egenskap for fagmerknad for å beskrive når den skal benyttes. Verdien er <code>null</code> for merknader uten beskrivelse av bruksområde</td>
+    <td>0..1</td>
+</tr>
+<tr><td><a href="#gyldighetsperiode">gyldighetsperiode</a></td>
     <td>Objekt</td>
     <td>Egenskap for merknad for å angi når den er gyldig</td>
-    <td>0..1</td>
-</tr>
-<tr><td>kan-knyttes-til-fag</td>
-    <td>Boolean</td>
-    <td>Om merkelappen kan brukes til å merke fakgoder eller ikke</td>
-    <td>0..1</td>
-</tr>
-<tr><td>kan-knyttes-til-laereplan</td>
-    <td>Boolean</td>
-    <td>Om merkelappen kan brukes til å merke læreplaner eller ikke</td>
-    <td>0..1</td>
-</tr>
-<tr><td>kan-knyttes-til-programomraade</td>
-    <td>Boolean</td>
-    <td>Om merkelappen kan brukes til å merke programområder eller ikke</td>
-    <td>0..1</td>
+    <td>1</td>
 </tr>
 </table>
 
@@ -151,19 +150,25 @@ Egenskap for merknad for å angi om merknaden enten gjelder "Kompetansebevis" el
 <tr>
     <td>beskrivelse</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
-    <td>Merknadens tittel</td>
+    <td>Dokumenttypens navn, f.eks. "Kompetansebevis" eller "Vitnemål"</td>
     <td>1..*</td>
 </tr>
 <tr>
     <td>uri</td>
     <td>URI</td>
-    <td>Globalt unik URL-basert identifikator for merknaden</td>
+    <td>Globalt unik URL-basert identifikator for dokumenttypen</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>url-data</td>
+    <td>URI</td>
+    <td>Unik URL-basert lenke til detaljert informasjon om dokumenttypen</td>
     <td>1</td>
 </tr>
 <tr>
     <td>grep-type</td>
     <td>URI</td>
-    <td>Angir typen til "merknad"</td>
+    <td>Angir typen til "dokumenttype"</td>
     <td>1</td>
 </tr>
 </table>
@@ -182,13 +187,13 @@ Egenskap for merknad for å angi når den er gyldig.
     <th>Multiplisistet</th>
 </tr>
 <tr>
-    <td><a href="gyldig-fra">gyldig-fra</a></td>
+    <td><a href="#gyldig-fra">gyldig-fra</a></td>
     <td>Objekt</td>
     <td>Fra når merknaden er gyldig</td>
     <td>1</td>
 </tr>
 <tr>
-    <td><a href="gyldig-til">gyldig-til</a></td>
+    <td><a href="#gyldig-til">gyldig-til</a></td>
     <td>Objekt</td>
     <td>Til når merknaden er gyldig</td>
     <td>1</td>
@@ -217,18 +222,18 @@ Fra når merknaden er gyldig.
 <tr>
     <td>dato</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#tidsstempel">tidsstempel</a></td>
-    <td>Datoen merknaden gjelder fra</td>
-    <td>1</td>
+    <td>Datoen merknaden gjelder fra. Verdien er <code>null</code> når det ikke er angitt noen fra-dato</td>
+    <td>0..1</td>
 </tr>
 </table>
 
 
-<a name="gyldig-fra"></a>
+<a name="gyldig-til"></a>
 ### 1.2.2. gyldig-til
 ###### Beskrivelse 
 Til når merknaden er gyldig.
 
-###### Attributter, gyldig-fra
+###### Attributter, gyldig-til
 <table>
 <tr>
     <th>Attributt</th>
@@ -245,7 +250,7 @@ Til når merknaden er gyldig.
 <tr>
     <td>dato</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#tidsstempel">tidsstempel</a></td>
-    <td>Datoen merknaden gjelder til</td>
-    <td>1</td>
+    <td>Datoen merknaden gjelder til. Verdien er <code>null</code> når det ikke er angitt noen til-dato</td>
+    <td>0..1</td>
 </tr>
 </table>

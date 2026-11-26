@@ -180,9 +180,9 @@ Så skal jeg kunne finne egenskaper og verdier i tråd med skissen i beskrivelse
 
 # "URI-oppslag" på forekomster av de nye typene
 Det er allerede slik at vi kan slå opp URL-er som er verdier for egenskapen "uri". Se for eksempel https://psi.udir.no/kl06/NOR01-06 som gir:<br>
-![image](https://user-images.githubusercontent.com/716899/236054049-64e07a30-31ea-4c9b-a1fa-62a8b3bbf239.png)<br>
+![image](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/GREPF-1945_1.png)<br>
 Denne siden er også tilgjengelig som json: https://psi.udir.no/kl06/NOR01-06.json som gir<br>
-![image](https://user-images.githubusercontent.com/716899/236054261-3c34916e-90c4-4848-8bfa-ffb3e09ac8d2.png)<br>
+![image](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/GREPF-1945_2.png)<br>
 
 Denne oppgaven sørger for at vi kan gjøre det samme med de nye typene som er beskrevet over. Dette kan testes ved å for eksempel slå opp 
 * https://psi.udir.no/kl06/spraaknivaa_i og 

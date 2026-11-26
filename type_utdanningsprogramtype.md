@@ -6,8 +6,8 @@
 <a name="utdanningsprogramtype"></a>
 # 1. utdanningsprogramtype
 ###### Beskrivelse | Description
-- @no Element for utdanningsprogram for å angi om utdanningsprogrammet enten er Studieforberedende utdanningsprogram eller Yrkesfaglig utdanningsprogram
-- @en Element for "utdanningsprogram" (education programme) to determine whether the education program is either "Studieforberedende utdanningsprogram" (Programme for General Studies) or "Studieforberedende utdanningsprogram" (Vocational Education Programme)
+- @no kategori av utdanningsprogram: studieforberedende utdanningsprogram eller yrkesfaglig utdanningsprogram
+- @en category of education programme: programme for general studies or vocational education programme
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/utdanningsprogramtype">json-array</a>.
 
@@ -25,12 +25,10 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/u
     <td>Globalt unik identifikator for utdanningsprogramtype-forekomsten</td>
     <td>1</td>
 </tr>
-</tr>
 <tr><td>kode</td>
     <td>String</td>
     <td>Lokalt unik identifikator for utdanningsprogramtype-forekomsten</td>
     <td>1</td>
-</tr>
 </tr>
 <tr><td>uri</td>
     <td>URI</td>
@@ -42,7 +40,6 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/u
     <td>Unik URL-basert lenke til detaljert informasjon om utdanningsprogramtype-forekomsten</td>
     <td>1</td>
 </tr>
-</tr>
 <tr><td>beskrivelse</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
     <td>utdanningsprogramtype-forekomstens tittel</td>
@@ -51,13 +48,12 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/u
 <tr><td>kortform</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
     <td>utdanningsprogramtype-forekomstens kortform av tittel</td>
-    <td>1..*</td>
+    <td>0..*</td>
 </tr>
 <tr><td>grep-type</td>
     <td>URI</td>
     <td>Angir typen til "utdanningsprogramtype"</td>
     <td>1</td>
-</tr>
 </tr>
 <tr><td>sist-endret</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
@@ -73,6 +69,12 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/u
     <td>rekkefoelge</td>
     <td>Int</td>
     <td>Angir plass i rekkefølgen når elementet listes sammen med andre av samme type</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>status</td>
+    <td>URI</td>
+    <td>Angir om utdanningsprogramtype er "publisert" (er gjeldende/gyldig) eller "utgått"</td>
     <td>1</td>
 </tr>
 </table>

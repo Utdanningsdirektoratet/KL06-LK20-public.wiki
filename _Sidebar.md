@@ -1,4 +1,4 @@
-![KL06](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/kl06_bg_246.png)
+![KL06](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/kl06_bg_246.png)
 # Meny
 - [[Forsiden|https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/]] <!-- ([eng](engHome)) -->
 - [[Hva er nytt med v201906]]<br>- [[Om forrige versjon (v201802)]]

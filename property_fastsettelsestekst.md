@@ -3,8 +3,8 @@
 # "fastsettelsestekst"
 
 ### Definisjon, "fastsettelsestekst" | Definition, "determination-text"
--  @nob: "fastsettelsestekst": _Fritekstfelt for læreplan for informasjon om hvem som har fastsatt læreplanen og om det finnes spesielle begrensninger for hvem som kan benytte læreplanen_
-- @eng: "determination-text": _Free text field for "laereplan" and "laereplan_lk20" (curriculum) to hold information about who has established the curriculum and there are special restrictions on who can use use it_
+-  @nob: "fastsettelsestekst": _informasjon om hvem som har fastsatt en læreplan og om det finnes spesielle begrensninger for hvem som kan bruke den_
+- @eng: "determination-text": _information about who adopted a curriculum and whether there are special restrictions on who can use it_
 
 
 ##### Egenskap for:

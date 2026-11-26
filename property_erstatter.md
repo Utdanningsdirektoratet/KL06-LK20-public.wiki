@@ -5,9 +5,11 @@
 # "erstatter"
 
 ### Definisjon, "erstatter" | Definition, "replaces"
--  @nob: "erstatter": _Egenskap for flere typer elementer for å angi hvilke(t) element(er) dette elementet erstatter_
-- @eng: "replaces": _Property for several types of elements to specify which element(s) this element replaces_
+-  @nob: "erstatter": _element av samme type som et element erstatter_
+- @eng: "replaces": _element of the same type that an element replaces_
 
+
+**Merknad:** Brukes av flere typer elementer.
 ##### Egenskap for:
 - fagkode
 - laereplan

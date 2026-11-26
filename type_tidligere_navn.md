@@ -1,7 +1,6 @@
 > - Denne siden er en del av 
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
-> - Se også ordliste-oppslag på [[tidligere navn]]
 > - Omtalt i en av sakene under <a href="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Tidligere-navn-på-utdanningsprogram%2C-programområder-og-merknader-%28og-evt.-senere-utvidelser-anvendelser%29">"Videreutvikling"</a>
 
 <!-- <br>&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
@@ -10,7 +9,7 @@
 <a name="tidligere_navn"></a>
 # 1. tidligere_navn
 ###### Beskrivelse 
-Grep-type som bærer informasjon om tidligere tittel/navn/ordlyd på [[utdanningsprogram|type_utdanningsprogram]], [[programomraade|type_programomraade]] og [[merknad|type_merknad]], perionden den disse egenskapene gjaldt, samt referanse til objektene som gjelder i dag.
+opplysning om tidligere tittel, navn eller ordlyd på et utdanningsprogram, et programområde eller en merknad, med perioden da den gjaldt og referanse til objektet som gjelder i dag
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/tidligere-navn">json-array</a>.
 

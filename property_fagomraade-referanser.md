@@ -3,8 +3,8 @@
 # "fagomraade-referanser"
 
 ### Definisjon, "fagomraade-referanser" | Definition, "subject-area-references"
--  @nob: "fagomraade-referanser": _Egenskap for "opplaeringsfag" for å angi faglige innholdskategorier til statistisk bruk_
-- @eng: "subject-area-references": _Attribute for "opplaeringsfag" (teaching subjects) for specifying academic content categories for statistical purposes_
+-  @nob: "fagomraade-referanser": _kobling fra et opplæringsfag til et fagområde_
+- @eng: "subject-area-references": _link from a teaching subject to a subject area_
 
 > Se også attributtet for grep-typen [[fagomraade|type_fagomraade]], "[[fagkategori|property_fagkategori]]"
 

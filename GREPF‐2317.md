@@ -12,11 +12,11 @@ I forbindelse med modulstrukturerte læreplaner for voksne, er det kommet inn ny
 - Eksamen for deltakere
 
 Som prosa i læreplanen, ligger dette under overskriften "Vurderingsordning".
-![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/f8f0ea0f-730f-4bfb-87ee-e525f87788ec)<br>
+![image](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/GREPF-2317_1.png)<br>
 Faksimile fra en tilfeldig valgt moudulbasert læreplan (som i skrivende stund ikke er publisert ennå)
 
 I KL06 vil dette bli seende slik ut (og kodeblokken ligger under "vurderingsordninger" i dokumenthierarkiet, og vi har kollapset tekstfelter for @nno slik at det er kun er default-språket som vises)
-![image](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/assets/716899/6ccd21a4-b942-4c21-8889-dd0f08082359)<br>
+![image](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/GREPF-2317_2.png)<br>
 
 
 

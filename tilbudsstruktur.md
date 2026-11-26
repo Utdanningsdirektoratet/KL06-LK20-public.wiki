@@ -3,7 +3,7 @@
 Tilbudsstrukturen angir hvilke [[utdanningsprogram]] og underliggende [[programområder|programområde]] som elevene kan søke på av det nasjonale tilbudet i videregående opplæring. På vilbli.no kan man også finne såkalte fylkesvise varianter av det nasjonale tilbudet. Kodene til det nasjonale tilbudet, finner du i her i Grep, mens kodene for de fylkesvise variantene finner du hos [Vigo](https://vigo.no/vigokv/kurs.action) som er et interkommunalt selskap som er eid av fylkeskommunene.
 
 ## Visning av tilbudsstrukturen på udir.no
-![tilbudsstruktur på udir.no](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/tilbudsstruktur_paa_udir_no_EL.png)<br>På [udir.no](https://udir.no/laring-og-trivsel/lareplanverket/utdanningsprogram/) kan du finne en fin grafisk framstilling av de ulike utdanningsprogrammene med underliggende programområder. Her kan du også velge skoleår for å se tilbudsstrukuren som gjelder for perioden.
+![tilbudsstruktur på udir.no](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/tilbudsstruktur_paa_udir_no_EL.png)<br>På [udir.no](https://udir.no/laring-og-trivsel/lareplanverket/utdanningsprogram/) kan du finne en fin grafisk framstilling av de ulike utdanningsprogrammene med underliggende programområder. Her kan du også velge skoleår for å se tilbudsstrukuren som gjelder for perioden.
 
 Se også:
 - udir.no: https://www.udir.no/laring-og-trivsel/lareplanverket/forsok-og-pagaende-arbeid/ny-tilbudsstruktur-i-fag--og-yrkesoplaringen/

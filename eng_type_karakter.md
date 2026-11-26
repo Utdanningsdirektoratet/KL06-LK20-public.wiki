@@ -7,12 +7,14 @@
 <a name="karakter"></a>
 # 1. karakter (grade-expression<sup>@eng</sup>)
 ###### Description
-Grep type used by other systems such as authority register (but not Grep itself) to indicate legal grade expressions in documentation (diplomas, etc.), e.g. "PASSED", "FIVE", "NOT PASSED".
+individual expression within an expression of assessment that can be entered in the documentation of education
+
+**Note:** Examples: "PASSED", "FIVE", "FAILED". The type is used by other systems, such as the authority register, and not by Grep itself.
 
 ###### Properties, karakter
 
 <table>
-<tr><th>Proprty</th>
+<tr><th>Property</th>
     <th>Type</th>
     <th>Description</th>
     <th>Multiplicity</th>
@@ -32,7 +34,7 @@ Grep type used by other systems such as authority register (but not Grep itself)
 <tr>
     <td>uri</td>
     <td>URI</td>
-    <td>Globally URL based unique identifier for the grade expression</td>
+    <td>Globally unique URL-based identifier for the grade expression</td>
     <td>1</td>
 </tr>
 <tr>
@@ -58,5 +60,35 @@ Grep type used by other systems such as authority register (but not Grep itself)
     <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a></td>
     <td>The short form of the grade expression's title</td>
     <td>1..*</td>
+</tr>
+<tr>
+    <td>gyldig-fra</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Timestamp</a></td>
+    <td>Property for the grade expression to indicate from which date it is valid</td>
+    <td>0..1</td>
+</tr>
+<tr>
+    <td>gyldig-til</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Timestamp</a></td>
+    <td>Property for the grade expression to indicate the last date it is valid</td>
+    <td>0..1</td>
+</tr>
+<tr>
+    <td>sist-endret</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Timestamp</a></td>
+    <td>Indicates when changes were last made to the data basis for the grade expression</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>status</td>
+    <td>URI</td>
+    <td>Indicates whether the grade expression is "publisert" (published) or "utgått" (expired)</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>rekkefoelge</td>
+    <td>Int</td>
+    <td>Indicates position in the order when the element is listed together with others of the same type</td>
+    <td>1</td>
 </tr>
 </table>

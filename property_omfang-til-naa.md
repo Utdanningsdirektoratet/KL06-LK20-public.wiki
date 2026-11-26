@@ -4,8 +4,8 @@
 ## Utgår ved neste versjon (obsoleting)
 
 ### Definisjon, "omfang-til-naa" | Definition, "extent-so-far"
--  @nob: ~~"omfang-til-naa": _Egenskap for fagkode for å angi hvor mange timer (60 min.-enheter) som eleven hittil har oppnådd ved avbrutt flerårig fag_~~
-- @eng: ~~"extent-so-far": _Attribute for "fagkode" (subject code) to specify how many hours (units of 60 minutes) which the student has so far obtained by interrupted multiannual subjects_~~
+-  @nob: ~~"omfang-til-naa": _antall timer (60 min.-enheter) en elev hittil har oppnådd ved et avbrutt flerårig fag_~~
+- @eng: ~~"extent-so-far": _number of hours (60-minute units) that a pupil has so far achieved in an interrupted multi-year subject_~~
 
 Dette er en egenskap til fagkode som ikke lenger er i praktisk bruk, og vil trolig forsvinne ved neste versjon av Grep. Se heller "[[omfang-vitnemaal|property_omfang-vitnemaal]]" som vi bruker til å uttrykke det samme.
 

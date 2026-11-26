@@ -6,8 +6,10 @@
 <a name="oppgave"></a>
 # 1. oppgave
 ###### Beskrivelse | Description
-- @no Egenskap for fagkode for å angi om eksamen er sentralgitt, eller lokalt gitt (URIen til denne typen er også brukt som egenskap)
-- @en Property for "fagkode" (subject code) to specify whether the exam is centrally provided, or locally provided (the URI for this type is also used as a property)
+- @no angivelse av om en eksamensoppgave utarbeides sentralt av Utdanningsdirektoratet eller lokalt av kommunen eller fylkeskommunen
+- @en indication of whether an examination task is prepared centrally by the Norwegian Directorate for Education and Training or locally by the municipality or county authority
+
+**Merknad:** Kilde: opplæringsforskrifta § 9-26 (ved sentralt gitt eksamen utarbeider Utdanningsdirektoratet eksamensoppgavene; ved lokalt gitt eksamen gjør kommunen eller fylkeskommunen det). Adressen (URIen) til typen brukes også som egenskap.
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/oppgave">json-array</a>.
 
@@ -25,12 +27,10 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/o
     <td>Globalt unik identifikator for oppgave</td>
     <td>1</td>
 </tr>
-</tr>
 <tr><td>kode</td>
     <td>String</td>
     <td>Lokalt unik identifikator for oppgave</td>
     <td>1</td>
-</tr>
 </tr>
 <tr><td>uri</td>
     <td>URI</td>
@@ -42,7 +42,6 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/o
     <td>Unik URL-basert lenke til detaljert informasjon om oppgave</td>
     <td>1</td>
 </tr>
-</tr>
 <tr><td>beskrivelse</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
     <td>oppgavens tittel</td>
@@ -51,13 +50,12 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/o
 <tr><td>kortform</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
     <td>oppgavens kortform av tittel (foreløpig ikke i bruk)</td>
-    <td>1..*</td>
+    <td>0..*</td>
 </tr>
 <tr><td>grep-type</td>
     <td>URI</td>
     <td>Angir typen til "oppgave"</td>
     <td>1</td>
-</tr>
 </tr>
 <tr><td>sist-endret</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
@@ -65,14 +63,20 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/o
     <td>1</td>
 </tr>
 
-<tr><td>gyldig-fra</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td><td>Egenskap for oppgavefor å angi fra hvilken dato den er gyldig</td><td>0..1</td></tr>
+<tr><td>gyldig-fra</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td><td>Egenskap for oppgave for å angi fra hvilken dato den er gyldig</td><td>0..1</td></tr>
 
-<tr><td>gyldig-til</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td><td>Egenskap for oppgavefor å angi siste dato den er gyldig</td><td>0..1</td></tr>
+<tr><td>gyldig-til</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td><td>Egenskap for oppgave for å angi siste dato den er gyldig</td><td>0..1</td></tr>
 
 <tr>
     <td>rekkefoelge</td>
     <td>Int</td>
     <td>Angir plass i rekkefølgen når elementet listes sammen med andre av samme type</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>status</td>
+    <td>URI</td>
+    <td>Angir om oppgave er "publisert" (er gjeldende/gyldig) eller "utgått"</td>
     <td>1</td>
 </tr>
 </table>

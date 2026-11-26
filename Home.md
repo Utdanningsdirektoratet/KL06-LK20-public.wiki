@@ -1,5 +1,5 @@
 # Velkommen til Grep (_"KL06 med både LK06 og LK20"_)
-> <img align="left" width="150" src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/udir-logo_med_undertekst_w150.png">
+> <img align="left" width="150" src="https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/udir-logo_med_undertekst_w150.png">
 > Denne wikien handler om Grep generelt, og Greps REST-API spesielt. Se også <a href="https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki">Greps SPARQL-tjeneste</a> .
 >
 > _Grep er den nasjonale databasen for fag, læreplaner og opplæringstilbud i grunnopplæringen. Alle fastsatte læreplaner i Kunnskapsløftet legges inn i Grep. I tillegg finnes kodeverk og informasjon om fag i grunnskole og videregående opplæring (vgo), inkludert vurderingsordninger, samt fag- og vitnemålsmerknader til bruk i dokumentasjon av opplæringen._
@@ -8,7 +8,7 @@
 
 
 ## Dokumentasjonen er fordelt på to github-wikier
-- **[Denne]()** som handler om det vi ofte refererer til som "det vanlige APIet"
+- **Denne** som handler om det vi ofte refererer til som "det vanlige APIet"
 - **[SPARQL](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki)** som handler om de samme dataene som i REST, men her som RDF/SPARQL (semantisk graf-søk).
 
 Vi har valgt å skille disse to siden de representerer to ganske forskjellige måter å behandle dataene på.
@@ -16,7 +16,7 @@ Vi har valgt å skille disse to siden de representerer to ganske forskjellige m�
 I tillegg er du velkommen til å bruke [den åpne Slack-kanalen vår](https://join.slack.com/t/data-udir-no-kl06/shared_invite/zt-6i746mfa-9UZ66SuquKrFYEvWvK~0Eg). Her kan du følge med på varslinger, samt stille spørsmål.
 
 ## Hva inneholder Grep?
-[<img align="left" width="300" src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/grep_som_grafer_l_trsp.png">](../wiki/Grafer-om-Grep)
+[<img align="left" width="300" src="https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/grep_som_grafer_l_trsp.png">](../wiki/Grafer-om-Grep)
 Grep består i hovedsak av to hoveddeler.
 
 1. Læreplansfæren <br>Den første kan vi kalle "læreplansfæren", altså alt som har med læreplanene i LK06 og LK20 å gjøre, og innholdet i dem, slik som kompetansemålsett og kompetansemål. 
@@ -26,7 +26,7 @@ Grep består i hovedsak av to hoveddeler.
 I artikkelen [[Grafer om Grep]] vil du få se en litt mer detaljert modell som beskriver innholdet i Grep, og lese om hvordan disse delene henger sammen, slik at det forhåpentligvis blir lettere å sette i gang med å bruke data fra Grep.
 
 ## Gjeldende versjon av Grep: v201906
-<img  align="left" width="100" src="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/kontinuerlig_arbeid_hv_bg.png" /> Vi jobber kontinuerlig med videreutvikling og å forbedre Grep. Den gjeldende versjonen inkluderer både de gamle læreplanene i LK06 og de nye som kom med LK20 (også kalt fagfornyelsen), samt øvrig kodeverk for både LK06 og LK20.
+<img  align="left" width="100" src="https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/kontinuerlig_arbeid_hv_bg.png" /> Vi jobber kontinuerlig med videreutvikling og å forbedre Grep. Den gjeldende versjonen inkluderer både de gamle læreplanene i LK06 og de nye som kom med LK20 (også kalt fagfornyelsen), samt øvrig kodeverk for både LK06 og LK20.
 
 Husk at versjoner av Grep ikke må forveksles med versjoner av innholdselementer, f.eks. versjoner av de ulike læreplanene.
 

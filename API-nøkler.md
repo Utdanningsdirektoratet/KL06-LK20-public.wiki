@@ -1,10 +1,10 @@
 # API-nøkler i Grep
 
-> For English, see [API keys](engAPI%20n%C3%B8kler)
+> For English, see [[API keys|engAPI-nøkler]]
 
-Fra og med høsten 2026 innfører Utdanningsdirektoratet API-nøkler for tilgang til Grep-data (REST, ikke SPARQL). Dette gjøres for å sikre stabil drift, gi bedre innsikt i bruksmønstre og forenkle teknisk støtte til våre brukere.
+Fra og med høsten 2026 har Utdanningsdirektoratet innført API-nøkler for tilgang til Grep-data (REST, ikke SPARQL). Dette gjøres for å sikre stabil drift, gi bedre innsikt i bruksmønstre og forenkle teknisk støtte til våre brukere.
 
-> [Se tidsplan lenger nede på denne siden](#tidsplan-for-innf%C3%B8ring)
+> Håndhevingen av API-nøkler er startet. [Se tidsplan lenger nede på denne siden](#tidsplan-for-innf%C3%B8ring)
 
 ## Slik skaffer du API-nøkkel
 Alle brukere, av REST-APIet, må registrere seg og generere en nøkkel via vår portal:
@@ -14,8 +14,8 @@ Alle brukere, av REST-APIet, må registrere seg og generere en nøkkel via vår 
 ### Fremgangsmåte:
 1. [Logg inn eller registrer en ny bruker i portalen](https://grep-apikeys.udir.no/).
 2. Velg produktet "Ubegrenset tilgang" (Vi kommer bare til å ha ett "produkt").
-3. Opprett et abonnement ("Subscription"), og skriv gjerne firmanavn/navn på poduktet ditt e.l.<br>
-Tips til navn: "Grep" er et dårlig navn, "Lånekassen prod" er et bra navn. Husk at meningen er at vi lett kan gjenkjenne dere for å finne ut hvem vi skal ta kontak med om vi trenger det.
+3. Opprett et abonnement ("Subscription"), og skriv gjerne firmanavn/navn på produktet ditt e.l.<br>
+Tips til navn: "Grep" er et dårlig navn, "Lånekassen prod" er et bra navn. Husk at meningen er at vi lett kan gjenkjenne dere for å finne ut hvem vi skal ta kontakt med om vi trenger det.
 4. Du vil få tildelt en **Primary Key** og en **Secondary Key** (begge kan brukes) etter en manuell godkjenning hos oss.
 
 ## Implementering
@@ -32,13 +32,13 @@ Nøkkelen skal inkluderes som en HTTP-header i alle forespørsler.
 ---
 
 ## Tidsplan for innføring
-Vi følger en trinnvis plan med overgangsperiode i sommer for å sikre at alle brukere rekker å legge om sine systemer:
+Vi fulgte en trinnvis plan med overgangsperiode i sommer for å sikre at alle brukere rekker å legge om sine systemer:
 
 | Dato | Fase | Effekt |
 | :--- | :--- | :--- |
-| **1. juni 2026** | **Lansering** | API-nøkler blir tilgjengelige. Bruk er valgfritt, men anbefales sterkt. |
-| **3. august 2026** | **Varsling** | Direkte oppfølging for å fange opp og identifiserte storkonsumenter som fortsatt kjører anonymt. |
-| **1. ~~september~~ oktober 2026** | **Håndheving** | Anonyme kall (uten nøkkel) blir begrenset via **Rate Limiting** (typisk (og ca.) 100/60 sek. eller 1,6 pr sek.). |
+| **1. juni 2026** | **Lansering** | API-nøkler ble tilgjengelige. Bruk var valgfritt, men anbefalt. |
+| **3. august 2026** | **Varsling** | Direkte oppfølging for å fange opp identifiserte storkonsumenter som fortsatt kjørte anonymt. |
+| **1. oktober 2026** | **Håndheving** | Anonyme kall (uten nøkkel) er begrenset via **Rate Limiting** (ca. 100 kall per 60 sekunder, eller ca. 1,6 per sekund). |
 
 ## Hvorfor innfører vi dette?
 * **Bedre støtte:** Vi kan identifisere hvem som sender forespørselen og gi målrettet hjelp ved feil.
@@ -46,4 +46,4 @@ Vi følger en trinnvis plan med overgangsperiode i sommer for å sikre at alle b
 * **Sikkerhet:** Beskyttelse mot misbruk og sikring av tjenestekvalitet for alle.
 
 ---
-*Vår ref: GREPF-2653 og GREPF-2838)*
+*Vår ref: GREPF-2653 og GREPF-2838*

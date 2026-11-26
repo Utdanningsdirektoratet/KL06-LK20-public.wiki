@@ -9,7 +9,9 @@
 <a name="kjerneelement_lk20"></a>
 # 1. kjerneelement_lk20
 ###### Beskrivelse 
-Element som sammen med de andre i samme læreplan, uttrykker hva som er det viktigste i faget og hva elevene/lærlingene/praksiskandidatene må lære for å mestre og bruke faget (kan være kunnskapsområder, metoder, begreper, tenkemåter og uttrykksformer)
+del av en læreplan som sammen med de andre i samme læreplan uttrykker hva som er det viktigste i faget og hva elevene, lærlingene og praksiskandidatene må lære for å mestre og bruke faget
+
+**Merknad:** Kjerneelementer kan være kunnskapsområder, metoder, begreper, tenkemåter og uttrykksformer. Begrepet finnes bare i LK20, og har derfor ikke noe felles overbegrep.
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/kjerneelementer-lk20">json-array</a>.
 
@@ -53,13 +55,13 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/k
 </tr>
 <tr>
     <td>tittel</td>
-    <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">språkversjonert forskriftstekst</a></td>
-    <td>Tittel på kjerneelementet</td><td>1..*</td></tr>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">Forskriftstekst</a></td>
+    <td>Tittel på kjerneelementet</td><td>1</td></tr>
 <tr>
-<tr>
+
     <td>beskrivelse</td>
-    <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">språkversjonert forskriftstekst</a></td>
-    <td>Beskrivelsen til kjerneelementet</td><td>1..*</td></tr>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">Forskriftstekst</a></td>
+    <td>Beskrivelsen til kjerneelementet</td><td>1</td></tr>
 <tr>
     <td>grep-type</td>
     <td>URI</td>

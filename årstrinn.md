@@ -1,8 +1,10 @@
 > Denne siden er en del av [[Ordliste]]
 ## Definisjon | Definition
--  @nob: _Utdanningsnivå som angir progresjon i det 13-årige utdanningsløpet_
-- @eng: "year-level": _Educational level indicating progression for the the thirteen years of primary and secondary education_
+-  @nob: _utdanningsnivå som angir progresjon i det 13-årige utdanningsløpet_
+- @eng: "year-level": _educational level that indicates progression through the 13 years of primary and secondary education_
 
+
+**Merknad:** Et årstrinn er et nivå i utdanningen, ikke nødvendigvis hvilket år eleven er i løpet. Eksempel: vg3 kan tas over flere år.
 ### "aarstrinn" i Grep
 - "aarstrinn" er en egen type (grep-type) i datamodellen vår med URIen: "http://psi.udir.no/ontologi/kl06/aarstrinn"
 - liste over årstrinn: https://data.udir.no/kl06/v201906/aarstrinn

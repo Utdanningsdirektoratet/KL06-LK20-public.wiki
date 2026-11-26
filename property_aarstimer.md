@@ -4,8 +4,8 @@
 # "aarstimer"
 
 ## Definisjon, "aarstimer" | Definition, "school-year-hours"
--  @nob: "aarstimer": _Egenskap for programområde for å angi hvor mange timer (60 min.-enheter) det er tildelt for et undervisningsår._
-- @eng: "school-year-hours": _Attribute for "programomraade" (program area) to specify how many hours (60 min-units) allocated for one school year._
+-  @nob: "aarstimer": _antall timer (60 min.-enheter) som er tildelt et programområde for et undervisningsår_
+- @eng: "school-year-hours": _number of hours (60-minute units) allocated to a programme area for one school year_
 
 <a name="eksempel_json"></a>
 ##### Eksempel, json:

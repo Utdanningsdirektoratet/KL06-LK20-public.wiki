@@ -4,8 +4,8 @@
 # "benyttes-paa-aarstrinn"
 
 ## Definisjon, "benyttes-paa-aarstrinn" | Definition, "taught-in-year-levels"
--  @nob: "benyttes-paa-aarstrinn": _Egenskap for kompetansemålsett for å angi hvilke(t) årstrinn det benyttes på_
-- @eng: "taught-in-year-levels": _Property for "kompetansemaalsett" (competence aim set) to specify which "aarstrinn" (year level(s)) it is used for_
+-  @nob: "benyttes-paa-aarstrinn": _årstrinn et kompetansemålsett benyttes på_
+- @eng: "taught-in-year-levels": _year level that a set of competence aims is used at_
 
 
 ##### Er attributt for typer:

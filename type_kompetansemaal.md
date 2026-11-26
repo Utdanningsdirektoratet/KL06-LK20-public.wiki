@@ -9,7 +9,9 @@
 <a name="kompetansemaal"></a>
 # 1. kompetansemaal
 ###### Beskrivelse 
-Element (for læreplaner i LK06) som angir en delmengde av den kompetanse en elev/lærling/praksiskandidat/deltaker skal ha oppnådd etter endt opplæring på et gitt nivå/trinn.
+digital representasjon i Grep av et kompetansemål i en læreplan etter Kunnskapsløftet (LK06)
+
+**Merknad:** Teknisk utgave i Grep av overbegrepet [[udir:Kompetansemaal|udir_Kompetansemaal]] (Greps forslag, ikke implementert teknisk).
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/kompetansemaal">json-array</a>.
 
@@ -51,13 +53,13 @@ Se også: [kompetansemaal_lk20](type_kompetansemaal_lk20)
     <td>tittel</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">språkversjonert forskriftstekst</a></td>
     <td>Tittel på kompetansemålet</td><td>1..*</td></tr>
-</tr>
 <tr>
     <td>grep-type</td>
     <td>URI</td>
     <td>Angir typen til "kompetansemaal"</td>
     <td>1</td>
 </tr>
+<tr>
     <td>status</td>
     <td>URI</td>
     <td>Angir om kompetansemålet er "publisert" (er gjeldende/gyldig) eller "utgått"</td>

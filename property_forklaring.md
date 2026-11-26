@@ -3,9 +3,11 @@
 # "forklaring"
 
 ### Definisjon, "forklaring" | Definition, "explanation"
--  @nob: "forklaring": _Egenskap for kjerneelement_lk20 og kompetansemaal_lk20 for å holde en pedagogisk tekst som ikke er en del av forskrifsteksten, men skrevet av læreplanforfatterne eller de som forvalter læreplanen_
-- @eng: "explanation": _Attribute for kjerneelement_lk20 (core-element_lk20) and kompetansemaal_lk20 (competence-aim-lk20) for keeping a pedagogical text that is not part of the regulatory text, but written by the curriculum authors or those who manage the curriculum_
+-  @nob: "forklaring": _pedagogisk tekst skrevet av læreplanforfatterne eller de som forvalter læreplanen, som ikke er en del av forskriftsteksten_
+- @eng: "explanation": _educational text written by the curriculum authors or those who manage the curriculum, which is not part of the regulation text_
 
+
+**Merknad:** Brukes av kjerneelement (LK20) og kompetansemål (LK20).
 ##### Egenskap for:
 - kjerneelement_lk20
 - kompetansemaal_lk20

@@ -3,9 +3,11 @@
 # "formaal"
 
 ### Definisjon, "formaal-kapittel" | Definition, "purpose-chapter"
--  @nob: "formaal": _Egenskap for "laereplan" for formålskapittelet i læreplanen_
-- @eng: "purpose-chapter": _Property for "laereplan" (curriculum) to hold the "formaal" (purpose) chapter of the curriculum_
+-  @nob: "formaal": _formålskapittel i en læreplan (LK06)_
+- @eng: "purpose-chapter": _purpose chapter in a curriculum (LK06)_
 
+
+**Merknad:** Finnes på alle læreplaner i LK06.
 ##### Egenskap for:
 - laereplan
 

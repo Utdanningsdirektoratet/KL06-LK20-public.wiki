@@ -6,8 +6,8 @@ På denne siden har vi slått sammen egenskapene "grunnleggende-ferdigheter-i-fa
 Når du leser en læreplan som dokument, er grunnleggende ferdigheter en del av kapittelet "Om faget". Vi kan si at dette kapittlet er læreplanens materialisering av "Overordnet del", som er ett av grunnlagsdokumentene for <a href="https://www.udir.no/laring-og-trivsel/lareplanverket/">Læreplanverket</a> (Kunnskapsløftet).
 
 ### Definisjon, "grunnleggende-ferdigheter" | Definition, "basic-skills"
--  @nob: "grunnleggende-ferdigheter": _Egenskap for laereplan_lk20 for å angi hvilke(n) grunnleggende ferdighet(er) som er mest aktuelle for læreplanen_
-- @eng: "basic-skills": _Attribute for laereplan_lk20 to indicate which basic skill(s) are most relevant for the curriculum_
+-  @nob: "grunnleggende-ferdigheter": _grunnleggende ferdigheter en LK20-læreplan refererer til_
+- @eng: "basic-skills": _basic skills that an LK20 curriculum refers to_
 
 ##### Egenskap for:
 - laereplan_lk20

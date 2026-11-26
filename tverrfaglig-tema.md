@@ -1,9 +1,11 @@
 > Denne siden er en del av [[Ordliste]]
 ## Definisjon | Definition
--  @nob: "tverrfaglig_tema_lk20": _Type element som beskriver hver av de tre prioriterte temaene folkehelse og lvsmestring, demokrati og medborgerskap og bærekraftig utvikling (forekommer i de enkelte læreplanene der de er ansett som aktuelle for for faget, og har der sin egen fagspesifikke beskrivelse)_
-- @eng: "cross_curriculum_priority_lk20": _Type of element describing each of the three priority themes of public health and law enforcement, democracy and citizenship and sustainable development (occurs in the individual curricula where they are considered relevant to the subject, and have their own subject-specific description)_
+-  @nob: "tverrfaglig_tema_lk20": _tema som er prioritert på tvers av fag: folkehelse og livsmestring, demokrati og medborgerskap eller bærekraftig utvikling_
+- @eng: "interdisciplinary_topic_lk20": _topic prioritised across subjects: public health and life skills, democracy and citizenship, or sustainable development_
 
 
+
+**Merknad:** Temaene forekommer i de læreplanene der de er aktuelle for faget, og har da en egen fagspesifikk beskrivelse. Begrepet finnes bare i LK20, og har derfor ikke noe felles overbegrep.
 ## Koder for tverrfaglig tema
 - Mønster: TT[løpenummer], f.eks. TT1
 
@@ -24,7 +26,7 @@ Merk at du kan bruke verdiene til både "url-data" og "uri" som globalt unike id
 
 #### Forenklet modell for LK20-planer:
 Modellen nedenfor viser konteksten til tverrfaglige temaer.
-<br>![Modell LK20](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/laereplangraf_lk20.png)<br>
+<br>![Modell LK20](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/laereplangraf_lk20.png)<br>
 
 ### Artikler som omtaler tverrfaglige temaer:
 - [[Vil alle læreplaner ha kompetansemål knyttet opp til alle 5 grunnleggende ferdigheter eller de tre tverrfaglige temaene?]] (fra [[Ofte stilte spørsmål]])

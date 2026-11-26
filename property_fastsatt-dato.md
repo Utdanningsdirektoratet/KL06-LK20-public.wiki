@@ -3,8 +3,8 @@
 # "fastsatt-dato"
 
 ### Definisjon, "fastsatt-dato" | Definition, "determination-date"
--  @nob: "fastsatt-dato": _Egenskap for læreplan for å angi dato for når læreplanen er fastsatt som forskrift_
-- @eng: "determination-date": _Attribute for "laereplan" and "laereplan_lk20" (curriculum) to specify the date the curriculum is established as a regulation_
+-  @nob: "fastsatt-dato": _dato en læreplan er fastsatt som forskrift_
+- @eng: "determination-date": _date a curriculum was adopted as a regulation_
 
 
 ##### Egenskap for:

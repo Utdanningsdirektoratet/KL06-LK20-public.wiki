@@ -6,14 +6,16 @@
 <!-- <br>&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
 -->
 
-<a name="semester"></a>
-# 1. semester
+<a name="spraak"></a>
+# 1. spraak
 ###### Beskrivelse 
-Tidsperiode som viser til et konkret skolesemester i et gitt skoleår, f.eks. vår 2022. <a href="https://data.udir.no/kl06/v201906/semester/">Se liste over forekomster av semester</a>.
+digital representasjon i Grep av et språk eller en målform som en læreplan er tilgjengelig på, eller som tekst i Grep er skrevet på, identifisert med ISO 639-kode
+
+**Merknad:** Instanser: bokmål (nob), nynorsk (nno), nordsamisk (sme), sørsamisk (sma), lulesamisk (smj), engelsk (eng), fransk (fra), tysk (deu), spansk (spa) og italiensk (ita). Per i dag brukes bare nob, nno, eng, sme, sma og smj i «tilgjengelige-spraak» på læreplaner.
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/spraak">json-array</a>.
 
-###### Attributter, semester
+###### Attributter, spraak
 
 <table>
 <tr><th>Attributt</th>
@@ -24,55 +26,73 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/s
 <tr>
     <td>id</td>
     <td>URI</td>
-    <td>Globalt unik identifikator for semesteret</td>
+    <td>Globalt unik identifikator for språket (en URI, f.eks. <code>http://psi.oasis-open.org/iso/639/#nob</code>)</td>
     <td>1</td>
 </tr>
 <tr>
     <td>kode</td>
     <td>String</td>
-    <td>Lokalt unik identifikator for semesteret</td>
+    <td>Lokalt unik identifikator for språket</td>
     <td>1</td>
 </tr>
 <tr>
     <td>uri</td>
     <td>URI</td>
-    <td>Globalt unik URL-basert identifikator for semesteret</td>
+    <td>Globalt unik URL-basert identifikator for språket</td>
     <td>1</td>
 </tr>
 <tr>
     <td>url-data</td>
     <td>URI</td>
-    <td>Unik URL-basert lenke til detaljert informasjon om semesteret</td>
+    <td>Unik URL-basert lenke til detaljert informasjon om språket</td>
     <td>1</td>
 </tr>
 <tr>
     <td>kortform</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
-    <td>Kortform av semesterets tittel</td>
-    <td>1..*</td>
+    <td>Kortform av språkets tittel (for tiden ikke i bruk, så arrayet er tomt)</td>
+    <td>0..*</td>
 </tr>
 <tr>
     <td>tittel</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
-    <td>Semesterets tittel</td>
+    <td>Språkets tittel</td>
     <td>1..*</td>
 </tr>
 <tr>
     <td>grep-type</td>
     <td>URI</td>
-    <td>Angir typen til "semester"</td>
+    <td>Angir typen til "spraak"</td>
     <td>1</td>
 </tr>
 <tr>
     <td>status</td>
     <td>URI</td>
-    <td>Angir om semesteret er "publisert" (er gjeldende/gyldig) eller "utgått"</td>
+    <td>Angir om språket er "publisert" (er gjeldende/gyldig) eller "utgått"</td>
     <td>1</td>
 </tr>
 <tr>
     <td>rekkefoelge</td>
     <td>Int</td>
     <td>Angir plass i rekkefølgen når elementet listes sammen med andre av samme type</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>gyldig-fra</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
+    <td>Egenskap for spraak for å angi fra hvilken dato den er gyldig</td>
+    <td>0..1</td>
+</tr>
+<tr>
+    <td>gyldig-til</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
+    <td>Egenskap for spraak for å angi siste dato den er gyldig</td>
+    <td>0..1</td>
+</tr>
+<tr>
+    <td>sist-endret</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
+    <td>Angir når det sist ble gjort endringer i datagrunnlaget til spraak</td>
     <td>1</td>
 </tr>
 </table>

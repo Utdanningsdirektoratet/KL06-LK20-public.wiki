@@ -3,9 +3,11 @@
 # "bygger-paa"
 
 ## Definisjon, "bygger-paa" | Definition, "based-on"
--  @nob: "bygger-paa": _Egenskap for kompetansemål for angi progresjon mellom kompetansemål_
-- @eng: "based-on": _Attribute to competence aims to specify progression between competence aims_
+-  @nob: "bygger-paa": _kompetansemål som et annet kompetansemål bygger på_
+- @eng: "based-on": _competence aim that another competence aim builds on_
 
+
+**Merknad:** Viser progresjon mellom kompetansemål.
 ##### Egenskap for:
 - kompetansemaal_lk20
 

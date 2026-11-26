@@ -6,8 +6,10 @@
 <a name="loepstype"></a>
 # 1. loepstype
 ###### Beskrivelse | Description
-- @no Element for "programomraade" for å angi hvilken løpstype det er (p.t. er kun kryssløp tilgjengelig). Se også egenskapen ["loepstype-kryssloep"](liste_properties#loepstype-kryssloep)
-- @en Element for "programomraade" (programme area) to specify what type of educational pathway it is. See also the property ["loepstype-kryssloep"](liste_properties#loepstype-kryssloep) (type of educational pathway: cross-discipline / cross-area specialization)
+- @no type opplæringsløp et programområde kan ha
+- @en type of educational pathway a programme area can have
+
+**Merknad:** Per i dag finnes bare kryssløp (se egenskapen «loepstype-kryssloep»).
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/loepstype">json-array</a>.
 
@@ -25,12 +27,10 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/l
     <td>Globalt unik identifikator for løpstypen</td>
     <td>1</td>
 </tr>
-</tr>
 <tr><td>kode</td>
     <td>String</td>
     <td>Lokalt unik identifikator for løpstypen</td>
     <td>1</td>
-</tr>
 </tr>
 <tr><td>uri</td>
     <td>URI</td>
@@ -41,7 +41,6 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/l
     <td>URI</td>
     <td>Unik URL-basert lenke til detaljert informasjon om løpstypen</td>
     <td>1</td>
-</tr>
 </tr>
 <tr><td>beskrivelse</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
@@ -58,7 +57,6 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/l
     <td>Angir typen til "loepstype"</td>
     <td>1</td>
 </tr>
-</tr>
 <tr><td>sist-endret</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
     <td>Angir når det sist ble gjort endringer i datagrunnlaget til løpstypen</td>
@@ -73,6 +71,12 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/l
     <td>rekkefoelge</td>
     <td>Int</td>
     <td>Angir plass i rekkefølgen når elementet listes sammen med andre av samme type</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>status</td>
+    <td>URI</td>
+    <td>Angir om loepstype er "publisert" (er gjeldende/gyldig) eller "utgått"</td>
     <td>1</td>
 </tr>
 </table>

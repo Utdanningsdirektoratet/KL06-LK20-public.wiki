@@ -3,8 +3,8 @@
 # "fagkode-referanser"
 
 ### Definisjon, "fagkode-referanser" | Definition, "subject-code-references"
--  @nob: "fagkode-referanser": _Egenskap for "opplaeringsfag" for å angi fagkode(r) som gjelder for opplæringsfaget_
-- @eng: "subject-code-references": _Attribute for "opplaeringsfag" (teaching subjects) to specify "fagkode"(subject-codes) that apply to the teaching subject_
+-  @nob: "fagkode-referanser": _kobling fra et opplæringsfag til en fagkode_
+- @eng: "subject-code-references": _link from a teaching subject to a subject code_
 
 ##### Egenskap for:
 - opplaeringsfag

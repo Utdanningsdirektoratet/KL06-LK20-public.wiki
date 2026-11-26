@@ -1,10 +1,10 @@
 # API Keys in Grep
 
-> Se norsk versjon: [API-nøkler](API%20n%C3%B8kler)
+> For Norwegian, see [[API-nøkler]]
 
-Starting autumn 2026, the Norwegian Directorate for Education and Training (Udir) is introducing API keys for access to Grep data (REST, not SPARQL). This is done to ensure stable operations, give better insight into usage patterns, and simplify technical support for our users.
+Since autumn 2026, the Norwegian Directorate for Education and Training (Udir) has introduced API keys for access to Grep data (REST, not SPARQL). This is done to ensure stable operations, give better insight into usage patterns, and simplify technical support for our users.
 
-> [See the timeline further down on this page](#timeline-for-introduction)
+> Enforcement of API keys has started. [See the timeline further down on this page](#timeline-for-introduction)
 
 ## How to get an API key
 All users of the REST API must register and generate a key via our portal:
@@ -13,9 +13,9 @@ All users of the REST API must register and generate a key via our portal:
 
 ### Steps:
 1. [Sign in or register a new user in the portal](https://grep-apikeys.udir.no/).
-2. Select the product "Ubegrenset tilgang" (Unlimited access). We will only have one "product".
+2. Select the product "Ubegrenset tilgang" ("Unlimited access"). We will only have one product.
 3. Create a subscription, and preferably enter your company name or the name of your product.<br>
-Naming tip: "Grep" is a bad name, "Lånekassen prod" is a good name. The point is that we can easily recognise you and know who to contact if we need to.
+Naming tip: "Grep" is a bad name, "Lånekassen prod" is a good name. The point is that we can easily recognise you and know whom to contact if we need to.
 4. You will be assigned a **Primary Key** and a **Secondary Key** (both can be used) after manual approval by us.
 
 ## Implementation
@@ -32,13 +32,13 @@ The key must be included as an HTTP header in all requests.
 ---
 
 ## Timeline for introduction
-We are following a phased plan with a transition period over the summer, so that all users have time to adapt their systems:
+We followed a phased plan with a transition period over the summer, so that all users had time to adapt their systems:
 
 | Date | Phase | Effect |
 | :--- | :--- | :--- |
-| **1 June 2026** | **Launch** | API keys become available. Use is optional, but strongly recommended. |
-| **3 August 2026** | **Notification** | Direct follow-up to identify heavy consumers who are still running anonymously. |
-| **1 ~~September~~ October 2026** | **Enforcement** | Anonymous calls (without a key) will be restricted via **rate limiting** (typically, and approximately, 100 per 60 seconds, or 1.6 per second). |
+| **1 June 2026** | **Launch** | API keys became available. Use was optional, but strongly recommended. |
+| **3 August 2026** | **Notification** | Direct follow-up to identify heavy consumers who were still running anonymously. |
+| **1 October 2026** | **Enforcement** | Anonymous calls (without a key) are restricted via **rate limiting** (approximately 100 calls per 60 seconds, or about 1.6 per second). |
 
 ## Why are we introducing this?
 * **Better support:** We can identify who is sending a request and provide targeted help when errors occur.

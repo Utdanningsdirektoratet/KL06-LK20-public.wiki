@@ -3,9 +3,11 @@
 # "etter-fag"
 
 ### Definisjon, "etter-fag" | Definition, "after-subject"
--  @nob: "etter-fag": _Egenskap for kompetansemaalsett for å angi opplæringsfag som et samleuttrykk for den totale kompetansen som skal være oppnåd knyttet til det refererte opplæringsfagets fagkode-referanser_
-- @eng: "after-subject": _Property for "kompetansemaalsett"/"kompetansemaalsett_lk20" (competence-aim-set) to specifying teaching-subject as a collective expression for the total competence that must be achieved in connection with the subject training subject's "fagkode" (subject-code) references_
+-  @nob: "etter-fag": _opplæringsfag som samleuttrykk for den samlede kompetansen et kompetansemålsett angir_
+- @eng: "after-subject": _teaching subject as a collective expression of the total competence that a set of competence aims specifies_
 
+
+**Merknad:** Knyttet til det refererte opplæringsfagets fagkode-referanser.
 ##### Egenskap for:
 - kompetansemaalsett
 - kompetansemaalsett_lk20

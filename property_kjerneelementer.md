@@ -6,8 +6,8 @@ På denne siden har vi slått sammen egenskapene "kjerneelementer-i-faget" (json
 Når du leser en læreplan som dokument, er tverrfaglige temaer en del av kapittelet "Om faget". Vi kan si at dette kapittlet er læreplanens materialisering av "Overordnet del", som er ett av grunnlagsdokumentene for <a href="https://www.udir.no/laring-og-trivsel/lareplanverket/">Læreplanverket</a> (Kunnskapsløftet).
 
 ### Definisjon, "kjerneelementer" | Definition, "core-elements"
--  @nob: "kjerneelementer: _Egenskap for laereplan_lk20 for å angi og beskrive hvilke(n) tverrfaglige tema(er) som gjelder for læreplanen_
-- @eng: "core-elements": _Attribute for laereplan_lk20 to indicate and describe which "kjerneelementer" (core-elements) applies to the curriculum_
+-  @nob: "kjerneelementer": _kjerneelementer en LK20-læreplan har_
+- @eng: "core-elements": _core elements that an LK20 curriculum has_
 
 Se også grep-typen [[kjerneelement_lk20|type_kjerneelement_lk20]].
 

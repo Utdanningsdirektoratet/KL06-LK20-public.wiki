@@ -23,4 +23,4 @@ får du opp et array av (i dette tilfellet) 'opplaeringsfag'. Men dette arrayet 
 Hvis du slår opp en av forekomstene du fikk i "Request URL", f.eks. https://data.udir.no/kl06/v201906/opplaeringsfag/NOR1Z44, vil du se at den har egenskapen 'fagkode-referanser'.
 
 Nedenfor har vi illustrert dette, basert på modellen du kan finne på draw.io. Den viser piler mellom egenskaper og typer/klasser hvor du kan se hvordan du kan gå fra fagkode til kompetansemål, og omvendt - fra kompetansemål til fagkode (alt via 'kompetansemaalsett-lk20' og 'opplaeringsfag'). <br>**Tips: Følg pilens retning.**<br>
-![Illustrasjon: Traversere fra fagkode til kompetasemål, og omvendt](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/km_til_fagkode.png)<br>
+![Illustrasjon: Traversere fra fagkode til kompetasemål, og omvendt](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/km_til_fagkode.png)<br>

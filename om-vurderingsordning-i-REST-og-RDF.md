@@ -7,7 +7,7 @@
 Vi tar fagkoden <a href="https://data.udir.no/kl06/v201906/fagkoder/ADI2001">ADI2001</a> som eksempel. Dette er en fagkode som har vurderingsordning for både elever og privater, uttrykt gjennom attributtet ```elevtype``` (se de rød ringene i bildet under) for hver vurderingsordning i arrayet ```vurderingsordning```. 
 
 ```vurderingsordning``` har en rekke attributter som er objekter i objektene for hver vurderingsordning i arrayet, og ```elevtype``` definerer hvem vurderingsorningen er for. På den måten kan fagkoden brukes av både elever og privatister.
-![REST-objekt 'vurderingsordning'](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/blob/master/wiki-img/rest-eksempel_vurderingsordning.png)<br>
+![REST-objekt 'vurderingsordning'](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/rest-eksempel_vurderingsordning.png)<br>
 
 ## Beskrivelse av løsningen i RDF/SPARQL
 Kilden til vår RDF/SPARQL-løsning er en dump av json-ld-filer, konvertert fra det som skaper json-APIet i REST.

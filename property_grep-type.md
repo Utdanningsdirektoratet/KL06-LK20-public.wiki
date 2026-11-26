@@ -3,9 +3,11 @@
 # "grep-type"
 
 ### Definisjon, "grep-type" | Definition, "grep-type"
--  @nob: "grep-type": _Egenskap for alle elementer for å angi hvilken type element det er i datamodellen til Grep_
-- @eng: "grep-type": _Attribute for all elements to specify what type the element is in Greps's data model_
+-  @nob: "grep-type": _type i Greps datamodell et element har_
+- @eng: "grep-type": _type in Grep's data model that an element has_
 
+
+**Merknad:** Verdien er en lenke til detaljert informasjon om typen.
 #### Definisjon, etter at vi har ferdigstilt ontologi:
 -  @nob: "grep-type": _Egenskap for alle elementer for å angi hvilken type element det er i datamodellen til Grep (ontologi), der verdien er en lenke til detaljert informasjon om typen_
 - @eng: "grep-type": _Attribute for all elements to specify what type the element is in Greps's data model (ontology), whose value is a link to detailed information about the type_

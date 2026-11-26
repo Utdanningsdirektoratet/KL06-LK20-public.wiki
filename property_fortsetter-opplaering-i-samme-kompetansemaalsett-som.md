@@ -3,8 +3,8 @@
 # "fortsetter-opplaering-i-samme-kompetansemaalsett-som"
 
 ### Definisjon, "fortsetter-opplaering-i-samme-kompetansemaalsett-som-kapittel" | Definition, "continuing-training-in-same-competence-aim-set-as"
--  @nob: "fortsetter-opplaering-i-samme-kompetansemaalsett-som": _Egenskap for opplæringsfag for å angi forrige opplæringsfag innenfor samme kompetansemålsett_
-- @eng: "continuing-training-in-same-competence-aim-set-as": _Property for "opplaeringsfag" (teaching subject) to enter the previous "opplaeringsfag" within the same "kompetansemaalsett" (competence aim set)_
+-  @nob: "fortsetter-opplaering-i-samme-kompetansemaalsett-som": _forrige opplæringsfag innenfor samme kompetansemålsett som et opplæringsfag fortsetter opplæringen etter_
+- @eng: "continuing-training-in-same-competence-aim-set-as": _previous teaching subject within the same set of competence aims that a teaching subject continues the training after_
 
 ##### Egenskap for:
 - opplaeringsfag

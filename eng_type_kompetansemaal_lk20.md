@@ -7,13 +7,15 @@
 <a name="kompetansemaal_lk20"></a>
 # 1. kompetansemaal_lk20 (competence_aim_lk20<sup>@eng</sup>)
 ###### Description
-Element (for curricula in LK20) that indicates a subset of the competence a pupil / apprentice / trainee candidate / participant must have acquired after completing training at a given level / level.
+digital representation in Grep of a competence aim in a curriculum according to the Knowledge Promotion (LK20)
+
+**Note:** Technical edition in Grep of the superordinate concept [[udir:Kompetansemaal|eng_udir_Kompetansemaal]] (Grep's proposal, not technically implemented).
 
 ###### Properties, kompetansemaal
 
 <table>
 <tr>
-     <th>Proprty</th>
+     <th>Property</th>
     <th>Type</th>
     <th>Description</th>
     <th>Multiplicity</th>
@@ -32,42 +34,42 @@ Element (for curricula in LK20) that indicates a subset of the competence a pupi
     <td>0..*</td>
 </tr>
 <tr>
-    <td>tilknyttede-kjerneelementer (assosiated-core-elements)</td>
+    <td>tilknyttede-kjerneelementer (associated-core-elements)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of reference objects</a></td>
-    <td>Reference to object(s) (of type [[kjerneelement_lk20|type_kjerneelement_lk20]]) to indicate which core element (s) the competence goal can be seen in the light of. The reference objects also include (possibly) the property 'explanation' which is a pedagogical explanation of the link. The interdisciplinary theme can have its own explanation for the element itself.<br>
+    <td>Reference to object(s) (of type [[kjerneelement_lk20|eng_type_kjerneelement_lk20]]) to indicate which core element(s) the competence aim can be seen in the light of. The reference objects also include (possibly) the property 'explanation' which is a pedagogical explanation of the link. The interdisciplinary theme can have its own explanation for the element itself.<br>
     <strong>NB:</strong><br>Not a part of the regulation, but a pedagogical reading aid, developed by the curriculum authors or those who manage the curriculum.</td>
     <td>0..*</td>
 </tr>
 <tr>
     <td>tilknyttede-verb (associated-verb<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of reference objects</a></td>
-    <td>Reference to object(s) (of type [[verb_lk20|type_verb_lk20]])to indicate which verb (s) the competence aim can be seen in the light of.<br>
+    <td>Reference to object(s) (of type [[verb_lk20|eng_type_verb_lk20]]) to indicate which verb(s) the competence aim can be seen in the light of.<br>
     <strong>NB:</strong><br>Not a part of the regulation, but a pedagogical reading aid, developed by the curriculum authors or those who manage the curriculum.</td>
     <td>0..*</td>
 </tr>
 <tr>
     <td>bygger-paa (is_based_on<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of reference objects</a></td>
-    <td>Reference to object(s) (of type [[kompetansemaal_lk20|type_kompetansemaal_lk20]]) to show the progression between competence aims (in another (former) competence aim set, either in the same curriculum, or another curriculum in an earlier year level).<br>
+    <td>Reference to object(s) (of type [[kompetansemaal_lk20|eng_type_kompetansemaal_lk20]]) to show the progression between competence aims (in another (former) competence aim set, either in the same curriculum, or another curriculum in an earlier year level).<br>
     <strong>NB:</strong><br>Not a part of the regulation, but a pedagogical reading aid, developed by the curriculum authors or those who manage the curriculum.</td>
     <td>0..*</td>
 </tr>
 <tr>
     <td>samme-som (same-as<sup>@eng</sup>)</td>
-    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of reference objects</a></td>
     <td>Currently not in use. We are awaiting a solution for its use in connection with the revision of curricula (LK20)</td>
     <td>0..*</td>
 </tr>
 <tr>
-    <td>tilhoerer-kompetansemaalsett ()belongs-to-ompetence-aim-set<sup>@eng</sup>)</td>
+    <td>tilhoerer-kompetansemaalsett (belongs-to-competence-aim-set<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Reference object</a></td>
-    <td>Reference to one object (of type[[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]]) to indicate which competence aim set the competence aim belongs to</td>
+    <td>Reference to one object (of type [[kompetansemaalsett_lk20|eng_type_kompetansemaalsett_lk20]]) to indicate which competence aim set the competence aim belongs to</td>
     <td>1</td>
 </tr>
 <tr>
     <td>tilhoerer-laereplan (belongs-to-curriculum<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Reference object</a></td>
-    <td>Reference to an object (of type [[laereplan_lk20|type_laereplan_lk20]]) to indicate which curriculum the competence aim belongs to</td>
+    <td>Reference to an object (of type [[laereplan_lk20|eng_type_laereplan_lk20]]) to indicate which curriculum the competence aim belongs to</td>
     <td>1</td>
 </tr>
 <tr>
@@ -85,7 +87,7 @@ Element (for curricula in LK20) that indicates a subset of the competence a pupi
 <tr>
     <td>uri</td>
     <td>URI</td>
-    <td>Globally unique URL-based identifier for the competency aim</td>
+    <td>Globally unique URL-based identifier for the competence aim</td>
     <td>1</td>
 </tr>
 <tr>
@@ -96,13 +98,13 @@ Element (for curricula in LK20) that indicates a subset of the competence a pupi
 </tr>
 <tr>
     <td>tittel</td>
-    <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">language versioned regulatory text</a></td>
-    <td>Tittel på kompetansemålet</td><td>1..*</td></tr>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#24-forskriftstekst">Regulatory text (Forskriftstekst)</a></td>
+    <td>Title of the competence aim</td><td>1</td></tr>
 <tr>
-<tr>
+
     <td>grep-type</td>
     <td>URI</td>
-    <td>Specifies the type to be "kompetansemaal"</td>
+    <td>SSSpecifies the type to be "kompetansemaal_lk20"</td>
     <td>1</td>
 </tr>
 <tr>
@@ -112,12 +114,31 @@ Element (for curricula in LK20) that indicates a subset of the competence a pupi
 <tr>
     <td>status</td>
     <td>URI</td>
-    <td>Indicates whether the cometende aim is "publisert" (published@eng) or "utgått" ("expired"@eng)
+    <td>Indicates whether the competence aim is "publisert" (published) or "utgått" (expired)</td>
+    <td>1</td>
 </tr>
 <tr>
     <td>sist-endret (last-modified<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Timestamp</a></td>
-    <td>Indicates when last changes were made to the data basis for the competence goal</td>
+    <td>Indicates when changes were last made to the data basis for the competence aim</td>
     <td>1</td>
+</tr>
+<tr>
+    <td>tilknyttede-grunnleggende-ferdigheter</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of reference objects</a></td>
+    <td>Reference to object(s) (of type [[grunnleggende_ferdighet_lk20|eng_type_grunnleggende_ferdighet_lk20]]) to indicate a relation from the competence aim to basic skills. The reference objects also (optionally) include the property 'forklaring', which is an explanation of the link.</td>
+    <td>0..*</td>
+</tr>
+<tr>
+    <td>gjenbruk-av</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Reference object</a></td>
+    <td>Reference to one object (of type [[kompetansemaal_lk20|eng_type_kompetansemaal_lk20]]) to indicate which competence aim this is a reuse of after a curriculum revision (1:1 backwards to the previous competence aim)</td>
+    <td>0..1</td>
+</tr>
+<tr>
+    <td>hentet-fra</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Reference object</a></td>
+    <td>Reference to one object (of type [[kompetansemaal_lk20|eng_type_kompetansemaal_lk20]]) to indicate which competence aim this was taken (copied) from. Used for competence aims in [[module-structured curricula|Modulstrukturerte-læreplaner]], and shown only when the competence aim is unchanged after being taken. The value is <code>null</code> for all other competence aims</td>
+    <td>0..1</td>
 </tr>
 </table>

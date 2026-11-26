@@ -9,7 +9,9 @@
 <a name="laereplan"></a>
 # 1. laereplan
 ###### Beskrivelse 
-Element som uttrykker den samlede kompetansen en elev, lærling eller lærekandidat skal ha etter endt opplæring på et gitt nivå/trinn i ett eller flere fag (etter Kunnskapsløftet LK06).
+digital representasjon i Grep av en læreplan etter Kunnskapsløftet (LK06)
+
+**Merknad:** Teknisk utgave i Grep av overbegrepet [[udir:Laereplan|udir_Laereplan]] (Greps forslag, ikke implementert teknisk).
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/laereplaner">json-array</a>.
 
@@ -81,13 +83,13 @@ Se også: [laereplan_lk20](type_laereplan_lk20)
     <td><a href="programfag-kapittel">programfag-kapittel</a></td>
     <td>Objekt</td>
     <td>Objekt som holder på programfag-kapittelet for læreplaner som har programfag i stedet for hovedområder (eks. http://data.udir.no/kl06/v20906/laereplaner/BAT1-01, se også har-hovedomraade og har-programfag)</td>
-    <td>1</td>
+    <td>0..1</td>
 </tr>
 <tr>
     <td><a href="hovedomraade-kapittel">hovedomraade-kapittel</a></td>
     <td>Objekt</td>
     <td>Objekt som holder på hovedomraade-kapittelet for læreplaner som har hovedomraade, se også har-hovedomraade og har-programfag)</td>
-    <td>1</td>
+    <td>0..1</td>
 </tr>
 <tr>
     <td><a href="kompetansemaal-kapittel">kompetansemaal-kapittel</a></td>
@@ -106,7 +108,7 @@ Se også: [laereplan_lk20](type_laereplan_lk20)
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
     <td>Referanse til objekt (av grep-typen [[fagtype|type_fagtype]]) som angir hvilken type fag denne læreplanen hører til.<br>Definisjon fagtype:<br>"Gruppering av fag etter <a href="https://sokeresultat.udir.no/?query=udir-1"><i>Rundskriv Udir-1-[et gitt årstall]</a></i>".<br>
 (se også <a href="https://data.udir.no/kl06/v201906/fagtyper">liste over fagtyper</a>)</td>
-    <td>0..*</td>
+    <td>1..*</td>
 </tr>
 <tr>
     <td>tilgjengelige-spraak</td>
@@ -118,7 +120,7 @@ Se også: [laereplan_lk20](type_laereplan_lk20)
     <td>opplaeringsnivaa</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
     <td>Referanse til objekt (av grep-typen [[opplaeringsnivaa|type_opplaeringsnivaa]]) som angir nivå i opplæringen, enten "Grunnskole" eller "Videregående opplæring".</td>
-    <td>1..*</td>
+    <td>0..*</td>
 </tr>
 <tr>
     <td><a href="gyldighetsperiode">gyldighetsperiode</a></td>
@@ -130,13 +132,13 @@ Se også: [laereplan_lk20](type_laereplan_lk20)
     <td>erstatter</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
     <td>Referanse til objekt (av grep-typen [[laereplan|type_laereplan]]) som angir hvilke(t) læreplan(er) dette erstatter</td>
-    <td>1..*</td>
+    <td>0..*</td>
 </tr>
 <tr>
     <td>erstattes-av</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
     <td>Referanse til objekt (av grep-typen [[laereplan|type_laereplan]] eller [[laereplan_lk20|type_laereplan_lk20]]) som angir hvilke(t) læreplan(er) dette erstattes av</td>
-    <td>1..*</td>
+    <td>0..*</td>
 </tr>
 <tr>
     <td><a href="formaal-kapittel">formaal-kapittel</a></td>
@@ -148,13 +150,13 @@ Se også: [laereplan_lk20](type_laereplan_lk20)
     <td><a href="timetall-kapittel">timetall-kapittel</a></td>
     <td>Objekt</td>
     <td>Objekt som holder på læreplanens timetallkapittel</td>
-    <td>1</td>
+    <td>0..1</td>
 </tr>
 <tr>
     <td><a href="struktur-kapittel">struktur-kapittel</a></td>
     <td>Objekt</td>
     <td>Objekt som holder på læreplanens strukturkapittel</td>
-    <td>1</td>
+    <td>0..1</td>
 </tr>
 <tr>
     <td><a href="grunnleggende-ferdigheter-kapittel">grunnleggende-ferdigheter-kapittel</a></td>
@@ -173,14 +175,15 @@ Se også: [laereplan_lk20](type_laereplan_lk20)
 </tr>
 <tr>
     <td><a href="soekehjelp-navn-motsatt-maalform">soekehjelp-navn-motsatt-maalform</a></td>
-    <td>Str</td>
+    <td>String</td>
     <td>Egenskap for laereplan for å angi læreplanens tittel på motsatt målform enn den som er fastsatt for å gjøre den lettere tilgjengelig for søk</td>
-    <td>1</td>
+    <td>0..1</td>
 </tr>
+<tr>
     <td><a href="tilleggsopplysninger">tilleggsopplysninger</a></td>
-    <td>Str</td>
+    <td>String</td>
     <td>Egenskap for laereplan for å angi administrativ tilleggsinformasjon</td>
-    <td>1</td>
+    <td>0..1</td>
 </tr>
 </table>
 
@@ -205,7 +208,7 @@ Objekt som holder på programfag-kapittelet for læreplaner som har programfag i
 <tr>
     <td><a href="programfag-array">programfag</a></td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
-    <td>Referanse til objekt(er) (av grep-typen [[programfag|type_programfag]] for å angi hvilke(t) programfag det tilhører</td>
+    <td>Referanse til objekt(er) (av grep-typen [[programfag|type_programfag]]) for å angi hvilke(t) programfag det tilhører</td>
     <td>1..*</td>
 </tr>
 
@@ -300,6 +303,7 @@ Objekt som holder på hovedomraade-kapittelet for læreplaner som har hovedomraa
     <td>Fast overskrift til hovedområdekapittelet, f.eks bokmål: "Hovedområder"</td>
     <td>1..*</td>
 </tr>
+<tr>
     <td>innledning</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
     <td>Fritekstfelt for læreplan for innledningen til hovedområdekapittelet i læreplanen</td>
@@ -308,13 +312,13 @@ Objekt som holder på hovedomraade-kapittelet for læreplaner som har hovedomraa
 <tr>
     <td><a href="programfag-array">programfag</a></td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
-    <td>Referanse til objekt(er) (av grep-typen [[programfag|type_programfag]] for å angi hvilke(t) programfag det tilhører</td>
+    <td>Referanse til objekt(er) (av grep-typen [[programfag|type_programfag]]) for å angi hvilke(t) programfag det tilhører</td>
     <td>1..*</td>
 </tr>
 <tr>
     <td><a href="hovedomraader-array">hovedomraader</a></td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
-    <td>Referanse(r) til objekt(er) (av grep-typen [[hovedomraade|type_hovedomraade]] for å angi hvilke(t) hovedområde(t) som hører til læreplanen</td>
+    <td>Referanse(r) til objekt(er) (av grep-typen [[hovedomraade|type_hovedomraade]]) for å angi hvilke(t) hovedområde(r) som hører til læreplanen</td>
     <td>1..*</td>
 </tr>
 </table>
@@ -327,7 +331,7 @@ Objekt som holder på hovedomraade-kapittelet for læreplaner som har hovedomraa
 <a name="hovedomraader-array"></a>
 ### 1.2.1 hovedomraade-hovedomraader
 ###### Beskrivelse 
-Referanse(r) til objekt(er) (av grep-typen [[hovedomraade|type_hovedomraade]] for å angi hvilke(t) hovedområde(r) som hører til læreplanen.
+Referanse(r) til objekt(er) (av grep-typen [[hovedomraade|type_hovedomraade]]) for å angi hvilke(t) hovedområde(r) som hører til læreplanen.
 
 ###### Attributter, hovedomraade-kapittel
 
@@ -371,7 +375,7 @@ Referanse(r) til objekt(er) (av grep-typen [[hovedomraade|type_hovedomraade]] fo
 <tr>
     <td>grep-type</td>
     <td>URI</td>
-    <td>Angir typen til "hovedområdet"</td>
+    <td>Angir typen til "hovedomraade"</td>
     <td>1</td>
 </tr>
 <tr>

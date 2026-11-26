@@ -1,0 +1,1808 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix u: <http://psi.udir.no/ontologi/kl06/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Grep-ontologien (u:). Beskriver klassene og egenskapene slik de brukes i Grep-dataene.
+#
+# Hver klasse og egenskap har navn og forklaring på bokmål og engelsk. Definisjonene av klassene følger Termlosen
+# (https://data.norge.no/specification/termlosen). Tilleggsopplysninger til en definisjon står i skos:scopeNote.
+# Prinsippene:
+#   - Adressene er de samme som i dataene. Hver egenskap i dataene står her, og hver egenskap her brukes i dataene
+#     (unntak: de genererte u:gyldighet-*-egenskapene).
+#   - Flere mulige klasser i domene eller rekkevidde står som owl:unionOf («en av disse»). To rdfs:domain på
+#     samme egenskap ville betydd «alle på en gang».
+#   - Egenskaper som brukes på mer enn ti klasser (u:tittel, u:kode, u:status ...), har ikke domene.
+#   - Klassene har stor forbokstav (u:Fagkode). Typene i dataene har liten (u:fagkode), fordi mange av de adressene
+#     også er egenskaper. Hvert par kobles med owl:equivalentClass og rdfs:subClassOf begge veier, rett etter klassen.
+#   - Domene og rekkevidde er dokumentasjon. Ingenting utledes av dem.
+#
+# Overbegrep på tvers av revisjonene (Greps forslag, ikke implementert teknisk) står i udir-forslag.ttl.
+
+u: a owl:Ontology ;
+    rdfs:label "The Grep ontology"@en,
+        "Grep-ontologien"@nb ;
+    dcterms:modified "2026-11-26"^^xsd:date ;
+    rdfs:comment "Ontology for Grep – the national database for subjects, curricula and training offers in basic education in Norway. Describes the classes and properties as they are used in the Grep data."@en,
+        "Ontologi for Grep – den nasjonale databasen for fag, læreplaner og opplæringstilbud i grunnopplæringen i Norge. Beskriver klassene og egenskapene slik de brukes i Grep-dataene."@nb ;
+    rdfs:seeAlso <https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki>,
+        <https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/> ;
+    owl:versionInfo "2026-11-26" .
+
+# ----------------------------------------------------------------------------------------------------
+# Klasser, med typen i dataene rett etter
+# ----------------------------------------------------------------------------------------------------
+
+u:Aarstrinn a owl:Class ;
+    rdfs:label "Year level"@en,
+        "Årstrinn"@nb ;
+    rdfs:comment "educational level that indicates progression through the 13 years of primary and secondary education"@en,
+        "utdanningsnivå som angir progresjon i det 13-årige utdanningsløpet"@nb ;
+    skos:scopeNote "Et årstrinn er et nivå i utdanningen, ikke nødvendigvis hvilket år eleven er i løpet. Eksempel: vg3 kan tas over flere år."@nb ;
+    rdfs:subClassOf u:aarstrinn ;
+    owl:equivalentClass u:aarstrinn .
+u:aarstrinn rdfs:subClassOf u:Aarstrinn .
+
+u:Dokumenttype a owl:Class ;
+    rdfs:label "Document type"@en,
+        "Dokumenttype"@nb ;
+    rdfs:comment "document that documents completed education: diploma or certificate of competence"@en,
+        "dokument som dokumenterer fullført opplæring: vitnemål eller kompetansebevis"@nb ;
+    skos:scopeNote "Kilde: Udirs føringsskriv (vgs 2026), kap. 1. Vitnemål: «dokumentasjon på et fullført og bestått videregående opplæringsløp som gir studie- og/eller yrkeskompetanse». Kompetansebevis: «dokumentasjon på gjennomført videregående opplæring som ikke kvalifiserer for vitnemål eller fag-/svennebrev»."@nb ;
+    rdfs:subClassOf u:dokumenttype ;
+    owl:equivalentClass u:dokumenttype .
+u:dokumenttype rdfs:subClassOf u:Dokumenttype .
+
+u:Eksamensform a owl:Class ;
+    rdfs:label "Examination form"@en,
+        "Eksamensform"@nb ;
+    rdfs:comment "way in which an examination or a trade or journeyman test is taken"@en,
+        "måte en eksamen eller en fag- eller svenneprøve avlegges på"@nb ;
+    skos:scopeNote "Instanser i Grep: ingen eksamen, skriftlig, muntlig, praktisk, muntlig-praktisk, skriftlig-muntlig, fagprøve og svenneprøve («ingen eksamen» brukes når faget ikke har eksamen). Opplæringsforskrifta § 9-28 første ledd nevner skriftlig, muntlig, praktisk og kombinasjoner; Udirs føringsskriv for vgs (kap. 6.1) tillater bare S, M, MP og P på vitnemålet, og fag-/svenneprøve angis der med fagmerknad (FAM27, FAM28)."@nb ;
+    rdfs:subClassOf u:eksamensform ;
+    owl:equivalentClass u:eksamensform .
+u:eksamensform rdfs:subClassOf u:Eksamensform .
+
+u:Eksamensordning a owl:Class ;
+    rdfs:label "Type of examination arrangement"@en,
+        "Eksamensordning"@nb ;
+    rdfs:comment "arrangement that the curriculum for a subject uses to specify which examination form or forms the examination in the subject has, and whether it covers one or more subjects"@en,
+        "ordning som i læreplanen for et fag fastsetter hvilken eksamensform eller hvilke eksamensformer eksamen i faget har, og om eksamen omfatter ett eller flere fag"@nb ;
+    skos:scopeNote "Kilde: opplæringsforskrifta § 9-28 første ledd («I læreplanen i kvart fag er det fastsett kva form eksamen skal ha, og om eksamen skal dekkje eitt eller fleire fag»). «Og» i en ordning betyr at alle delene avlegges, «eller» at det er et valg, «ev.» at deler kan utgå. «Tverrfaglig» betyr eksamen som omfatter flere fag (jf. § 9-31); hovedmål og sidemål gjelder norsk (jf. § 9-30)."@nb ;
+    rdfs:subClassOf u:eksamensordning ;
+    owl:equivalentClass u:eksamensordning .
+u:eksamensordning rdfs:subClassOf u:Eksamensordning .
+
+u:Fagkategori a owl:Class ;
+    rdfs:label "Subject category"@en,
+        "Fagkategori"@nb ;
+    rdfs:comment "academic content category for statistical purposes that groups subject areas"@en,
+        "faglig innholdskategori for statistisk bruk, som grupperer fagområder"@nb ;
+    skos:scopeNote "Eksempel: Estetiske fag. Fagområdene ligger under fagkategoriene (se egenskapen «fagkategori»)."@nb ;
+    rdfs:subClassOf u:fagkategori ;
+    owl:equivalentClass u:fagkategori .
+u:fagkategori rdfs:subClassOf u:Fagkategori .
+
+u:Fagkode a owl:Class ;
+    rdfs:label "Subject code"@en,
+        "Fagkode"@nb ;
+    rdfs:comment "identifier for a subject or part of a subject, used to specify training, examination, assessment and documentation"@en,
+        "identifikator for et fag eller en del av et fag, brukt til å angi opplæring, eksamensgjennomføring, vurdering og dokumentasjon"@nb ;
+    skos:scopeNote "Eksempel: MAT0011 «Matematikk 10. årstrinn, muntlig»."@nb ;
+    rdfs:subClassOf u:fagkode ;
+    owl:equivalentClass u:fagkode .
+u:fagkode rdfs:subClassOf u:Fagkode .
+
+u:Fagomraade a owl:Class ;
+    rdfs:label "Subject area"@en,
+        "Fagområde"@nb ;
+    rdfs:comment "academic content category for statistical purposes that groups teaching subjects and belongs to a subject category"@en,
+        "faglig innholdskategori for statistisk bruk, som grupperer opplæringsfag og hører under en fagkategori"@nb ;
+    rdfs:subClassOf u:fagomraade ;
+    owl:equivalentClass u:fagomraade .
+u:fagomraade rdfs:subClassOf u:Fagomraade .
+
+u:Fagtype a owl:Class ;
+    rdfs:label "Subject type"@en,
+        "Fagtype"@nb ;
+    rdfs:comment "grouping of subjects according to the Udir-1 circular for a given year"@en,
+        "gruppering av fag etter rundskriv Udir-1 for et gitt år"@nb ;
+    skos:scopeNote "Kilde: Rundskriv Udir-1."@nb ;
+    rdfs:subClassOf u:fagtype ;
+    owl:equivalentClass u:fagtype .
+u:fagtype rdfs:subClassOf u:Fagtype .
+
+u:Grunnleggende_ferdighet_lk20 a owl:Class ;
+    rdfs:label "Basic skill"@en,
+        "Grunnleggende ferdighet"@nb ;
+    rdfs:comment "part of the overall competence in a subject that consists of one of the five skills: reading, writing, numeracy, oral skills and digital skills"@en,
+        "del av den samlede kompetansen i et fag som består i én av de fem ferdighetene lesing, skriving, regning, muntlige ferdigheter og digitale ferdigheter"@nb ;
+    skos:scopeNote "Kilde: Udirs rammeverk for grunnleggende ferdigheter. De grunnleggende ferdighetene forekommer i de læreplanene der de er aktuelle for faget, og har da en egen fagspesifikk beskrivelse. Begrepet finnes bare i LK20, og har derfor ikke noe felles overbegrep."@nb ;
+    rdfs:subClassOf u:grunnleggende_ferdighet_lk20 ;
+    owl:equivalentClass u:grunnleggende_ferdighet_lk20 .
+u:grunnleggende_ferdighet_lk20 rdfs:subClassOf u:Grunnleggende_ferdighet_lk20 .
+
+u:Hovedomraade a owl:Class ;
+    rdfs:label "Main area"@en,
+        "Hovedområde"@nb ;
+    rdfs:comment "part of a curriculum (LK06) that divides the academic content into logical blocks"@en,
+        "del av en læreplan (LK06) som deler det faglige innholdet inn i logiske blokker"@nb ;
+    rdfs:subClassOf u:hovedomraade ;
+    owl:equivalentClass u:hovedomraade .
+u:hovedomraade rdfs:subClassOf u:Hovedomraade .
+
+u:Karakter a owl:Class ;
+    rdfs:label "Grade"@en,
+        "Karakter"@nb ;
+    rdfs:comment "individual expression within an expression of assessment that can be entered in the documentation of education"@en,
+        "enkeltuttrykk innenfor et vurderingsuttrykk som kan føres i dokumentasjon av opplæringen"@nb ;
+    skos:scopeNote "Kilde: opplæringsforskrifta § 9-3 («Det skal brukast heile talkarakterar på ein skala frå 1 til 6», der 6 er «framifrå kompetanse» og 1 «svært låg kompetanse»; læreplanen kan i stedet fastsette «bestått»/«ikkje bestått» eller «deltatt»/«ikkje deltatt»). Eksempler på instanser: tallkarakterene 1–6, bestått, bestått meget godt, godkjent, fritatt, ikke vurderingsgrunnlag. Typen brukes av andre systemer, som autoritetsregisteret, og ikke av Grep selv. Vurderingsuttrykk angir hvilken type uttrykk som brukes i et fag (egenskapen «tillatte-uttrykk» peker på karakterene)."@nb ;
+    rdfs:subClassOf u:karakter ;
+    owl:equivalentClass u:karakter .
+u:karakter rdfs:subClassOf u:Karakter .
+
+u:Kjerneelement_lk20 a owl:Class ;
+    rdfs:label "Core element"@en,
+        "Kjerneelement"@nb ;
+    rdfs:comment "part of a curriculum that, together with the others in the same curriculum, expresses what is most important in the subject and what pupils, apprentices and practice candidates must learn to master and use the subject"@en,
+        "del av en læreplan som sammen med de andre i samme læreplan uttrykker hva som er det viktigste i faget og hva elevene, lærlingene og praksiskandidatene må lære for å mestre og bruke faget"@nb ;
+    skos:scopeNote "Kjerneelementer kan være kunnskapsområder, metoder, begreper, tenkemåter og uttrykksformer. Begrepet finnes bare i LK20, og har derfor ikke noe felles overbegrep."@nb ;
+    rdfs:subClassOf u:kjerneelement_lk20 ;
+    owl:equivalentClass u:kjerneelement_lk20 .
+u:kjerneelement_lk20 rdfs:subClassOf u:Kjerneelement_lk20 .
+
+u:Kompetansemaal a owl:Class ;
+    rdfs:label "Competence aim (LK06)"@en,
+        "Kompetansemål (LK06)"@nb ;
+    rdfs:comment "digital representation in Grep of a competence aim in a curriculum according to the Knowledge Promotion (LK06)"@en,
+        "digital representasjon i Grep av et kompetansemål i en læreplan etter Kunnskapsløftet (LK06)"@nb ;
+    skos:scopeNote "Teknisk klasse i Grep: digitalisert utgave av begrepet Kompetansemaal. Begrepet er definert i udir:Kompetansemaal."@nb ;
+    rdfs:subClassOf u:kompetansemaal ;
+    owl:equivalentClass u:kompetansemaal .
+u:kompetansemaal rdfs:subClassOf u:Kompetansemaal .
+
+u:Kompetansemaal_lk20 a owl:Class ;
+    rdfs:label "Competence aim (LK20)"@en,
+        "Kompetansemål (LK20)"@nb ;
+    rdfs:comment "digital representation in Grep of a competence aim in a curriculum according to the Knowledge Promotion (LK20)"@en,
+        "digital representasjon i Grep av et kompetansemål i en læreplan etter Kunnskapsløftet (LK20)"@nb ;
+    skos:scopeNote "Teknisk klasse i Grep: digitalisert utgave av begrepet Kompetansemaal. Begrepet er definert i udir:Kompetansemaal."@nb ;
+    rdfs:subClassOf u:kompetansemaal_lk20 ;
+    owl:equivalentClass u:kompetansemaal_lk20 .
+u:kompetansemaal_lk20 rdfs:subClassOf u:Kompetansemaal_lk20 .
+
+u:Kompetansemaalsett a owl:Class ;
+    rdfs:label "Competence aim set (LK06)"@en,
+        "Kompetansemålsett (LK06)"@nb ;
+    rdfs:comment "digital representation in Grep of a set of competence aims in a curriculum according to the Knowledge Promotion (LK06)"@en,
+        "digital representasjon i Grep av et kompetansemålsett i en læreplan etter Kunnskapsløftet (LK06)"@nb ;
+    skos:scopeNote "Teknisk klasse i Grep: digitalisert utgave av begrepet Kompetansemaalsett. Begrepet er definert i udir:Kompetansemaalsett. I LK06 er kompetansemålene i et sett gruppert under hovedområder."@nb ;
+    rdfs:subClassOf u:kompetansemaalsett ;
+    owl:equivalentClass u:kompetansemaalsett .
+u:kompetansemaalsett rdfs:subClassOf u:Kompetansemaalsett .
+
+u:Kompetansemaalsett_lk20 a owl:Class ;
+    rdfs:label "Competence aim set (LK20)"@en,
+        "Kompetansemålsett (LK20)"@nb ;
+    rdfs:comment "digital representation in Grep of a set of competence aims in a curriculum according to the Knowledge Promotion (LK20)"@en,
+        "digital representasjon i Grep av et kompetansemålsett i en læreplan etter Kunnskapsløftet (LK20)"@nb ;
+    skos:scopeNote "Teknisk klasse i Grep: digitalisert utgave av begrepet Kompetansemaalsett. Begrepet er definert i udir:Kompetansemaalsett."@nb ;
+    rdfs:subClassOf u:kompetansemaalsett_lk20 ;
+    owl:equivalentClass u:kompetansemaalsett_lk20 .
+u:kompetansemaalsett_lk20 rdfs:subClassOf u:Kompetansemaalsett_lk20 .
+
+u:Laereplan a owl:Class ;
+    rdfs:label "Curriculum (LK06)"@en,
+        "Læreplan (LK06)"@nb ;
+    rdfs:comment "digital representation in Grep of a curriculum according to the Knowledge Promotion (LK06)"@en,
+        "digital representasjon i Grep av en læreplan etter Kunnskapsløftet (LK06)"@nb ;
+    skos:scopeNote "Teknisk klasse i Grep: digitalisert utgave av begrepet Laereplan. Begrepet er definert i udir:Laereplan. Underklasse av udir:Laereplan."@nb ;
+    rdfs:subClassOf u:laereplan ;
+    owl:equivalentClass u:laereplan .
+u:laereplan rdfs:subClassOf u:Laereplan .
+
+u:Laereplan_lk20 a owl:Class ;
+    rdfs:label "Curriculum (LK20)"@en,
+        "Læreplan (LK20)"@nb ;
+    rdfs:comment "digital representation in Grep of a curriculum according to the Knowledge Promotion (LK20)"@en,
+        "digital representasjon i Grep av en læreplan etter Kunnskapsløftet (LK20)"@nb ;
+    skos:scopeNote "Teknisk klasse i Grep: digitalisert utgave av begrepet Laereplan. Begrepet er definert i udir:Laereplan. Underklasse av udir:Laereplan. LK20 kalles også fagfornyelsen."@nb ;
+    rdfs:subClassOf u:laereplan_lk20 ;
+    owl:equivalentClass u:laereplan_lk20 .
+u:laereplan_lk20 rdfs:subClassOf u:Laereplan_lk20 .
+
+u:Laereplanstruktur a owl:Class ;
+    rdfs:label "Curriculum Structure"@en,
+        "Læreplanstruktur"@nb ;
+    rdfs:comment "way in which a curriculum (LK20) is structured: by year level or subject (regular) or by modules (module-structured)"@en,
+        "måte en læreplan (LK20) er strukturert på: etter årstrinn eller fag (vanlig) eller etter moduler (modulstrukturert)"@nb ;
+    rdfs:subClassOf u:laereplanstruktur ;
+    owl:equivalentClass u:laereplanstruktur .
+u:laereplanstruktur rdfs:subClassOf u:Laereplanstruktur .
+
+u:Loepstype a owl:Class ;
+    rdfs:label "Educational pathway type"@en,
+        "Løpstype"@nb ;
+    rdfs:comment "type of educational pathway a programme area can have"@en,
+        "type opplæringsløp et programområde kan ha"@nb ;
+    skos:scopeNote "Per i dag finnes bare kryssløp (se egenskapen «loepstype-kryssloep»)."@nb ;
+    rdfs:seeAlso u:loepstype-kryssloep ;
+    rdfs:subClassOf u:loepstype ;
+    owl:equivalentClass u:loepstype .
+u:loepstype rdfs:subClassOf u:Loepstype .
+
+u:Merkelapp a owl:Class ;
+    rdfs:label "Tag"@en,
+        "Merkelapp"@nb ;
+    rdfs:comment "semantic tag that can be attached to subject codes, curricula, teaching subjects and programme areas for marking and filtering"@en,
+        "semantisk knagg som kan festes til fagkoder, læreplaner, opplæringsfag og programområder for markering og filtrering"@nb ;
+    skos:scopeNote "Eksempler på instanser: «Valgfag», «For voksenopplæring», «Særløp», «Forsøk», «Lærlingplan»."@nb ;
+    rdfs:subClassOf u:merkelapp ;
+    owl:equivalentClass u:merkelapp .
+u:merkelapp rdfs:subClassOf u:Merkelapp .
+
+u:Merknad a owl:Class ;
+    rdfs:label "Note"@en,
+        "Merknad"@nb ;
+    rdfs:comment "note issued by the Norwegian Directorate for Education and Training that is entered on a diploma or certificate of competence, either as a subject note about one subject or as a diploma note about the education or the whole document"@en,
+        "merknad gitt av Utdanningsdirektoratet som føres på vitnemål eller kompetansebevis, enten som fagmerknad om et fag eller som vitnemålsmerknad om opplæringen eller hele dokumentet"@nb ;
+    skos:scopeNote "Kilde: Udirs føring av vitnemål og kompetansebevis for videregående opplæring 2026, kap. 3. Fagmerknad: gir opplysninger om faget som ikke går fram av karakterer eller eksamensform, utdyper karakterer eller eksamensform, eller henviser til vedlegg. Vitnemålsmerknad: gir opplysninger om opplæringen generelt eller hele vitnemålet/kompetansebeviset, henviser til vedlegg, eller utdyper en fagmerknad. Det er plass til én fagmerknad per fag."@nb ;
+    rdfs:subClassOf u:merknad ;
+    owl:equivalentClass u:merknad .
+u:merknad rdfs:subClassOf u:Merknad .
+
+u:Merknadstype a owl:Class ;
+    rdfs:label "Note type"@en,
+        "Merknadstype"@nb ;
+    rdfs:comment "category of note: subject note (fagmerknad) or diploma note (vitnemålsmerknad)"@en,
+        "kategori av merknad: fagmerknad eller vitnemålsmerknad"@nb ;
+    skos:scopeNote "Kilde: Udirs føring av vitnemål og kompetansebevis for videregående opplæring 2026, kap. 3 (fagmerknad gjelder et fag; vitnemålsmerknad gjelder opplæringen generelt eller hele dokumentet)."@nb ;
+    rdfs:seeAlso u:merknads-type ;
+    rdfs:subClassOf u:merknadstype ;
+    owl:equivalentClass u:merknadstype .
+u:merknadstype rdfs:subClassOf u:Merknadstype .
+
+u:Oppgave a owl:Class ;
+    rdfs:label "Examination-arrangement"@en,
+        "Oppgave"@nb ;
+    rdfs:comment "indication of whether an examination task is prepared centrally by the Norwegian Directorate for Education and Training or locally by the municipality or county authority"@en,
+        "angivelse av om en eksamensoppgave utarbeides sentralt av Utdanningsdirektoratet eller lokalt av kommunen eller fylkeskommunen"@nb ;
+    skos:scopeNote "Kilde: opplæringsforskrifta § 9-26 (ved sentralt gitt eksamen utarbeider Utdanningsdirektoratet eksamensoppgavene; ved lokalt gitt eksamen gjør kommunen eller fylkeskommunen det). Adressen (URIen) til typen brukes også som egenskap."@nb ;
+    rdfs:subClassOf u:oppgave ;
+    owl:equivalentClass u:oppgave .
+u:oppgave rdfs:subClassOf u:Oppgave .
+
+u:Opplaeringsfag a owl:Class ;
+    rdfs:label "Teaching subject"@en,
+        "Opplæringsfag"@nb ;
+    rdfs:comment "subject at a given year level that links the curriculum's competence aim sets to subject codes and programme area, and that specifies what a group of pupils, apprentices, practice candidates or participants is to be taught"@en,
+        "fag på et gitt årstrinn som kobler læreplanens kompetansemålsett til fagkoder og programområde, og som angir hva en gruppe elever, lærlinger, praksiskandidater eller deltakere skal undervises i"@nb ;
+    skos:scopeNote "Opplæringsfag er ikke et offisielt begrep i Kunnskapsløftet, men et konsept Grep-teamet har laget som strukturelt «lim» mellom læreplansfæren og det administrative kodeverket. Eksempel fra dataene: ADI2Z01 «Nyanlegg», vg2, fagtype felles programfag, programområde NAAID2----, kompetansemålsett KMS354 og to fagkoder. Koden har mønsteret ABCnZnn (Z-koder)."@nb ;
+    rdfs:subClassOf u:opplaeringsfag ;
+    owl:equivalentClass u:opplaeringsfag .
+u:opplaeringsfag rdfs:subClassOf u:Opplaeringsfag .
+
+u:Opplaeringsnivaa a owl:Class ;
+    rdfs:label "Teaching level"@en,
+        "Opplæringsnivå"@nb ;
+    rdfs:comment "level of education: primary and lower secondary, upper secondary or preparatory adult education"@en,
+        "nivå i opplæringen: grunnskole, videregående opplæring eller forberedende opplæring for voksne"@nb ;
+    skos:scopeNote "Brukes på læreplaner, fagtyper og merknader."@nb ;
+    rdfs:subClassOf u:opplaeringsnivaa ;
+    owl:equivalentClass u:opplaeringsnivaa .
+u:opplaeringsnivaa rdfs:subClassOf u:Opplaeringsnivaa .
+
+u:Opplaeringssted a owl:Class ;
+    rdfs:label "Place of training"@en,
+        "Opplæringssted"@nb ;
+    rdfs:comment "place where the training in a programme area takes place: school or company"@en,
+        "sted der opplæringen i et programområde skjer: skole eller bedrift"@nb ;
+    rdfs:subClassOf u:opplaeringssted ;
+    owl:equivalentClass u:opplaeringssted .
+u:opplaeringssted rdfs:subClassOf u:Opplaeringssted .
+
+u:Ordforklaring_lk20 a owl:Class ;
+    rdfs:label "Glossary entity"@en,
+        "Ordforklaring"@nb ;
+    rdfs:comment "educational text written by the curriculum authors or those who manage the curriculum, to explain a word or phrase in the curriculum"@en,
+        "pedagogisk tekst skrevet av læreplanforfatterne eller de som forvalter læreplanen, for å forklare et ord eller uttrykk i læreplanen"@nb ;
+    skos:scopeNote "Ordforklaringer er ikke en del av forskriftsteksten. Typen ble innført med LK20. Begrepet finnes bare i LK20, og har derfor ikke noe felles overbegrep."@nb ;
+    rdfs:subClassOf u:ordforklaring_lk20 ;
+    owl:equivalentClass u:ordforklaring_lk20 .
+u:ordforklaring_lk20 rdfs:subClassOf u:Ordforklaring_lk20 .
+
+u:Programfag a owl:Class ;
+    rdfs:label "Programme subject"@en,
+        "Programfag"@nb ;
+    rdfs:comment "academic part of a curriculum (LK06) that describes one of several subjects in the curriculum, used instead of main areas"@en,
+        "faglig del av en læreplan (LK06) som beskriver ett av flere fag i læreplanen, brukt i stedet for hovedområder"@nb ;
+    skos:scopeNote "Ingen LK06-læreplan har både programfag og hovedområder: 179 av 594 har programfag-kapittel («Beskrivelse av programfagene»), og de øvrige 415 har hovedområder. En læreplan med programfag har typisk to til tre (f.eks. «Nyanlegg» og «Drift og vedlikehold» i ADI2-01). Typen har 454 forekomster."@nb ;
+    rdfs:subClassOf u:programfag ;
+    owl:equivalentClass u:programfag .
+u:programfag rdfs:subClassOf u:Programfag .
+
+u:Programomraade a owl:Class ;
+    rdfs:label "Programme area"@en,
+        "Programområde"@nb ;
+    rdfs:comment "adopted package of subjects with a given total number of annual hours, taken under an education programme"@en,
+        "fastsatt pakke av fag med et gitt samlet årstimetall, som tas under et utdanningsprogram"@nb ;
+    rdfs:subClassOf u:programomraade ;
+    owl:equivalentClass u:programomraade .
+u:programomraade rdfs:subClassOf u:Programomraade .
+
+u:Programomraadetype a owl:Class ;
+    rdfs:label "Programme area type"@en,
+        "Programområdetype"@nb ;
+    rdfs:comment "category of programme area: company (apprentice), school (pupil) or special pathway (særløp)"@en,
+        "kategori av programområde: bedrift (lærling), skole (elev) eller særløp"@nb ;
+    rdfs:seeAlso u:programomraade-type ;
+    rdfs:subClassOf u:programomraadetype ;
+    owl:equivalentClass u:programomraadetype .
+u:programomraadetype rdfs:subClassOf u:Programomraadetype .
+
+u:Semester a owl:Class ;
+    rdfs:label "Semester"@en,
+        "Semester"@nb ;
+    rdfs:comment "period of time that corresponds to a specific school term in a given school year"@en,
+        "tidsperiode som tilsvarer et bestemt skolesemester i et gitt skoleår"@nb ;
+    skos:scopeNote "Eksempel: vår 2016."@nb ;
+    rdfs:subClassOf u:semester ;
+    owl:equivalentClass u:semester .
+u:semester rdfs:subClassOf u:Semester .
+
+u:Sensur a owl:Class ;
+    rdfs:label "Grading arrangement"@en,
+        "Sensur"@nb ;
+    rdfs:comment "indication of whether the grading of an examination is set and administered centrally by the Norwegian Directorate for Education and Training or locally by the municipality or county authority"@en,
+        "angivelse av om sensuren av en eksamen fastsettes og administreres sentralt av Utdanningsdirektoratet eller lokalt av kommunen eller fylkeskommunen"@nb ;
+    skos:scopeNote "Kilde: opplæringsforskrifta § 9-26 (Utdanningsdirektoratet fastsetter sensurordningene ved sentralt gitt eksamen; kommunen eller fylkeskommunen gjennomfører sensur ved lokalt gitt eksamen) og § 9-33. Brukes som egenskap på fagkode."@nb ;
+    rdfs:subClassOf u:sensur ;
+    owl:equivalentClass u:sensur .
+u:sensur rdfs:subClassOf u:Sensur .
+
+u:Sluttkompetanse a owl:Class ;
+    rdfs:label "Final competence"@en,
+        "Sluttkompetanse"@nb ;
+    rdfs:comment "qualification a pupil, apprentice or practice candidate obtains after graduation: general university admissions certification, vocational qualification, trade or journeyman certificate"@en,
+        "kompetanse en elev, lærling eller praksiskandidat oppnår etter endt utdanning: studiekompetanse, yrkeskompetanse, fagbrev eller svennebrev"@nb ;
+    rdfs:subClassOf u:sluttkompetanse ;
+    owl:equivalentClass u:sluttkompetanse .
+u:sluttkompetanse rdfs:subClassOf u:Sluttkompetanse .
+
+u:Spraak a owl:Class ;
+    rdfs:label "Language"@en,
+        "Språk"@nb ;
+    rdfs:comment "digital representation in Grep of a language or written standard that a curriculum is available in, or that text in Grep is written in, identified by an ISO 639 code"@en,
+        "digital representasjon i Grep av et språk eller en målform som en læreplan er tilgjengelig på, eller som tekst i Grep er skrevet på, identifisert med ISO 639-kode"@nb ;
+    skos:scopeNote "Instanser: bokmål (nob), nynorsk (nno), nordsamisk (sme), sørsamisk (sma), lulesamisk (smj), engelsk (eng), fransk (fra), tysk (deu), spansk (spa) og italiensk (ita). Per i dag brukes bare nob, nno, eng, sme, sma og smj i «tilgjengelige-spraak» på læreplaner."@nb ;
+    rdfs:subClassOf u:spraak ;
+    owl:equivalentClass u:spraak .
+u:spraak rdfs:subClassOf u:Spraak .
+
+u:Spraaknivaa a owl:Class ;
+    rdfs:label "Language level"@en,
+        "Språknivå"@nb ;
+    rdfs:comment "level in a language subject according to the CEFR framework"@en,
+        "nivå i et språkfag etter CEFR-rammeverket"@nb ;
+    skos:scopeNote "Brukes på fagkoder som er språkfag."@nb ;
+    rdfs:subClassOf u:spraaknivaa ;
+    owl:equivalentClass u:spraaknivaa .
+u:spraaknivaa rdfs:subClassOf u:Spraaknivaa .
+
+u:Status a owl:Class ;
+    rdfs:label "Status"@en,
+        "Status"@nb ;
+    rdfs:comment "marking of whether an element is published (part of the current offer) or expired (no longer offered)"@en,
+        "markering av om et element er publisert (del av gjeldende tilbud) eller utgått (ikke lenger tilbudt)"@nb ;
+    rdfs:subClassOf u:status ;
+    owl:equivalentClass u:status .
+u:status rdfs:subClassOf u:Status .
+
+u:Tidligere_navn a owl:Class ;
+    rdfs:label "Previous name"@en,
+        "Tidligere navn"@nb ;
+    rdfs:comment "information about the previous title, name or wording of an education programme, programme area or note, with the period it applied and a reference to the object that applies today"@en,
+        "opplysning om tidligere tittel, navn eller ordlyd på et utdanningsprogram, et programområde eller en merknad, med perioden da den gjaldt og referanse til objektet som gjelder i dag"@nb ;
+    rdfs:subClassOf u:tidligere_navn ;
+    owl:equivalentClass u:tidligere_navn .
+u:tidligere_navn rdfs:subClassOf u:Tidligere_navn .
+
+u:Trekkordning a owl:Class ;
+    rdfs:label "Draw system"@en,
+        "Trekkordning"@nb ;
+    rdfs:comment "arrangement that the curriculum for a subject uses to specify whether only some pupils are drawn for the examination, whether all candidates take the examination, or whether there is no ordinary examination"@en,
+        "ordning som i læreplanen for et fag fastsetter om bare noen elever trekkes ut til eksamen, om alle kandidatene har eksamen, eller om det ikke er ordinær eksamen"@nb ;
+    skos:scopeNote "Kilde: opplæringsforskrifta § 9-28 første ledd («Det er også fastsett i læreplanen i kvart fag om det skal trekkjast ut berre nokre elevar til eksamen, eller om alle kandidatane skal ha eksamen i faget»). Instanser: trekkfag (bare noen trekkes ut), obligatorisk (alle), ingen eksamen, og bare særskilt eksamen. «Bare særskilt eksamen»: faget har ikke ordinær eksamen for elevene, men elever som får standpunktkarakter 1 har rett til særskilt eksamen, også i fag der det vanligvis ikke holdes eksamen (§ 9-38 andre ledd). Hvor mange elever som trekkes ut i hvert trinn og utdanningsprogram står i §§ 9-29 til 9-31."@nb ;
+    rdfs:subClassOf u:trekkordning ;
+    owl:equivalentClass u:trekkordning .
+u:trekkordning rdfs:subClassOf u:Trekkordning .
+
+u:Tverrfaglig_tema_lk20 a owl:Class ;
+    rdfs:label "Interdisciplinary topic"@en,
+        "Tverrfaglig tema"@nb ;
+    rdfs:comment "topic prioritised across subjects: public health and life skills, democracy and citizenship, or sustainable development"@en,
+        "tema som er prioritert på tvers av fag: folkehelse og livsmestring, demokrati og medborgerskap eller bærekraftig utvikling"@nb ;
+    skos:scopeNote "Temaene forekommer i de læreplanene der de er aktuelle for faget, og har da en egen fagspesifikk beskrivelse. Begrepet finnes bare i LK20, og har derfor ikke noe felles overbegrep."@nb ;
+    rdfs:subClassOf u:tverrfaglig_tema_lk20 ;
+    owl:equivalentClass u:tverrfaglig_tema_lk20 .
+u:tverrfaglig_tema_lk20 rdfs:subClassOf u:Tverrfaglig_tema_lk20 .
+
+u:Utdanningsprogram a owl:Class ;
+    rdfs:label "Education programme"@en,
+        "Utdanningsprogram"@nb ;
+    rdfs:comment "educational pathway in upper secondary education leading to qualification for higher education, vocational competence, or a trade or journeyman certificate"@en,
+        "utdanningsløp i videregående opplæring som fører fram til studiekompetanse eller yrkeskompetanse, fagbrev eller svennebrev"@nb ;
+    skos:scopeNote "Kilde: Rundskriv Udir-1 for et gitt år."@nb ;
+    rdfs:subClassOf u:utdanningsprogram ;
+    owl:equivalentClass u:utdanningsprogram .
+u:utdanningsprogram rdfs:subClassOf u:Utdanningsprogram .
+
+u:Utdanningsprogramtype a owl:Class ;
+    rdfs:label "Education programme type"@en,
+        "Utdanningsprogramtype"@nb ;
+    rdfs:comment "category of education programme: programme for general studies or vocational education programme"@en,
+        "kategori av utdanningsprogram: studieforberedende utdanningsprogram eller yrkesfaglig utdanningsprogram"@nb ;
+    rdfs:seeAlso u:type-utdanningsprogram ;
+    rdfs:subClassOf u:utdanningsprogramtype ;
+    owl:equivalentClass u:utdanningsprogramtype .
+u:utdanningsprogramtype rdfs:subClassOf u:Utdanningsprogramtype .
+
+u:Verb_lk20 a owl:Class ;
+    rdfs:label "Verb"@en,
+        "Verb"@nb ;
+    rdfs:comment "part of a curriculum that expresses the application of knowledge and skills"@en,
+        "bestanddel av læreplan som uttrykker anvendelse av kunnskaper og ferdigheter"@nb ;
+    skos:scopeNote "I læreplanvisningen på udir.no vises verbene som ordforklaring til utvalgte verb i læreplanens kompetansemål. Begrepet finnes bare i LK20, og har derfor ikke noe felles overbegrep."@nb ;
+    rdfs:subClassOf u:verb_lk20 ;
+    owl:equivalentClass u:verb_lk20 .
+u:verb_lk20 rdfs:subClassOf u:Verb_lk20 .
+
+u:Vurderingsuttrykk a owl:Class ;
+    rdfs:label "Expression of assessment"@en,
+        "Vurderingsuttrykk"@nb ;
+    rdfs:comment "form of expression for assessment in a subject: numerical grade or other expression"@en,
+        "uttrykksform for vurdering i et fag: tallkarakter eller annet uttrykk"@nb ;
+    skos:scopeNote "Eksempler: bestått/ikke bestått, godkjent/ikke godkjent, deltatt, måloppnåelse."@nb ;
+    rdfs:subClassOf u:vurderingsuttrykk ;
+    owl:equivalentClass u:vurderingsuttrykk .
+u:vurderingsuttrykk rdfs:subClassOf u:Vurderingsuttrykk .
+
+# ----------------------------------------------------------------------------------------------------
+# Objektegenskaper: verdien er en annen ressurs
+# ----------------------------------------------------------------------------------------------------
+
+u:aarstrinn a owl:ObjectProperty ;
+    rdfs:label "year level"@en,
+        "årstrinn"@nb ;
+    rdfs:comment "year level at which a programme area can be taken"@en,
+        "årstrinn et programområde kan tas på"@nb ;
+    rdfs:domain u:Programomraade ;
+    rdfs:range u:Aarstrinn .
+
+u:benyttes-paa-aarstrinn a owl:ObjectProperty ;
+    rdfs:label "taught in year levels"@en,
+        "benyttes på årstrinn"@nb ;
+    rdfs:comment "year level that a set of competence aims is used at"@en,
+        "årstrinn et kompetansemålsett benyttes på"@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Kompetansemaalsett u:Kompetansemaalsett_lk20 ) ] ;
+    rdfs:range u:Aarstrinn .
+
+u:benyttes-sammen-med a owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "used together with"@en,
+        "benyttes sammen med"@nb ;
+    rdfs:comment "subject code that is part of the overall assessment of the same subject together with another subject code"@en,
+        "fagkode som inngår i helhetsvurderingen av samme fag sammen med en annen fagkode"@nb ;
+    skos:scopeNote "Gjelder der det er flere fagkoder innenfor samme opplæringsfag. Fagkoden benyttes sammen med minst én av de tilkoblede og kan ikke stå alene i en helhetsvurdering."@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range u:Fagkode .
+
+u:bygger-paa a owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "based on"@en,
+        "bygger på"@nb ;
+    rdfs:comment "competence aim that another competence aim builds on"@en,
+        "kompetansemål som et annet kompetansemål bygger på"@nb ;
+    skos:scopeNote "Viser progresjon mellom kompetansemål."@nb ;
+    rdfs:domain u:Kompetansemaal_lk20 ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( u:Kompetansemaal_lk20 u:Kompetansemaalsett_lk20 ) ] .
+
+u:bygger-paa-fag a owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "based on subject(s)"@en,
+        "bygger på fag"@nb ;
+    rdfs:comment "subject code or teaching subject of the same type that an element builds on"@en,
+        "fagkode eller opplæringsfag av samme type som et element bygger på"@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Fagkode u:Opplaeringsfag ) ] ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( u:Fagkode u:Opplaeringsfag ) ] .
+
+u:bygger-paa-programomraade a owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "based on programme area"@en,
+        "bygger på programområde"@nb ;
+    rdfs:comment "programme area that another programme area builds on"@en,
+        "programområde som et annet programområde bygger på"@nb ;
+    rdfs:domain u:Programomraade ;
+    rdfs:range u:Programomraade .
+
+u:dokumenttype a owl:ObjectProperty ;
+    rdfs:label "document type"@en,
+        "dokumenttype"@nb ;
+    rdfs:comment "document type that a note applies to: diploma or certificate of competence"@en,
+        "dokumenttype en merknad gjelder for: vitnemål eller kompetansebevis"@nb ;
+    rdfs:domain u:Merknad ;
+    rdfs:range u:Dokumenttype .
+
+u:erstatter a owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "replaces"@en,
+        "erstatter"@nb ;
+    rdfs:comment "element of the same type that an element replaces"@en,
+        "element av samme type som et element erstatter"@nb ;
+    skos:scopeNote "Brukes av flere typer elementer."@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Fagkode u:Laereplan u:Laereplan_lk20 u:Opplaeringsfag u:Programomraade u:Utdanningsprogram ) ] ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( u:Fagkode u:Laereplan u:Laereplan_lk20 u:Opplaeringsfag u:Programomraade u:Utdanningsprogram ) ] ;
+    owl:inverseOf u:erstattes-av .
+
+u:erstattes-av a owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "replaced by"@en,
+        "erstattes av"@nb ;
+    rdfs:comment "element of the same type that replaces an element"@en,
+        "element av samme type som erstatter et element"@nb ;
+    skos:scopeNote "Brukes av flere typer elementer."@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Fagkode u:Laereplan u:Laereplan_lk20 u:Opplaeringsfag u:Programomraade u:Utdanningsprogram ) ] ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( u:Fagkode u:Laereplan u:Laereplan_lk20 u:Opplaeringsfag u:Programomraade u:Utdanningsprogram ) ] ;
+    owl:inverseOf u:erstatter .
+
+u:etter-aarstrinn a owl:ObjectProperty ;
+    rdfs:label "achieved after year level"@en,
+        "etter årstrinn"@nb ;
+    rdfs:comment "year level after which the competence described by a set of competence aims is to be achieved"@en,
+        "årstrinn et kompetansemålsett angir at kompetansen skal være oppnådd etter"@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Kompetansemaalsett u:Kompetansemaalsett_lk20 ) ] ;
+    rdfs:range u:Aarstrinn .
+
+u:etter-fag a owl:ObjectProperty ;
+    rdfs:label "achieved after subject"@en,
+        "etter fag"@nb ;
+    rdfs:comment "teaching subject as a collective expression of the total competence that a set of competence aims specifies"@en,
+        "opplæringsfag som samleuttrykk for den samlede kompetansen et kompetansemålsett angir"@nb ;
+    skos:scopeNote "Knyttet til det refererte opplæringsfagets fagkode-referanser."@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Kompetansemaalsett u:Kompetansemaalsett_lk20 ) ] ;
+    rdfs:range u:Opplaeringsfag ;
+    owl:inverseOf u:tilhoerende-kompetansemaalsett .
+
+u:fagkategori a owl:ObjectProperty ;
+    rdfs:label "subject category"@en,
+        "fagkategori"@nb ;
+    rdfs:comment "academic content category that is hierarchically superordinate to a subject area"@en,
+        "faglig innholdskategori som er hierarkisk overordnet et fagområde"@nb ;
+    skos:scopeNote "Brukes til statistikk."@nb ;
+    rdfs:domain u:Fagomraade ;
+    rdfs:range u:Fagkategori .
+
+u:fagkode-referanser a owl:ObjectProperty ;
+    rdfs:label "subject code reference(s)"@en,
+        "fagkodereferanse(r)"@nb ;
+    rdfs:comment "link from a teaching subject to a subject code"@en,
+        "kobling fra et opplæringsfag til en fagkode"@nb ;
+    rdfs:domain u:Opplaeringsfag ;
+    rdfs:range u:Fagkode ;
+    owl:inverseOf u:opplaeringsfag .
+
+u:fagomraade-referanser a owl:ObjectProperty ;
+    rdfs:label "subject area reference(s)"@en,
+        "fagområdereferanse(r)"@nb ;
+    rdfs:comment "link from a teaching subject to a subject area"@en,
+        "kobling fra et opplæringsfag til et fagområde"@nb ;
+    rdfs:domain u:Opplaeringsfag ;
+    rdfs:range u:Fagomraade .
+
+u:fagtype a owl:ObjectProperty ;
+    rdfs:label "subject type"@en,
+        "fagtype"@nb ;
+    rdfs:comment "subject type that a subject code, teaching subject or curriculum belongs to"@en,
+        "fagtype en fagkode, et opplæringsfag eller en læreplan tilhører"@nb ;
+    skos:scopeNote "Fagtype er en gruppering av fag etter Rundskriv Udir-1 for et gitt år. Brukes både på læreplaner i LK06 og LK20."@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Fagkode u:Laereplan u:Laereplan_lk20 u:Opplaeringsfag ) ] ;
+    rdfs:range u:Fagtype .
+
+u:fastsatt-spraak a owl:ObjectProperty ;
+    rdfs:label "determination language"@en,
+        "fastsatt språk"@nb ;
+    rdfs:comment "language or written standard that a curriculum is set in"@en,
+        "språk eller målform en læreplan er fastsatt på"@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Laereplan u:Laereplan_lk20 ) ] ;
+    rdfs:range u:Spraak .
+
+u:foerste-semester a owl:ObjectProperty ;
+    rdfs:label "first semester"@en,
+        "første semester"@nb ;
+    rdfs:comment "first possible semester that an element applies to"@en,
+        "første mulige semester et element gjelder for"@nb ;
+    skos:scopeNote "Brukes av flere typer."@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Programomraade u:Utdanningsprogram ) ] ;
+    rdfs:range u:Semester .
+
+u:for-aarstrinn a owl:ObjectProperty ;
+    rdfs:label "applies to year level"@en,
+        "for årstrinn"@nb ;
+    rdfs:comment "year level that a teaching subject applies to"@en,
+        "årstrinn et opplæringsfag gjelder for"@nb ;
+    rdfs:domain u:Opplaeringsfag ;
+    rdfs:range u:Aarstrinn .
+
+u:fortsetter-opplaering-i-samme-kompetansemaalsett-som a owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "continuing training in same competence aim set as"@en,
+        "fortsetter opplæring i samme kompetansemålsett som"@nb ;
+    rdfs:comment "previous teaching subject within the same set of competence aims that a teaching subject continues the training after"@en,
+        "forrige opplæringsfag innenfor samme kompetansemålsett som et opplæringsfag fortsetter opplæringen etter"@nb ;
+    rdfs:domain u:Opplaeringsfag ;
+    rdfs:range u:Opplaeringsfag .
+
+u:gjenbruk-av a owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "reuse of"@en,
+        "gjenbruk av"@nb ;
+    rdfs:comment "competence aim (LK20) from the previous curriculum revision that a competence aim is a reuse of"@en,
+        "kompetansemål (LK20) fra forrige læreplanrevisjon som et kompetansemål er gjenbruk av"@nb ;
+    rdfs:domain u:Kompetansemaal_lk20 ;
+    rdfs:range u:Kompetansemaal_lk20 .
+
+u:grep-type a owl:ObjectProperty ;
+    rdfs:label "grep-type"@en,
+        "grep-type"@nb ;
+    rdfs:comment "type in Grep's data model that an element has"@en,
+        "type i Greps datamodell et element har"@nb ;
+    skos:scopeNote "Verdien er en lenke til detaljert informasjon om typen."@nb .
+
+u:grunnleggende-ferdigheter a owl:ObjectProperty ;
+    rdfs:label "basic skills"@en,
+        "grunnleggende ferdigheter"@nb ;
+    rdfs:comment "basic skills that an LK20 curriculum refers to"@en,
+        "grunnleggende ferdigheter en LK20-læreplan refererer til"@nb ;
+    rdfs:domain u:Laereplan_lk20 ;
+    rdfs:range u:Grunnleggende_ferdighet_lk20 .
+
+u:hentet-fra a owl:ObjectProperty ;
+    rdfs:label "taken from"@en,
+        "hentet fra"@nb ;
+    rdfs:comment "competence aim in an ordinary curriculum that a competence aim (LK20) in a module-structured curriculum was taken from"@en,
+        "kompetansemål i en ordinær læreplan som et kompetansemål (LK20) i en modulstrukturert læreplan er hentet fra"@nb ;
+    rdfs:domain u:Kompetansemaal_lk20 ;
+    rdfs:range u:Kompetansemaal_lk20 .
+
+u:hovedomraader a owl:ObjectProperty ;
+    rdfs:label "main areas"@en,
+        "hovedområder"@nb ;
+    rdfs:comment "main areas that a curriculum (LK06) refers to"@en,
+        "hovedområder en læreplan (LK06) refererer til"@nb ;
+    rdfs:domain u:Laereplan ;
+    rdfs:range u:Hovedomraade .
+
+u:hovedomraader-i-kontekst-av-kompetansemaalsett a owl:ObjectProperty ;
+    rdfs:label "main areas in the context of competence aim set"@en,
+        "hovedområder i kontekst av kompetansemålsett"@nb ;
+    rdfs:comment "main areas that a set of competence aims contains"@en,
+        "hovedområder et kompetansemålsett inneholder"@nb ;
+    rdfs:domain u:Kompetansemaalsett ;
+    rdfs:range u:Hovedomraade .
+
+u:kjerneelementer a owl:ObjectProperty ;
+    rdfs:label "core elements"@en,
+        "kjerneelementer"@nb ;
+    rdfs:comment "core elements that an LK20 curriculum has"@en,
+        "kjerneelementer en LK20-læreplan har"@nb ;
+    rdfs:domain u:Laereplan_lk20 ;
+    rdfs:range u:Kjerneelement_lk20 .
+
+u:kompetansemaal a owl:ObjectProperty ;
+    rdfs:label "competence aims"@en,
+        "kompetansemål"@nb ;
+    rdfs:comment "competence aims that a set of competence aims contains"@en,
+        "kompetansemål et kompetansemålsett inneholder"@nb ;
+    skos:scopeNote "Motsatt retning av tilhoerer-kompetansemaalsett."@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Kompetansemaalsett u:Kompetansemaalsett_lk20 ) ] ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( u:Kompetansemaal u:Kompetansemaal_lk20 ) ] ;
+    owl:inverseOf u:tilhoerer-kompetansemaalsett .
+
+u:kompetansemaalsett a owl:ObjectProperty ;
+    rdfs:label "competence aim set"@en,
+        "kompetansemålsett"@nb ;
+    rdfs:comment "set of competence aims that a curriculum consists of"@en,
+        "kompetansemålsett en læreplan består av"@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Laereplan u:Laereplan_lk20 ) ] ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( u:Kompetansemaalsett u:Kompetansemaalsett_lk20 ) ] .
+
+u:laereplan-referanse a owl:ObjectProperty ;
+    rdfs:label "curriculum reference"@en,
+        "læreplan-referanse"@nb ;
+    rdfs:comment "link from a teaching subject to a curriculum"@en,
+        "kobling fra et opplæringsfag til en læreplan"@nb ;
+    skos:scopeNote "Verdien er en liste (array)."@nb ;
+    rdfs:domain u:Opplaeringsfag ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( u:Laereplan u:Laereplan_lk20 ) ] .
+
+u:laereplanstruktur a owl:ObjectProperty ;
+    rdfs:label "curriculum structure"@en,
+        "læreplanstruktur"@nb ;
+    rdfs:comment "curriculum structure that a curriculum (LK20) follows"@en,
+        "læreplanstruktur en læreplan (LK20) følger"@nb ;
+    skos:scopeNote "Enten «vanlig» (strukturert etter årstrinn eller fag) eller «modulstrukturert» (strukturert etter moduler)."@nb ;
+    rdfs:domain u:Laereplan_lk20 ;
+    rdfs:range u:Laereplanstruktur .
+
+u:loepstype-kryssloep a owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "type of educational pathway: cross-discipline / cross-area specialization"@en,
+        "løpstype, kryssløp"@nb ;
+    rdfs:comment "programme area that is a cross-discipline pathway (kryssløp) to another programme area"@en,
+        "programområde som er kryssløp til et annet programområde"@nb ;
+    skos:scopeNote "Kryssløp er en ordning som tillater valg av et Vg2-programområde som normalt krever et annet Vg1-programområde enn det en elev har fullført, eller valg av et Vg3-programområde eller lærlingeløp som normalt krever et annet Vg2-programområde enn det eleven har fullført."@nb ;
+    rdfs:domain u:Programomraade ;
+    rdfs:range u:Programomraade ;
+    rdfs:seeAlso u:loepstype .
+
+u:merkelapper a owl:ObjectProperty ;
+    rdfs:label "tags"@en,
+        "merkelapper"@nb ;
+    rdfs:comment "tags that an element is linked to"@en,
+        "merkelapper et element er koblet til"@nb ;
+    skos:scopeNote "Brukes av flere typer elementer."@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Fagkode u:Laereplan u:Laereplan_lk20 u:Opplaeringsfag u:Programomraade ) ] ;
+    rdfs:range u:Merkelapp .
+
+u:merknads-type a owl:ObjectProperty ;
+    rdfs:label "note-type"@en,
+        "merknadstype"@nb ;
+    rdfs:comment "note type that a note has: subject note or diploma note"@en,
+        "merknadstype en merknad har: fagmerknad eller vitnemålsmerknad"@nb ;
+    rdfs:domain u:Merknad ;
+    rdfs:range u:Merknadstype .
+
+u:naar-gis-det-undervisning-foerste-semester a owl:ObjectProperty ;
+    rdfs:label "the first semester the teaching is or was administered"@en,
+        "når gis det undervisning første semester"@nb ;
+    rdfs:comment "first possible semester in which a subject code can be taught"@en,
+        "første mulige semester en fagkode kan undervises i"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range u:Semester .
+
+u:naar-gis-det-undervisning-siste-semester a owl:ObjectProperty ;
+    rdfs:label "the last semester the teaching is or was administered"@en,
+        "når gis det undervisning siste semester"@nb ;
+    rdfs:comment "last possible semester in which a subject code can be taught"@en,
+        "siste mulige semester en fagkode kan undervises i"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range u:Semester .
+
+u:naar-kan-man-ta-eksamen-foerste-semester a owl:ObjectProperty ;
+    rdfs:label "the first semester you can take exam"@en,
+        "når kan man ta eksamen første semester"@nb ;
+    rdfs:comment "first possible semester in which an examination can be taken in a subject code"@en,
+        "første mulige semester det kan tas eksamen i en fagkode"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range u:Semester .
+
+u:naar-kan-man-ta-eksamen-siste-semester a owl:ObjectProperty ;
+    rdfs:label "the last semester you can take exam"@en,
+        "når kan man ta eksamen siste semester"@nb ;
+    rdfs:comment "last possible semester in which an examination can be taken in a subject code"@en,
+        "siste mulige semester det kan tas eksamen i en fagkode"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range u:Semester .
+
+u:oppgave a owl:ObjectProperty ;
+    rdfs:label "examination-arrangement"@en,
+        "oppgave"@nb ;
+    rdfs:comment "indication of whether the examination task in a subject code is prepared centrally or locally"@en,
+        "angivelse av om eksamensoppgaven i en fagkode utarbeides sentralt eller lokalt"@nb ;
+    skos:scopeNote "Adressen (URIen) til typen brukes også som egenskap."@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range u:Oppgave .
+
+u:opplaeringsfag a owl:ObjectProperty ;
+    rdfs:label "teaching subject"@en,
+        "opplæringsfag"@nb ;
+    rdfs:comment "teaching subject that a subject code belongs to"@en,
+        "opplæringsfag en fagkode hører til"@nb ;
+    skos:scopeNote "Fungerer som bro mellom fagkode og læreplan."@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range u:Opplaeringsfag ;
+    owl:inverseOf u:fagkode-referanser .
+
+u:opplaeringsnivaa a owl:ObjectProperty ;
+    rdfs:label "teaching level"@en,
+        "opplæringsnivå"@nb ;
+    rdfs:comment "teaching level that a curriculum, a subject type or a note applies to"@en,
+        "opplæringsnivå en læreplan, en fagtype eller en merknad gjelder for"@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Fagkode u:Fagtype u:Laereplan u:Laereplan_lk20 u:Merknad u:Opplaeringsfag ) ] ;
+    rdfs:range u:Opplaeringsnivaa .
+
+u:opplaeringssted a owl:ObjectProperty ;
+    rdfs:label "place of training"@en,
+        "opplæringssted"@nb ;
+    rdfs:comment "place where the training in a programme area takes place: school or company"@en,
+        "sted der opplæringen i et programområde skjer: skole eller bedrift"@nb ;
+    rdfs:domain u:Programomraade ;
+    rdfs:range u:Opplaeringssted .
+
+u:opprinnelige-planer a owl:ObjectProperty ;
+    rdfs:label "original curricula"@en,
+        "opprinnelige planer"@nb ;
+    rdfs:comment "ordinary curricula that a module-structured curriculum (LK20) is made from"@en,
+        "ordinære læreplaner en modulstrukturert læreplan (LK20) er laget fra"@nb ;
+    rdfs:domain u:Laereplan_lk20 ;
+    rdfs:range u:Laereplan_lk20 .
+
+u:ordforklaringer a owl:ObjectProperty ;
+    rdfs:label "glossaries"@en,
+        "ordforklaringer"@nb ;
+    rdfs:comment "word explanations that are available in an LK20 curriculum"@en,
+        "ordforklaringer som er tilgjengelige i en LK20-læreplan"@nb ;
+    rdfs:domain u:Laereplan_lk20 ;
+    rdfs:range u:Ordforklaring_lk20 .
+
+u:programfag a owl:ObjectProperty ;
+    rdfs:label "programme subject"@en,
+        "programfag"@nb ;
+    rdfs:comment "programme subjects that a set of competence aims or a curriculum (LK06) covers"@en,
+        "programfag et kompetansemålsett eller en læreplan (LK06) omfatter"@nb ;
+    skos:scopeNote "Brukes både på kompetansemålsett (LK06) og på læreplaner (LK06). Læreplaner med programfag har ikke hovedområder."@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Kompetansemaalsett u:Laereplan ) ] ;
+    rdfs:range u:Programfag .
+
+u:programomraade-type a owl:ObjectProperty ;
+    rdfs:label "programme area type"@en,
+        "programområdetype"@nb ;
+    rdfs:comment "programme area type that a programme area has: company, school or special pathway"@en,
+        "programområdetype et programområde har: bedrift, skole eller særløp"@nb ;
+    rdfs:domain u:Programomraade ;
+    rdfs:range u:Programomraadetype .
+
+u:programomraader-referanse a owl:ObjectProperty ;
+    rdfs:label "programme areas reference"@en,
+        "programområde-referanse"@nb ;
+    rdfs:comment "link from a teaching subject to a programme area"@en,
+        "kobling fra et opplæringsfag til et programområde"@nb ;
+    rdfs:domain u:Opplaeringsfag ;
+    rdfs:range u:Programomraade .
+
+u:relaterte-aarstrinn a owl:ObjectProperty ;
+    rdfs:label "related year levels"@en,
+        "relaterte årstrinn"@nb ;
+    rdfs:comment "year level that a note is relevant for"@en,
+        "årstrinn en merknad er aktuell for"@nb ;
+    rdfs:domain u:Merknad ;
+    rdfs:range u:Aarstrinn .
+
+u:relaterte-fag a owl:ObjectProperty ;
+    rdfs:label "related subjects"@en,
+        "relaterte fag"@nb ;
+    rdfs:comment "subject codes that a note applies to"@en,
+        "fagkoder en merknad gjelder for"@nb ;
+    rdfs:domain u:Merknad ;
+    rdfs:range u:Fagkode .
+
+u:sensur a owl:ObjectProperty ;
+    rdfs:label "grading arrangement"@en,
+        "sensur"@nb ;
+    rdfs:comment "indication of whether the grading of an examination in a subject code is administered centrally or locally"@en,
+        "angivelse av om sensuren av en eksamen i en fagkode administreres sentralt eller lokalt"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range u:Sensur .
+
+u:siste-semester a owl:ObjectProperty ;
+    rdfs:label "last semester"@en,
+        "siste semester"@nb ;
+    rdfs:comment "last possible semester that an element applies to"@en,
+        "siste mulige semester et element gjelder for"@nb ;
+    skos:scopeNote "Brukes av flere typer."@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Programomraade u:Utdanningsprogram ) ] ;
+    rdfs:range u:Semester .
+
+u:sluttkompetanse a owl:ObjectProperty ;
+    rdfs:label "final competence"@en,
+        "sluttkompetanse"@nb ;
+    rdfs:comment "final competence that the pupil, apprentice or practice candidate obtains after completing the education in a programme area: general university admissions certification, vocational qualification, trade or journeyman certificate"@en,
+        "sluttkompetanse eleven, lærlingen eller praksiskandidaten oppnår etter endt utdanning i et programområde: studiekompetanse, yrkeskompetanse, fagbrev eller svennebrev"@nb ;
+    rdfs:domain u:Programomraade ;
+    rdfs:range u:Sluttkompetanse .
+
+u:spraaknivaa a owl:ObjectProperty ;
+    rdfs:label "language level"@en,
+        "språknivå"@nb ;
+    rdfs:comment "language level according to the CEFR framework for a subject code that is a language subject"@en,
+        "språknivå etter CEFR-rammeverket for en fagkode som er språkfag"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range u:Spraaknivaa .
+
+u:status a owl:ObjectProperty ;
+    rdfs:label "status"@en,
+        "status"@nb ;
+    rdfs:comment "indication of whether an element is published (part of the current offer) or expired (no longer offered)"@en,
+        "angivelse av om et element er publisert (del av gjeldende tilbud) eller utgått (ikke lenger tilbudt)"@nb .
+
+u:tidligere-navn a owl:ObjectProperty ;
+    rdfs:label "previous name"@en,
+        "tidligere navn"@nb ;
+    rdfs:comment "previous title of an element"@en,
+        "tidligere tittel for et element"@nb ;
+    skos:scopeNote "Brukes av flere typer elementer."@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Merknad u:Programomraade u:Utdanningsprogram ) ] ;
+    rdfs:range u:Tidligere_navn .
+
+u:tidligere-navn-for a owl:ObjectProperty ;
+    rdfs:label "previous name for"@en,
+        "tidligere navn for"@nb ;
+    rdfs:comment "element that a previous name is the previous name of"@en,
+        "element et tidligere navn er tidligere navn for"@nb ;
+    rdfs:domain u:Tidligere_navn ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( u:Merknad u:Programomraade u:Utdanningsprogram ) ] .
+
+u:tilgjengelige-spraak a owl:ObjectProperty ;
+    rdfs:label "available-languages"@en,
+        "tilgjengelige språk"@nb ;
+    rdfs:comment "languages that a curriculum is available in"@en,
+        "språk en læreplan foreligger på"@nb ;
+    skos:scopeNote "Verdien er en liste over språk."@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Laereplan u:Laereplan_lk20 ) ] ;
+    rdfs:range u:Spraak .
+
+u:tilhoerende-kompetansemaalsett a owl:ObjectProperty ;
+    rdfs:label "associated competence aim set"@en,
+        "tilhørende kompetansemålsett"@nb ;
+    rdfs:comment "sets of competence aims that belong to a teaching subject"@en,
+        "kompetansemålsett som hører til et opplæringsfag"@nb ;
+    rdfs:domain u:Opplaeringsfag ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( u:Kompetansemaalsett u:Kompetansemaalsett_lk20 ) ] ;
+    owl:inverseOf u:etter-fag .
+
+u:tilhoerer-kompetansemaalsett a owl:ObjectProperty ;
+    rdfs:label "belongs to competence aim set"@en,
+        "tilhører kompetansemålsett"@nb ;
+    rdfs:comment "set of competence aims that a competence aim belongs to"@en,
+        "kompetansemålsett et kompetansemål tilhører"@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Kompetansemaal u:Kompetansemaal_lk20 ) ] ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( u:Kompetansemaalsett u:Kompetansemaalsett_lk20 ) ] ;
+    owl:inverseOf u:kompetansemaal .
+
+u:tilhoerer-laereplan a owl:ObjectProperty ;
+    rdfs:label "belongs to curriculum"@en,
+        "tilhører læreplan"@nb ;
+    rdfs:comment "curriculum that an element belongs to"@en,
+        "læreplan et element tilhører"@nb ;
+    skos:scopeNote "Brukes av flere typer elementer."@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Kjerneelement_lk20 u:Kompetansemaal u:Kompetansemaal_lk20 u:Kompetansemaalsett u:Kompetansemaalsett_lk20 u:Ordforklaring_lk20 u:Verb_lk20 ) ] ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( u:Laereplan u:Laereplan_lk20 ) ] .
+
+u:tilknyttede-fag a owl:ObjectProperty ;
+    rdfs:label "affiliated subjects"@en,
+        "tilknyttede fag"@nb ;
+    rdfs:comment "subject codes that are linked to a tag"@en,
+        "fagkoder som er knyttet til en merkelapp"@nb ;
+    rdfs:domain u:Merkelapp ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( u:Fagkode u:Opplaeringsfag ) ] .
+
+u:tilknyttede-grunnleggende-ferdigheter a owl:ObjectProperty ;
+    rdfs:label "associated basic skills"@en,
+        "tilknyttede grunnleggende ferdigheter"@nb ;
+    rdfs:comment "basic skills that a competence aim is linked to"@en,
+        "grunnleggende ferdigheter et kompetansemål er knyttet til"@nb ;
+    rdfs:domain u:Kompetansemaal_lk20 ;
+    rdfs:range u:Grunnleggende_ferdighet_lk20 .
+
+u:tilknyttede-kjerneelementer a owl:ObjectProperty ;
+    rdfs:label "associated core elements"@en,
+        "tilknyttede kjerneelementer"@nb ;
+    rdfs:comment "core elements that a competence aim is linked to"@en,
+        "kjerneelementer et kompetansemål er knyttet til"@nb ;
+    rdfs:domain u:Kompetansemaal_lk20 ;
+    rdfs:range u:Kjerneelement_lk20 .
+
+u:tilknyttede-laereplaner a owl:ObjectProperty ;
+    rdfs:label "associated curricula"@en,
+        "tilknyttede læreplaner"@nb ;
+    rdfs:comment "curricula that are linked to a tag"@en,
+        "læreplaner som er knyttet til en merkelapp"@nb ;
+    rdfs:domain u:Merkelapp ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( u:Laereplan u:Laereplan_lk20 ) ] .
+
+u:tilknyttede-programomraader a owl:ObjectProperty ;
+    rdfs:label "associated programme areas"@en,
+        "tilknyttede programområder"@nb ;
+    rdfs:comment "programme areas that are linked to a tag"@en,
+        "programområder som er knyttet til en merkelapp"@nb ;
+    rdfs:domain u:Merkelapp ;
+    rdfs:range u:Programomraade .
+
+u:tilknyttede-tverrfaglige-temaer a owl:ObjectProperty ;
+    rdfs:label "associated interdisciplinary-topics"@en,
+        "tilknyttede tverrfaglige temaer"@nb ;
+    rdfs:comment "interdisciplinary topics that a competence aim is linked to"@en,
+        "tverrfaglige temaer et kompetansemål er knyttet til"@nb ;
+    rdfs:domain u:Kompetansemaal_lk20 ;
+    rdfs:range u:Tverrfaglig_tema_lk20 .
+
+u:tilknyttede-verb a owl:ObjectProperty ;
+    rdfs:label "associated verbs"@en,
+        "tilknyttede verb"@nb ;
+    rdfs:comment "verbs with an explanation that a competence aim is linked to"@en,
+        "verb med forklaring som et kompetansemål er knyttet til"@nb ;
+    rdfs:domain u:Kompetansemaal_lk20 ;
+    rdfs:range u:Verb_lk20 .
+
+u:tillatte-uttrykk a owl:ObjectProperty ;
+    rdfs:label "permitted grades"@en,
+        "tillatte uttrykk"@nb ;
+    rdfs:comment "grade expressions that can be used for an expression of assessment"@en,
+        "karakteruttrykk som kan brukes for et vurderingsuttrykk"@nb ;
+    rdfs:domain u:Vurderingsuttrykk ;
+    rdfs:range u:Karakter .
+
+u:tilleggseksamen-ikke-normalt-loep a owl:ObjectProperty ;
+    rdfs:label "additional examination, non-standard pathway"@en,
+        "tilleggseksamen, ikke normalt løp"@nb ;
+    rdfs:comment "subject code for an additional examination for candidates who have not followed the normal educational path, for a subject code for a trade or journeyman test"@en,
+        "fagkode for tilleggseksamen for kandidater som ikke har fulgt normalt opplæringsløp, for en fagkode for fag- eller svenneprøve"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range u:Fagkode .
+
+u:tverrfaglige-temaer a owl:ObjectProperty ;
+    rdfs:label "interdisciplinary topics"@en,
+        "tverrfaglige temaer"@nb ;
+    rdfs:comment "interdisciplinary topics that a curriculum (LK20) contains"@en,
+        "tverrfaglige temaer en læreplan (LK20) inneholder"@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Kompetansemaal_lk20 u:Laereplan_lk20 ) ] ;
+    rdfs:range u:Tverrfaglig_tema_lk20 .
+
+u:type-utdanningsprogram a owl:ObjectProperty ;
+    rdfs:label "type education programme"@en,
+        "type utdanningsprogram"@nb ;
+    rdfs:comment "education programme type that an education programme has: preparatory for higher education or vocational"@en,
+        "utdanningsprogramtype et utdanningsprogram har: studieforberedende eller yrkesfaglig"@nb ;
+    rdfs:domain u:Utdanningsprogram ;
+    rdfs:range u:Utdanningsprogramtype ;
+    rdfs:seeAlso u:utdanningsprogramtype .
+
+u:underliggende-hovedomraader a owl:ObjectProperty ;
+    rdfs:label "underlying main areas"@en,
+        "underliggende hovedområder"@nb ;
+    rdfs:comment "main areas and programme subjects that are hierarchically below a programme subject"@en,
+        "hovedområder og programfag som ligger hierarkisk under et programfag"@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Hovedomraade u:Programfag ) ] ;
+    rdfs:range u:Hovedomraade .
+
+u:uri a owl:ObjectProperty ;
+    rdfs:label "URI"@en,
+        "URI"@nb ;
+    rdfs:comment "unique URL-based identifier for an element"@en,
+        "unik URL-basert identifikator for et element"@nb ;
+    skos:scopeNote "Brukes av alle typer elementer."@nb .
+
+u:url-data a owl:ObjectProperty ;
+    rdfs:label "URL-data"@en,
+        "URL-data"@nb ;
+    rdfs:comment "unique URL-based link to detailed information about an element"@en,
+        "unik URL-basert lenke til detaljert informasjon om et element"@nb ;
+    skos:scopeNote "Brukes av flere typer elementer."@nb .
+
+u:utdanningsprogram-referanse a owl:ObjectProperty ;
+    rdfs:label "education programme-reference"@en,
+        "utdanningsprogram-referanse"@nb ;
+    rdfs:comment "education programme that a programme area belongs to"@en,
+        "utdanningsprogram et programområde hører til"@nb ;
+    rdfs:domain u:Programomraade ;
+    rdfs:range u:Utdanningsprogram .
+
+u:vurderingsordning-eksamensform-paa-vitnemaalet-elev a owl:ObjectProperty ;
+    rdfs:label "examination and assessment, examination-form to certificate, pupil"@en,
+        "vurderingsordning - eksamensform på vitnemålet, elev"@nb ;
+    rdfs:comment "examination form that is to be entered on the diploma for pupils in a subject code"@en,
+        "eksamensform som skal føres på vitnemålet for elever i en fagkode"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range u:Eksamensform .
+
+u:vurderingsordning-eksamensform-paa-vitnemaalet-privatist a owl:ObjectProperty ;
+    rdfs:label "examination and assessment, examination form to certificate, external candidates"@en,
+        "vurderingsordning - eksamensform på vitnemålet, privatist"@nb ;
+    rdfs:comment "examination form that is to be entered on the diploma for external candidates in a subject code"@en,
+        "eksamensform som skal føres på vitnemålet for privatister i en fagkode"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range u:Eksamensform .
+
+u:vurderingsordning-trekkordning-elev a owl:ObjectProperty ;
+    rdfs:label "examination-and-assessment - draw-system, pupil"@en,
+        "vurderingsordning - trekkordning, elev"@nb ;
+    rdfs:comment "draw arrangement that applies to pupils in a subject code"@en,
+        "trekkordning som gjelder for elever i en fagkode"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range u:Trekkordning .
+
+u:vurderingsordning-trekkordning-privatist a owl:ObjectProperty ;
+    rdfs:label "examination-and-assessment - draw-system, external candidate"@en,
+        "vurderingsordning - trekkordning, privatist"@nb ;
+    rdfs:comment "draw arrangement that applies to external candidates in a subject code"@en,
+        "trekkordning som gjelder for privatister i en fagkode"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range u:Trekkordning .
+
+u:vurderingsordning-type-eksamensordning-elev a owl:ObjectProperty ;
+    rdfs:label "examination and assessment, type of examination arrangement, pupil"@en,
+        "vurderingsordning, type eksamensordning, elev"@nb ;
+    rdfs:comment "examination arrangement that applies to pupils in a subject code"@en,
+        "eksamensordning som gjelder for elever i en fagkode"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range u:Eksamensordning .
+
+u:vurderingsordning-type-eksamensordning-privatist a owl:ObjectProperty ;
+    rdfs:label "examination and assessment, type of examination arrangement, external candidate"@en,
+        "vurderingsordning, type eksamensordning, privatist"@nb ;
+    rdfs:comment "examination arrangement that applies to external candidates in a subject code"@en,
+        "eksamensordning som gjelder for privatister i en fagkode"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range u:Eksamensordning .
+
+u:vurderingsordning-vurderingsuttrykk-elev a owl:ObjectProperty ;
+    rdfs:label "examination and assessment, expression-of-assessment, pupil"@en,
+        "vurderingsordning, vurderingsuttrykk, elev"@nb ;
+    rdfs:comment "expression of assessment that is to be used for pupils in a subject code"@en,
+        "vurderingsuttrykk som skal brukes for elever i en fagkode"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range u:Vurderingsuttrykk .
+
+u:vurderingsordning-vurderingsuttrykk-privatist a owl:ObjectProperty ;
+    rdfs:label "examination and assessment, expression of assessment, external candidate"@en,
+        "vurderingsordning, vurderingsuttrykk, privatist"@nb ;
+    rdfs:comment "expression of assessment that is to be used for external candidates in a subject code"@en,
+        "vurderingsuttrykk som skal brukes for privatister i en fagkode"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range u:Vurderingsuttrykk .
+
+# ----------------------------------------------------------------------------------------------------
+# Dataegenskaper: verdien er tekst, tall, dato eller ja/nei
+# ----------------------------------------------------------------------------------------------------
+
+u:aarstimer a owl:DatatypeProperty ;
+    rdfs:label "school year hours"@en,
+        "årstimer"@nb ;
+    rdfs:comment "number of hours (60-minute units) allocated to a programme area for one school year"@en,
+        "antall timer (60 min.-enheter) som er tildelt et programområde for et undervisningsår"@nb ;
+    rdfs:domain u:Programomraade ;
+    rdfs:range xsd:integer .
+
+u:aarstimer-doeve-og-tunghoerte a owl:DatatypeProperty ;
+    rdfs:label "school year hours deaf and hard of hearing"@en,
+        "årstimer døve og tunghørte"@nb ;
+    rdfs:comment "number of hours (60-minute units) allocated to a programme area for one school year for the deaf and hard of hearing"@en,
+        "antall timer (60 min.-enheter) som er tildelt et programområde for et undervisningsår for døve og tunghørte"@nb ;
+    rdfs:domain u:Programomraade ;
+    rdfs:range xsd:integer .
+
+u:aarstimer-formgivningsfag a owl:DatatypeProperty ;
+    rdfs:label "school year hours - art, craft and design"@en,
+        "årstimer formgivingsfag"@nb ;
+    rdfs:comment "number of hours (60-minute units) allocated to a programme area for one school year for design subjects"@en,
+        "antall timer (60 min.-enheter) som er tildelt et programområde for et undervisningsår for formgivningsfag"@nb ;
+    rdfs:domain u:Programomraade ;
+    rdfs:range xsd:integer .
+
+u:aarstimer-samisk a owl:DatatypeProperty ;
+    rdfs:label "school year hours sami"@en,
+        "årstimer samisk"@nb ;
+    rdfs:comment "number of hours (60-minute units) allocated to a programme area for one school year for pupils who follow the Knowledge Promotion Sami"@en,
+        "antall timer (60 min.-enheter) som er tildelt et programområde for et undervisningsår for elever som følger Kunnskapsløftet samisk"@nb ;
+    rdfs:domain u:Programomraade ;
+    rdfs:range xsd:integer .
+
+u:beskrivelse a owl:DatatypeProperty ;
+    rdfs:label "description"@en,
+        "beskrivelse"@nb ;
+    rdfs:comment "description of a resource, often as a simple HTML string"@en,
+        "beskrivelse av en ressurs, ofte som enkel HTML-streng"@nb ;
+    skos:scopeNote "For hovedområder, programfag og kjerneelementer er det teksten i læreplanen, for verb og ordforklaringer forklaringen, og for kodeverdier som sensur og oppgave navnet."@nb ;
+    rdfs:range rdf:langString .
+
+u:cefr a owl:DatatypeProperty ;
+    rdfs:label "CEFR"@en,
+        "CEFR"@nb ;
+    rdfs:comment "level according to the CEFR framework that a language level corresponds to"@en,
+        "nivå etter CEFR-rammeverket som et språknivå svarer til"@nb ;
+    skos:scopeNote "Eksempel: A1."@nb ;
+    rdfs:domain u:Spraaknivaa ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso "https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions"@en .
+
+u:fagets-relevans a owl:DatatypeProperty ;
+    rdfs:label "the subject's relevance"@en,
+        "fagets relevans"@nb ;
+    rdfs:comment "section on the relevance of the subject in the chapter on the subject in a curriculum (LK20)"@en,
+        "avsnitt om fagets relevans i kapittelet om faget i en læreplan (LK20)"@nb ;
+    rdfs:domain u:Laereplan_lk20 ;
+    rdfs:range rdf:langString .
+
+u:fastsatt-dato a owl:DatatypeProperty ;
+    rdfs:label "determination date"@en,
+        "fastsatt dato"@nb ;
+    rdfs:comment "date a curriculum was adopted as a regulation"@en,
+        "dato en læreplan er fastsatt som forskrift"@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Laereplan u:Laereplan_lk20 ) ] ;
+    rdfs:range xsd:dateTime .
+
+u:fastsettelsestekst a owl:DatatypeProperty ;
+    rdfs:label "determination-text"@en,
+        "fastsettelsestekst"@nb ;
+    rdfs:comment "information about who adopted a curriculum and whether there are special restrictions on who can use it"@en,
+        "informasjon om hvem som har fastsatt en læreplan og om det finnes spesielle begrensninger for hvem som kan bruke den"@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Laereplan u:Laereplan_lk20 ) ] ;
+    rdfs:range rdf:langString .
+
+u:forklaring a owl:DatatypeProperty ;
+    rdfs:label "explanation"@en,
+        "forklaring"@nb ;
+    rdfs:comment "educational text written by the curriculum authors or those who manage the curriculum, which is not part of the regulation text"@en,
+        "pedagogisk tekst skrevet av læreplanforfatterne eller de som forvalter læreplanen, som ikke er en del av forskriftsteksten"@nb ;
+    skos:scopeNote "Brukes av kjerneelement (LK20) og kompetansemål (LK20)."@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Kjerneelement_lk20 u:Kompetansemaal_lk20 ) ] ;
+    rdfs:range rdf:langString .
+
+u:formaal a owl:DatatypeProperty ;
+    rdfs:label "purpose-chapter"@en,
+        "formål"@nb ;
+    rdfs:comment "purpose chapter in a curriculum (LK06)"@en,
+        "formålskapittel i en læreplan (LK06)"@nb ;
+    skos:scopeNote "Finnes på alle læreplaner i LK06."@nb ;
+    rdfs:domain u:Laereplan ;
+    rdfs:range rdf:langString .
+
+u:globalt-verb a owl:DatatypeProperty ;
+    rdfs:label "global verb"@en,
+        "globalt verb"@nb ;
+    rdfs:comment "indication of whether a verb can be associated with all verbs in competence aims (LK20) or only applies to the associated competence aims"@en,
+        "angivelse av om et verb kan knyttes til alle verb i kompetansemål (LK20) eller bare gjelder tilhørende kompetansemål"@nb ;
+    rdfs:domain u:Verb_lk20 ;
+    rdfs:range xsd:boolean .
+
+u:grunnleggende-ferdigheter-digitale a owl:DatatypeProperty ;
+    rdfs:label "basic skills, digital"@en,
+        "grunnleggende ferdigheter, digitale"@nb ;
+    rdfs:comment "section on digital skills in the subject in a curriculum"@en,
+        "avsnitt om digitale ferdigheter i faget i en læreplan"@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Laereplan u:Laereplan_lk20 ) ] ;
+    rdfs:range rdf:langString .
+
+u:grunnleggende-ferdigheter-fritekst a owl:DatatypeProperty ;
+    rdfs:label "basic skills, freetext"@en,
+        "grunnleggende ferdigheter, fritekst"@nb ;
+    rdfs:comment "the whole chapter on basic skills in a curriculum (LK06) where the description of the individual skills deviates from the template"@en,
+        "hele kapittelet om grunnleggende ferdigheter i en læreplan (LK06) der beskrivelsen av de enkelte ferdighetene avviker fra malen"@nb ;
+    skos:scopeNote "Brukes når noen av ferdighetene er slått sammen, og ved tekstgjengivelse av læreplanen som fastsatt tekst."@nb ;
+    rdfs:domain u:Laereplan ;
+    rdfs:range rdf:langString .
+
+u:grunnleggende-ferdigheter-innledning a owl:DatatypeProperty ;
+    rdfs:label "basic-skills-introduction"@en,
+        "grunnleggende ferdigheter, innledning"@nb ;
+    rdfs:comment "introduction to the chapter on basic skills in a curriculum"@en,
+        "innledning til kapittelet om grunnleggende ferdigheter i en læreplan"@nb ;
+    rdfs:domain u:Laereplan ;
+    rdfs:range rdf:langString .
+
+u:grunnleggende-ferdigheter-lese a owl:DatatypeProperty ;
+    rdfs:label "basic skills, reading skills"@en,
+        "grunnleggende ferdigheter, lese"@nb ;
+    rdfs:comment "section on reading in the subject in a curriculum"@en,
+        "avsnitt om å kunne lese i faget i en læreplan"@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Laereplan u:Laereplan_lk20 ) ] ;
+    rdfs:range rdf:langString .
+
+u:grunnleggende-ferdigheter-muntlig a owl:DatatypeProperty ;
+    rdfs:label "basic skills, oral skills"@en,
+        "grunnleggende ferdigheter, muntlig"@nb ;
+    rdfs:comment "section on oral skills in the subject in a curriculum"@en,
+        "avsnitt om muntlige ferdigheter i faget i en læreplan"@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Laereplan u:Laereplan_lk20 ) ] ;
+    rdfs:range rdf:langString .
+
+u:grunnleggende-ferdigheter-regne a owl:DatatypeProperty ;
+    rdfs:label "basic skills, numeracy"@en,
+        "grunnleggende ferdigheter, regne"@nb ;
+    rdfs:comment "section on numeracy in the subject in a curriculum"@en,
+        "avsnitt om å kunne regne i faget i en læreplan"@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Laereplan u:Laereplan_lk20 ) ] ;
+    rdfs:range rdf:langString .
+
+u:grunnleggende-ferdigheter-skriftlig a owl:DatatypeProperty ;
+    rdfs:label "basic skills, writing skills"@en,
+        "grunnleggende ferdigheter, skriftlig"@nb ;
+    rdfs:comment "section on writing in the subject in a curriculum"@en,
+        "avsnitt om å kunne skrive i faget i en læreplan"@nb ;
+    rdfs:domain u:Laereplan ;
+    rdfs:range rdf:langString .
+
+u:grunnleggende-ferdigheter-skrive a owl:DatatypeProperty ;
+    rdfs:label "basic skills, writing skills"@en,
+        "grunnleggende ferdigheter, skrive"@nb ;
+    rdfs:comment "section on writing in the subject in a curriculum (LK20)"@en,
+        "avsnitt om å kunne skrive i faget i en læreplan (LK20)"@nb ;
+    rdfs:domain u:Laereplan_lk20 ;
+    rdfs:range rdf:langString .
+
+u:gyldig-fra a owl:DatatypeProperty ;
+    rdfs:label "valid from"@en,
+        "gyldig fra"@nb ;
+    rdfs:comment "first date on which an element is valid"@en,
+        "første gyldige dato for et element"@nb ;
+    skos:scopeNote "Brukes av flere typer elementer."@nb ;
+    rdfs:range xsd:dateTime .
+
+u:gyldig-til a owl:DatatypeProperty ;
+    rdfs:label "valid until"@en,
+        "gyldig til"@nb ;
+    rdfs:comment "last date on which an element is valid"@en,
+        "siste gyldige dato for et element"@nb ;
+    skos:scopeNote "Brukes av flere typer elementer."@nb ;
+    rdfs:range xsd:dateTime .
+
+u:hovedomraade-fritekst a owl:DatatypeProperty ;
+    rdfs:label "main area, freetext"@en,
+        "hovedområde fritekst"@nb ;
+    rdfs:comment "main area chapter in a curriculum (LK06) as it was adopted, where the chapter deviates from the template or cannot be described in Grep's data model"@en,
+        "hovedområdekapittel i en læreplan (LK06) slik det er fastsatt der kapittelet avviker fra malen eller ikke lar seg beskrive i Greps datamodell"@nb ;
+    skos:scopeNote "Når den er brukt, erstatter den hovedomraade-tittel og hovedomraade-beskrivelse."@nb ;
+    rdfs:domain u:Laereplan ;
+    rdfs:range rdf:langString .
+
+u:hovedomraade-innledning a owl:DatatypeProperty ;
+    rdfs:label "main area introduction"@en,
+        "hovedområde, innledning"@nb ;
+    rdfs:comment "introduction to the main area chapter in a curriculum"@en,
+        "innledning til hovedområdekapittelet i en læreplan"@nb ;
+    rdfs:domain u:Laereplan ;
+    rdfs:range rdf:langString .
+
+u:id a owl:DatatypeProperty ;
+    rdfs:label "id"@en,
+        "id"@nb ;
+    rdfs:comment "unique identifier for an element, either as a uuid or equal to a uri or psi"@en,
+        "unik identifikator for et element, enten som uuid eller lik en uri eller psi"@nb ;
+    skos:scopeNote "Vi anbefaler å bruke uri som identifikator. Brukes av alle elementer."@nb ;
+    rdfs:range xsd:string .
+
+u:iso-639-2-kode a owl:DatatypeProperty ;
+    rdfs:label "iso-639-2-code"@en,
+        "iso-639-2-kode"@nb ;
+    rdfs:comment "language that a subject code for a language subject is about, given as a value from the namespace http://psi.oasis-open.org/iso/639#"@en,
+        "språk en fagkode for et språkfag handler om, angitt med en verdi fra navnerommet http://psi.oasis-open.org/iso/639#"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso "http://psi.oasis-open.org/iso/639#"^^xsd:anyURI .
+
+u:kan-knyttes-til-fag a owl:DatatypeProperty ;
+    rdfs:label "can be connected to subject code"@en,
+        "kan knyttes til fag"@nb ;
+    rdfs:comment "indication that a tag can be used for subject codes"@en,
+        "angivelse av at en merkelapp kan brukes på fagkoder"@nb ;
+    rdfs:domain u:Merkelapp ;
+    rdfs:range xsd:boolean .
+
+u:kan-knyttes-til-laereplan a owl:DatatypeProperty ;
+    rdfs:label "tag can be connected to curriculum"@en,
+        "kan knyttes til læreplan"@nb ;
+    rdfs:comment "indication that a tag can be used for curricula"@en,
+        "angivelse av at en merkelapp kan brukes på læreplaner"@nb ;
+    rdfs:domain u:Merkelapp ;
+    rdfs:range xsd:boolean .
+
+u:kan-knyttes-til-programomraade a owl:DatatypeProperty ;
+    rdfs:label "tag can be connected to programme areas"@en,
+        "kan knyttes til programområde"@nb ;
+    rdfs:comment "indication that a tag can be used for programme areas"@en,
+        "angivelse av at en merkelapp kan brukes på programområder"@nb ;
+    rdfs:domain u:Merkelapp ;
+    rdfs:range xsd:boolean .
+
+u:kode a owl:DatatypeProperty ;
+    rdfs:label "code"@en,
+        "kode"@nb ;
+    rdfs:comment "unique identifier for an element in the namespace"@en,
+        "unik identifikator for et element i navnerommet"@nb ;
+    skos:scopeNote "Brukes av alle typer i Greps datamodell."@nb ;
+    rdfs:range xsd:string .
+
+u:kompetansemaal-innledning a owl:DatatypeProperty ;
+    rdfs:label "competence aim, introduction"@en,
+        "kompetansemål, innledning"@nb ;
+    rdfs:comment "introduction to the competence aim chapter in a curriculum"@en,
+        "innledning til kompetansemålkapittelet i en læreplan"@nb ;
+    rdfs:domain u:Laereplan ;
+    rdfs:range rdf:langString .
+
+u:kortform a owl:DatatypeProperty ;
+    rdfs:label "abbreviation"@en,
+        "kortform"@nb ;
+    rdfs:comment "title of at most 30 characters for an element"@en,
+        "tittel på høyst 30 tegn for et element"@nb ;
+    skos:scopeNote "Er ment for utskrift på skjemaer som vitnemål. Brukes av flere typer elementer."@nb ;
+    rdfs:range rdf:langString .
+
+u:krav-om-vedlegg a owl:DatatypeProperty ;
+    rdfs:label "requirement for attachment"@en,
+        "krav om vedlegg"@nb ;
+    rdfs:comment "indication of whether there is a requirement for an attachment to the diploma linked to the information in a note"@en,
+        "angivelse av om det er krav til vedlegg til vitnemålet knyttet til informasjonen i en merknad"@nb ;
+    rdfs:domain u:Merknad ;
+    rdfs:range xsd:boolean .
+
+u:landsdekkende-linje a owl:DatatypeProperty ;
+    rdfs:label "nationwide programme"@en,
+        "landsdekkende linje"@nb ;
+    rdfs:comment "indication of whether a programme area represents a nationwide line or offering funded by the county"@en,
+        "angivelse av om et programområde representerer en landsdekkende linje eller et tilbud finansiert av fylket"@nb ;
+    rdfs:domain u:Programomraade ;
+    rdfs:range xsd:boolean ;
+    rdfs:seeAlso "https://www.vilbli.no/en/en/no/landslinjer-og-landsdekkende-tilbud/a/034930"@en,
+        "https://www.vilbli.no/nb/nb/no/landslinjer-og-landsdekkende-tilbud/a/034930"@nb .
+
+u:landslinje a owl:DatatypeProperty ;
+    rdfs:label "national course"@en,
+        "landslinje"@nb ;
+    rdfs:comment "indication of whether a programme area represents a state-funded education offering for applicants from the whole country"@en,
+        "angivelse av om et programområde representerer et statsfinansiert utdanningstilbud for søkere fra hele landet"@nb ;
+    rdfs:domain u:Programomraade ;
+    rdfs:range xsd:boolean ;
+    rdfs:seeAlso "https://www.vilbli.no/en/en/no/landslinjer-og-landsdekkende-tilbud/a/034930"@en,
+        "https://www.vilbli.no/nb/nb/no/landslinjer-og-landsdekkende-tilbud/a/034930"@nb .
+
+u:merknad-bruksomraade a owl:DatatypeProperty ;
+    rdfs:label "note usage"@en,
+        "merknad, bruksområde"@nb ;
+    rdfs:comment "description of when a subject note is to be used"@en,
+        "beskrivelse av når en fagmerknad skal brukes"@nb ;
+    rdfs:domain u:Merknad ;
+    rdfs:range xsd:string .
+
+u:numerisk-verdi a owl:DatatypeProperty ;
+    rdfs:label "numerical value"@en,
+        "numerisk verdi"@nb ;
+    rdfs:comment "number that indicates the position of a year level in an order by level"@en,
+        "tall som angir et årstrinns plass i en rekkefølge etter nivå"@nb ;
+    skos:scopeNote "Skiller seg fra rekkefoelge, som gjelder rekkefølgen ved opplisting av årstrinn. Eksempel: aarstrinn1 = 1, aarstrinn10 = 10, vg1 = 11, vg2 = 12, vg3 = 13. Flere årstrinn kan ha samme verdi."@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Aarstrinn u:Fagkode ) ] ;
+    rdfs:range xsd:integer .
+
+u:omfang-til-naa a owl:DatatypeProperty ;
+    rdfs:label "extent so far"@en,
+        "omfang til nå"@nb ;
+    rdfs:comment "number of hours (60-minute units) that a pupil has so far achieved in an interrupted multi-year subject"@en,
+        "antall timer (60 min.-enheter) en elev hittil har oppnådd ved et avbrutt flerårig fag"@nb ;
+    skos:scopeNote "Egenskapen er ikke lenger i bruk, men finnes for noen tidligere fagkoder."@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range xsd:integer .
+
+u:omfang-totalt a owl:DatatypeProperty ;
+    rdfs:label "extent total"@en,
+        "omfang totalt"@nb ;
+    rdfs:comment "number of annual hours (60-minute units) allocated to a subject code for a whole school year"@en,
+        "antall årstimer (60 min.-enheter) som er tildelt en fagkode for et helt undervisningsår"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range xsd:integer .
+
+u:omfang-vitnemaal a owl:DatatypeProperty ;
+    rdfs:label "extent diploma"@en,
+        "omfang, vitnemål"@nb ;
+    rdfs:comment "number of hours (60-minute units) that are to be entered on the diploma for a subject code"@en,
+        "antall timer (60 min.-enheter) som skal føres på vitnemålet for en fagkode"@nb ;
+    skos:scopeNote "Tilsvarer timer for ett år for ettårige fag, og akkumulert for flerårige fag."@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range xsd:integer .
+
+u:opplaeringstid a owl:DatatypeProperty ;
+    rdfs:label "training period"@en,
+        "opplæringstid"@nb ;
+    rdfs:comment "number of years of the apprenticeship that the apprentice is in training, or number of years that training in school lasts for a pupil, in a programme area"@en,
+        "antall år av læretiden lærlingen er under opplæring, eller antall år en opplæring i skole varer for en elev, i et programområde"@nb ;
+    rdfs:domain u:Programomraade ;
+    rdfs:range xsd:decimal .
+
+u:rekkefoelge a owl:DatatypeProperty ;
+    rdfs:label "order"@en,
+        "rekkefølge"@nb ;
+    rdfs:comment "position in the order when an element is listed together with others of the same type"@en,
+        "plass i rekkefølgen når et element listes sammen med andre av samme type"@nb ;
+    skos:scopeNote "Brukes av flere typer objekter."@nb ;
+    rdfs:range xsd:integer .
+
+u:sist-endret a owl:DatatypeProperty ;
+    rdfs:label "last modified"@en,
+        "sist endret"@nb ;
+    rdfs:comment "time at which an element was last changed"@en,
+        "tidspunktet et element sist ble endret"@nb ;
+    skos:scopeNote "Brukes av flere typer elementer. Tidspunktet er angitt i norsk tid."@nb ;
+    rdfs:range xsd:dateTime .
+
+u:siste-eksamen a owl:DatatypeProperty ;
+    rdfs:label "last examination"@en,
+        "siste eksamen"@nb ;
+    rdfs:comment "last possible date on which an examination can be taken in a curriculum"@en,
+        "siste mulige dato det kan tas eksamen i en læreplan"@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Laereplan u:Laereplan_lk20 ) ] ;
+    rdfs:range xsd:dateTime .
+
+u:soekehjelp-navn-motsatt-maalform a owl:DatatypeProperty ;
+    rdfs:label "search-aid, name in opposite language-variant"@en,
+        "søkehjelp, navn på motsatt målform"@nb ;
+    rdfs:comment "title of a curriculum in the opposite written standard to the one adopted"@en,
+        "tittel på en læreplan på motsatt målform av den som er fastsatt"@nb ;
+    skos:scopeNote "Gjør læreplanen lettere å finne ved søk."@nb ;
+    rdfs:domain u:Laereplan ;
+    rdfs:range xsd:string .
+
+u:standpunktvurdering a owl:DatatypeProperty ;
+    rdfs:label "overall achievement-grades"@en,
+        "standpunktvurdering"@nb ;
+    rdfs:comment "sub-chapter on overall achievement assessment in a set of competence aims (LK20)"@en,
+        "underkapittel om standpunktvurdering i et kompetansemålsett (LK20)"@nb ;
+    rdfs:domain u:Kompetansemaalsett_lk20 ;
+    rdfs:range rdf:langString .
+
+u:struktur a owl:DatatypeProperty ;
+    rdfs:label "structure-chapter"@en,
+        "struktur-kapittel"@nb ;
+    rdfs:comment "structure chapter in a curriculum for a programme subject"@en,
+        "strukturkapittel i en læreplan for et programfag"@nb ;
+    rdfs:domain u:Laereplan ;
+    rdfs:range rdf:langString .
+
+u:tilleggsopplysninger a owl:DatatypeProperty ;
+    rdfs:label "comments and annotations"@en,
+        "tilleggsopplysninger"@nb ;
+    rdfs:comment "additional administrative information about an element"@en,
+        "administrativ tilleggsinformasjon om et element"@nb ;
+    skos:scopeNote "Brukes av flere typer elementer."@nb ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( u:Fagkode u:Laereplan u:Laereplan_lk20 u:Opplaeringsfag u:Programomraade u:Utdanningsprogram ) ] ;
+    rdfs:range rdfs:Literal .
+
+u:timetall a owl:DatatypeProperty ;
+    rdfs:label "teaching-hours-chapter"@en,
+        "timetall-kapittel"@nb ;
+    rdfs:comment "hours chapter in a curriculum (LK06)"@en,
+        "timetallskapittel i en læreplan (LK06)"@nb ;
+    skos:scopeNote "Verdien er HTML."@nb ;
+    rdfs:domain u:Laereplan ;
+    rdfs:range rdf:langString .
+
+u:tittel a owl:DatatypeProperty ;
+    rdfs:label "title"@en,
+        "tittel"@nb ;
+    rdfs:comment "designation, name or label for an element"@en,
+        "benevnelse, navn eller etikett for et element"@nb ;
+    skos:scopeNote "Brukes av flere typer elementer."@nb ;
+    rdfs:range rdf:langString .
+
+u:tverrfaglige-temaer-baerekraftig-utvikling a owl:DatatypeProperty ;
+    rdfs:label "interdisciplinary topics, sustainable development"@en,
+        "tverrfaglige temaer, bærekraftig utvikling"@nb ;
+    rdfs:comment "section on the interdisciplinary topic sustainable development in the subject in a curriculum (LK20)"@en,
+        "avsnitt om det tverrfaglige temaet bærekraftig utvikling i faget i en læreplan (LK20)"@nb ;
+    rdfs:domain u:Laereplan_lk20 ;
+    rdfs:range rdf:langString .
+
+u:tverrfaglige-temaer-demokrati-og-medborgerskap a owl:DatatypeProperty ;
+    rdfs:label "interdisciplinary topics, democracy and citizenship"@en,
+        "tverrfaglige temaer, demokrati og medborgerskap"@nb ;
+    rdfs:comment "section on the interdisciplinary topic democracy and citizenship in the subject in a curriculum (LK20)"@en,
+        "avsnitt om det tverrfaglige temaet demokrati og medborgerskap i faget i en læreplan (LK20)"@nb ;
+    rdfs:domain u:Laereplan_lk20 ;
+    rdfs:range rdf:langString .
+
+u:tverrfaglige-temaer-folkehelse-og-livsmestring a owl:DatatypeProperty ;
+    rdfs:label "interdisciplinary topics, health and life skills"@en,
+        "tverrfaglige temaer, folkehelse og livsmestring"@nb ;
+    rdfs:comment "section on the interdisciplinary topic public health and life skills in the subject in a curriculum (LK20)"@en,
+        "avsnitt om det tverrfaglige temaet folkehelse og livsmestring i faget i en læreplan (LK20)"@nb ;
+    rdfs:domain u:Laereplan_lk20 ;
+    rdfs:range rdf:langString .
+
+u:underveisvurdering a owl:DatatypeProperty ;
+    rdfs:label "formative assessment"@en,
+        "underveisvurdering"@nb ;
+    rdfs:comment "sub-chapter on periodic assessment in a set of competence aims (LK20)"@en,
+        "underkapittel om underveisvurdering i et kompetansemålsett (LK20)"@nb ;
+    rdfs:domain u:Kompetansemaalsett_lk20 ;
+    rdfs:range rdf:langString .
+
+u:verdier-og-prinsipper a owl:DatatypeProperty ;
+    rdfs:label "values and principles"@en,
+        "verdier og prinsipper"@nb ;
+    rdfs:comment "section on values and principles in the chapter \"Fagets relevans og sentrale verdier\" in a curriculum (LK20)"@en,
+        "avsnitt om verdier og prinsipper i kapittelet «Fagets relevans og sentrale verdier» i en læreplan (LK20)"@nb ;
+    rdfs:domain u:Laereplan_lk20 ;
+    rdfs:range rdf:langString .
+
+u:verdiskapingstid a owl:DatatypeProperty ;
+    rdfs:label "productive-work-period"@en,
+        "verdiskapingstid"@nb ;
+    rdfs:comment "number of years of the apprenticeship in which the apprentice creates products or services that the company can sell or offer to its customers or users, in a programme area"@en,
+        "antall år av læretiden lærlingen skaper produkter eller tjenester som bedriften kan selge eller tilby sine kunder eller brukere, i et programområde"@nb ;
+    rdfs:domain u:Programomraade ;
+    rdfs:range xsd:decimal .
+
+u:vurdering a owl:DatatypeProperty ;
+    rdfs:label "assessment-chapter"@en,
+        "vurderingskapittel"@nb ;
+    rdfs:comment "assessment chapter in a curriculum (LK06)"@en,
+        "vurderingskapittel i en læreplan (LK06)"@nb ;
+    rdfs:domain u:Laereplan ;
+    rdfs:range rdf:langString .
+
+u:vurderingsordning-eksamen-deltaker a owl:DatatypeProperty ;
+    rdfs:label "examination and assessments, examination, participant"@en,
+        "vurderingsordning, eksamen, deltaker"@nb ;
+    rdfs:comment "part of the examination and assessment scheme in a curriculum (LK20) that concerns examinations for participants in adult education"@en,
+        "del av vurderingsordningen i en læreplan (LK20) som gjelder eksamen for deltakere i opplæring for voksne"@nb ;
+    rdfs:domain u:Laereplan_lk20 ;
+    rdfs:range rdf:langString .
+
+u:vurderingsordning-eksamen-elev a owl:DatatypeProperty ;
+    rdfs:label "examination and assessments, examination, pupil"@en,
+        "vurderingsordning, eksamen, elev"@nb ;
+    rdfs:comment "part of the examination and assessment scheme in a curriculum (LK20) that concerns examinations for pupils"@en,
+        "del av vurderingsordningen i en læreplan (LK20) som gjelder eksamen for elever"@nb ;
+    rdfs:domain u:Laereplan_lk20 ;
+    rdfs:range rdf:langString .
+
+u:vurderingsordning-eksamen-privatist a owl:DatatypeProperty ;
+    rdfs:label "examination and assessments, examination, external candidate"@en,
+        "vurderingsordning, eksamen, privatist"@nb ;
+    rdfs:comment "part of the examination and assessment scheme in a curriculum (LK20) that concerns examinations for external candidates"@en,
+        "del av vurderingsordningen i en læreplan (LK20) som gjelder eksamen for privatister"@nb ;
+    rdfs:domain u:Laereplan_lk20 ;
+    rdfs:range rdf:langString .
+
+u:vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-elev a owl:DatatypeProperty ;
+    rdfs:label "examination-and-assessment - half year-assessment 2, used for admission to higher level in upper secondary school, VIGO, for pupils/students"@en,
+        "vurderingsordning - halvårsvurdering 2, benyttes ved inntak til høyere trinn, VIGO, for elever"@nb ;
+    rdfs:comment "indication of whether mid-year assessment is used for admission to a higher level in upper secondary school (vigo.no) for pupils, in an examination and assessment scheme without overall achievement assessment"@en,
+        "angivelse av om halvårsvurdering benyttes ved inntak til høyere trinn i videregående skole (vigo.no) for elever, i en vurderingsordning uten standpunktvurdering"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range xsd:boolean ;
+    rdfs:seeAlso "https://www.vigo.no"^^xsd:anyURI .
+
+u:vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-privatist a owl:DatatypeProperty ;
+    rdfs:label "examination-and-assessment - half year-assessment 2, used for admission to higher level in upper secondary school, VIGO, for external candidates"@en,
+        "vurderingsordning - halvårsvurdering 2 benyttes ved inntak til høyere trinn, VIGO, for privatist"@nb ;
+    rdfs:comment "indication of whether mid-year assessment is used for admission to a higher level in upper secondary school (vigo.no) for external candidates, in an examination and assessment scheme without overall achievement assessment"@en,
+        "angivelse av om halvårsvurdering benyttes ved inntak til høyere trinn i videregående skole (vigo.no) for privatister, i en vurderingsordning uten standpunktvurdering"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range xsd:boolean ;
+    rdfs:seeAlso "http://vigo.no"@nb .
+
+u:vurderingsordning-hoeyeste-nivaa-elev a owl:DatatypeProperty ;
+    rdfs:label "examination and assessments, highest level, pupil"@en,
+        "vurderingsordning, høyeste nivå, elev"@nb ;
+    rdfs:comment "indication of whether the examination and assessment scheme in a subject code is the highest level for the pupil"@en,
+        "angivelse av om vurderingsordningen i en fagkode er høyeste nivå for eleven"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range xsd:boolean .
+
+u:vurderingsordning-hoeyeste-nivaa-privatist a owl:DatatypeProperty ;
+    rdfs:label "examination and assessments, highest level, external candidate"@en,
+        "vurderingsordning, høyeste nivå, privatist"@nb ;
+    rdfs:comment "indication of whether the examination and assessment scheme in a subject code is the highest level for the external candidate"@en,
+        "angivelse av om vurderingsordningen i en fagkode er høyeste nivå for privatisten"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range xsd:boolean .
+
+u:vurderingsordning-modulvurdering a owl:DatatypeProperty ;
+    rdfs:label "examination and assessments, module assessment"@en,
+        "vurderingsordning, modulvurdering"@nb ;
+    rdfs:comment "part of the examination and assessment scheme in a curriculum (LK20) that concerns module assessment"@en,
+        "del av vurderingsordningen i en læreplan (LK20) som gjelder modulvurdering"@nb ;
+    rdfs:domain u:Laereplan_lk20 ;
+    rdfs:range rdf:langString .
+
+u:vurderingsordning-modulvurdering-elev a owl:DatatypeProperty ;
+    rdfs:label "examination and assessments, module assessment, pupil"@en,
+        "vurderingsordning, modulvurdering, elev"@nb ;
+    rdfs:comment "indication of whether the pupil is assessed after each module in a subject code"@en,
+        "angivelse av om eleven vurderes etter hver modul i en fagkode"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range xsd:boolean .
+
+u:vurderingsordning-modulvurdering-privatist a owl:DatatypeProperty ;
+    rdfs:label "examination and assessments, module assessment, external candidate"@en,
+        "vurderingsordning, modulvurdering, privatist"@nb ;
+    rdfs:comment "indication of whether the external candidate is assessed after each module in a subject code"@en,
+        "angivelse av om privatisten vurderes etter hver modul i en fagkode"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range xsd:boolean .
+
+u:vurderingsordning-sluttvurdering a owl:DatatypeProperty ;
+    rdfs:label "examination and assessments, final assessment"@en,
+        "vurderingsordning, sluttvurdering"@nb ;
+    rdfs:comment "part of the examination and assessment scheme in a curriculum (LK20) that concerns final assessment"@en,
+        "del av vurderingsordningen i en læreplan (LK20) som gjelder sluttvurdering"@nb ;
+    rdfs:domain u:Laereplan_lk20 ;
+    rdfs:range rdf:langString .
+
+u:vurderingsordning-standpunkt a owl:DatatypeProperty ;
+    rdfs:label "examination and assessments, overall achievement grade"@en,
+        "vurderingsordning, standpunkt"@nb ;
+    rdfs:comment "part of the examination and assessment scheme in a curriculum (LK20) that concerns overall achievement assessment"@en,
+        "del av vurderingsordningen i en læreplan (LK20) som gjelder standpunktvurdering"@nb ;
+    rdfs:domain u:Laereplan_lk20 ;
+    rdfs:range rdf:langString .
+
+u:vurderingsordning-standpunktvurdering-elev a owl:DatatypeProperty ;
+    rdfs:label "overall achievement grade, pupil"@en,
+        "vurderingsordning, standpunktvurdering elev"@nb ;
+    rdfs:comment "indication of whether overall achievement assessment is given for pupils in a subject code"@en,
+        "angivelse av om det gis standpunktvurdering for elever i en fagkode"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range xsd:boolean .
+
+u:vurderingsordning-standpunktvurdering-privatist a owl:DatatypeProperty ;
+    rdfs:label "overall achievement grade, external candidate"@en,
+        "vurderingsordning, standpunktvurdering privatist"@nb ;
+    rdfs:comment "indication of whether overall achievement assessment is given for external candidates in a subject code"@en,
+        "angivelse av om det gis standpunktvurdering for privatister i en fagkode"@nb ;
+    rdfs:domain u:Fagkode ;
+    rdfs:range xsd:boolean .
+
+u:yrkestittel a owl:DatatypeProperty ;
+    rdfs:label "professional title"@en,
+        "yrkestittel"@nb ;
+    rdfs:comment "occupational title that a programme area leads to"@en,
+        "yrkestittel et programområde fører til"@nb ;
+    rdfs:domain u:Programomraade ;
+    rdfs:range rdf:langString .

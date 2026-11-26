@@ -3,8 +3,8 @@
 # "aarstrinn"
 
 ## Definisjon, "aarstrinn" | Definition, "year-level"
--  @nob: "aarstrinn": _Utdanningsnivå som angir progresjon for det 13-årige utdanningsløpet_
-- @eng: "year-level": _Educational level indicating progression for the the thirteen years of primary and secondary education_
+-  @nob: "aarstrinn": _årstrinn et programområde kan tas på_
+- @eng: "year-level": _year level at which a programme area can be taken_
 
 > Se også [["aarstrinn" som grep-type|type_aarstrinn]].
 

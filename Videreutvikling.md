@@ -9,7 +9,8 @@ Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke di
 
 # Dette jobber vi med:
 ## Større epics
-- ⚠️ Høsten 2026 innfører vi [API-nøkler](API%20n%C3%B8kler) for REST-API-et vårt
+- ✔️ [API-nøkler](API%20n%C3%B8kler) for REST-API-et vårt: lansert 1. juni 2026, og håndhevet fra 1. oktober 2026 (anonyme kall er begrenset med rate limiting)
+- ✔️ SPARQL-endepunktene våre gikk over til Apache Jena Fuseki 9. oktober 2026 (tidligere GraphDB). Se [RDF/SPARQL-wikien](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki)
 - ✔️ [[Modulstrukturerte læreplaner]] (i samarbeid med HK-dir)
 - 📅 Ontologi/Terminologi med definisjoner (under utprøving, [se artilkkel i SPARQL-wikien vår](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Ontologi-for-Grep). Det er også mulig vi også går for [SKOS](https://data.norge.no/specification/skos-ap-no-begrep/))
 

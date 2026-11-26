@@ -9,7 +9,9 @@
 <a name="semester"></a>
 # 1. semester
 ###### Beskrivelse 
-Tidsperiode som viser til et konkret skolesemester i et gitt skoleår, f.eks. vår 2022. <a href="https://data.udir.no/kl06/v201906/semester/">Se liste over forekomster av semester</a>.
+tidsperiode som tilsvarer et bestemt skolesemester i et gitt skoleår <a href="https://data.udir.no/kl06/v201906/semester/">Se liste over forekomster av semester</a>.
+
+**Merknad:** Eksempel: vår 2016.
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/semester">json-array</a>.
 
@@ -73,6 +75,24 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/s
     <td>rekkefoelge</td>
     <td>Int</td>
     <td>Angir plass i rekkefølgen når elementet listes sammen med andre av samme type</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>gyldig-fra</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
+    <td>Egenskap for semester for å angi fra hvilken dato den er gyldig</td>
+    <td>0..1</td>
+</tr>
+<tr>
+    <td>gyldig-til</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
+    <td>Egenskap for semester for å angi siste dato den er gyldig</td>
+    <td>0..1</td>
+</tr>
+<tr>
+    <td>sist-endret</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
+    <td>Angir når det sist ble gjort endringer i datagrunnlaget til semester</td>
     <td>1</td>
 </tr>
 </table>

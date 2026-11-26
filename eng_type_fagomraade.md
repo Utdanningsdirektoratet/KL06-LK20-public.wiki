@@ -1,16 +1,18 @@
 > - This page is part of
 >    - [[Mer i dybden]]<sup>@nob</sup> (more in depth)
 >    - [[List of all types / classes in Grep|engListe-over-alle-typene-i-Grep]]
-> - See also glossary lookup on [[fagomraade]]<sup>@nob</sup> (subject-categoty<sup>@eng</sup>)
+> - See also glossary lookup on [[fagområde]]<sup>@nob</sup> (subject-area<sup>@eng</sup>)
 
 <a name="fagomraade"></a>
 # 1. fagomraade (subject-area<sup>@eng</sup>)
 ###### Description
-Grouping of training subjects into subject content categories hierarchical under subject categories (see [[fagkategori|type_fagkategori]]) for statistical use..
+academic content category for statistical purposes that groups teaching subjects and belongs to a subject category
+
+**Note:** See [[fagkategori|eng_type_fagkategori]].
 
 Occurrences of this Grep-type: See <a href="https://data.udir.no/kl06/v201906/fagomraader">json-array</a>.
 
-###### Properties, fagkategori
+###### Properties, fagomraade
 
 <table>
 <tr><th>Property</th>
@@ -22,13 +24,13 @@ Occurrences of this Grep-type: See <a href="https://data.udir.no/kl06/v201906/fa
 <tr>
     <td>id</td>
     <td>UUID</td>
-    <td>Unique identifier for the subject area</td>
+    <td>Globally unique identifier for the subject area</td>
     <td>1</td>
 </tr>
 <tr>
     <td>kode (code<sup>@eng</sup>)</td>
     <td>String</td>
-    <td>Lokally unique identifier for the subject area</td>
+    <td>Locally unique identifier for the subject area</td>
     <td>1</td>
 </tr>
 <tr>
@@ -53,21 +55,26 @@ Occurrences of this Grep-type: See <a href="https://data.udir.no/kl06/v201906/fa
 <tr>
     <td>status</td>
     <td>URI</td>
-    <td>Indicates whether the subject code is "publisert" (published<sup>@eng</sup>) or "utgått" ("expired"<sup>@eng</sup>)</td>
+    <td>Indicates whether the subject area is "publisert" (published<sup>@eng</sup>) or "utgått" ("expired"<sup>@eng</sup>)</td>
     <td>1</td>
-</tr>
 </tr>
 <tr>
     <td>sist-endret (last-modified<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Timestamp</a><sup>@nob</sup></td>
-    <td>Indicates when last changes were made to the data basis for the subject area</td>
+    <td>Indicates when changes were last made to the data basis for the subject area</td>
     <td>1</td>
 </tr>
 <tr>
     <td>fagkategori (subject category<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of reference objects</a></td>
-    <td>Reference to objects (of the Grep type [[fagkategori|type_fagkategori]] (subject-category<sup>@eng</sup>)) which hierarchically indicates an overarching subject category</td>
-    <td>0..*</td>
+    <td>Reference to objects (of the Grep type [[fagkategori|eng_type_fagkategori]] (subject-category<sup>@eng</sup>)) which hierarchically indicates an overarching subject category</td>
+    <td>1..*</td>
 </tr>
 
+<tr>
+    <td>uri</td>
+    <td>URI</td>
+    <td>Unique URL-based identifier for the subject area</td>
+    <td>1</td>
+</tr>
 </table>

@@ -6,13 +6,15 @@
 <a name="fagkode"></a>
 # 1. fagkode (subject-code<sup>@eng</sup>)
 ###### Description
-Element that acts as an identifier for a subject or single part of a subject, for precisely to enter training, examination implementation, evaluation and documentation, such as MAT0011 "Mathematics 10. year level, orally exam".
+identifier for a subject or part of a subject, used to specify training, examination, assessment and documentation
+
+**Note:** Example: MAT0011 "Mathematics 10th year level, oral".
 
 ###### Properties, fagkode
 
 <table>
 <tr>
-     <th>Proprty</th>
+     <th>Property</th>
     <th>Type</th>
     <th>Description</th>
     <th>Multiplicity</th>
@@ -27,7 +29,7 @@ Element that acts as an identifier for a subject or single part of a subject, fo
 <tr>
     <td>kode (code<sup>@eng</sup>)</td>
     <td>String</td>
-    <td>Lokally unique identifier for the subject code</td>
+    <td>Locally unique identifier for the subject code</td>
     <td>1</td>
 </tr>
 <tr>
@@ -58,25 +60,25 @@ Element that acts as an identifier for a subject or single part of a subject, fo
 <tr>
     <td>merkelapper (tags<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of reference objects</a>(tags<sup>@nob</sup>)</td><td>
-Reference(s) to objects (of type [[merkelapp|type_merkelapp]]) that associate the subject code with a semantic peg / tag for marking and filtering purposes. See list of possible <a href="https://data.udir.no/kl06/v201906/merkelapper">merkelapper</a>.</td><td>0..*</td>
+Reference(s) to objects (of type [[merkelapp|eng_type_merkelapp]]) that associate the subject code with a semantic hook/tag for marking and filtering purposes. See list of possible <a href="https://data.udir.no/kl06/v201906/merkelapper">merkelapper</a>.</td><td>0..*</td>
 </tr>
 
 <tr>
-    <td><a href="#vurderingsordning">vurderingsordning</a> (examination-and-assesment<sup>@eng)</td>
+    <td><a href="#vurderingsordning">vurderingsordning</a> (examination-and-assessment<sup>@eng</sup>)</td>
     <td>Array</td>
     <td>Array of objects (for pupil and external candidate, respectively) that collect information about the examination and assessment scheme.</td>
     <td>0..*</td>
 </tr>
 
 <tr>
-    <td>opplaeringsfag (teaching-subject<sup>eng</sup>)</td>
+    <td>opplaeringsfag (teaching-subject<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of reference objects</a></td>
-    <td>Reference to objects (of the grep-type [[opplaeringsfag|type_opplaeringsfag]]) which indicates what a group of pupils / apprentices / private candidates should be taught (acts as a bridge between subject code and curriculum in the data model)</td>
+    <td>Reference to objects (of the grep-type [[opplaeringsfag|eng_type_opplaeringsfag]]) which indicates what a group of pupils / apprentices / private candidates should be taught (acts as a bridge between subject code and curriculum in the data model)</td>
     <td>0..*</td>
 </tr>
 
 <tr>
-    <td>benyttes-sammen-med (used-together-with<sup>@eng)</sup></td>
+    <td>benyttes-sammen-med (used-together-with<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of reference objects</a></td>
     <td>Subject code property to specify other subject codes it belongs to (in the same training subject)</td>
     <td>0..*</td>
@@ -99,25 +101,25 @@ Reference(s) to objects (of type [[merkelapp|type_merkelapp]]) that associate th
     <td>omfang-totalt (extent-total<sup>@eng</sup>)</td>
     <td>Int</td>
     <td>Attribute for "fagkode" (subject code) to specify how many hours (units of 60 minutes) it is allocated for one school year.</td>
-    <td>1</td>
+    <td>0..1</td>
 </tr>
 
 <tr>
     <td>omfang-vitnemaal (extent-diploma<sup>@eng</sup>)</td>
     <td>Int</td>
     <td>Attribute for "fagkode" (subject code) to specify how many hours (units of 60 minutes) which is applied to the diploma.</td>
-    <td>1</td>
+    <td>0..1</td>
 </tr>
 
 <tr>
     <td>&#128721  <i>omfang-til-naa (extent-until-now<sup>@eng</sup>)</i></td>
     <td><i>Int</i></td>
-    <td><i>Attributes that are no longer in use, but exist for some previous subject codes. This was used to indicate how many hours (60 min. units) the student has so far achieved by interrupting multi-year subjects. Today, subject codes apply for one year step at a time, and we use rather "omfang-totalt" (extent-total<sup>@eng</sup>) and "omfang-vitnemaal" (extent-diploma<sup>@eng</sup>) to express the same.</i></td>
-    <td><i>1</i></td>
+    <td><i>Property that is no longer in use, but exists for some previous subject codes. This was used to indicate how many hours (60 min. units) the pupil has so far completed in an interrupted multi-year subject. Today, subject codes apply for one year step at a time, and we instead use "omfang-totalt" (extent-total<sup>@eng</sup>) and "omfang-vitnemaal" (extent-diploma<sup>@eng</sup>) to express the same.</i></td>
+    <td><i>0..1</i></td>
 </tr>
 
 <tr>
-    <td><a href="#naar-kan-man-ta-eksamen">naar-kan-man-ta-eksamen</a> (when-can-you-have-exams<sup>~@eng</sup>)</td>
+    <td><a href="#naar-kan-man-ta-eksamen">naar-kan-man-ta-eksamen</a> (when-can-you-have-exams<sup>@eng</sup>)</td>
     <td>Object</td><td>Attribute for subject code to indicate the possibly first and last semester exam may occur</td>
     <td>0..1</td>
 </tr>
@@ -130,9 +132,9 @@ Reference(s) to objects (of type [[merkelapp|type_merkelapp]]) that associate th
     </tr>
 
 <tr>
-    <td><a href="#sensur">sensur</a> (censorship-arrangement<sup>@eng</sup>)</td>
+    <td><a href="#sensur">sensur</a> (grading-arrangement<sup>@eng</sup>)</td>
     <td>Object</td>
-    <td>"fagkode" (subject code<sup>@eng</sup>) property to indicate whether the censorship is administered centrally or locally</td>
+    <td>"fagkode" (subject code<sup>@eng</sup>) property to indicate whether the grading is administered centrally or locally</td>
     <td>0..1</td>
 </tr>
 
@@ -166,7 +168,7 @@ Reference(s) to objects (of type [[merkelapp|type_merkelapp]]) that associate th
 
 <tr>
     <td>gyldig-til (valid-until<sup>@eng</sup>)</td>
-    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Timestamp</a></td>
     <td>Subject code property to indicate until which date it is valid</td>
     <td>0..1</td>
 </tr>
@@ -187,33 +189,51 @@ Reference(s) to objects (of type [[merkelapp|type_merkelapp]]) that associate th
 <tr>
     <td>opplaeringsnivaa (teaching-level<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of reference objects</a></td>
-    <td>reference (s) to objects (of the Grep type [[opplaeringsnivaa|type_opplaeringsnivaa]]) which indicates which teaching-level(s) the subject code applies to.<br>(See also <a href="https://data.udir.no/kl06/v201906/opplaeringsnivaa">array of teaching-levels</a>)</td>
+    <td>Reference(s) to objects (of the Grep type [[opplaeringsnivaa|eng_type_opplaeringsnivaa]]) which indicates which teaching-level(s) the subject code applies to.<br>(See also <a href="https://data.udir.no/kl06/v201906/opplaeringsnivaa">array of teaching-levels</a>)</td>
     <td>0..*</td>
 </tr>
 
 <tr>
-    <td>kortform (abbreviation<sup>@eng</sup>)</td>
+    <td>kortform (short-form<sup>@eng</sup>)</td>
     <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a></td>
-    <td>Abbreviation of "tittel" (title<sup>@eng</sup>)</td>
-    <td>1</td>
+    <td>Short form of "tittel" (title<sup>@eng</sup>)</td>
+    <td>0..*</td>
 </tr>
 <tr>
     <td>sist-endret (last-modified<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Timestamp</a><sup>@nob</sup></td>
-    <td>Indicates when last changes were made to the data base for the subject category</td>
+    <td>Indicates when changes were last made to the data basis for the subject code</td>
     <td>1</td>
 </tr>
 
+<tr>
+    <td>spraaknivaa</td>
+    <td>Object</td>
+    <td>Property for subject codes that are language subjects, indicating the level according to the CEFR framework. Object of grep-type [[spraaknivaa|eng_type_spraaknivaa]]. The value is <code>null</code> for subject codes that are not language subjects</td>
+    <td>0..1</td>
+</tr>
+<tr>
+    <td>tilleggseksamen-ikke-normalt-loep</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of reference objects</a></td>
+    <td>Property for subject code to indicate additional exam(s) for those who have not followed the normal educational path (see [[GREPF-1939]]). Each reference is to another subject code. Empty array if the subject code is not linked to any additional exam</td>
+    <td>0..*</td>
+</tr>
+<tr>
+    <td>uri</td>
+    <td>URI</td>
+    <td>Unique URL-based identifier for the subject code</td>
+    <td>1</td>
+</tr>
 </table>
 
 <a name="vurderingsordning"></a>
-## 1.1. vurderingsordning (examination-and-assesment@eng)
+## 1.1. vurderingsordning (examination-and-assessment<sup>@eng</sup>)
 
 ###### Description
-Describes assessment for pupils and / or private candidates.<br>
-The array consists of a maximum of two occurrences of draw-arrangements, one for each of the "student types" 'elevtype_elev' (pupil_type_pupil<sup>@eng</sup>)  and 'elevtype_privatist' elevtype_privatist (pupil_type_private_canditate<sup>@eng</sup>).
+Describes assessment for pupils and/or private candidates.<br>
+The array consists of a maximum of two instances of examination and assessment schemes, one for each of the "pupil types" <code>elevtype_elev</code> (pupil) and <code>elevtype_privatist</code> (private candidate).
 ###### Worth noting about pupil types
-We only have two target groups / candidate types today; pupil and private candidate. For subject codes that have training in training establishments, the pupil must be interpreted as an "apprentice" and a private candidate as a "trainee candidate or others who do not follow a normal course". In addition, pupils in subject codes for school-based education and training for adults (subject codes with the tag "for_voksenopplaering") must be interpreted as "participant".
+We only have two target groups / candidate types today; pupil and private candidate. For subject codes that have training in training establishments, the pupil must be interpreted as an "apprentice" and a private candidate as a "practice candidate or others who do not follow the normal course". In addition, pupils in subject codes for school-based education and training for adults (subject codes with the tag "for_voksenopplaering") must be interpreted as "participant".
 
 ###### Properties, vurderingsordning
 <table>
@@ -231,44 +251,44 @@ We only have two target groups / candidate types today; pupil and private candid
 </tr>
 <tr>
     <td>trekkordning (draw-arrangement<sup>@eng</sup>)</td>
-    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Reference object</a></td><td>Reference to object (Grep-type 'trekkordning' (draw-arrangement<sup>@eng</sup>) (see <a href="https://data.udir.no/kl06/v201906/trekkordninger">list of occurrences</a>)) swhich indicates which draw arrangement applies to the subject code for the given target group (pupil / private candidate), according to regulations to the Education Act - § 3-26. The draw-arrangement, (<a href="https://www.udir.no/regelverkstolkninger/opplaring/eksamen/trekkordning-ved-eksamen-for-grunnskole-og-videregaende-opplaring-udir-2-2018/">see the overview on udir.no</a>).</td><td>0..1</td></tr>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Reference object</a></td><td>Reference to object (Grep-type 'trekkordning' (draw-arrangement<sup>@eng</sup>) (see <a href="https://data.udir.no/kl06/v201906/trekkordninger">list of occurrences</a>)) which indicates which draw arrangement applies to the subject code for the given target group (pupil / private candidate), according to the Education Regulations (opplæringsforskrifta) § 9-28 (<a href="https://www.udir.no/regelverkstolkninger/opplaring/forskrift-om-grunnskoleopplaringa-og-den-vidaregaande-opplaringa-opplaringsforskrifta/tredje-delen--fellesreglar-for-grunnskoleopplaringa-og-den-vidaregaande-opplaringa-for-barn-og-unge/kapittel-9-individuell-vurdering/v.-eksamen/-9-28-eksamensformer-tidsramme-og-trekk-av-elevar-til-eksamen">examination forms, time frames and draw of pupils for examination, with Udir's interpretation</a>).</td><td>0..1</td></tr>
 
 <tr>
     <td>type-eksamensordning (examination-arrangement-type<sup>@eng</sup>)</td>
-    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Referanseobjekt</a></td>
-    <td>Referensce to object (the Grep-type examination-arrangement (see <a href="https://data.udir.no/kl06/v201906/eksamensordninger">array of occurrences</a>)) which indicates the type of examination arrangement that applies to the target group specified in the examination arrangement</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Reference object</a></td>
+    <td>Reference to object (the Grep-type eksamensordning (examination arrangement) (see <a href="https://data.udir.no/kl06/v201906/eksamensordninger">list of instances</a>)) which indicates the type of examination arrangement that applies to the target group specified in the examination and assessment scheme</td>
     <td>0..1</td>
 </tr>
 
 <tr>
     <td>vurderingsuttrykk (expression-of-assessment<sup>@eng</sup>)</td>
-    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Referanseobjekt</a></td>
-    <td>Reference to object of the Grep-type 'vurderingsuttrykk' (expression-of-assessment<sup>@eng</sup>) (see <a href="https://data.udir.no/kl06/v201906/vurderingsuttrykk">array of occurrences</a>)) to be conducted for the target group specified in the examination-form,  whether it should be given numerical grades or whether to use other expressions of assessment.</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Reference object</a></td>
+    <td>Reference to object of the Grep-type 'vurderingsuttrykk' (expression-of-assessment<sup>@eng</sup>) (see <a href="https://data.udir.no/kl06/v201906/vurderingsuttrykk">list of instances</a>)) to be entered for the target group specified in the examination-form,  whether it should be given numerical grades or whether to use other expressions of assessment.</td>
     <td>0..1</td>
 </tr>
 
 <tr>
     <td>eksamensform-paa-vitnemaalet (examination-form-to-certificate<sup>@eng</sup>)</td>
-    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Referece object</a></td>
-    <td>Reference to object (of the Grep-type examination-form (see <a href="https://data.udir.no/kl06/v201906/eksamensformer">array of occurrences</a>) which indicates the form of examination to be entered on the diploma for the target group specified in the examination-arrangement.</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Reference object</a></td>
+    <td>Reference to object (of the Grep-type eksamensform (examination form) (see <a href="https://data.udir.no/kl06/v201906/eksamensformer">list of instances</a>)) which indicates the form of examination to be entered on the diploma for the target group specified in the examination and assessment scheme.</td>
     <td>0..1</td>
 </tr>
 
-<tr><td>standpunktvurdering (overall-achievement-grades<sup>@eng</sup>)</td><td>Boolean</td><td>Boolean value if the examination-arrangement is to contain overall achievement grades.</td><td>1</td></tr>
+<tr><td>standpunktvurdering (overall-achievement-grades<sup>@eng</sup>)</td><td>Boolean</td><td>Boolean value if the examination and assessment scheme is to contain overall achievement grades.</td><td>1</td></tr>
 
-<tr><td>halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO<br>(half-year-assessment-2-used-for-admission-to-higher-level-in-upper-scondary-school-vigo<sup>@eng</sup>)</td><td>Boolean</td><td>Property for examination event without overall achievement grades to indicate whether mid-year assessment is used for admission to higher education in upper secondary school (<a href="http://vigo.no">vigo.no</a>).</td><td>1</td></tr>
+<tr><td>halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO<br>(half-year-assessment-2-used-for-admission-to-higher-level-in-upper-secondary-school-vigo<sup>@eng</sup>)</td><td>Boolean</td><td>Property for an examination and assessment scheme without overall achievement grades to indicate whether mid-year assessment is used for admission to higher education in upper secondary school (<a href="http://vigo.no">vigo.no</a>).</td><td>1</td></tr>
 
 <tr><td><a name="hoeyeste-nivaa (highest-level<sup>@eng</sup>)"></a>hoeyeste-nivaa</td><td>Boolean</td><td>Property for the examination and assessment to indicate whether it represents the highest level.</td><td>1</td></tr>
 </table>
 
 <a name="naar-kan-man-ta-eksamen"></a>
-## 1.2. naar-kan-man-ta-eksamen (when-can-you-have-exams~@eng)
+## 1.2. naar-kan-man-ta-eksamen (when-can-you-have-exams<sup>@eng</sup>)
 
-###### Descriptoin
-Attribute for subject code to indicate the possibly first and last semester exam may occur.<br>
+###### Description
+Property for subject code to indicate the first and possibly last semester in which an exam can be taken.<br>
 In our RDF / SPARQL service, the objects below are flattened / merged as follows:
 - <a href="http://psi.udir.no/ontologi/kl06/naar-kan-man-ta-eksamen-foerste-semester">naar-kan-man-ta-eksamen-foerste-semester</a> with value, e.g. <a href="http://psi.udir.no/kl06/semester_hoest_2008">semester_hoest_2008</a>
-- <a href="http://psi.udir.no/ontologi/kl06/naar-kan-man-ta-eksamen-foerste-semester">naar-kan-man-ta-eksamen-siste-semester</a> with value, e.g. <a href="http://psi.udir.no/kl06/semester_hoest_2008">semester_hoest_2008</a>
+- <a href="http://psi.udir.no/ontologi/kl06/naar-kan-man-ta-eksamen-siste-semester">naar-kan-man-ta-eksamen-siste-semester</a> with value, e.g. <a href="http://psi.udir.no/kl06/semester_hoest_2008">semester_hoest_2008</a>
 
 ###### Properties, naar-kan-man-ta-eksamen
 <table>
@@ -299,8 +319,8 @@ In our RDF / SPARQL service, the objects below are flattened / merged as follows
 
 <a name="naar-kan-man-ta-eksamen-foerste-semester"></a>
 ### 1.2.1 foerste-semester (first-semester<sup>@eng</sup>)
-###### Descripton
-Attribute for subject code to indicate the first possibly semester exam may occur.
+###### Description
+Property for subject code to indicate the first semester in which an exam can be taken.
 ###### Properties, foerste-semester
 <table>
 <tr>
@@ -326,7 +346,7 @@ Attribute for subject code to indicate the first possibly semester exam may occu
 <tr>
     <td>grep-type</a></td>
     <td>URI</td>
-    <td>Specifies the type of the current semester to be of the Grep type "[[semester|type_semester]]" (se <a href="https://data.udir.no/kl06/v201906/semester">array of occurences</a>)</td>
+    <td>Specifies the type of the current semester to be of the Grep type "[[semester|eng_type_semester]]" (see <a href="https://data.udir.no/kl06/v201906/semester">list of instances</a>)</td>
     <td>1</td></tr>
 </table>
 
@@ -344,8 +364,8 @@ Attribute for subject code to indicate the first possibly semester exam may occu
 
 <a name="naar-kan-man-ta-eksamen-siste-semester"></a>
 ### 1.2.2 siste-semester (last-semester<sup>@eng</sup>)
-###### Descripton
-Attribute for subject code to indicate the last possibly semester exam may occur.
+###### Description
+Property for subject code to indicate the last semester in which an exam can be taken.
 ###### Properties, siste-semester
 <table>
 <tr>
@@ -371,7 +391,7 @@ Attribute for subject code to indicate the last possibly semester exam may occur
 <tr>
     <td>grep-type</a></td>
     <td>URI</td>
-    <td>Specifies the type of the current semester to be of the Grep type "[[semester|type_semester]]" (se <a href="https://data.udir.no/kl06/v201906/semester">array of occurences</a>)</td>
+    <td>Specifies the type of the current semester to be of the Grep type "[[semester|eng_type_semester]]" (see <a href="https://data.udir.no/kl06/v201906/semester">list of instances</a>)</td>
     <td>1</td></tr>
 </table>
 
@@ -383,11 +403,11 @@ Attribute for subject code to indicate the last possibly semester exam may occur
 <a name="naar-gis-det-undervisning"></a>
 ## 1.3. naar-gis-det-undervisning (when-the-teaching-is-or-was-administered<sup>@eng</sup>)
 
-###### Beskrivelse 
-Subject code property to indicate first and possibly last possible semester teaching can be administered.<br>
+###### Description 
+Property for subject code to indicate the first and possibly last semester in which teaching can be given.<br>
 In our RDF / SPARQL service, the objects below are flattened / merged as follows:
 - <a href="http://psi.udir.no/ontologi/kl06/naar-gis-det-undervisning-foerste-semester">naar-gis-det-undervisning-foerste-semester</a> with value, e.g. <a href="http://psi.udir.no/kl06/semester_hoest_2008">semester_hoest_2008</a>
-- <a href="http://psi.udir.no/ontologi/kl06/naar-gis-det-undervisning-foerste-semester">naar-gis-det-undervisning-siste-semester</a> with value, e.g. <a href="http://psi.udir.no/kl06/semester_hoest_2008">semester_hoest_2008</a>
+- <a href="http://psi.udir.no/ontologi/kl06/naar-gis-det-undervisning-siste-semester">naar-gis-det-undervisning-siste-semester</a> with value, e.g. <a href="http://psi.udir.no/kl06/semester_hoest_2008">semester_hoest_2008</a>
 
 ###### Properties, naar-gis-det-undervisning
 <table>
@@ -401,23 +421,23 @@ In our RDF / SPARQL service, the objects below are flattened / merged as follows
 <tr>
     <td><a href="#naar-gis-det-undervisning-foerste-semester">foerste-semester</a> (when-the-teaching-is-or-was-administered-first-semester<sup>@eng</sup>)</td>
     <td>Reference to object</td>
-    <td>Property for "fagkode" (subject code<sup>@eng</sup>) to refere and describe the first possible term it can be taught.</td>
+    <td>Property for "fagkode" (subject code<sup>@eng</sup>) to refer to and describe the first possible term it can be taught.</td>
     <td>0..1</td>
 </tr>
 
 <tr>
     <td><a href="#naar-gis-det-undervisning-siste-semester">siste-semester</a> (when-the-teaching-is-or-was-administered-last-semester<sup>@eng</sup>)</td>
     <td>Reference to object</td>
-    <td>Property for "fagkode" (subject code<sup>@eng</sup>) to refere and describe the last possible term it can be taught.</td>
+    <td>Property for "fagkode" (subject code<sup>@eng</sup>) to refer to and describe the last possible term it can be taught.</td>
     <td>0..1</td>
 </tr>
 </table>
 
 <a name="naar-gis-det-undervisning-foerste-semester"></a>
-### 1.3.1 foerste-semester (first-semster<sup>@eng</sup>)
-###### Descripton
-Property for "fagkode" (subject code<sup>@eng</sup>) to refere and describe the first possible semster it can be taught.
-###### Attributter, foerste-semester
+### 1.3.1 foerste-semester (first-semester<sup>@eng</sup>)
+###### Description
+Property for "fagkode" (subject code<sup>@eng</sup>) to refer to and describe the first possible semester it can be taught.
+###### Properties, foerste-semester
 <table>
 <tr>
     <th>Property</th>
@@ -428,7 +448,7 @@ Property for "fagkode" (subject code<sup>@eng</sup>) to refere and describe the 
 <tr>
     <td>beskrivelse (description<sup>@eng</sup>)</a></td>
     <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a></td>
-    <td>Example: "Høst 2008" ("Autumn 2008"<sup>@eng</sup></td>
+    <td>Example: "Høst 2008" ("Autumn 2008"<sup>@eng</sup>)</td>
     <td>1</td>
 </tr>
 <tr>
@@ -440,16 +460,17 @@ Property for "fagkode" (subject code<sup>@eng</sup>) to refere and describe the 
 <tr>
     <td>grep-type</a></td>
     <td>URI</td>
-    <td>Specifies the type of the current semester to be of the Grep type "[[semester|type_semester]]" (see <a href="https://data.udir.no/kl06/v201906/semester">array of occurrences</a>)</td>
+    <td>Specifies the type of the current semester to be of the Grep type "[[semester|eng_type_semester]]" (see <a href="https://data.udir.no/kl06/v201906/semester">list of instances</a>)</td>
     <td>1</td>
 </tr>
 </table>
 
 
-### 1.3.2 siste-semester (last-semster<sup>@eng</sup>)
-###### Descripton
-Property for "fagkode" (subject code<sup>@eng</sup>) to refere and describe the last possible semster it can be taught.
-###### Attributter, siste-semester
+<a name="naar-gis-det-undervisning-siste-semester"></a>
+### 1.3.2 siste-semester (last-semester<sup>@eng</sup>)
+###### Description
+Property for "fagkode" (subject code<sup>@eng</sup>) to refer to and describe the last possible semester it can be taught.
+###### Properties, siste-semester
 <table>
 <tr>
     <th>Property</th>
@@ -460,7 +481,7 @@ Property for "fagkode" (subject code<sup>@eng</sup>) to refere and describe the 
 <tr>
     <td>beskrivelse (description<sup>@eng</sup>)</a></td>
     <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a></td>
-    <td>Example: "Vår 2008" ("Spring 2008"<sup>@eng</sup></td>
+    <td>Example: "Vår 2008" ("Spring 2008"<sup>@eng</sup>)</td>
     <td>1</td>
 </tr>
 <tr>
@@ -472,7 +493,7 @@ Property for "fagkode" (subject code<sup>@eng</sup>) to refere and describe the 
 <tr>
     <td>grep-type</a></td>
     <td>URI</td>
-    <td>Specifies the type of the current semester to be of the Grep type "[[semester|type_semester]]" (see <a href="https://data.udir.no/kl06/v201906/semester">array of occurrences</a>)</td>
+    <td>Specifies the type of the current semester to be of the Grep type "[[semester|eng_type_semester]]" (see <a href="https://data.udir.no/kl06/v201906/semester">list of instances</a>)</td>
     <td>1</td>
 </tr>
 </table>
@@ -480,9 +501,9 @@ Property for "fagkode" (subject code<sup>@eng</sup>) to refere and describe the 
 
 
 <a name="sensur"></a>
-## 1.4 sensur (censorship-arrangement<sup>@eng</sup>)
+## 1.4 sensur (grading-arrangement<sup>@eng</sup>)
 ###### Description
-"fagkode" (subject code@eng) property to indicate whether the censorship is administered centrally or locally
+"fagkode" (subject code<sup>@eng</sup>) property to indicate whether the grading is administered centrally or locally
 ###### Properties, sensur
 <table>
 <tr>
@@ -494,20 +515,20 @@ Property for "fagkode" (subject code<sup>@eng</sup>) to refere and describe the 
 <tr>
     <td>beskrivelse</a></td>
     <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a></td>
-    <td>Example: "Lokal" ("Locally"<sup>@eng</sup>) or "Sentral" ("Central"<sup>@eng</sup></td>
+    <td>Example: "Lokal" ("Locally"<sup>@eng</sup>) or "Sentral" ("Central"<sup>@eng</sup>)</td>
     <td>1</td>
 </tr>
 
 <tr>
     <td>uri</a></td>
     <td>URI</td>
-    <td>Globally unique URL-based identifier for current censorship.<br>Either "http://psi.udir.no/kl06/sensur_lokal" or "http://psi.udir.no/kl06/sensur_sentral"</td>
+    <td>Globally unique URL-based identifier for current grading arrangement.<br>Either "http://psi.udir.no/kl06/sensur_lokal" or "http://psi.udir.no/kl06/sensur_sentral"</td>
     <td>1</td>
 </tr>
 <tr>
     <td>grep-type</a></td>
     <td>URI</td>
-    <td>Specifies the type of the current censorship-arrangement to be of the Grep type"[[sensur|type_sensur]]" (no array in the API)</td>
+    <td>Specifies the type of the current grading arrangement to be of the Grep type "[[sensur|eng_type_sensur]]" (no array in the API)</td>
     <td>1</td>
 </tr>
 </table>
@@ -516,7 +537,7 @@ Property for "fagkode" (subject code<sup>@eng</sup>) to refere and describe the 
 ## 1.5 oppgave (examination-arrangement<sup>@eng</sup>)
 ###### Description
 Property for "fagkode" (subject code<sup>@eng</sup>) to specify whether the exam is centrally provided, or locally provided.
-###### Property, oppgave
+###### Properties, oppgave
 <table>
 <tr>
     <th>Property</th>
@@ -539,7 +560,7 @@ Property for "fagkode" (subject code<sup>@eng</sup>) to specify whether the exam
 <tr>
     <td>grep-type</a></td>
     <td>URI</td>
-    <td>Specifies the type of the current examination-arrangement to be of the Grep type "[[oppgave|type_oppgave]]" (no array in the API)</td>
+    <td>Specifies the type of the current examination-arrangement to be of the Grep type "[[oppgave|eng_type_oppgave]]" (no array in the API)</td>
     <td>1</td>
 </tr>
 </table>

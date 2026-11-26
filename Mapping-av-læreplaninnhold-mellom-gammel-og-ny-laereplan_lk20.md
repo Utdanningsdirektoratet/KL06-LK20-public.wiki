@@ -13,9 +13,9 @@ I lista nedenfor har vi utelatt "interne" oppgaver, kun ting som kan ha betydnin
     - Innholdet kopieres over til en ny læreplan
     - ta med all støtte, fjern kommentarer/historikk
 1. Teknisk LPU (Læreplanutvikleren)-redigering
-    - alle kompetansemål i ny plan får en property som peker tilbake på kompetansemålet den er en kopi av [[GREPF-1647]]
-    - Ved redigering av kompetansemålet brytes lenken automatisk. [[GREPF-1648]]
-    - Lenken (til forrige revisjon) skal være skjør på tekst, men robust på kontekst [[GREPF-1648]]:
+    - alle kompetansemål i ny plan får en property som peker tilbake på kompetansemålet den er en kopi av GREPF-1647
+    - Ved redigering av kompetansemålet brytes lenken automatisk. GREPF-1648
+    - Lenken (til forrige revisjon) skal være skjør på tekst, men robust på kontekst GREPF-1648:
         - Endring av tekst bryter lenken - målgruppen er de som trenger nøyaktig lik tekst
         - Endring av rekkefølge er greit (f.eks. fjernes et kompetansemål som ligger før, det er uproblematisk).
         - Endring av kompetansemålsett er greit (dersom det innføres) - det nye kompetansemålet er jo allerede i et annet kompetansemålsett, og det kan være at det må flyttes redaksjonelt.

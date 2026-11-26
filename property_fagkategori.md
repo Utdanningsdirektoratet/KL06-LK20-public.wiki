@@ -4,9 +4,11 @@
 
 ### Definisjon, "fagkategori" | Definition, "subject-category"
 <!-- -  @nob: "fagkategori": _Overordnet gruppering av opplæringsfag i faglige innholdskategorier for statistisk bruk"_
-- @eng: "subject-category": _Parent grouping of "opplaeringsfag" (teaching subjects) in academic content categories for statistical purposes_
+- @eng: "subject-category": _academic content category that is hierarchically superordinate to a subject area_
+
+**Merknad:** Brukes til statistikk.
 -->
--  @nob: "fagkategori": _Egenskap for fagomraade for å angi hierarkisk overordnet faglig innholdskategori (for statistisk bruk)"_
+-  @nob: "fagkategori": _faglig innholdskategori som er hierarkisk overordnet et fagområde_
 - @eng: "subject-category": _Attribute for "fagomraade" (subject area) to specify a hierarchically parent academic content category (for statistical purposes)_
 
 ##### Egenskap for:

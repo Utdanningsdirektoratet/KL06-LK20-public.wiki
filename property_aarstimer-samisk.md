@@ -4,8 +4,8 @@
 # "aarstimer-samisk"
 
 ## Definisjon, "aarstimer-samisk" | Definition, "school-year-hours-sami "
--  @nob: "aarstimer-samisk": _Egenskap for programområde for å angi hvor mange timer (60 min.-enheter) det er tildelt for et undervisningsår for elever som følger Kunnskapsløftet samisk._
-- @eng: "school-year-hours-sami": _Attribute for "programomraade" (program area) to specify how many hours (60 min-units) allocated for one school year for students who follow the Knowledge Promotion - Sami_
+-  @nob: "aarstimer-samisk": _antall timer (60 min.-enheter) som er tildelt et programområde for et undervisningsår for elever som følger Kunnskapsløftet samisk_
+- @eng: "school-year-hours-sami": _number of hours (60-minute units) allocated to a programme area for one school year for pupils who follow the Knowledge Promotion Sami_
 
 <a name="eksempel_json"></a>
 ##### Eksempel, json:

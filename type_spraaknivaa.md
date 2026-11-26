@@ -6,13 +6,15 @@
 <a name="språknivå"></a>
 # 1. språknivå
 ###### Beskrivelse 
-Element som for fagkoder som er språkfag, og som angir nivåer etter CEFR-rammeverket.
+nivå i et språkfag etter CEFR-rammeverket
+
+**Merknad:** Brukes på fagkoder som er språkfag.
 
 Se også [Common European Framework of Reference for Languages (CEFR), CEFR-levels](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions)
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/spraaknivaa">json-array</a>.
 
-###### Attributter, fagkategori
+###### Attributter, spraaknivaa
 
 <table>
 <tr><th>Attributt</th>
@@ -26,7 +28,6 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/s
     <td>Globalt unik identifikator for språknivået</td>
     <td>1</td>
 </tr>
-</tr>
 <tr><td>kode</td>
     <td>String</td>
     <td>Lokalt unik identifikator for språknivået</td>
@@ -37,30 +38,25 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/s
     <td>Globalt, uri-basert, unik identifikator for språknivået</td>
     <td>1</td>
 </tr>
-</tr>
 <tr><td>url-data</td>
     <td>URI</td>
     <td>Unik URL-basert lenke til detaljert informasjon om språknivået</td>
     <td>1</td>
-</tr>
 </tr>
 <tr><td>tittel</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
     <td>språknivåets tittel</td>
     <td>1..*</td>
 </tr>
-</tr>
 <tr><td>grep-type</td>
     <td>URI</td>
     <td>Angir typen til "spraaknivaa"</td>
     <td>1</td>
 </tr>
-</tr>
 <tr><td>status</td>
     <td>URI</td>
     <td>Angir om språknivået er "publisert" (er gjeldende/gyldig) eller "utgått"</td>
     <td>1</td>
-</tr>
 </tr>
 <tr><td>sist-endret</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
@@ -81,4 +77,17 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/s
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
     <td>språknivåets kortform av tittel (f.eks "I" og "II")</td>
     <td>1..*</td>
+</tr>
+<tr>
+    <td>gyldig-fra</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
+    <td>Egenskap for spraaknivaa for å angi fra hvilken dato den er gyldig</td>
+    <td>0..1</td>
+</tr>
+<tr>
+    <td>gyldig-til</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
+    <td>Egenskap for spraaknivaa for å angi siste dato den er gyldig</td>
+    <td>0..1</td>
+</tr>
 </table>

@@ -3,7 +3,7 @@
 <br>
 
 # List of all types / classes in Grep
-Below we have listed all the types (classes) in Grep's data model (see the table below). When you look up an instance of a type, for example https://data.udir.no/kl06v201906/laereplaner-lk20/NOR01-06, you will see that it has a property called "grep-type" with the value "http://psi.udir.no/ontologi/kl06/laereplan_lk20" (note that this value is an URI (identifier) and not an URL (locator) yet. We have a task on our TODO list for these URIs to be able to resolve.
+Below we have listed all the types (classes) in Grep's data model (see the table below). When you look up an instance of a type, for example https://data.udir.no/kl06v201906/laereplaner-lk20/NOR01-06, you will see that it has a property called "grep-type" with the value "http://psi.udir.no/ontologi/kl06/laereplan_lk20" (note that this value is an URI (identifier) and not an URL (locator) yet. We have a task on our TODO list for these URIs to be able to resolve).
 
 In the left column of the table below, you will find a list of REST documentation of all grep types. There you will find attribute descriptions, including information about multiplicity. Where the REST objects have sub-objects, we have described these in separate tables under the main table, but for what we have called special data types, common classes and rules, we link to a [[separate page for this|Spesielle datatyper fellesklasser og regler]]<sup>@nob</sup>. We think this simplifies the reading of these documents, but if you have suggestions for an even better way to organize this documentation, we are grateful if you [[contact us|eng_Ta kontakt med oss]].
 
@@ -25,6 +25,8 @@ Note that these array links shows only some of the properties of each type – n
 
 To get all the data of an instance, you have to follow / look up / traverse the URL of the value of the 'url-data' property if you use the standard REST API. For those who use [RDF/SPARQL](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHome), use 'uri' for the same purpose.
 
+Grep's ontology (classes and properties, with definitions) is also available as a Turtle file: [grep.ttl](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/ontologi/grep.ttl). The class definitions follow [Termlosen](https://data.norge.no/specification/termlosen) (the Norwegian guidelines for term work).
+
 ## Table of the Grep types / classes:
 
 <br>
@@ -42,15 +44,13 @@ To get all the data of an instance, you have to follow / look up / traverse the 
 <table>
 <tr>
 <th>Grep-type (with link to the REST documentation)</th>
-    <th>JSON array of occurrences<br>(lables: "type" in plural)</th>
+    <th>JSON array of occurrences<br>(labels: "type" in plural)</th>
     <th>Glossary lookup<sup>@nob only</sup></th>
 </tr>
 <tr><td>[[fagkategori|eng_type_fagkategori]]<sup>@eng</sup> | subject-category</td>
     <td><a href="https://data.udir.no/kl06/v201906/fagkategorier">fagkategorier</a>
     </td>
-    <td>
-    [[fagkategori]]
-    </td>
+    <td></td>
 </tr>
 <tr>
     <td>[[fagkode|eng_type_fagkode]]<sup>@eng</sup> | subject-code</td>
@@ -62,37 +62,27 @@ To get all the data of an instance, you have to follow / look up / traverse the 
 <tr>
     <td>[[fagomraade|eng_type_fagomraade]]<sup>@eng</sup> | subject-area</td>
     <td><a href="https://data.udir.no/kl06/v201906/fagomraader">fagomraader</a></td>
-    <td>
-    [[fagomraade]]
-    </td>
+    <td></td>
 </tr>
 <tr>
     <td>[[fagtype|eng_type_fagtype]]<sup>@eng</sup> | subject-type</td>
     <td><a href="https://data.udir.no/kl06/v201906/fagtyper">fagtyper<a></td>
-    <td>
-    [[fagtype]]
-    </td>
+    <td></td>
 </tr>
 <tr>
-    <td>[[grunnleggende_ferdighet_lk20|eng_grunnleggende_ferdighet_lk20]]<sup>@eng</sup> | basic_skills_lk20</td>
+    <td>[[grunnleggende_ferdighet_lk20|eng_type_grunnleggende_ferdighet_lk20]]<sup>@eng</sup> | basic_skills_lk20</td>
     <td><a href="https://data.udir.no/kl06/v201906/grunnleggende-ferdigheter-lk20">grunnleggende-ferdigheter-lk20</a></td>
-    <td>
-    [[grunnleggende ferdigheter]]
-    </td>
+    <td></td>
 </tr>
 <tr>
-    <td>[[hovedomraade|eng_type_hovedomraade]]<sup>@eng</sup> | main-subject-area (LK06 only)</td>
+    <td>[[hovedomraade|eng_type_hovedomraade]]<sup>@eng</sup> | main-area (LK06 only)</td>
     <td><a href="https://data.udir.no/kl06/v201906/hovedomraader">hovedomraader</a> (LK06 only)</td>
-    <td>
-    [[hovedomraade]]
-    </td>
+    <td></td>
 </tr>
 <tr>
     <td>[[karakter|eng_type_karakter]]<sup>@eng</sup> | grade-expression</td>
     <td><a href="https://data.udir.no/kl06/v201906/karakterer">karakterer</a></td>
-    <td>
-    [[karakter]]
-    </td>
+    <td></td>
 </tr>
 <tr>
     <td>[[kjerneelement_lk20|eng_type_kjerneelement_lk20]]<sup>@eng</sup> core-element_lk20</td>
@@ -144,105 +134,79 @@ To get all the data of an instance, you have to follow / look up / traverse the 
     </td>
 </tr>
 <tr>
-    <td>[[merkelapp|type_merkelapp]]<sup>@nob</sup> | tag</td>
+    <td>[[merkelapp|eng_type_merkelapp]] | tag</td>
     <td><a href="https://data.udir.no/kl06/v201906/merkelapper">merkelapper</a></td>
-    <td>
-    [[merkelapp]]
-    </td>
+    <td></td>
 </tr>
 <tr>
-    <td>[[merknad|type_merknad]]<sup>@nob</sup> | note</td>
+    <td>[[merknad|eng_type_merknad]] | note</td>
     <td><a href="https://data.udir.no/kl06/v201906/merknader">merknader</a></td>
-    <td>
-    [[merknad]]
-    </td>
+    <td></td>
 </tr>
 <tr>
-    <td>[[opplaeringsfag|type_opplaeringsfag]]<sup>@nob</sup> | teaching-subject</td>
+    <td>[[opplaeringsfag|eng_type_opplaeringsfag]] | teaching-subject</td>
     <td><a href="https://data.udir.no/kl06/v201906/opplaeringsfag">opplaeringsfag</a></td>
     <td>
     [[opplæringsfag]]
     </td>
 </tr>
 <tr>
-    <td>[[opplaeringsnivaa|type_opplaeringsnivaa]]<sup>@nob</sup> | teaching-level</td>
+    <td>[[opplaeringsnivaa|eng_type_opplaeringsnivaa]] | teaching-level</td>
     <td><a href="https://data.udir.no/kl06/v201906/opplaeringsnivaa">opplaeringsnivaa</a></td>
-    <td>
-    [[opplæringsnivå]]
-    </td>
+    <td></td>
 </tr>
 <tr>
-    <td>[[ordforklaring_lk20|type_ordforklaring_lk20]]<sup>@nob</sup> | word-explanation</td>
+    <td>[[ordforklaring_lk20|eng_type_ordforklaring_lk20]] | word-explanation</td>
     <td><a href="https://data.udir.no/kl06/v201906/ordforklaringer-lk20">ordforklaringer-lk20</a></td>
-    <td>
-    [[ordforklaring]]
-    </td>
+    <td></td>
 </tr>
 <tr>
-    <td>[[programfag|type_programfag]]<sup>@nob</sup> | programme-subject (LK06 only)</td>
+    <td>[[programfag|eng_type_programfag]] | programme-subject (LK06 only)</td>
     <td><a href="https://data.udir.no/kl06/v201906/programfag">programfag</a> (LK06 only)</td>
-    <td>
-    [[programfag]]
-    </td>
+    <td></td>
 </tr>
 <tr>
-    <td>[[programomraade|type_programomraade]]<sup>@nob</sup> | programme-area</td>
+    <td>[[programomraade|eng_type_programomraade]] | programme-area</td>
     <td><a href="https://data.udir.no/kl06/v201906/programomraader">programomraader</a></td>
-    <td>
-    [[programområder]]
-    </td>
+    <td></td>
 </tr>
 <tr>
-    <td>[[semester|type_semester]]<sup>@nob</sup> | semester</td>
+    <td>[[semester|eng_type_semester]] | semester</td>
     <td><a href="https://data.udir.no/kl06/v201906/semester">semester</a></td>
-    <td>
-    [[semester]]
-    </td>
+    <td></td>
 </tr>
 <tr>
-    <td>[[spraak|type_spraak]]<sup>@nob</sup> | language</td>
+    <td>[[spraak|eng_type_spraak]] | language</td>
     <td><a href="https://data.udir.no/kl06/v201906/spraak">spraak</a></td>
-    <td>
-    [[språk]]
-    </td>
+    <td></td>
 </tr>
 <tr>
-    <td>[[status|type_status]]<sup>@nob</sup> | status</td>
+    <td>[[status|eng_type_status]] | status</td>
     <td><a href="https://data.udir.no/kl06/v201906/status">status</a></td>
-    <td>
-    [[status]]
-    </td>
+    <td></td>
 </tr>
 <tr>
-    <td>[[tidligere-navn|type_tidligere-navn]]<sup>@nob</sup> | former-name</td>
+    <td>[[tidligere-navn|eng_type_tidligere_navn]] | former-name</td>
     <td><a href="https://data.udir.no/kl06/v201906/tidligere-navn">tidligere-navn</a></td>
-    <td>
-    [[tidligere navn]]
-    </td>
+    <td></td>
 </tr>
 <tr>
-    <td>[[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]]<sup>@nob</sup> | cross_curriculum_priorities_lk20 / interdisciplinary_topic_lk20</td>
+    <td>[[tverrfaglig_tema_lk20|eng_type_tverrfaglig_tema_lk20]] | interdisciplinary_topic_lk20</td>
     <td><a href="https://data.udir.no/kl06/v201906/tverrfaglige-temaer-lk20">tverrfaglige-temaer-lk20</a></td>
-    <td>
-    [[tverrfaglige temaer]]
-    </td>
+    <td></td>
 </tr>
 <tr>
-    <td>[[utdanningsprogram|type_utdanningsprogram]]<sup>@nob</sup> | education-programme</td>
+    <td>[[utdanningsprogram|eng_type_utdanningsprogram]] | education-programme</td>
     <td><a href="https://data.udir.no/kl06/v201906/utdanningsprogram">utdanningsprogram</a></td>
-    <td>
-    [[utdanningsprogram]]
-    </td>
+    <td></td>
 </tr>
 <tr>
-    <td>[[verb_lk20|type_verb_lk20]]<sup>@nob</sup> | verb_lk20</td>
+    <td>[[verb_lk20|eng_type_verb_lk20]] | verb_lk20</td>
     <td><a href="https://data.udir.no/kl06/v201906/verb-lk20">verb-lk20</a></td>
-    <td>
-    [[verb]]
-    </td>
+    <td></td>
 </tr>
 <tr>
-    <td>[[aarstrinn|type_aarstrinn]]<sup>@nob</sup> | year-level</td>
+    <td>[[aarstrinn|eng_type_aarstrinn]] | year-level</td>
     <td><a href="https://data.udir.no/kl06/v201906/aarstrinn">aarstrinn</a></td>
     <td>
     [[årstrinn]]

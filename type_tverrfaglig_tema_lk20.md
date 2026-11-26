@@ -1,7 +1,7 @@
 > - Denne siden er en del av 
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
-> - Se også ordliste-oppslag på [[tverrfaglige temaer]]
+> - Se også ordliste-oppslag på [[tverrfaglig tema]]
 
 <!-- <br>&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
 -->
@@ -9,13 +9,15 @@
 <a name="tverrfaglig_tema_lk20"></a>
 # 1. tverrfaglig_tema_lk20
 ###### Beskrivelse 
-Type element som beskriver hver av de tre prioriterte temaene folkehelse og lvsmestring, demokrati og medborgerskap og bærekraftig utvikling (forekommer i de enkelte læreplanene der de er ansett som aktuelle for for faget, og har der sin egen fagspesifikke beskrivelse). <a href="https://data.udir.no/kl06/v201906/tverrfaglige-temaer-lk20">Se liste over forekomster av tverrfaglig_tema_lk20</a>.
+tema som er prioritert på tvers av fag: folkehelse og livsmestring, demokrati og medborgerskap eller bærekraftig utvikling <a href="https://data.udir.no/kl06/v201906/tverrfaglige-temaer-lk20">Se liste over forekomster av tverrfaglig_tema_lk20</a>.
+
+**Merknad:** Temaene forekommer i de læreplanene der de er aktuelle for faget, og har da en egen fagspesifikk beskrivelse. Begrepet finnes bare i LK20, og har derfor ikke noe felles overbegrep.
 
 ###### Attributter, tverrfaglig_tema_lk20
 
 <table>
 <tr>
-<tr><th>Attributt</th>
+<th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
     <th>Multiplisistet</th>
@@ -23,8 +25,8 @@ Type element som beskriver hver av de tre prioriterte temaene folkehelse og lvsm
 <tr>
     <td>lenke-til-beskrivelse</td>
     <td>URL</td>
-    <td>URL til nettside på udir.no om det tverfaglige temaet</td>
-    <td>1</td>
+    <td>URL til nettside på udir.no om det tverrfaglige temaet (for tiden ikke i bruk, verdien er <code>null</code>)</td>
+    <td>0..1</td>
 </tr>
 <tr>
     <td>rekkefoelge</td>

@@ -18,7 +18,7 @@ Vi legger til nytt flagg "Modulvurdering" på fagkoder i Grep, tilsvarende som v
 <u>Så</u> vil jeg kunne se egenskapen "modulovurdering" i vurderingsordning-objektet med verdier "true"/"false" i henhold til det som er publisert
 
 Obs: Det kan ta noen tid etter release av denne oppgaven til vi får "true"-verdier. Dette ligger i hendene på redaksjonelle krefter, men nedenfor har vi gjengitt et eksempel på hvordan dette vil se ut i JSON:<br>
-![{61850168-13D9-4118-BC37-C96D109A8EF6}](https://github.com/user-attachments/assets/2f3d8fbc-9b1e-46cb-b76d-5591c0422358)
+![{61850168-13D9-4118-BC37-C96D109A8EF6}](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/GREPF-1983_1.png)
 
 
 

@@ -9,7 +9,9 @@
 <a name="opplaeringsfag"></a>
 # 1. opplaeringsfag
 ###### Beskrivelse 
-Strukturelt element for å angi hva en gruppe elever/lærlinger/praksiskandidater/deltakere på et gitt årstrinn skal undervises i.
+fag på et gitt årstrinn som kobler læreplanens kompetansemålsett til fagkoder og programområde, og som angir hva en gruppe elever, lærlinger, praksiskandidater eller deltakere skal undervises i
+
+**Merknad:** Opplæringsfag er ikke et offisielt begrep i Kunnskapsløftet, men et konsept Grep-teamet har laget som strukturelt «lim» mellom læreplansfæren og det administrative kodeverket. Eksempel fra dataene: ADI2Z01 «Nyanlegg», vg2, fagtype felles programfag, programområde NAAID2----, kompetansemålsett KMS354 og to fagkoder. Koden har mønsteret ABCnZnn (Z-koder).
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/opplaeringsfag">json-array</a>.
 
@@ -17,8 +19,6 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/o
 
 <table>
 <tr><th>Attributt</th><th>Type</th><th>Beskrivelse</th><th>Multiplisitet</th></tr>
-
-<tr><td>id</td><td>UUID</td><td>Globalt unik identifikator for opplaeringsfaget</td><td>1</td></tr>
 
 <tr><td>id</td><td>UUID</td><td>Globalt unik identifikator for opplaeringsfaget</td><td>1</td></tr>
 
@@ -45,11 +45,11 @@ Referanse(r) til objekter (av typen [[refType|type_refType]]). Se liste over all
 -->
 
 <tr><td>programomraader-referanse</td><td>[[Array av referanseobjekter|Spesielle-datatyper-fellesklasser-og-regler#25-referanse]]</td>
-<td>Referanse til objekt(er) (av grep-typen [[programomraade|type_programomraade]] (se <a href="https://data.udir.no/kl06/v201906/programomraader">liste</a>)) som angir hvilke(n) programområde(r) opplæringsfaget tilhører</td><td>0..1</td></tr>
+<td>Referanse til objekt(er) (av grep-typen [[programomraade|type_programomraade]] (se <a href="https://data.udir.no/kl06/v201906/programomraader">liste</a>)) som angir hvilke(n) programområde(r) opplæringsfaget tilhører</td><td>0..*</td></tr>
 
 <tr><td><a href="#laereplan-referanse">laereplan-referanse</a></td>
 <td>[[Array av referanseobjekter|Spesielle-datatyper-fellesklasser-og-regler#25-referanse]]</td>
-<td>Referanse til objekt(er) som kobler opplæringsfaget til læreplanens kompetansemålsett for å angi målgruppen for opplæringen.</td><td>0..1</td></tr>
+<td>Referanse til objekt(er) som kobler opplæringsfaget til læreplanens kompetansemålsett for å angi målgruppen for opplæringen.</td><td>0..*</td></tr>
 
 
 <tr>
@@ -70,16 +70,16 @@ Referanse(r) til objekter (av typen [[refType|type_refType]]). Se liste over all
     <td>fortsetter-opplaering-i-samme-kompetansemaalsett-som</td>
     <td>[[Array av referanseobjekter|Spesielle-datatyper-fellesklasser-og-regler#25-referanse]]</td>
     <td>Referanse til andre opplæringsfag for å angi hvilket som er det forrige innenfor samme kompetansemålsett.<br>
-    NB: Arryay fordi det kan være koblet til opplæringsfag med en annen status (publisert/utgått)</td>
+    NB: Array fordi det kan være koblet til opplæringsfag med en annen status (publisert/utgått)</td>
     <td>0..*</td>
 </tr>
 
 <tr>
     <td>fagtype</td>
-    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Referanseobjekt</a></td>
     <td>Referanse til objekt (av grep-typen [[fagtype|type_fagtype]]) som angir hvilken type fag dette opplæringsfaget hører til.<br>Definisjon fagtype:<br>"Gruppering av fag etter <a href="https://sokeresultat.udir.no/?query=udir-1"><i>Rundskriv Udir-1-[et gitt årstall]</a></i>".<br>
 (se også <a href="https://data.udir.no/kl06/v201906/fagtyper">liste over fagtyper</a>)</td>
-    <td>0..*</td>
+    <td>1</td>
 </tr>
 
 <tr>
@@ -93,7 +93,7 @@ Referanse(r) til objekter (av typen [[refType|type_refType]]). Se liste over all
     <td>tilleggsopplysninger</td>
     <td>[[Array av Referanseobjekter|Spesielle-datatyper-fellesklasser-og-regler#25-referanse]]</td>
     <td>Egenskap for å angi administrativ tilleggsinformasjon</td>
-    <td>0..1</td>
+    <td>0..*</td>
 </tr>
 
 <tr>
@@ -107,7 +107,7 @@ Referanse(r) til objekter (av typen [[refType|type_refType]]). Se liste over all
     <td>for-aarstrinn</td>
     <td>[[Array av Referanseobjekter|Spesielle-datatyper-fellesklasser-og-regler#25-referanse]]</td>
     <td>Referanse(r) til objekt(er) (av grep-typen [[aarstrinn|type_aarstrinn]]) for å angi hvilke(t) trinn opplæringsfaget gjelder for</td>
-    <td>1</td>
+    <td>0..*</td>
 </tr>
 
 <tr>
@@ -172,27 +172,23 @@ I dette referanseobjektet angir tilhørende gyldighetsobjektet (med hhv. gyldig-
     <td>tittel</td>
     <td>String</td>
     <td>Tittel til referert læreplan i default-språket</td>
-    <td>MULTIPLISISTET</td>
-</tr>
+    <td>1</td>
 </tr>
 <tr><td>gyldighet</td>
     <td>[[Gyldighetsobjekt|Spesielle-datatyper-fellesklasser-og-regler#26-gyldighet]]</td>
-    <td>Angir gyldig fra- og til-dato for referansen til lærpelanen.<br>
-    NB: tidsrommene for gyldighet kan avvike fra gyldighetsinformasjonen til noen av de tilhørende kompetasemålsettene i en overgangsperiode i forbindelse med innføring eller utfasing.</td>
-    <td>MULTIPLISISTET</td>
-</tr>
+    <td>Angir gyldig fra- og til-dato for referansen til læreplanen.<br>
+    NB: tidsrommene for gyldighet kan avvike fra gyldighetsinformasjonen til noen av de tilhørende kompetansemålsettene i en overgangsperiode i forbindelse med innføring eller utfasing.</td>
+    <td>1</td>
 </tr>
 <tr><td>id</td>
     <td>UUID</td>
     <td>Globalt unik identifikator for referert læreplan</td>
     <td>1</td>
 </tr>
-</tr>
 <tr><td>grep-type</td>
     <td>URI</td>
-    <td>Angir typen til "fagkode"</td>
+    <td>Angir typen til "laereplan"</td>
     <td>1</td>
-</tr>
 </tr>
 <tr><td>status</td>
     <td>TYPE</td>

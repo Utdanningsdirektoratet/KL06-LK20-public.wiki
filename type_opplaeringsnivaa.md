@@ -6,7 +6,9 @@
 <a name="opplaeringsnivaa"></a>
 # 1. opplaeringsnivaa
 ###### Beskrivelse 
-Grep-type som brukes som egenskap for læreplan, fagtype og fag- og vitnemålsmerknader for å angi hvilke(t) opplæringsfag de gjelder for.
+nivå i opplæringen: grunnskole, videregående opplæring eller forberedende opplæring for voksne
+
+**Merknad:** Brukes på læreplaner, fagtyper og merknader.
 
 <a href="https://data.udir.no/kl06/v201906/opplaeringsnivaa">Liste over opplæringsnivå</a>:
 - Grunnskole
@@ -36,7 +38,7 @@ Grep-type som brukes som egenskap for læreplan, fagtype og fag- og vitnemålsme
 <tr>
     <td>uri</td>
     <td>URI</td>
-    <td>Globalt unik URL-basedrt identifikator for opplaeringsnivået</td>
+    <td>Globalt unik URL-basert identifikator for opplaeringsnivået</td>
     <td>1</td>
 </tr>
 <tr>
@@ -48,7 +50,7 @@ Grep-type som brukes som egenskap for læreplan, fagtype og fag- og vitnemålsme
 <tr>
     <td>tittel</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
-    <td>Opplaeringsnivået tittel</td>
+    <td>Opplæringsnivåets tittel</td>
     <td>1..*</td>
 </tr>
 <tr>
@@ -68,5 +70,29 @@ Grep-type som brukes som egenskap for læreplan, fagtype og fag- og vitnemålsme
     <td>Int</td>
     <td>Angir rekkefølgen til objektet når det forekommer i liste</td>
     <td>1</td>
+</tr>
+<tr>
+    <td>gyldig-fra</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
+    <td>Egenskap for opplaeringsnivaa for å angi fra hvilken dato den er gyldig</td>
+    <td>0..1</td>
+</tr>
+<tr>
+    <td>gyldig-til</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#22-tidsstempel">Tidsstempel</a></td>
+    <td>Egenskap for opplaeringsnivaa for å angi siste dato den er gyldig</td>
+    <td>0..1</td>
+</tr>
+<tr>
+    <td>status</td>
+    <td>URI</td>
+    <td>Angir om opplaeringsnivaa er "publisert" (er gjeldende/gyldig) eller "utgått"</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>kortform</td>
+    <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
+    <td>Kortform av tittel (for tiden ikke i bruk, så arrayet er tomt)</td>
+    <td>0..*</td>
 </tr>
 </table>
