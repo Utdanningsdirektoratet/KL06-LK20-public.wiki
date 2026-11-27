@@ -28,7 +28,7 @@ All the ways give the same data. Choose according to what you want to do:
 | load the whole dataset into your own database | **Dump** (zip, updated every night) | [[Dump\|engDump]] |
 | ask questions across the data and find connections (semantic graph search) | **RDF/SPARQL** | [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) |
 
-The documentation is divided into two GitHub wikis: **this one** deals with the regular API (REST), and the **[SPARQL wiki](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki)** deals with the same data as RDF. If you come from the SPARQL wiki and want to see what a property is called in JSON, you will find it in [[Typer og egenskaper i Grep; REST vs SPARQL]] (in Norwegian).
+The documentation is divided into two GitHub wikis: **this one** deals with the regular API (REST), and the **[SPARQL wiki](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki)** deals with the same data as RDF. If you come from the SPARQL wiki and want to see what a property is called in JSON, you will find it in [[Types and properties in Grep; REST vs SPARQL|engTyper-og-egenskaper-i-Grep;-REST-vs-SPARQL]].
 
 You are also welcome to use [our open Slack channel](https://join.slack.com/t/data-udir-no-kl06/shared_invite/zt-4gyicqzjm-exGfMhF0R7P5gZg1zvn8wA) to follow notifications and ask questions. You can also write to [teknisk.grep@udir.no](mailto:teknisk.grep@udir.no).
 
