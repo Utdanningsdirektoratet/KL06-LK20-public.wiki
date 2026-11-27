@@ -45,5 +45,7 @@ We followed a phased plan with a transition period over the summer, so that all 
 * **Stability:** We can limit (throttle) traffic from individual consumers who unintentionally overload the service.
 * **Security:** Protection against misuse and safeguarding service quality for everyone.
 
+Got your key? Try the calls in [[Recipes for the REST API|engOppskrifter]]. Not working as expected? See [[Troubleshooting and limitations of the REST API|engFeilsøking]].
+
 ---
 *Our ref: GREPF-2653 and GREPF-2838*

@@ -1,3 +1,5 @@
+> For English, see [[Troubleshooting and limitations of the REST API|engFeilsøking]]
+
 # Feilsøking og begrensninger for REST-APIet
 Her står det hva du kan forvente av REST-APIet når det gjelder API-nøkkel, begrensninger, caching og feilsvar, og hvordan du finner ut hvorfor et kall ikke gir det du ventet. Se [[API-nøkler]] for hvordan du skaffer nøkkel, [[REST (json)]] for URL-syntaks og [[Oppskrifter]] for ferdige eksempler.
 
