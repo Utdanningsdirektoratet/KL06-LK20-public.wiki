@@ -1,4 +1,6 @@
 # Velkommen til Grep (_"KL06 med både LK06 og LK20"_)
+> For English, see [[Welcome to Grep|engHome]]
+
 > <img align="left" width="150" src="https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/udir-logo_med_undertekst_w150.png">
 > Denne wikien handler om Grep generelt, og Greps REST-API spesielt. Se også <a href="https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki">Greps SPARQL-tjeneste</a> .
 >
