@@ -16,7 +16,7 @@ All users of the REST API must register and generate a key via our portal:
 2. Select the product "Ubegrenset tilgang" ("Unlimited access"). We will only have one product.
 3. Create a subscription, and preferably enter your company name or the name of your product.<br>
 Naming tip: "Grep" is a bad name, "Lånekassen prod" is a good name. The point is that we can easily recognise you and know whom to contact if we need to.
-4. You will be assigned a **Primary Key** and a **Secondary Key** (both can be used) after manual approval by us.
+4. You will be assigned a **Primary Key** and a **Secondary Key** (both can be used) after manual approval by us. Subscriptions are approved manually by the Grep team, so please expect it to take some time, especially outside office hours. You can use the API without a key in the meantime, but calls are then throttled (see the [timeline](#timeline-for-introduction)).
 
 ## Implementation
 The key must be included as an HTTP header in all requests.
