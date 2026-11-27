@@ -1,3 +1,5 @@
+> For English, see [[Frequently asked questions|engOfte-stilte-spørsmål]]
+
 Her samler vi svar på ofte stilte spørsmål
 
 - [[KL06, LK06 og LK20 – hva er greia]]???

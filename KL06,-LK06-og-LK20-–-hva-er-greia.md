@@ -1,3 +1,5 @@
+> For English, see [[KL06, LK06 and LK20 – what is going on???|engKL06,-LK06-og-LK20-–-hva-er-greia]]
+
 > Denne siden er en del av [[Ofte stilte spørsmål]]
 
 # KL06, LK06 og LK20 – hva er greia???

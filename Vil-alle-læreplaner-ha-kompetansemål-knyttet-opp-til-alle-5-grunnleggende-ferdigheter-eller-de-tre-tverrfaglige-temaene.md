@@ -1,3 +1,5 @@
+> For English, see [[Will all curricula have competence aims linked to all 5 basic skills or all three interdisciplinary topics?|engVil-alle-læreplaner-ha-kompetansemål-knyttet-opp-til-alle-5-grunnleggende-ferdigheter-eller-de-tre-tverrfaglige-temaene]]
+
 > Denne siden er en del av [[Ofte stilte spørsmål]]
 
 ## Spørsmål:

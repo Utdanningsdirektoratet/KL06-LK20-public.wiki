@@ -1,3 +1,5 @@
+> For English, see [[How do I traverse from subject code to competence aim, and vice versa, in REST?|engHvordan-traversere-fra-fagkode-til-kompetansemål,-og-omvendt-i-REST]]
+
 > Denne siden er en del av [[Ofte stilte spørsmål]]
 
 ## Spørsmål:

@@ -1,3 +1,5 @@
+> For English, see [[Are competence aims unique, or will some competence aims recur?|engEr-kompetansemål-unike-eller-vil-noen-kompetansemål-gå-igjen]]
+
 > Denne siden er en del av [[Ofte stilte spørsmål]]
 
 # Spørsmål:
