@@ -1587,7 +1587,7 @@ u:soekehjelp-navn-motsatt-maalform a owl:DatatypeProperty ;
     rdfs:range xsd:string .
 
 u:standpunktvurdering a owl:DatatypeProperty ;
-    rdfs:label "overall achievement-grades"@en,
+    rdfs:label "overall achievement assessment"@en,
         "standpunktvurdering"@nb ;
     rdfs:comment "sub-chapter on overall achievement assessment in a set of competence aims (LK20)"@en,
         "underkapittel om standpunktvurdering i et kompetansemålsett (LK20)"@nb ;
@@ -1776,7 +1776,7 @@ u:vurderingsordning-sluttvurdering a owl:DatatypeProperty ;
     rdfs:range rdf:langString .
 
 u:vurderingsordning-standpunkt a owl:DatatypeProperty ;
-    rdfs:label "examination and assessments, overall achievement grade"@en,
+    rdfs:label "examination and assessments, overall achievement assessment"@en,
         "vurderingsordning, standpunkt"@nb ;
     rdfs:comment "part of the examination and assessment scheme in a curriculum (LK20) that concerns overall achievement assessment"@en,
         "del av vurderingsordningen i en læreplan (LK20) som gjelder standpunktvurdering"@nb ;
@@ -1784,7 +1784,7 @@ u:vurderingsordning-standpunkt a owl:DatatypeProperty ;
     rdfs:range rdf:langString .
 
 u:vurderingsordning-standpunktvurdering-elev a owl:DatatypeProperty ;
-    rdfs:label "overall achievement grade, pupil"@en,
+    rdfs:label "overall achievement assessment, pupil"@en,
         "vurderingsordning, standpunktvurdering elev"@nb ;
     rdfs:comment "indication of whether overall achievement assessment is given for pupils in a subject code"@en,
         "angivelse av om det gis standpunktvurdering for elever i en fagkode"@nb ;
@@ -1792,7 +1792,7 @@ u:vurderingsordning-standpunktvurdering-elev a owl:DatatypeProperty ;
     rdfs:range xsd:boolean .
 
 u:vurderingsordning-standpunktvurdering-privatist a owl:DatatypeProperty ;
-    rdfs:label "overall achievement grade, external candidate"@en,
+    rdfs:label "overall achievement assessment, external candidate"@en,
         "vurderingsordning, standpunktvurdering privatist"@nb ;
     rdfs:comment "indication of whether overall achievement assessment is given for external candidates in a subject code"@en,
         "angivelse av om det gis standpunktvurdering for privatister i en fagkode"@nb ;

@@ -179,7 +179,7 @@ Instances of this grep-type: see the <a href="https://data.udir.no/kl06/v201906/
     <td>0..*</td>
 </tr>
 <tr>
-    <td>yrkestittel</td>
+    <td>[[yrkestittel|property_yrkestittel]]</td>
     <td>Array of <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">language versioned text</a></td>
     <td>Property for programme area to indicate which occupational title this leads to</td>
     <td>0..*</td>

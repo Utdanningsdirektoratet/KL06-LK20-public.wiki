@@ -17,7 +17,7 @@
 - fagmerknad | subject remark (se / see [[merknad]])
 - [[fagområde / subject area|fagområde]] ([[c|type_fagomraade]])
 - [[fagtype / subject type|fagtype]] ([[c|type_fagtype]])
-- fellesfag | common core subjects
+- fellesfag | common core subjects (se / see [[fagtype]])
 - [[forskrift / regulation|forskrift]] (p)
 - [[grunnleggende ferdighet / basic skill|grunnleggende ferdighet]] ([[c|type_grunnleggende_ferdighet_lk20]])
 - [[hovedområde / main subject area|hovedområde]] ([[c|type_hovedomraade]])
@@ -27,7 +27,7 @@
 - kompetansebevis | certificate of competence
 - [[kompetansemål / competence aim|kompetansemål]] ([[c|type_kompetansemaal]])([[c|type_kompetansemaal_lk20]])
 - [[kompetansemålsett / competence aim set|kompetansemålsett]] ([[c|type_kompetansemaalsett]])([[c|type_kompetansemaalsett_lk20]])
-- kryssløp | cross-area specialization
+- kryssløp | cross-area specialization (se / see [[løpstype]])
 - [[Kunnskapsløftet / Knowledge Promotion|Kunnskapsløftet]]
 - [[laereplanstruktur / curriculum structure|laereplanstruktur]] ([[c|type_laereplanstruktur]])
 - [[læreplan / curriculum|læreplan]] ([[c|type_laereplan]])([[c|type_laereplan_lk20]])
@@ -55,7 +55,7 @@
 - sluttvurdering | final assessment
 - [[språk / language|språk]] ([[c|type_spraak]])
 - [[språknivå / language level|språknivå]] ([[c|type_spraaknivaa]])
-- standpunktvurdering | overall achievement grade
+- standpunktvurdering | overall achievement assessment
 - [[status]] ([[c|type_status]])
 - studiekompetanse | university and college admissions certification
 - svennebrev | journeyman's certificate
@@ -73,6 +73,6 @@
 - [[vurderingsordninger-kapittel / examination and assessment chapter|vurderingsordninger-kapittel]]
 - [[vurderingsuttrykk / expression of assessment|vurderingsuttrykk]] ([[c|type_vurderingsuttrykk]])
 - yrkeskompetanse | vocational qualifications
-- yrkestittel | professional title
+- [[yrkestittel / professional title|property_yrkestittel]] (p)
 - [[årstimer / school year hours|årstimer]]
 - [[årstrinn / year level|årstrinn]] ([[c|type_aarstrinn]])

@@ -179,7 +179,7 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/p
     <td>0..*</td>
 </tr>
 <tr>
-    <td>yrkestittel</td>
+    <td>[[yrkestittel|property_yrkestittel]]</td>
     <td>Array av <a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#23-språkversjonert-tekst">språkversjonert tekst</a></td>
     <td>Egenskap for programområde for å angi hvilken yrkestittel dette fører til</td>
     <td>0..*</td>

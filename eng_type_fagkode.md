@@ -274,7 +274,7 @@ We only have two target groups / candidate types today; pupil and private candid
     <td>0..1</td>
 </tr>
 
-<tr><td>standpunktvurdering (overall-achievement-grades<sup>@eng</sup>)</td><td>Boolean</td><td>Boolean value if the examination and assessment scheme is to contain overall achievement grades.</td><td>1</td></tr>
+<tr><td>standpunktvurdering (overall-achievement-assessment<sup>@eng</sup>)</td><td>Boolean</td><td>Boolean value if the examination and assessment scheme is to contain overall achievement assessment.</td><td>1</td></tr>
 
 <tr><td>halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO<br>(half-year-assessment-2-used-for-admission-to-higher-level-in-upper-secondary-school-vigo<sup>@eng</sup>)</td><td>Boolean</td><td>Property for an examination and assessment scheme without overall achievement grades to indicate whether mid-year assessment is used for admission to higher education in upper secondary school (<a href="http://vigo.no">vigo.no</a>).</td><td>1</td></tr>
 

@@ -108,7 +108,7 @@
 
 ### [[standpunktvurdering|http://psi.udir.no/ontologi/kl06/standpunktvurdering]]
 * **@no:** standpunktvurdering
-* **@en:** overall achievement-grades
+* **@en:** overall achievement assessment
 * **Defininsjon@no:**<br>underkapittel om standpunktvurdering i et kompetansemålsett (LK20)
 * **Definition@en:**<br>sub-chapter on overall achievement assessment in a set of competence aims (LK20)
 * **Domain:** [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]]
@@ -216,7 +216,7 @@ Denne egenskapen gjelder json. For json-ld/RDF-SPARQL, se [vurderingsordning-hal
 * **@no:** halvaarsvurdering 2, benyttes ved inntak til høyere trinn, VIGO
 * **@en:** half year-assessment 2, used for admission to higher level in upper scondary school, VIGO
 * **Defininsjon@no:**<br>Egenskap for vurderingsordning uten standpunktvurdering for å angi om halvårsvurdering benyttes ved inntak til høyere trinn i videregående skole (http://vigo.no)
-* **Definition@en:**<br>Property for "fagkode" (subject code) without "standpunktvurdering" (overall-achievement-grades) to indicate whether half-year assessment is used for admission to higher level in upper secondary school (http://vigo.no)
+* **Definition@en:**<br>Property for "fagkode" (subject code) without "standpunktvurdering" (overall-achievement-assessment) to indicate whether half-year assessment is used for admission to higher level in upper secondary school (http://vigo.no)
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** xsd:boolean
 
@@ -262,9 +262,9 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [hoeyeste-nivaa](DataP
 ### vurderingsordning/standpunktvurdering
 Denne egenskapen gjelder egenskapen standpunktvurdering i json-objektet vurderingsordning for fagkoder. For json-ld/RDF-SPARQL. For json, se [vurderingsordning-standpunktvurdering-elev](DataProperties_L‐Z#vurderingsordning-standpunktvurdering-elev) og [vurderingsordning-standpunktvurdering-privatist](DataProperties_L‐Z#vurderingsordning-standpunktvurdering-privatist)
 * **@no:** standpunktvurdering
-* **@en:** overall achievement grade
+* **@en:** overall achievement assessment
 * **Defininsjon@no:**<br>Egenskap for fagkode for å angi om det gis standpunktvurdering
-* **Definition@en:**<br>Attribute for "fagkode" (subject code) to specify whether it will be given overall achievement grades
+* **Definition@en:**<br>Attribute for "fagkode" (subject code) to specify whether overall achievement assessment is given
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** xsd:boolean
 
@@ -273,9 +273,9 @@ Denne egenskapen gjelder egenskapen standpunktvurdering i json-objektet vurderin
 
 ### vurderingsordning-standpunktvurdering
 * **@no:** vurderingsordning, standpunktvurdering
-* **@en:** examination and assessments, overall achievement grade
+* **@en:** examination and assessments, overall achievement assessment
 * **Defininsjon@no:**<br>Egenskap for laereplan_lk20 for å angi den delen av vurderingsordningen som gjelder standpunktvurdering
-* **Definition@en:**<br>Attribute for "laereplan_lk20" (curriculum LK20) to specify the part of the examination and assessments that applies to the overall achievement grade
+* **Definition@en:**<br>Attribute for "laereplan_lk20" (curriculum LK20) to specify the part of the examination and assessments that applies to the overall achievement assessment
 * **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** rdf:langString
 
@@ -320,7 +320,7 @@ Denne egenskapen gjelder egenskapen standpunktvurdering i json-objektet vurderin
 ### [[vurderingsordning-standpunktvurdering-elev|http://psi.udir.no/ontologi/kl06/vurderingsordning-standpunktvurdering-elev]]
 Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/standpunktvurdering](#vurderingsordning/standpunktvurdering)
 * **@no:** vurderingsordning, standpunktvurdering elev
-* **@en:** overall achievement grade, pupil
+* **@en:** overall achievement assessment, pupil
 * **Defininsjon@no:**<br>angivelse av om det gis standpunktvurdering for elever i en fagkode
 * **Definition@en:**<br>indication of whether overall achievement assessment is given for pupils in a subject code
 * **Domain:** [[fagkode|type_fagkode]]
@@ -329,7 +329,7 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/sta
 ### [[vurderingsordning-standpunktvurdering-privatist|http://psi.udir.no/ontologi/kl06/vurderingsordning-standpunktvurdering-privatist]]
 Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/standpunktvurdering](#vurderingsordningstandpunktvurdering)
 * **@no:** vurderingsordning, standpunktvurdering privatist
-* **@en:** overall achievement grade, apprentices
+* **@en:** overall achievement assessment, external candidate
 * **Defininsjon@no:**<br>angivelse av om det gis standpunktvurdering for privatister i en fagkode
 * **Definition@en:**<br>indication of whether overall achievement assessment is given for external candidates in a subject code
 * **Domain:** [[fagkode|type_fagkode]]
@@ -387,6 +387,7 @@ Vi har valgt å bruke singularis-form av termen i REST-objektet "vurderingsordni
 * **Definition@en:**<br>occupational title that a programme area leads to
 * **Domain:** [[programomraade|type_programomraade]]
 * **Range:** rdf:langString
+* **Se også** egen side om [[yrkestittel|property_yrkestittel]]
 ---
 <br><br>
 ## ObjectProperties
