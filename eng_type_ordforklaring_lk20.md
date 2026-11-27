@@ -7,7 +7,7 @@
 # 1. ordforklaring_lk20 | word-explanation<sup>@eng</sup>
 ###### Description
 educational text written by the curriculum authors or those who manage the curriculum, to explain a word or phrase in the curriculum<br>
-Note that this is a new type introduced with the Knowledge Promotion LK20 (the subject renewal, <i>fagfornyelsen</i>).
+Note that this is a new type introduced with the Knowledge Promotion LK20 (the curriculum renewal, <i>fagfornyelsen</i>).
 
 **Note:** The explanations are not part of the regulation text. The type was introduced with LK20.
 

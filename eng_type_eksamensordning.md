@@ -5,7 +5,7 @@
 > - See also glossary lookup on [[eksamensordning]]<sup>@nob</sup>
 
 <a name="eksamensordning"></a>
-# 1. eksamensordning | examination-arrangement<sup>@eng</sup>
+# 1. eksamensordning | type-of-examination-arrangement<sup>@eng</sup>
 ###### Description
 arrangement that the curriculum for a subject uses to specify which examination form or forms the examination in the subject has, and whether it covers one or more subjects
 

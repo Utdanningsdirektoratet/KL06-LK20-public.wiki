@@ -74,7 +74,7 @@ udir:LK06 a udir:Revisjon ;
     skos:notation "LK06" .
 
 udir:LK20 a udir:Revisjon ;
-    rdfs:label "LK20 (fagfornyelsen)"@nb, "LK20 (fagfornyinga)"@nn, "LK20 (the subject renewal)"@en ;
+    rdfs:label "LK20 (fagfornyelsen)"@nb, "LK20 (fagfornyinga)"@nn, "LK20 (the curriculum renewal)"@en ;
     rdfs:comment "Revisjonen av Kunnskapsløftet (fagfornyelsen), innført fra 2020."@nb ;
     udir:reform udir:KL06 ;
     udir:rekkefoelge 2 ;

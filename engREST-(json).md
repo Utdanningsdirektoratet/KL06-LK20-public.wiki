@@ -7,7 +7,7 @@
 >
 > See also [[Liste over alle typene i Grep|engListe-over-alle-typene-i-Grep]] to find all available types in Grep that you can list.
 
-If you have used or know our API from before the "subject renewal" (_fagfornyelsen_), we recommend starting with the short article _[[Hva er nytt med v201906]]_ (in Norwegian).
+If you have used or know our API from before the "curriculum renewal" (_fagfornyelsen_), we recommend starting with the short article _[[Hva er nytt med v201906]]_ (in Norwegian).
 
 # Lists and lookups of instances
 Lists are useful for getting references to all instances of the types of objects we offer in Grep. You can then traverse further to get all the information available for a given instance in the list.

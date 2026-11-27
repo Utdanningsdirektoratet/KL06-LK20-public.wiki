@@ -254,7 +254,7 @@ We only have two target groups / candidate types today; pupil and private candid
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Reference object</a></td><td>Reference to object (Grep-type 'trekkordning' (draw-arrangement<sup>@eng</sup>) (see <a href="https://data.udir.no/kl06/v201906/trekkordninger">list of occurrences</a>)) which indicates which draw arrangement applies to the subject code for the given target group (pupil / private candidate), according to the Education Regulations (opplæringsforskrifta) § 9-28 (<a href="https://www.udir.no/regelverkstolkninger/opplaring/forskrift-om-grunnskoleopplaringa-og-den-vidaregaande-opplaringa-opplaringsforskrifta/tredje-delen--fellesreglar-for-grunnskoleopplaringa-og-den-vidaregaande-opplaringa-for-barn-og-unge/kapittel-9-individuell-vurdering/v.-eksamen/-9-28-eksamensformer-tidsramme-og-trekk-av-elevar-til-eksamen">examination forms, time frames and draw of pupils for examination, with Udir's interpretation</a>).</td><td>0..1</td></tr>
 
 <tr>
-    <td>type-eksamensordning (examination-arrangement-type<sup>@eng</sup>)</td>
+    <td>type-eksamensordning (type-of-examination-arrangement<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Reference object</a></td>
     <td>Reference to object (the Grep-type eksamensordning (examination arrangement) (see <a href="https://data.udir.no/kl06/v201906/eksamensordninger">list of instances</a>)) which indicates the type of examination arrangement that applies to the target group specified in the examination and assessment scheme</td>
     <td>0..1</td>

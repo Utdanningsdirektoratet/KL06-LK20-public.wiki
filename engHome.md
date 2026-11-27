@@ -43,7 +43,7 @@ Grep mainly consists of two main parts.
 In the article [[Grafer om Grep]] (in Norwegian) you will see a slightly more detailed model describing the content of Grep and read about how these parts are connected, which will hopefully make it easier to start using data from Grep.
 
 ## Current version of Grep: v201906
-<img align="left" width="100" src="https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/kontinuerlig_arbeid_hv_bg.png" /> We are continuously working on further development and improving Grep. The current version includes both the old curricula in LK06 and the new ones that came with LK20 (also called the subject renewal/fagfornyelsen), as well as other code lists for both LK06 and LK20.
+<img align="left" width="100" src="https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/kontinuerlig_arbeid_hv_bg.png" /> We are continuously working on further development and improving Grep. The current version includes both the old curricula in LK06 and the new ones that came with LK20 (also called the curriculum renewal/fagfornyelsen), as well as other code lists for both LK06 and LK20.
 
 Remember that versions of Grep must not be confused with versions of content elements, e.g., versions of the various curricula.
 

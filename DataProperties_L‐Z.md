@@ -195,7 +195,7 @@
 
 ### [[vurdering|http://psi.udir.no/ontologi/kl06/vurdering]]
 * **@no:** vurdering
-* **@en:** assesment-chapter
+* **@en:** assessment-chapter
 * **Defininsjon@no:**<br>vurderingskapittel i en læreplan (LK06)
 * **Definition@en:**<br>assessment chapter in a curriculum (LK06)
 * **Domain:** [[laereplan|type_laereplan]]
@@ -204,7 +204,7 @@
 ### [[vurderingsordning|http://psi.udir.no/ontologi/kl06/vurderingsordning]]
 Gjelder RDF/SPARQL og viser "vurderingsordning-kapittel/beskrivelse/tekst" i REST.
 * **@no:** vurderingsordning
-* **@en:** assesment-chapter
+* **@en:** assessment-chapter
 * **Defininsjon@no:**<br>Egenskap for læreplan (LK20) for å holde på vurderingskapittelet i læreplanen
 * **Definition@en:**<br>Property for curriculum (LK20) to hold the assessment-chapter
 * **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
@@ -224,7 +224,7 @@ Denne egenskapen gjelder json. For json-ld/RDF-SPARQL, se [vurderingsordning-hal
 ### [[vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-elev|http://psi.udir.no/ontologi/kl06/vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-elev]]
 Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO](#vurderingsordninghalvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO)
 * **@no:** vurderingsordning - halvaarsvurdering 2, benyttes ved inntak til høyere trinn, VIGO, for elever
-* **@en:** examination-and-assesment - half year-assessment 2, used for admission to higher level in upper scondary school, VIGO, for pupils/students
+* **@en:** examination-and-assessment - half year-assessment 2, used for admission to higher level in upper scondary school, VIGO, for pupils/students
 * **Defininsjon@no:**<br>angivelse av om halvårsvurdering benyttes ved inntak til høyere trinn i videregående skole (vigo.no) for elever, i en vurderingsordning uten standpunktvurdering
 * **Definition@en:**<br>indication of whether mid-year assessment is used for admission to a higher level in upper secondary school (vigo.no) for pupils, in an examination and assessment scheme without overall achievement assessment
 * **Domain:** [[fagkode|type_fagkode]]
@@ -233,7 +233,7 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/hal
 ### [[vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-privatist|http://psi.udir.no/ontologi/kl06/vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-privatist]]
 Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO](#vurderingsordninghalvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO)
 * **@no:** vurderingsordning - halvaarsvurdering 2, benyttes ved inntak til høyere trinn, VIGO, for privatister
-* **@en:** examination-and-assesment - half year-assessment 2, used for admission to higher level in upper scondary school, VIGO, for pupils/students
+* **@en:** examination-and-assessment - half year-assessment 2, used for admission to higher level in upper scondary school, VIGO, for pupils/students
 * **Defininsjon@no:**<br>angivelse av om halvårsvurdering benyttes ved inntak til høyere trinn i videregående skole (vigo.no) for privatister, i en vurderingsordning uten standpunktvurdering
 * **Definition@en:**<br>indication of whether mid-year assessment is used for admission to a higher level in upper secondary school (vigo.no) for external candidates, in an examination and assessment scheme without overall achievement assessment
 * **Domain:** [[fagkode|type_fagkode]]
@@ -303,7 +303,7 @@ Denne egenskapen gjelder egenskapen standpunktvurdering i json-objektet vurderin
 * **@no:** vurderingsordning, modulvurdering
 * **@en:** examination and assessments, module assessment
 * **Defininsjon@no:**<br>Egenskap for laereplan_lk20 for å angi den delen av vurderingsordningen som handler om modulvurdering
-* **Definition@en:**<br>Property for laereplan_lk20 to specify the part of the examination and assessments that deals with module assesment
+* **Definition@en:**<br>Property for laereplan_lk20 to specify the part of the examination and assessments that deals with module assessment
 * **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** rdf:langString
 
@@ -312,7 +312,7 @@ Denne egenskapen gjelder egenskapen standpunktvurdering i json-objektet vurderin
 * **@no:** vurderingsordning, sluttvurdering
 * **@en:** examination and assessments, final assessment
 * **Defininsjon@no:**<br>Egenskap for laereplan_lk20 for å angi den delen av vurderingsordningen som handler om sluttvurdering
-* **Definition@en:**<br>Property for laereplan_lk20 to specify the part of the examination and assessments that deals with final assesment
+* **Definition@en:**<br>Property for laereplan_lk20 to specify the part of the examination and assessments that deals with final assessment
 * **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** rdf:langString
 
@@ -338,7 +338,7 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/sta
 ### vurderingsordning/trekkordning
 Denne egenskapen gjelder egenskapen trekkordning i json-objektet vurderingsordning. For json-ld/RDF/SPARQL, se [vurderingsordning-trekkordning-elev](DataProperties_L‐Z#vurderingsordning-trekkordning-elev) og [vurderingsordning-trekkordning-privatist](DataProperties_L‐Z#vurderingsordning-trekkordning-privatist)
 * **@no:** vurderingsordning - trekkordning, elev
-* **@en:** examination-and-assesment - draw-system, pupil
+* **@en:** examination-and-assessment - draw-system, pupil
 * **Defininsjon@no:**<br>Egenskap for fagkode, for å angi om faget er trekkfag eller om det er obligatorisk eksamen for elever
 * **Definition@en:**<br>Property for "fagkode" (subject code) to determine whether the subject is "trekkfag" (subject which examination you were drawn out in) or whether it is "obligatorsik" (mandatory) exam for pupils
 * **Domain:** [[fagkode|type_fagkode]]
@@ -347,7 +347,7 @@ Denne egenskapen gjelder egenskapen trekkordning i json-objektet vurderingsordni
 ### [[vurderingsordning-trekkordning-elev|http://psi.udir.no/ontologi/kl06/vurderingsordning-trekkordning-elev]]
 Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/trekkordning](#vurderingsordningtrekkordning)
 * **@no:** vurderingsordning - trekkordning, elev
-* **@en:** examination-and-assesment - draw-system, pupil
+* **@en:** examination-and-assessment - draw-system, pupil
 * **Defininsjon@no:**<br>trekkordning som gjelder for elever i en fagkode
 * **Definition@en:**<br>draw arrangement that applies to pupils in a subject code
 * **Domain:** [[fagkode|type_fagkode]]
@@ -356,7 +356,7 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/tre
 ### [[vurderingsordning-trekkordning-privatist|http://psi.udir.no/ontologi/kl06/vurderingsordning-trekkordning-privatist]]
 Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/trekkordning](#vurderingsordningtrekkordning)
 * **@no:** vurderingsordning - trekkordning, privatist
-* **@en:** examination-and-assesment - draw-system, external candidate
+* **@en:** examination-and-assessment - draw-system, external candidate
 * **Defininsjon@no:**<br>trekkordning som gjelder for privatister i en fagkode
 * **Definition@en:**<br>draw arrangement that applies to external candidates in a subject code
 * **Domain:** [[fagkode|type_fagkode]]
@@ -373,9 +373,9 @@ Gjelder kun REST. For RDF/SPARQL, se hhv
 
 Vi har valgt å bruke singularis-form av termen i REST-objektet "vurderingsordninger" i RDF-SPARQL. REST-objektet "vurderingsordning" (singularis) og RDF/SPARQL-egenskapen "vurderingsordning" inneholder et stort tekstfelt for alle aktuelle vurderingsordninger for en gitt læreplan, og dette feltet vil utgå ved et senere kontraktbrudd av APIet. I dag er dette feltet nedbrutt til de egenskapene som er gjengitt i listen over, og vi har som nevnt valgt å bruke singularis-formen i SPARQL. For REST finner vi de ulike objektene i listen over som underobjekter under objektet "vurderingsordninger" (da uten prefikset "vurderingsordninger-", og uten eventuelle postfikser som "-elever", "-privatister").
 * **@no:** vurderingsordninger-kapittel
-* **@en:** examination and assesment chapter
+* **@en:** examination and assessment chapter
 * **Defininsjon@no:**<br>Egenskap for læreplan (LK20) for vurderingsordnings-kapittelet (objekt med flere egenskaper)
-* **Definition@en:**<br>Property for curriculum (LK20) to hold the examination-and-assesment chapter (object with more properties)
+* **Definition@en:**<br>Property for curriculum (LK20) to hold the examination-and-assessment chapter (object with more properties)
 * **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** xsd:anyURI
 * **Se også** egen artikkel om [vurderingsordninger-kapittel](DataProperties_L‐Z#vurderingsordninger-kapittel)

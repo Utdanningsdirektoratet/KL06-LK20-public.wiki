@@ -181,7 +181,7 @@ Denne forekommer kun i REST. For RDF/SPARQL, se [vurderingsordning-hoeyeste-niva
 * **@no:** høyeste nivå
 * **@en:** highest-level
 * **Defininsjon@no:**<br>Egenskap for fagkode, og objektet vurderingsordning for å angi om den representerer høyeste nivå
-* **Definition@en:**<br>Attribute for "fagkode" (subject code) and its object 'vurderingsordning' (examination-and-assesment) to specify whether it represents the highest level for pupils and apprentices
+* **Definition@en:**<br>Attribute for "fagkode" (subject code) and its object 'vurderingsordning' (examination-and-assessment) to specify whether it represents the highest level for pupils and apprentices
 * **Domain:** [[fagkode|type_fagkode]]
 * **Range:** xsd:boolean
 

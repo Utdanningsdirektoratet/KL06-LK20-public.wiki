@@ -10,14 +10,14 @@
 - @nob: _utgave av en reform, med eget læreplanverk_
 - @eng: _edition of a reform, with its own national curriculum framework_
 
-**Note:** The Knowledge Promotion has two revisions: LK06 (first) and LK20 (the subject renewal). The Sami curriculum frameworks (LK06S and LK20S) are variants within a revision, not separate revisions.
+**Note:** The Knowledge Promotion has two revisions: LK06 (first) and LK20 (the curriculum renewal). The Sami curriculum frameworks (LK06S and LK20S) are variants within a revision, not separate revisions.
 
 ## Instances (Grep's proposal)
 | Instance | URI | Type | Note |
 |:---|:---|:---|:---|
 | The Knowledge Promotion (KL06) | `http://psi.udir.no/ontologi/KL06` | reform | |
 | LK06 | `http://psi.udir.no/ontologi/LK06` | revision 1 of KL06 | The national curriculum framework for the Knowledge Promotion, introduced from 2006 |
-| LK20 (the subject renewal) | `http://psi.udir.no/ontologi/LK20` | revision 2 of KL06 | The revision of the Knowledge Promotion (fagfornyelsen), introduced from 2020 |
+| LK20 (the curriculum renewal) | `http://psi.udir.no/ontologi/LK20` | revision 2 of KL06 | The revision of the Knowledge Promotion (fagfornyelsen), introduced from 2020 |
 
 ## Technical implementation in Grep
 There is no class or property for this in Grep. Which revision a type belongs to is evident from the name of the type:

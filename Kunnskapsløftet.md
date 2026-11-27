@@ -2,7 +2,7 @@
 
 ## Definisjon | Definition
 - @nob: "Kunnskapsløftet": _navnet på reformen i grunnskole og videregående opplæring som startet høsten 2006 (LK06), og som fikk en revisjon i 2020 (LK20, også kalt fagfornyelsen)_
-- @eng: "Knowledge Promotion": _the name of the reform in primary and secondary education that started in autumn 2006 (LK06), and that was revised in 2020 (LK20, also called the subject renewal/fagfornyelsen)_
+- @eng: "Knowledge Promotion": _the name of the reform in primary and secondary education that started in autumn 2006 (LK06), and that was revised in 2020 (LK20, also called the curriculum renewal/fagfornyelsen)_
 
 Kunnskapsløftet er navnet på reformen i grunnskole og videregående opplæring som startet høsten 2006 (LK06), og som fikk en revisjon i 2020 (LK20, også kalt fagfornyelsen).
 
