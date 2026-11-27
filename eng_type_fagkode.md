@@ -139,7 +139,7 @@ Reference(s) to objects (of type [[merkelapp|eng_type_merkelapp]]) that associat
 </tr>
 
 <tr>
-    <td><a href="#oppgave">oppgave</a> (examination-arrangement<sup>@eng</sup>)</td>
+    <td><a href="#oppgave">oppgave</a> (examination-task<sup>@eng</sup>)</td>
     <td>Object</td>
     <td>"fagkode" (subject code<sup>@eng</sup>) property to specify whether the exam is centrally provided, or locally provided.</td>
     <td>0..1</td>
@@ -534,7 +534,7 @@ Property for "fagkode" (subject code<sup>@eng</sup>) to refer to and describe th
 </table>
 
 <a name="oppgave"></a>
-## 1.5 oppgave (examination-arrangement<sup>@eng</sup>)
+## 1.5 oppgave (examination-task<sup>@eng</sup>)
 ###### Description
 Property for "fagkode" (subject code<sup>@eng</sup>) to specify whether the exam is centrally provided, or locally provided.
 ###### Properties, oppgave
@@ -554,13 +554,13 @@ Property for "fagkode" (subject code<sup>@eng</sup>) to specify whether the exam
 <tr>
     <td>uri</a>
     </td><td>URI</td>
-    <td>Globally unique URL-based identifier for current examination-arrangement<br>either "http://psi.udir.no/kl06/oppgave_lokal" or "http://psi.udir.no/kl06/oppgave_sentral"</td>
+    <td>Globally unique URL-based identifier for current examination-task<br>either "http://psi.udir.no/kl06/oppgave_lokal" or "http://psi.udir.no/kl06/oppgave_sentral"</td>
     <td>1</td>
 </tr>
 <tr>
     <td>grep-type</a></td>
     <td>URI</td>
-    <td>Specifies the type of the current examination-arrangement to be of the Grep type "[[oppgave|eng_type_oppgave]]" (no array in the API)</td>
+    <td>Specifies the type of the current examination-task to be of the Grep type "[[oppgave|eng_type_oppgave]]" (no array in the API)</td>
     <td>1</td>
 </tr>
 </table>

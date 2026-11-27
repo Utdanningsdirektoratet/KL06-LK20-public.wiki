@@ -2,7 +2,7 @@
 
 ## Definisjon | Definition
 - @nob: "oppgave": _angivelse av om en eksamensoppgave utarbeides sentralt av Utdanningsdirektoratet eller lokalt av kommunen eller fylkeskommunen_
-- @eng: "examination-arrangement": _indication of whether an examination task is prepared centrally by the Norwegian Directorate for Education and Training or locally by the municipality or county authority_
+- @eng: "examination-task": _indication of whether an examination task is prepared centrally by the Norwegian Directorate for Education and Training or locally by the municipality or county authority_
 
 
 **Merknad:** Kilde: opplæringsforskrifta § 9-26 (ved sentralt gitt eksamen utarbeider Utdanningsdirektoratet eksamensoppgavene; ved lokalt gitt eksamen gjør kommunen eller fylkeskommunen det). Adressen (URIen) til typen brukes også som egenskap.

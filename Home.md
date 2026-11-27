@@ -54,6 +54,6 @@ Husk at versjoner av Grep ikke må forveksles med versjoner av innholdselementer
 ## Videre lesing
 - [[Liste over alle typene i Grep]]: alle klassene/typene i datamodellen, med beskrivelse
 - [[Grafer om Grep]]: hvordan delene henger sammen
-- [[Ordliste]]: begrepene vi bruker
+- [[Ordliste]]: begrepene vi bruker (norsk og engelsk side om side)
 - [[Ofte stilte spørsmål]]
 - [[Mer i dybden]]: utvalgte temaer

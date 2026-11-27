@@ -25,7 +25,7 @@
 u: a owl:Ontology ;
     rdfs:label "The Grep ontology"@en,
         "Grep-ontologien"@nb ;
-    dcterms:modified "2026-11-26"^^xsd:date ;
+    dcterms:modified "2026-11-27"^^xsd:date ;
     rdfs:comment "Ontology for Grep – the national database for subjects, curricula and training offers in basic education in Norway. Describes the classes and properties as they are used in the Grep data."@en,
         "Ontologi for Grep – den nasjonale databasen for fag, læreplaner og opplæringstilbud i grunnopplæringen i Norge. Beskriver klassene og egenskapene slik de brukes i Grep-dataene."@nb ;
     rdfs:seeAlso <https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki>,
@@ -266,7 +266,7 @@ u:Merknadstype a owl:Class ;
 u:merknadstype rdfs:subClassOf u:Merknadstype .
 
 u:Oppgave a owl:Class ;
-    rdfs:label "Examination-arrangement"@en,
+    rdfs:label "Examination task"@en,
         "Oppgave"@nb ;
     rdfs:comment "indication of whether an examination task is prepared centrally by the Norwegian Directorate for Education and Training or locally by the municipality or county authority"@en,
         "angivelse av om en eksamensoppgave utarbeides sentralt av Utdanningsdirektoratet eller lokalt av kommunen eller fylkeskommunen"@nb ;
@@ -817,7 +817,7 @@ u:naar-kan-man-ta-eksamen-siste-semester a owl:ObjectProperty ;
     rdfs:range u:Semester .
 
 u:oppgave a owl:ObjectProperty ;
-    rdfs:label "examination-arrangement"@en,
+    rdfs:label "examination task"@en,
         "oppgave"@nb ;
     rdfs:comment "indication of whether the examination task in a subject code is prepared centrally or locally"@en,
         "angivelse av om eksamensoppgaven i en fagkode utarbeides sentralt eller lokalt"@nb ;

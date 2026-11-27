@@ -128,7 +128,7 @@ Reference(s) to objects (of type [[merkelapp|eng_type_merkelapp]]) that attach a
 ## 1.1 laereplan-referanse
 ###### Description
 Reference to object(s) linking the teaching subject to the competence aim sets of the curriculum, to indicate the target group of the education.<br>
-This property creates a bridge between administrative code lists (such as [[subject codes|eng_type_fagkode]] and the offering structure, <i>tilbudsstruktur</i>) and the content of the education (the curriculum sphere) for specific target groups (indicated in competence aim sets) and level/year (indicated in subject codes).
+This property creates a bridge between administrative code lists (such as [[subject codes|eng_type_fagkode]] and the programme structure, <i>tilbudsstruktur</i>) and the content of the education (the curriculum sphere) for specific target groups (indicated in competence aim sets) and level/year (indicated in subject codes).
 
 ###### Properties, laereplan-referanse
 

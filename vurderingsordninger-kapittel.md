@@ -1,4 +1,8 @@
 # Vurderingsordninger-kapittel i laereplan_lk20
+
+## Definisjon | Definition
+- @nob: "vurderingsordninger-kapittel": _egenskap for læreplan (LK20) som inneholder kapittelet «Vurderingsordning», fordelt på egne deler (blant annet standpunktvurdering, eksamen for elever og eksamen for privatister)_
+- @eng: "examination-and-assessment-chapter": _property of curriculum (LK20) that holds the chapter "Vurderingsordning" (examination and assessment), divided into separate parts (including overall achievement grade, examination for pupils and examination for external candidates)_
 ---
 > Oppsummering:<br>- Ikke bruk "vurderingsordning-kapittel", bruk heller "vurderingsordninger-kapittel" i denne versjonen av Grep (v201906)<br>- "vurderingsordning-kapittel" forsvinner ved neste versjon av Grep<br>- Ved neste versjon av Grep kan det hende vi restrukturerer hele dette kapittelet
 
