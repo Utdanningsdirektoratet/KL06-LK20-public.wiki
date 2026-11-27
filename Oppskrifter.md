@@ -1,3 +1,5 @@
+> For English, see [[Recipes for the REST API|engOppskrifter]]
+
 # Oppskrifter for REST-APIet
 Her er noen vanlige oppgaver, med kall du kan kopiere og svar du kan sammenligne med. Alle eksemplene er kjørt mot `https://data.udir.no/kl06/v201906`. Svarene er forkortet med «…».
 

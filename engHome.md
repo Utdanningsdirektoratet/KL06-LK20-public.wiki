@@ -15,7 +15,7 @@
    ```
    curl -H "x-api-key: <your key>" https://data.udir.no/kl06/v201906/fagkoder/NOR1204
    ```
-3. **Find out what you got.** The response is a JSON object. See [[List of all types in Grep|engListe-over-alle-typene-i-Grep]] to read what the fields mean, and [[REST (json)|engREST-(json)]] for how to list and look up instances. Feel free to try the calls in [[Swagger|engSwagger]]. See also [[Oppskrifter]] (in Norwegian) for ready-made examples (subject code, current curriculum, competence aims, language).
+3. **Find out what you got.** The response is a JSON object. See [[List of all types in Grep|engListe-over-alle-typene-i-Grep]] to read what the fields mean, and [[REST (json)|engREST-(json)]] for how to list and look up instances. Feel free to try the calls in [[Swagger|engSwagger]]. See also [[Recipes for the REST API|engOppskrifter]] for ready-made examples (subject code, current curriculum, competence aims, language).
 
 > You can also call the API without a key, for example while waiting for approval, but anonymous calls have been throttled with *rate limiting* (approx. 100 calls per 60 seconds) since 1 October 2026. With a key, you avoid this.
 
@@ -36,7 +36,7 @@ You are also welcome to use [our open Slack channel](https://join.slack.com/t/da
 [<img align="left" width="300" src="https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/grep_som_grafer_l_trsp.png">](../wiki/Grafer-om-Grep)
 Grep mainly consists of two main parts.
 
-1. The curriculum sphere (_læreplansfæren_)<br>The first can be called the "curriculum sphere," i.e., everything related to the curricula in LK06 and LK20 and their content, such as competence goal sets and competence goals.
+1. The curriculum sphere (_læreplansfæren_)<br>The first can be called the "curriculum sphere," i.e., everything related to the curricula in LK06 and LK20 and their content, such as competence aim sets and competence aims.
 
 2. The administrative sphere (_fagkoder_ and offering structure)<br>The second part consists of administrative data, such as subject codes (including those typically related to assessment, diplomas, and other documentation), grade levels, and the educational structure with education programs and underlying program areas.
 
