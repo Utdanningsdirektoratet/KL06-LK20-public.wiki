@@ -16,7 +16,7 @@ Alle brukere, av REST-APIet, må registrere seg og generere en nøkkel via vår 
 2. Velg produktet "Ubegrenset tilgang" (Vi kommer bare til å ha ett "produkt").
 3. Opprett et abonnement ("Subscription"), og skriv gjerne firmanavn/navn på produktet ditt e.l.<br>
 Tips til navn: "Grep" er et dårlig navn, "Lånekassen prod" er et bra navn. Husk at meningen er at vi lett kan gjenkjenne dere for å finne ut hvem vi skal ta kontakt med om vi trenger det.
-4. Du vil få tildelt en **Primary Key** og en **Secondary Key** (begge kan brukes) etter en manuell godkjenning hos oss.
+4. Du vil få tildelt en **Primary Key** og en **Secondary Key** (begge kan brukes) etter en manuell godkjenning hos oss. Abonnementet godkjennes manuelt av Grep-teamet, så du må regne med at det kan ta litt tid, særlig utenfor kontortid. Du kan bruke APIet uten nøkkel i mellomtiden, men da er kallene strupet (se [tidsplanen](#tidsplan-for-innf%C3%B8ring)).
 
 ## Implementering
 Nøkkelen skal inkluderes som en HTTP-header i alle forespørsler.
