@@ -1,3 +1,5 @@
+> For English, see [[Dump of json and jsonld|engDump]]
+
 # Dump av json og jsonld
 Endepunktene:
 - "json-zip": "https://data.udir.no/kl06/v201906/dump/json" som returnerer fila v201906.json.zip

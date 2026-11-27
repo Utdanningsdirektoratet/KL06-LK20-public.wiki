@@ -25,7 +25,7 @@ All the ways give the same data. Choose according to what you want to do:
 | You want to … | Use | Start here |
 |---|---|---|
 | build a web service or app that fetches curricula and code lists | **REST (json)** | [[REST (json)\|engREST-(json)]] |
-| load the whole dataset into your own database | **Dump** (zip, updated every night) | [[Dump]] (in Norwegian) |
+| load the whole dataset into your own database | **Dump** (zip, updated every night) | [[Dump\|engDump]] |
 | ask questions across the data and find connections (semantic graph search) | **RDF/SPARQL** | [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) |
 
 The documentation is divided into two GitHub wikis: **this one** deals with the regular API (REST), and the **[SPARQL wiki](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki)** deals with the same data as RDF. If you come from the SPARQL wiki and want to see what a property is called in JSON, you will find it in [[Typer og egenskaper i Grep; REST vs SPARQL]] (in Norwegian).
