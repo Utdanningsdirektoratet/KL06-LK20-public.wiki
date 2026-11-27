@@ -6,7 +6,7 @@ Her forteller vi om det som er nytt i Grep og som er ferdig, med den nyeste endr
 ## 2026
 **API-nøkler for REST-APIet.** Nøkler ble lansert 1. juni 2026, og fra 1. oktober 2026 håndheves de: anonyme kall begrenses med rate limiting. Se [[API-nøkler]] og [[Feilsøking]].
 
-**SPARQL-endepunktene har gått over til Apache Jena Fuseki** (9. oktober 2026, tidligere GraphDB). Se [SPARQL-wikien](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki).
+**SPARQL-endepunktene har gått over til Apache Jena Fuseki** (9. november 2026, tidligere GraphDB). Se [SPARQL-wikien](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki).
 
 ## 2025
 **Forberedende opplæring for voksne (FOV) kan nå identifiseres direkte** (juni 2025). Det er nye verdier for fagtype (`fagtype_fov`, kortform «FV») og opplæringsnivå (`opplaeringsnivaa_fov`). Før måtte du kombinere fagtypen `fagtype_grunnskolefag` med merkelappen `for_voksenopplaering`. Merkelappene er beholdt. Se [[GREPF‐2601B]].
