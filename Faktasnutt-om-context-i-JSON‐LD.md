@@ -1,3 +1,5 @@
+> For English, see [[Fact snippet about context in JSON-LD|engFaktasnutt-om-context-i-JSON-LD]]
+
 > Dette er en faktasnutt for artikkelen [[Typer og egenskaper i Grep; REST vs SPARQL]]
 
 

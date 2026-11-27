@@ -60,7 +60,7 @@ _It is therefore somewhat artificial to show the JSON-LD files that underlie the
 
 The excerpt of the file below is the JSON-LD variant of what is shown in the previous example. You can get it from our [nightly dump](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/engDump) <sub>(download the JSON-LD zip file, unpack it, and find KV917.jsonld)</sub>.<br>
 
-The file starts with @context – see the whole @context object and an explanation in [[Faktasnutt om context i JSON‐LD]]
+The file starts with @context – see the whole @context object and an explanation in [[Fact snippet about @context in JSON-LD|engFaktasnutt-om-context-i-JSON-LD]]
  ```json
 {
   "@context ... see the separate fact snippet about @context in JSON-LD"
