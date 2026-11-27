@@ -7,9 +7,9 @@
 - @eng: "professional-title": _occupational title that a programme area leads to_
 
 
-**Merknad:** Dette er en egenskap (ikke en type i Grep). Den finnes på programområder som fører til en yrkestittel, i hovedsak programområder på vg3, og er et språkversjonert tekstfelt (ikke en referanse til et eget objekt). Ikke alle programområder har den. Per 2026-11-27 har 310 av 498 programområder en yrkestittel (305 på vg3 og 5 på «opplæring i bedrift»), fordelt på 246 ulike yrkestitler. Av disse er 202 publiserte og 108 utgåtte programområder.
+**Merknad:** Dette er en egenskap som finnes på programområder som fører til en yrkestittel, i hovedsak programområder på vg3, og er et språkversjonert tekstfelt (ikke en referanse til et eget objekt). Ikke alle programområder har den. Per 2026-11-27 har 310 av 498 programområder en yrkestittel (305 på vg3 og 5 på «opplæring i bedrift»), fordelt på 246 ulike yrkestitler. Av disse er 202 publiserte og 108 utgåtte programområder.
 
-**Note:** This is a property (not a type in Grep). It is found on programme areas that lead to an occupational title, mainly programme areas at vg3, and is a language-versioned text field (not a reference to a separate object). Not every programme area has it. The values are in practice only available in Norwegian (`default` and `nob`); English titles are not provided.
+**Note:** This is a property, found on programme areas that lead to an occupational title, mainly programme areas at vg3, and is a language-versioned text field (not a reference to a separate object). Not every programme area has it. The values are in practice only available in Norwegian (`default` and `nob`); English titles are not provided.
 
 ##### Egenskap for:
 - programomraade
