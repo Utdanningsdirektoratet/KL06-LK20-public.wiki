@@ -7,15 +7,15 @@
 > _Grep er ikke et eget nettsted, men en database som nettjenester og andre kan hente data fra og presentere videre for sluttbrukere. Eksempler på dette er [direktoratets egne presentasjon av innholdet](https://www.udir.no/laring-og-trivsel/lareplanverket/), og [vilbli.no](https://www.vilbli.no), som er en ekstern tjeneste. På den måten er vi vår egen datakonsument på linje med hvem som helst av våre eksterne brukere._
 
 
-## Kom i gang på fem minutter
-1. **Skaff API-nøkkel.** Registrer deg i [portalen for API-håndtering](https://grep-apikeys.udir.no/), velg produktet «Ubegrenset tilgang» og opprett et abonnement. Se [[API-nøkler]] for fremgangsmåte.
+## Kom i gang
+1. **Skaff API-nøkkel.** Registrer deg i [portalen for API-håndtering](https://grep-apikeys.udir.no/), velg produktet «Ubegrenset tilgang» og opprett et abonnement. Abonnementet godkjennes manuelt av Grep-teamet, så du må regne med at det kan ta litt tid, særlig utenfor kontortid. Se [[API-nøkler]] for fremgangsmåte.
 2. **Gjør et første kall.** Send nøkkelen i headeren `x-api-key`:
    ```
    curl -H "x-api-key: <din nøkkel>" https://data.udir.no/kl06/v201906/fagkoder/NOR1204
    ```
 3. **Finn ut hva du fikk.** Svaret er et JSON-objekt. Se [[Liste over alle typene i Grep]] for å lese hva feltene betyr, og [[REST (json)]] for hvordan du lister og slår opp forekomster. Prøv gjerne kallene i [[Swagger]]. Se også [[Oppskrifter]] for ferdige eksempler (fagkode, gjeldende læreplan, kompetansemål, språk).
 
-> Anonyme kall er begrenset med *rate limiting* (ca. 100 kall per 60 sekunder) fra 1. oktober 2026. Med nøkkel slipper du dette.
+> Du kan også kalle APIet uten nøkkel, for eksempel mens du venter på godkjenning, men anonyme kall er strupet med *rate limiting* (ca. 100 kall per 60 sekunder) siden 1. oktober 2026. Med nøkkel slipper du dette.
 
 ## Hvilken vei skal jeg velge?
 Alle veiene gir de samme dataene. Velg etter hva du skal gjøre:
