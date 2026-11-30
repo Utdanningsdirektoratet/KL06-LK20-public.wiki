@@ -16,13 +16,13 @@ Lister er fine for å få tak i referanser til alle forekomster av de typene obj
 `https://data.udir.no/kl06/v{versjon}/{type}`, for eksempel https://data.udir.no/kl06/v201906/fagkoder
 
 **Forekomst av en gitt type har følgende URL-syntaks:**<br>
-`https://data.udir.no/kl06/v{versjon}/{type}/{kode}`, for eksempel https://data.udir.no/kl06/v201906/fagkoder/NOR1204
+`https://data.udir.no/kl06/v{versjon}/{type}/{kode}`, for eksempel https://data.udir.no/kl06/v201906/fagkoder/NOR1260
  
 Legg merke til forskjellen på forventet {type} i en URL-request, og "grep-type" som er en attributt som finnes i alle forekomster.
-- **NOR1204** forekommer i arrayet http://data.udir.no/kl06/v201906/fagkoder (plur.)
-- **NOR1204** er av "grep-type": "http://psi.udir.no/ontologi/kl06/fagkode" (sing.)
+- **NOR1260** forekommer i arrayet http://data.udir.no/kl06/v201906/fagkoder (plur.)
+- **NOR1260** er av "grep-type": "http://psi.udir.no/ontologi/kl06/fagkode" (sing.)
 
-Verdi for {type} i GET-requestene for lister er "grep-typen" i plural form, f.eks "fagkoder". En forespørsel etter f.eks. /kl06/v201906/fagkoder, returnerer et array av alle fagkoder i Grep, men den samme forespørselen etterfulgt av f.eks. /NOR1204, gjør altså et oppslag på den gitte forekomsten av grep-typen "fagkode", som altså ligger i arrayet "fagkoder".
+Verdi for {type} i GET-requestene for lister er "grep-typen" i plural form, f.eks "fagkoder". En forespørsel etter f.eks. /kl06/v201906/fagkoder, returnerer et array av alle fagkoder i Grep, men den samme forespørselen etterfulgt av f.eks. /NOR1260, gjør altså et oppslag på den gitte forekomsten av grep-typen "fagkode", som altså ligger i arrayet "fagkoder".
 
 ## Traversere videre fra lister:
 De dataene du får i json-objektene i arrayet (pr. type) er kun ment for referanser for videre traversering, og her er attributtet "url-data" veien for videre traversering.
@@ -36,11 +36,11 @@ De dataene du får i json-objektene i arrayet (pr. type) er kun ment for referan
 ### Litt om identifikatorer
 REST-API-ene våre viser ikke tydelig hva som er primær- eller fremmednøkler. Men alle elementene i Grep har fire ulike identifikatorer som kan brukes (og historisk har vært brukt) til ulike formål/settinger - og da som identifikatorer (og dermed kan brukes som primærnøkler):
 
-Ta for eksempel fagkoden https://data.udir.no/kl06/v201906/fagkoder/NOR1204:
-- "id": "uuid:76ca56d2-6bcd-47ff-9d89-3d3f873df136" (UUID, globalt unik)
-- "kode": "NOR1204" (unik kode i Grep-sammenheng)
-- "uri": "http://psi.udir.no/kl06/NOR1204": Globalt unik, URL-basert identifikator, brukt i ontologi-sammenheng (Hvis du slår opp http://psi.udir.no/kl06/NOR1204 i nettleseren ser du hvilken grep-type elementet er, og viser videre til de ulike formatene elementet er tilgjengelig på. Legg på .json, så har du en versjon av URLen du kan parse fra (http://psi.udir.no/kl06/NOR1204.json).
-- "url-data": "https://data.udir.no/kl06/v201906/fagkoder/NOR1204" (globalt unik, URL-basert identifikator, brukt for oppslag (og traversering) av data som elementet har)
+Ta for eksempel fagkoden https://data.udir.no/kl06/v201906/fagkoder/NOR1260:
+- "id": "uuid:13d564c8-562a-4ed8-986b-7cc758ae7cd7" (UUID, globalt unik)
+- "kode": "NOR1260" (unik kode i Grep-sammenheng)
+- "uri": "http://psi.udir.no/kl06/NOR1260": Globalt unik, URL-basert identifikator, brukt i ontologi-sammenheng (Hvis du slår opp http://psi.udir.no/kl06/NOR1260 i nettleseren ser du hvilken grep-type elementet er, og viser videre til de ulike formatene elementet er tilgjengelig på. Legg på .json, så har du en versjon av URLen du kan parse fra (http://psi.udir.no/kl06/NOR1260.json).
+- "url-data": "https://data.udir.no/kl06/v201906/fagkoder/NOR1260" (globalt unik, URL-basert identifikator, brukt for oppslag (og traversering) av data som elementet har)
 
 I en REST-kontekst, anbefaler vi egenskapen "url-data". På den måten er det enklere å få tak i innholdet bak referansen, samtidig som den kan brukes som en identifikator. Vær likevel obs på at "url-data" er versjonsensitiv (se /v201906/ i stien). Vil du ha en permanent URL, bruk heller "uri" - men da er det en lengre vei for å slå opp dataene (slå opp "uri" for derfra å gå videre til "url-data"-verdien til et URI-oppslag).
 

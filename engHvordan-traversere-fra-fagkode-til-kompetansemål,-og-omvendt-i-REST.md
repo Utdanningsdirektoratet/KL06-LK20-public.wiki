@@ -11,11 +11,11 @@
 It is true that our REST APIs do not clearly show what are primary and foreign keys. But every element in Grep has four different identifiers that can be used (and historically have been used) for different purposes/settings – and as identifiers they can be used as primary keys:
 
 Take the subject code as an example<br>
-https://data.udir.no/kl06/v201906/fagkoder/NOR1204:
-- "id": "uuid:76ca56d2-6bcd-47ff-9d89-3d3f873df136" (UUID, globally unique)
-- "kode": "NOR1204" (unique in a Grep context)
-- "uri": "http://psi.udir.no/kl06/NOR1204" (global, URL-based identifier, used in an ontology context)
-- "url-data": "https://data.udir.no/kl06/v201906/fagkoder/NOR1204" (globally unique, URL-based identifier, used for looking up the data the element holds)
+https://data.udir.no/kl06/v201906/fagkoder/NOR1260:
+- "id": "uuid:13d564c8-562a-4ed8-986b-7cc758ae7cd7" (UUID, globally unique)
+- "kode": "NOR1260" (unique in a Grep context)
+- "uri": "http://psi.udir.no/kl06/NOR1260" (global, URL-based identifier, used in an ontology context)
+- "url-data": "https://data.udir.no/kl06/v201906/fagkoder/NOR1260" (globally unique, URL-based identifier, used for looking up the data the element holds)
 
 See the section [A bit about identifiers](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/REST-%28json%29#litt-om-identifikatorer) to read more about our recommendations for using identifiers.
 

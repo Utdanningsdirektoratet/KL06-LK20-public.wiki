@@ -20,30 +20,32 @@ You need an API key, see [[API keys|engAPI-nøkler]]. The examples use `$GREP_AP
 
 ## 1. Look up a subject code
 ```
-curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/fagkoder/NOR1204
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/fagkoder/NOR1260
 ```
 The response (shortened):
 ```json
 {
-  "id": "uuid:76ca56d2-6bcd-47ff-9d89-3d3f873df136",
-  "kode": "NOR1204",
-  "uri": "http://psi.udir.no/kl06/NOR1204",
-  "url-data": "https://data.udir.no/kl06/v201906/fagkoder/NOR1204",
+  "id": "uuid:13d564c8-562a-4ed8-986b-7cc758ae7cd7",
+  "kode": "NOR1260",
+  "uri": "http://psi.udir.no/kl06/NOR1260",
+  "url-data": "https://data.udir.no/kl06/v201906/fagkoder/NOR1260",
   "tittel": [
-    { "spraak": "default", "verdi": "Norsk, vg1 yrkesfaglige utdanningsprogram" },
-    { "spraak": "eng", "verdi": "Norwegian" },
-    { "spraak": "nno", "verdi": "Norsk, vg1 yrkesfaglege utdanningsprogram" },
-    { "spraak": "nob", "verdi": "Norsk, vg1 yrkesfaglige utdanningsprogram" },
-    { "spraak": "sme", "verdi": "Dárogiella" }
+    { "spraak": "default", "verdi": "Norsk, vg1 studieforberedende utdanningsprogram, skriftlig" },
+    { "spraak": "eng", "verdi": "Norwegian, written" },
+    { "spraak": "nno", "verdi": "Norsk, vg1 studieførebuande utdanningsprogram, skriftleg" },
+    { "spraak": "nob", "verdi": "Norsk, vg1 studieforberedende utdanningsprogram, skriftlig" },
+    { "spraak": "sme", "verdi": "Dárogiella, čálalaš" }
   ],
   "grep-type": "http://psi.udir.no/ontologi/kl06/fagkode",
-  "status": "https://data.udir.no/kl06/v201906/status/status_utgaatt",
-  "sist-endret": "2020-08-04T13:51:12.9680747",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "sist-endret": "2020-10-01T10:45:54.417338",
+  "gyldig-fra": "2020-08-01T00:00:00",
+  "gyldig-til": null,
   "vurderingsordning": [ … ],
   …
 }
 ```
-Note that `status` here is `status_utgaatt` (expired): Grep also keeps expired codes. If you only want what applies now, `status_publisert` is not enough. Also check that today's date falls within `gyldig-fra` and `gyldig-til`. If `gyldig-til` is missing (`null`), the object applies until further notice.
+Here `status` is `status_publisert` (published), but Grep also keeps expired codes, and they have `status_utgaatt`. If you only want what applies now, `status_publisert` is not enough. Also check that today's date falls within `gyldig-fra` and `gyldig-til`. If `gyldig-til` is missing (`null`), the object applies until further notice.
 
 ## 2. Find the current curriculum
 The list of all LK20 curricula gives you a reference to each curriculum. Fetch it, and pick a curriculum based on the title and `gyldig-til`:
@@ -173,10 +175,10 @@ You can thus go both ways: down from a curriculum to the aims, and up from an ai
 ## 5. Get just one language with `?lang=`
 Many fields come in several languages, and the responses become large. Add `?lang=` with a language code (`nob`, `nno`, `eng`, `sme`) to get only that language:
 ```
-curl -H "x-api-key: $GREP_API_KEY" "https://data.udir.no/kl06/v201906/fagkoder/NOR1204?lang=nno"
+curl -H "x-api-key: $GREP_API_KEY" "https://data.udir.no/kl06/v201906/fagkoder/NOR1260?lang=nno"
 ```
 ```json
-"tittel": [ { "spraak": "nno", "verdi": "Norsk, vg1 yrkesfaglege utdanningsprogram" } ]
+"tittel": [ { "spraak": "nno", "verdi": "Norsk, vg1 studieførebuande utdanningsprogram, skriftleg" } ]
 ```
 It works on both lists and single lookups. For the whole list of LK20 curricula, the response goes from approx. 308 kB to approx. 253 kB with `?lang=nob`. Note that `?lang=` only filters the language variants. It is not a search.
 
@@ -317,5 +319,5 @@ The file is a list with one element per `grep-type` (44 at the time this page wa
 - **`tittel` has different shapes.** In lists and in many references, `tittel` is a list of `{spraak, verdi}`. In a curriculum, a competence aim set or a competence aim, `tittel` is an object with `tekst` (the list) and `forskrift`. In references to other objects, `tittel` is often just a text string. Check the shape before you parse.
 - **The list name in the URL is not always of the form "singular + s".** Most lists use a regular plural form (`fagkoder`, `laereplaner-lk20`). But "utdanningsprogram" is plural in Norwegian too (mandatory in Nynorsk, optional in Bokmål), and then the list is `https://data.udir.no/kl06/v201906/utdanningsprogram`, while a single lookup is `…/utdanningsprogram/IM`. `…/utdanningsprogrammer` gives 404. Some lists, on the other hand, have the same name as the type in the singular, for example `…/dokumenttype`. So do not guess the list address. Look it up in the "list of lists", see [Find the right list address](#find-the-right-list-address) above.
 - **Curricula have a version in the code** (`NOR01-08`), see section 2.
-- **Use `url-data`, not `uri`, for lookups.** `uri` (`http://psi.udir.no/kl06/NOR1204`) is the permanent identifier, but it redirects (HTTP 301) instead of giving data directly. See [[REST (json)|engREST-(json)]] for the difference.
+- **Use `url-data`, not `uri`, for lookups.** `uri` (`http://psi.udir.no/kl06/NOR1260`) is the permanent identifier, but it redirects (HTTP 301) instead of giving data directly. See [[REST (json)|engREST-(json)]] for the difference.
 - **Expired objects exist too.** Look at `status`, `gyldig-fra` and `gyldig-til`, not just `status`. For example, the education programme `MK` (Media and communication, *Medier og kommunikasjon*) is `status_utgaatt`, and `erstattes-av` points to `IM`.

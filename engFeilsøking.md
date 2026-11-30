@@ -19,7 +19,7 @@ This page describes what you can expect from the REST API when it comes to API k
 
 You check that the key is recognised by looking at the response headers (`-i` in curl shows them):
 ```
-curl -i -H "x-api-key: <your key>" https://data.udir.no/kl06/v201906/fagkoder/NOR1204
+curl -i -H "x-api-key: <your key>" https://data.udir.no/kl06/v201906/fagkoder/NOR1260
 ```
 Look for these headers:
 

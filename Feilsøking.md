@@ -19,7 +19,7 @@ Her står det hva du kan forvente av REST-APIet når det gjelder API-nøkkel, be
 
 Du sjekker at nøkkelen blir gjenkjent ved å se på svarheaderne (`-i` i curl viser dem):
 ```
-curl -i -H "x-api-key: <din nøkkel>" https://data.udir.no/kl06/v201906/fagkoder/NOR1204
+curl -i -H "x-api-key: <din nøkkel>" https://data.udir.no/kl06/v201906/fagkoder/NOR1260
 ```
 Se etter disse headerne:
 

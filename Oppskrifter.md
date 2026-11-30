@@ -20,30 +20,32 @@ Du trenger en API-nøkkel, se [[API-nøkler]]. Eksemplene bruker `$GREP_API_KEY`
 
 ## 1. Slå opp en fagkode
 ```
-curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/fagkoder/NOR1204
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/fagkoder/NOR1260
 ```
 Svaret (forkortet):
 ```json
 {
-  "id": "uuid:76ca56d2-6bcd-47ff-9d89-3d3f873df136",
-  "kode": "NOR1204",
-  "uri": "http://psi.udir.no/kl06/NOR1204",
-  "url-data": "https://data.udir.no/kl06/v201906/fagkoder/NOR1204",
+  "id": "uuid:13d564c8-562a-4ed8-986b-7cc758ae7cd7",
+  "kode": "NOR1260",
+  "uri": "http://psi.udir.no/kl06/NOR1260",
+  "url-data": "https://data.udir.no/kl06/v201906/fagkoder/NOR1260",
   "tittel": [
-    { "spraak": "default", "verdi": "Norsk, vg1 yrkesfaglige utdanningsprogram" },
-    { "spraak": "eng", "verdi": "Norwegian" },
-    { "spraak": "nno", "verdi": "Norsk, vg1 yrkesfaglege utdanningsprogram" },
-    { "spraak": "nob", "verdi": "Norsk, vg1 yrkesfaglige utdanningsprogram" },
-    { "spraak": "sme", "verdi": "Dárogiella" }
+    { "spraak": "default", "verdi": "Norsk, vg1 studieforberedende utdanningsprogram, skriftlig" },
+    { "spraak": "eng", "verdi": "Norwegian, written" },
+    { "spraak": "nno", "verdi": "Norsk, vg1 studieførebuande utdanningsprogram, skriftleg" },
+    { "spraak": "nob", "verdi": "Norsk, vg1 studieforberedende utdanningsprogram, skriftlig" },
+    { "spraak": "sme", "verdi": "Dárogiella, čálalaš" }
   ],
   "grep-type": "http://psi.udir.no/ontologi/kl06/fagkode",
-  "status": "https://data.udir.no/kl06/v201906/status/status_utgaatt",
-  "sist-endret": "2020-08-04T13:51:12.9680747",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "sist-endret": "2020-10-01T10:45:54.417338",
+  "gyldig-fra": "2020-08-01T00:00:00",
+  "gyldig-til": null,
   "vurderingsordning": [ … ],
   …
 }
 ```
-Merk at `status` her er `status_utgaatt`: Grep beholder også utgåtte koder. Hvis du bare vil ha det som gjelder nå, er ikke `status_publisert` nok. Sjekk også at dagens dato ligger innenfor `gyldig-fra` og `gyldig-til`. Mangler `gyldig-til` (`null`), gjelder objektet inntil videre.
+Her er `status` `status_publisert`, men Grep beholder også utgåtte koder, og de har `status_utgaatt`. Hvis du bare vil ha det som gjelder nå, er ikke `status_publisert` nok. Sjekk også at dagens dato ligger innenfor `gyldig-fra` og `gyldig-til`. Mangler `gyldig-til` (`null`), gjelder objektet inntil videre.
 
 ## 2. Finn gjeldende læreplan
 Listen over alle LK20-læreplaner gir deg en referanse til hver plan. Hent den, og velg plan ut fra tittel og `gyldig-til`:
@@ -173,10 +175,10 @@ Du kan dermed gå begge veier: ned fra en læreplan til målene, og opp fra et m
 ## 5. Hent bare ett språk med `?lang=`
 Mange felt kommer på flere språk, og svarene blir store. Legg til `?lang=` med en språkkode (`nob`, `nno`, `eng`, `sme`) for å få bare det språket:
 ```
-curl -H "x-api-key: $GREP_API_KEY" "https://data.udir.no/kl06/v201906/fagkoder/NOR1204?lang=nno"
+curl -H "x-api-key: $GREP_API_KEY" "https://data.udir.no/kl06/v201906/fagkoder/NOR1260?lang=nno"
 ```
 ```json
-"tittel": [ { "spraak": "nno", "verdi": "Norsk, vg1 yrkesfaglege utdanningsprogram" } ]
+"tittel": [ { "spraak": "nno", "verdi": "Norsk, vg1 studieførebuande utdanningsprogram, skriftleg" } ]
 ```
 Det virker både på lister og enkeltoppslag. For hele listen over LK20-læreplaner går svaret fra ca. 308 kB til ca. 253 kB med `?lang=nob`. Merk at `?lang=` bare filtrerer språkvariantene. Det er ikke et søk.
 
@@ -317,5 +319,5 @@ Filen er en liste med ett element per `grep-type` (44 på det tidspunktet siden 
 - **`tittel` har ulik form.** I lister og i mange referanser er `tittel` en liste av `{spraak, verdi}`. I en læreplan, et kompetansemålsett eller et kompetansemål er `tittel` et objekt med `tekst` (listen) og `forskrift`. I referanser til andre objekter er `tittel` ofte bare en tekststreng. Sjekk formen før du parser.
 - **Listenavnet i URL-en er ikke alltid på formen «entall + er».** De fleste listene bruker en regelmessig flertallsform (`fagkoder`, `laereplaner-lk20`). Men «utdanningsprogram» er flertall også på norsk (obligatorisk på nynorsk, valgfritt på bokmål), og da er listen `https://data.udir.no/kl06/v201906/utdanningsprogram`, mens enkeltoppslag er `…/utdanningsprogram/IM`. `…/utdanningsprogrammer` gir 404. Noen lister har derimot samme navn som typen i entall, for eksempel `…/dokumenttype`. Gjett derfor ikke listeadressen. Slå den opp i «list of lists», se [Finn riktig listeadresse](#finn-riktig-listeadresse) under.
 - **Læreplaner har versjon i koden** (`NOR01-08`), se punkt 2.
-- **Bruk `url-data`, ikke `uri`, for oppslag.** `uri` (`http://psi.udir.no/kl06/NOR1204`) er den permanente identifikatoren, men den omdirigerer (HTTP 301) i stedet for å gi data direkte. Se [[REST (json)]] for forskjellen.
+- **Bruk `url-data`, ikke `uri`, for oppslag.** `uri` (`http://psi.udir.no/kl06/NOR1260`) er den permanente identifikatoren, men den omdirigerer (HTTP 301) i stedet for å gi data direkte. Se [[REST (json)]] for forskjellen.
 - **Utgåtte objekter finnes også.** Se på `status`, `gyldig-fra` og `gyldig-til`, ikke bare `status`. For eksempel er utdanningsprogrammet `MK` (Medier og kommunikasjon) `status_utgaatt`, og `erstattes-av` peker på `IM`.

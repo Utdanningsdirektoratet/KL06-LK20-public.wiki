@@ -11,11 +11,11 @@
 Det stemmer at REST-API-ene våre ikke viser tydelig hva som er primær- eller fremmednøkler. Men alle elementene i Grep har fire ulike identifikatorer som kan brukes (og historisk har vært brukt) til ulike formål/settinger - og da som idetifikatorer (og kan dermed brukes som primærnøkler):
 
 Ta for eksempel fagkoden<br>
-https://data.udir.no/kl06/v201906/fagkoder/NOR1204:
-- "id": "uuid:76ca56d2-6bcd-47ff-9d89-3d3f873df136" (UUID, globalt unik)
-- "kode": "NOR1204" (unik i Grep-sammenheng)
-- "uri": "http://psi.udir.no/kl06/NOR1204" (globalt, URL-basert identifikator, brukt i ontologi-sammenheng),
-- "url-data": "https://data.udir.no/kl06/v201906/fagkoder/NOR1204" (globalt unik, URL-basert identifikator, brukt for oppslag av data som elementet har)
+https://data.udir.no/kl06/v201906/fagkoder/NOR1260:
+- "id": "uuid:13d564c8-562a-4ed8-986b-7cc758ae7cd7" (UUID, globalt unik)
+- "kode": "NOR1260" (unik i Grep-sammenheng)
+- "uri": "http://psi.udir.no/kl06/NOR1260" (globalt, URL-basert identifikator, brukt i ontologi-sammenheng),
+- "url-data": "https://data.udir.no/kl06/v201906/fagkoder/NOR1260" (globalt unik, URL-basert identifikator, brukt for oppslag av data som elementet har)
 
 Se kapittelet [Litt om identifikatorer](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/REST-%28json%29#litt-om-identifikatorer) for å lese mer om våre anbefalinger om bruk av av identifikatorer.
 
