@@ -88,7 +88,7 @@ Instances of this grep-type: see the <a href="https://data.udir.no/kl06/v201906/
 </table>
 
 ###### Some comments on læreplanstruktur (curriculum structure)
-> See also [[GREPF-2141]] (2023.11.15) "laereplanstruktur" on the page [[videreutvikling]]
+> See also [GREPF-2141](GREPF-2141#english) (2023.11.15) "laereplanstruktur" on the page [[Further development|engVidereutvikling]]
 
 This element type was created in connection with the work on [[module-structured curricula|modulstrukturerte læreplaner]] in cooperation with HK-dir (the Norwegian Directorate for Higher Education and Skills). The purpose was to distinguish these from the curricula we already know.
 

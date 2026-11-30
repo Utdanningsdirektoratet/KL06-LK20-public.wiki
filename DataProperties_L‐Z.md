@@ -365,9 +365,9 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/tre
 ### [[vurderingsordninger-kapittel|http://psi.udir.no/ontologi/kl06/vurderingsordninger-kapittel]]
 Gjelder kun REST. For RDF/SPARQL, se hhv
 - [vurderingsordning-standpunktvurdering](#vurderingsordning-standpunktvurdering)
-- [vurderingsordning-eksmanesform-for-elever](#vurderingsordning-eksmanesform-for-elever)
-- [vurderingsordning-eksamensform-for-privatister](#vurderingsordning-eksamensform-for-privatister)
-- [vurderingsordning-eksamen-for-deltakere](#vurderingsordning-eksamen-for-deltakere)
+- [vurderingsordning-eksamen-for-elever](#vurderingsordning-eksemen-for-elever)
+- [vurderingsordning-eksamen-for-privatister](#vurderingsordning-eksemen-for-privatister)
+- vurderingsordning-eksamen-for-deltakere
 - [vurderingsordning-sluttvurdering](#vurderingsordning-sluttvurdering)
 - [vurderingsordning-modulvurdering](#vurderingsordning-modulvurdering)
 

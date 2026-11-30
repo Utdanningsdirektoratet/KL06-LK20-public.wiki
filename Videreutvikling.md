@@ -1,3 +1,5 @@
+> For English, see [[Further development|engVidereutvikling]]
+
 Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke direkte synlig for datakonsumentene, og handler om drift og effektivisering, samt bakenforliggende systemer for læreplanutvikling og administrasjon av øvrig kodeverk. Det skriver vi ikke så mye om her. Nedenfor lister vi opp det som kommer mer direkte til nytte for datakonsumentene våre.
 
 > Se også videreutvikling av [RDF/SPARQL-grensesninttet](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Videreutvikling)
@@ -11,7 +13,7 @@ Vi jobber kontinuerlig med å videreutvikle Grep. Mye av det vi gjør er ikke di
 
 # Dette jobber vi med:
 ## Større epics
-- ✔️ [API-nøkler](API%20n%C3%B8kler) for REST-API-et vårt: lansert 1. juni 2026, og håndhevet fra 1. oktober 2026 (anonyme kall er begrenset med rate limiting)
+- ✔️ [[API-nøkler]] for REST-API-et vårt: lansert 1. juni 2026, og håndhevet fra 1. oktober 2026 (anonyme kall er begrenset med rate limiting)
 - ✔️ SPARQL-endepunktene våre gikk over til Apache Jena Fuseki 9. november 2026 (tidligere GraphDB). Se [RDF/SPARQL-wikien](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki)
 - ✔️ [[Modulstrukturerte læreplaner]] (i samarbeid med HK-dir)
 - 📅 Ontologi/Terminologi med definisjoner (under utprøving, [se artilkkel i SPARQL-wikien vår](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Ontologi-for-Grep). Det er også mulig vi også går for [SKOS](https://data.norge.no/specification/skos-ap-no-begrep/))

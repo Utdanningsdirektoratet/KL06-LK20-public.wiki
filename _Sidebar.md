@@ -1,31 +1,31 @@
 ![KL06](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/kl06_bg_246.png)
-# Meny
-- [[Forsiden|https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/]]
-- **Kom i gang**
-  - [[API-nøkler]]
-  - [[Oppskrifter]]
-  - [[Feilsøking]]
-- **Bruke dataene**
-  - [[API]]
-    - [[REST (json)]]
-    - [[Swagger]]
-  - [[Dump]]
-  - [SPARQL-API](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#endepunkt-for-maskiner) (egen wiki)
+# Meny / Menu
+- [[Forsiden|https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/]] · [[Home (en)|engHome]]
+- **Kom i gang / Get started**
+  - [[API-nøkler]] · [[en|engAPI-nøkler]]
+  - [[Oppskrifter]] · [[en|engOppskrifter]]
+  - [[Feilsøking]] · [[en|engFeilsøking]]
+- **Bruke dataene / Using the data**
+  - [[API]] · [[en|engAPI]]
+    - [[REST (json)]] · [[en|engREST-(json)]]
+    - [[Swagger]] · [[en|engSwagger]]
+  - [[Dump]] · [[en|engDump]]
+  - [SPARQL-API](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#endepunkt-for-maskiner) (egen wiki / separate wiki)
     - [Eksempel-queries](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Samling-av-SPARQL-spørringer)
-- **Datamodellen**
-  - [[Grafer om Grep]]
-  - [[Liste over alle typene i Grep]]
-  - [[Liste over properties/egenskaper i Grep|liste_properties]]
-  - [[Ordliste]]
-  - [[Mer i dybden]]
-  - [[Ofte stilte spørsmål]]
-- **Om Grep**
-  - [[KL06, LK06 og LK20 – hva er greia|KL06,-LK06-og-LK20-–-hva-er-greia]]
-  - [[Versjoneringspolicy]]
-  - [[Hva er nytt i Grep]]
+- **Datamodellen / Data model**
+  - [[Grafer om Grep]] · [[en|engGrafer-om-Grep]]
+  - [[Liste over alle typene i Grep]] · [[en|engListe-over-alle-typene-i-Grep]]
+  - [[Liste over properties/egenskaper i Grep|liste_properties]] · [[en|engliste_properties]]
+  - [[Ordliste / Glossary|Ordliste]]
+  - [[Mer i dybden]] · [[en|engMer-i-dybden]]
+  - [[Ofte stilte spørsmål]] · [[en|engOfte-stilte-spørsmål]]
+- **Om Grep / About Grep**
+  - [[KL06, LK06 og LK20 – hva er greia|KL06,-LK06-og-LK20-–-hva-er-greia]] · [[en|engKL06,-LK06-og-LK20-–-hva-er-greia]]
+  - [[Versjoneringspolicy]] · [[en|engVersjoneringspolicy]]
+  - [[Hva er nytt i Grep]] · [[en|engHva-er-nytt-i-Grep]]
   - [[Om forrige versjon (v201802)]]
-  - [[Videreutvikling]]
-- **Kontakt**
-  - [[Ta kontakt med oss]] ([Contact us](eng_Ta-kontakt-med-oss))
-  - [e-post](mailto:teknisk.grep@udir.no)
+  - [[Videreutvikling]] · [[en|engVidereutvikling]]
+- **Kontakt / Contact**
+  - [[Ta kontakt med oss]] · [[en|eng_Ta-kontakt-med-oss]]
+  - [e-post / email](mailto:teknisk.grep@udir.no)
   - [Slack](https://join.slack.com/t/data-udir-no-kl06/shared_invite/zt-4gyicqzjm-exGfMhF0R7P5gZg1zvn8wA)

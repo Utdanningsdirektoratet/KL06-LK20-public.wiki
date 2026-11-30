@@ -1,4 +1,5 @@
 > Denne siden er en del av [[videreutvikling]]<br>
+> For English, see [the English version below](#english)
 
 ---
 Vår referanse: GREPF-2596, release-dato: ASAP (#fixmefirst)
@@ -44,3 +45,51 @@ Man kan selvfølgelig også ta stikkprøver via json, og da er disse gode kandid
 
 Testen feiler hvis noen av disse elementene har "status": "https://data.udir.no/kl06/v201906/status/status_publisert"
 
+<br>
+
+---
+<a name="english"></a>
+> **English version.** This page is part of [[Further development|engVidereutvikling]]<br>
+
+Our reference: GREPF-2596, release date: ASAP (#fixmefirst)
+
+# GREPF-2596 – Bug: The status of competence aims and core elements is not set to expired in an expired LK20 curriculum
+
+## Background
+We have received a report from one of our data consumers that there are many competence aims and core elements that are listed as published but belong to an expired curriculum.
+
+This applies only to LK20, since many of these curricula were revised around Christmas, and we do not have much previous experience with setting them to expired. In LK06 we had the phenomenon of reusing competence aims across curricula and revisions.
+
+In more detail: We have checked a little via SPARQL and found that we have 21 expired LK20 curricula, and all 965 associated competence aims have the status published. The same applies to 86 core elements.
+
+The task our developers have been given has two parts, since it concerns both competence aims and core elements and their relation to the status "expired" of the curriculum they belong to. We will go through all _kompetansemaal_lk20_ and _kjerneelement_lk20_ that have a "tilhoerer-laereplan" with the status "utgaatt", and set these competence aims and core elements to expired in the load to the API.
+
+## Testing
+### Test regime 1: Check all the affected elements
+The simplest way to test all the elements is to run two SPARQL queries, one for competence aims and one for core elements. Run the following query in the environment you are testing in (here we have [Beta](https://sparql-beta-data.udir.no/sparql) and [Prod](https://sparql-data.udir.no/sparql)):
+``` SPARQL
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+PREFIX st: <https://data.udir.no/kl06/v201906/status/status_>
+select ?lp ?element ?urlData where {
+    ?element a u:kompetansemaal_lk20 ; # switch between running this line and the next to test both types
+        # ?element a u:kjerneelement_lk20 ;
+        u:status st:publisert ;
+        u:url-data ?urlData ;
+        u:tilhoerer-laereplan ?lp.
+    ?lp u:status st:utgaatt
+}
+GROUP BY ?lp ?element ?urlData
+ORDER BY ?lp
+```
+The test fails if you get any results for one of the types (KM/KE).
+
+### Test regime 2: Check some samples:
+You can of course also take samples via json, and these are good candidates to check:
+- [KM62](https://data.udir.no/kl06/v201906/kompetansemaal-lk20/KM62)
+- [KM8319](https://data.udir.no/kl06/v201906/kompetansemaal-lk20/KM8319)
+- [KM6028](https://data.udir.no/kl06/v201906/kompetansemaal-lk20/KM6028)
+- [KE1125](https://data.udir.no/kl06/v201906/kjerneelementer-lk20/KE1125)
+- [KE760](https://data.udir.no/kl06/v201906/kjerneelementer-lk20/KE760)
+- [KE814](https://data.udir.no/kl06/v201906/kjerneelementer-lk20/KE814)
+
+The test fails if any of these elements has "status": "https://data.udir.no/kl06/v201906/status/status_publisert"

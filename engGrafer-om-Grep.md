@@ -15,7 +15,7 @@ If we were to make a graphical representation of Grep, it would be natural to di
 
 2. Graph for administrative codes<br>The second part consists of administrative data, such as subject codes (including those typically related to assessment, diplomas and other documentation), year levels, and the programme structure with education programmes and underlying programme areas.
 
-The list of element types in this model is not exhaustive. It is only a simplified illustration meant to give an overall impression of the content of Grep and how these elements relate to each other. For a full overview of the types, go to the [[list of all types in Grep|engListe-over-alle-typene-i-Grep]]. All these types also have a number of properties, which are described on the page [Liste over properties/egenskaper i Grep](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/liste_properties) (in Norwegian).
+The list of element types in this model is not exhaustive. It is only a simplified illustration meant to give an overall impression of the content of Grep and how these elements relate to each other. For a full overview of the types, go to the [[list of all types in Grep|engListe-over-alle-typene-i-Grep]]. All these types also have a number of properties, which are described on the page [[List of all properties in Grep|engliste_properties]].
 
 On this page we limit ourselves to describing some main principles for how you can navigate Grep, and what you should know when you want to get an overview of, fetch and traverse the data.
 

@@ -5,7 +5,7 @@ Selected topics that go deeper than the overview pages. Pages marked "(in Norweg
 
 ## The data model
 - [[List of all types in Grep|engListe-over-alle-typene-i-Grep]]
-- [[List of properties/attributes used in Grep|liste_properties]] (in Norwegian)
+- [[List of all properties in Grep|engliste_properties]]
 - [[Special data types, common classes and rules|Spesielle-datatyper-fellesklasser-og-regler]] (in Norwegian)
 - [["Subject" does not exist in Grep|'Fag'-finnes-ikke-i-Grep]] (in Norwegian)
 - [[Subject codes without training subject|Fagkoder-uten-opplæringsfag]] (in Norwegian)
