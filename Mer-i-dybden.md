@@ -5,6 +5,7 @@ Utvalgte temaer som går dypere enn oversiktssidene.
 ## Datamodellen
 - [[Liste over alle typene i Grep]]
 - [[Liste over egenskaper/attributter/properties brukt i Grep|liste_properties]]
+- [[Navnekonvensjoner]]: hvordan typer, lister, egenskaper og koder er navngitt, og unntakene
 - [[Spesielle datatyper, fellesklasser og regler|Spesielle-datatyper-fellesklasser-og-regler]]
 - [["Fag" finnes ikke i Grep|'Fag'-finnes-ikke-i-Grep]]
 - [[Fagkoder uten opplæringsfag]]

@@ -351,7 +351,7 @@ This is perhaps an example of why SPARQL can be an advantage in some cases. You 
 ---
 
 ## Find the right list address
-The API has no "list of lists", and the name of the list for a type is not always easy to guess (see the pitfall about list names below). That is why there is a hand-made file in the repo: [lol.json](https://raw.githubusercontent.com/Utdanningsdirektoratet/KL06-LK20-public/master/lol.json). It is a good starting point when you explore. It is also described on [[List of all types in Grep|engListe-over-alle-typene-i-Grep]].
+The API has no "list of lists", and the name of the list for a type is not always easy to guess (see the pitfall about list names below). That is why there is a hand-made file in the repo: [lol.json](https://raw.githubusercontent.com/Utdanningsdirektoratet/KL06-LK20-public/master/lol.json). It is a good starting point when you explore. It is also described on [[List of all types in Grep|engListe-over-alle-typene-i-Grep]]. The patterns and the exceptions are described in [[Naming conventions in Grep|engNavnekonvensjoner]].
 ```
 curl https://raw.githubusercontent.com/Utdanningsdirektoratet/KL06-LK20-public/master/lol.json
 ```

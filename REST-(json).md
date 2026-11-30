@@ -24,7 +24,7 @@ Legg merke til forskjellen på forventet {type} i en URL-request, og "grep-type"
 - **NOR1260** forekommer i arrayet http://data.udir.no/kl06/v201906/fagkoder (plur.)
 - **NOR1260** er av "grep-type": "http://psi.udir.no/ontologi/kl06/fagkode" (sing.)
 
-Verdi for {type} i GET-requestene for lister er "grep-typen" i plural form, f.eks "fagkoder". En forespørsel etter f.eks. /kl06/v201906/fagkoder, returnerer et array av alle fagkoder i Grep, men den samme forespørselen etterfulgt av f.eks. /NOR1260, gjør altså et oppslag på den gitte forekomsten av grep-typen "fagkode", som altså ligger i arrayet "fagkoder".
+Verdi for {type} i GET-requestene for lister er "grep-typen" i plural form, f.eks "fagkoder". En forespørsel etter f.eks. /kl06/v201906/fagkoder, returnerer et array av alle fagkoder i Grep, men den samme forespørselen etterfulgt av f.eks. /NOR1260, gjør altså et oppslag på den gitte forekomsten av grep-typen "fagkode", som altså ligger i arrayet "fagkoder". Det finnes unntak fra flertallsregelen, se [[Navnekonvensjoner]].
 
 ## Traversere videre fra lister:
 De dataene du får i json-objektene i arrayet (pr. type) er kun ment for referanser for videre traversering, og her er attributtet "url-data" veien for videre traversering.

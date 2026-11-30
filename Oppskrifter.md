@@ -351,7 +351,7 @@ Dette er kanskje et eksempel på hvorfor SPARQL i noen tilfeller kan ha en forde
 ---
 
 ## Finn riktig listeadresse
-APIet har ingen «list of lists», og navnet på listen for en type er ikke alltid enkelt å gjette (se fallgruven om listenavn under). Derfor ligger det en håndlaget fil i repoet: [lol.json](https://raw.githubusercontent.com/Utdanningsdirektoratet/KL06-LK20-public/master/lol.json). Den er et godt utgangspunkt når du utforsker. Den er også omtalt på [[Liste over alle typene i Grep]].
+APIet har ingen «list of lists», og navnet på listen for en type er ikke alltid enkelt å gjette (se fallgruven om listenavn under). Derfor ligger det en håndlaget fil i repoet: [lol.json](https://raw.githubusercontent.com/Utdanningsdirektoratet/KL06-LK20-public/master/lol.json). Den er et godt utgangspunkt når du utforsker. Den er også omtalt på [[Liste over alle typene i Grep]]. Mønstrene og unntakene er beskrevet på [[Navnekonvensjoner]].
 ```
 curl https://raw.githubusercontent.com/Utdanningsdirektoratet/KL06-LK20-public/master/lol.json
 ```

@@ -24,7 +24,7 @@ Note the difference between the expected {type} in a URL request, and "grep-type
 - **NOR1260** occurs in the array http://data.udir.no/kl06/v201906/fagkoder (plural)
 - **NOR1260** is of "grep-type": "http://psi.udir.no/ontologi/kl06/fagkode" (singular)
 
-The value for {type} in the GET requests for lists is the "grep-type" in plural form, e.g. "fagkoder". A request for e.g. /kl06/v201906/fagkoder returns an array of all subject codes in Grep, while the same request followed by e.g. /NOR1260 looks up the given instance of the grep-type "fagkode", which is found in the array "fagkoder".
+The value for {type} in the GET requests for lists is the "grep-type" in plural form, e.g. "fagkoder". A request for e.g. /kl06/v201906/fagkoder returns an array of all subject codes in Grep, while the same request followed by e.g. /NOR1260 looks up the given instance of the grep-type "fagkode", which is found in the array "fagkoder". There are exceptions to the plural rule, see [[Naming conventions in Grep|engNavnekonvensjoner]].
 
 ## Traversing further from lists
 The data you get in the JSON objects in the array (per type) is only meant as references for further traversal, and here the attribute "url-data" is the way forward.

@@ -16,6 +16,7 @@
   - [[Grafer om Grep]] · [[en|engGrafer-om-Grep]]
   - [[Liste over alle typene i Grep]] · [[en|engListe-over-alle-typene-i-Grep]]
   - [[Liste over properties/egenskaper i Grep|liste_properties]] · [[en|engliste_properties]]
+  - [[Navnekonvensjoner]] · [[en|engNavnekonvensjoner]]
   - [[Ordliste / Glossary|Ordliste]]
   - [[Mer i dybden]] · [[en|engMer-i-dybden]]
   - [[Ofte stilte spørsmål]] · [[en|engOfte-stilte-spørsmål]]
