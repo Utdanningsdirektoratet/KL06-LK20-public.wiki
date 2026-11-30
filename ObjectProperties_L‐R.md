@@ -121,6 +121,14 @@ Arrangement allowing the selection of a Vg2 course that normally requires a diff
 * **Range:** [[opplaeringssted|type_opplaeringssted]]
 * **Se også/Ses also:** [[opplaeringssted|type_opplaeringssted]] som type / as a Class
 
+### [[opprinnelige-planer|http://psi.udir.no/ontologi/kl06/opprinnelige-planer]]
+* **@no:** opprinnelige planer
+* **@en:** original curricula
+* **Defininsjon@no:**<br>ordinære læreplaner en modulstrukturert læreplan (LK20) er laget fra
+* **Definition@en:**<br>ordinary curricula that a module-structured curriculum (LK20) is made from
+* **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
+* **Range:** [[laereplan_lk20|type_laereplan_lk20]]
+
 ### [[ordforklaringer|http://psi.udir.no/ontologi/kl06/ordforklaringer]]
 * **@no:** ordforklaringer
 * **@en:** glossaries

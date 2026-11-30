@@ -67,6 +67,8 @@ Listene har ikke paginering. Hele listen kommer som ett JSON-array. Listen over 
 
 Husk også at listene bare inneholder grunnleggende informasjon (kode, tittel, status). Slå opp `url-data` for å få med hele objektet, se [[REST (json)]].
 
+**Noen feltnavn er ulike i listen og i enkeltoppslaget.** I listene over kjerneelementer, kompetansemål, kompetansemålsett og verb (LK20) heter referansen til læreplanen `tilhoerer_laereplan` (med understrek), mens enkeltoppslaget har `tilhoerer-laereplan` (med bindestrek). I listen over programområder heter referansen til utdanningsprogrammet `tilhoerer_utdanningsprogram`, mens enkeltoppslaget har `utdanningsprogram-referanse`. Navnene beholdes slik for ikke å bryte API-kontrakten for v201906. I SPARQL heter egenskapen `u:tilhoerer-laereplan`.
+
 ## 6. Skal du hente mye? Bruk dumpen
 Skal du hente alt, eller veldig mange objekter, er det raskere og snillere mot tjenesten å laste ned dumpen enn å traversere hele APIet med tusenvis av kall. Se [[Dump]].
 

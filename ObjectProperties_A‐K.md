@@ -1,5 +1,13 @@
 ﻿> [Tilbake til oversikten](liste_properties)
 
+### [[aarstrinn|http://psi.udir.no/ontologi/kl06/aarstrinn]]
+* **@no:** årstrinn
+* **@en:** year level
+* **Defininsjon@no:**<br>årstrinn et programområde kan tas på
+* **Definition@en:**<br>year level at which a programme area can be taken
+* **Domain:** [[programomraade|type_programomraade]]
+* **Range:** [[aarstrinn|type_aarstrinn]]
+
 ### [[benyttes-paa-aarstrinn|http://psi.udir.no/ontologi/kl06/benyttes-paa-aarstrinn]]
 * **@no:** benyttes på årstrinn
 * **@en:** taught in year levels
@@ -171,6 +179,14 @@
 * **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]]
 
+### [[hentet-fra|http://psi.udir.no/ontologi/kl06/hentet-fra]]
+* **@no:** hentet fra
+* **@en:** taken from
+* **Defininsjon@no:**<br>kompetansemål i en ordinær læreplan som et kompetansemål (LK20) i en modulstrukturert læreplan er hentet fra
+* **Definition@en:**<br>competence aim in an ordinary curriculum that a competence aim (LK20) in a module-structured curriculum was taken from
+* **Domain:** [[kompetansemaal_lk20|type_kompetansemaal_lk20]]
+* **Range:** [[kompetansemaal_lk20|type_kompetansemaal_lk20]]
+
 ### [[hovedomraader|http://psi.udir.no/ontologi/kl06/hovedomraader]]
 * **@no:** hoverdområder
 * **@en:** main areas
@@ -194,6 +210,15 @@
 * **Definition@en:**<br>core elements that an LK20 curriculum has
 * **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** [[kjerneelement_lk20|type_kjerneelement_lk20]]
+
+### [[kompetansemaal|http://psi.udir.no/ontologi/kl06/kompetansemaal]]
+Motsatt retning av [tilhoerer-kompetansemaalsett](ObjectProperties_S‐Z#tilhoerer-kompetansemaalsett).
+* **@no:** kompetansemål
+* **@en:** competence aims
+* **Defininsjon@no:**<br>kompetansemål et kompetansemålsett inneholder
+* **Definition@en:**<br>competence aims that a set of competence aims contains
+* **Domain:** [[kompetansemaalsett|type_kompetansemaalsett]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]]
+* **Range:** [[kompetansemaal|type_kompetansemaal]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]]
 
 ### [[kompetansemaalsett|http://psi.udir.no/ontologi/kl06/kompetansemaalsett]]
 * **@no:** Kompetansemålsett (LK06)

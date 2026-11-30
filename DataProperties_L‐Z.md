@@ -151,6 +151,30 @@
 * **Domain:** [[kompetansemaalsett|type_kompetansemaalsett]], [[programomraade|type_programomraade]], [[laereplan|type_laereplan]], [[fagkategori|type_fagkategori]], [[fagtype|type_fagtype]], [[kjerneelement_lk20|type_kjerneelement_lk20]], [[grunnleggende_ferdighet_lk20|type_grunnleggende_ferdighet_lk20]], [[kompetansemaal|type_kompetansemaal]], [[karakter|type_karakter]], [[spraaknivaa|type_spraaknivaa]], [[opplaeringsfag|type_opplaeringsfag]], [[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]], [[merkelapp|type_merkelapp]], [[aarstrinn|type_aarstrinn]], [[tdiligere_navn|type_tidligere_navn]], [[hovedomraade|type_hovedomraade]], [[verb_lk20|type_verb_lk20]], [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]], [[ordforklaring_lk20|type_ordforklaring_lk20]], [[fagomraade|type_fagomraade]], [[merknad|type_merknad]], [[spraak|type_spraak]], [[kompetansemaal_lk20|type_kompetansemaal_lk20]], [[utdanningsprogram|type_utdanningsprogram]], [[semester|type_semester]], [[laereplan_lk20|type_laereplan_lk20]], [[status|type_status]], [[fagkode|type_fagkode]], [[programfag|type_programfag]]
 * **Range:** rdf:langString
 
+### [[tverrfaglige-temaer-baerekraftig-utvikling|http://psi.udir.no/ontologi/kl06/tverrfaglige-temaer-baerekraftig-utvikling]]
+* **@no:** tverrfaglige temaer, bærekraftig utvikling
+* **@en:** interdisciplinary topics, sustainable development
+* **Defininsjon@no:**<br>avsnitt om det tverrfaglige temaet bærekraftig utvikling i faget i en læreplan (LK20)
+* **Definition@en:**<br>section on the interdisciplinary topic sustainable development in the subject in a curriculum (LK20)
+* **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
+* **Range:** rdf:langString
+
+### [[tverrfaglige-temaer-demokrati-og-medborgerskap|http://psi.udir.no/ontologi/kl06/tverrfaglige-temaer-demokrati-og-medborgerskap]]
+* **@no:** tverrfaglige temaer, demokrati og medborgerskap
+* **@en:** interdisciplinary topics, democracy and citizenship
+* **Defininsjon@no:**<br>avsnitt om det tverrfaglige temaet demokrati og medborgerskap i faget i en læreplan (LK20)
+* **Definition@en:**<br>section on the interdisciplinary topic democracy and citizenship in the subject in a curriculum (LK20)
+* **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
+* **Range:** rdf:langString
+
+### [[tverrfaglige-temaer-folkehelse-og-livsmestring|http://psi.udir.no/ontologi/kl06/tverrfaglige-temaer-folkehelse-og-livsmestring]]
+* **@no:** tverrfaglige temaer, folkehelse og livsmestring
+* **@en:** interdisciplinary topics, health and life skills
+* **Defininsjon@no:**<br>avsnitt om det tverrfaglige temaet folkehelse og livsmestring i faget i en læreplan (LK20)
+* **Definition@en:**<br>section on the interdisciplinary topic public health and life skills in the subject in a curriculum (LK20)
+* **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
+* **Range:** rdf:langString
+
 ### [[underveisvurdering|http://psi.udir.no/ontologi/kl06/underveisvurdering]]
 * **@no:** underveisvurdering
 * **@en:** formative assessment

@@ -151,6 +151,22 @@
 * **Domain:** [[kompetansemaal_lk20|type_kompetansemaal_lk20]]
 * **Range:** [[verb_lk20|type_verb_lk20]]
 
+### [[tillatte-uttrykk|http://psi.udir.no/ontologi/kl06/tillatte-uttrykk]]
+* **@no:** tillatte uttrykk
+* **@en:** permitted grades
+* **Defininsjon@no:**<br>karakteruttrykk som kan brukes for et vurderingsuttrykk
+* **Definition@en:**<br>grade expressions that can be used for an expression of assessment
+* **Domain:** [[vurderingsuttrykk|type_vurderingsuttrykk]]
+* **Range:** [[karakter|type_karakter]]
+
+### [[tilleggseksamen-ikke-normalt-loep|http://psi.udir.no/ontologi/kl06/tilleggseksamen-ikke-normalt-loep]]
+* **@no:** tilleggseksamen, ikke normalt løp
+* **@en:** additional examination, non-standard pathway
+* **Defininsjon@no:**<br>fagkode for tilleggseksamen for kandidater som ikke har fulgt normalt opplæringsløp, for en fagkode for fag- eller svenneprøve
+* **Definition@en:**<br>subject code for an additional examination for candidates who have not followed the normal educational path, for a subject code for a trade or journeyman test
+* **Domain:** [[fagkode|type_fagkode]]
+* **Range:** [[fagkode|type_fagkode]]
+
 ### [[tverrfaglige-temaer|http://psi.udir.no/ontologi/kl06/tverrfaglige-temaer]]
 * **@no:** tverrfaglige temaer
 * **@en:** interdisciplinary topics

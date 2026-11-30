@@ -67,6 +67,8 @@ The lists have no pagination. The whole list comes as one JSON array. The list o
 
 Also remember that the lists only contain basic information (code, title, status). Look up `url-data` to get the whole object, see [[REST (json)|engREST-(json)]].
 
+**Some field names differ between the list and the single lookup.** In the lists of core elements, competence aims, competence aim sets and verbs (LK20), the reference to the curriculum is called `tilhoerer_laereplan` (with an underscore), while the single lookup has `tilhoerer-laereplan` (with a hyphen). In the list of programme areas, the reference to the education programme is called `tilhoerer_utdanningsprogram`, while the single lookup has `utdanningsprogram-referanse`. The names are kept as they are so as not to break the API contract for v201906. In SPARQL the property is called `u:tilhoerer-laereplan`.
+
 ## 6. Need to fetch a lot? Use the dump
 If you need to fetch everything, or a very large number of objects, it is faster and kinder to the service to download the dump than to traverse the whole API with thousands of calls. See [[Dump|engDump]].
 

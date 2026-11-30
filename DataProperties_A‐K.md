@@ -32,6 +32,15 @@
 * **Domain:** [[programomraade|type_programomraade]]
 * **Range:** xsd:integer
 
+### [[beskrivelse|http://psi.udir.no/ontologi/kl06/beskrivelse]]
+For hovedområder, programfag og kjerneelementer er det teksten i læreplanen, for verb og ordforklaringer forklaringen, og for kodeverdier som sensur og oppgave navnet.
+* **@no:** beskrivelse
+* **@en:** description
+* **Defininsjon@no:**<br>beskrivelse av en ressurs, ofte som enkel HTML-streng
+* **Definition@en:**<br>description of a resource, often as a simple HTML string
+* **Domain:** flere typer (se definisjonen)
+* **Range:** rdf:langString
+
 ### [[cefr|http://psi.udir.no/ontologi/kl06/cefr]]
 * **@no:** CEFR
 * **@en:** CEFR
@@ -156,6 +165,14 @@
 * **Defininsjon@no:**<br>avsnitt om å kunne skrive i faget i en læreplan
 * **Definition@en:**<br>section on writing in the subject in a curriculum
 * **Domain:** [[laereplan|type_laereplan]]
+* **Range:** rdf:langString
+
+### [[grunnleggende-ferdigheter-skrive|http://psi.udir.no/ontologi/kl06/grunnleggende-ferdigheter-skrive]]
+* **@no:** grunnleggende ferdigheter, skrive
+* **@en:** basic skills, writing skills
+* **Defininsjon@no:**<br>avsnitt om å kunne skrive i faget i en læreplan (LK20)
+* **Definition@en:**<br>section on writing in the subject in a curriculum (LK20)
+* **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** rdf:langString
 
 ### [[gyldig-fra|http://psi.udir.no/ontologi/kl06/gyldig-fra]]
