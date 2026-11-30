@@ -102,11 +102,6 @@ Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL
 <tr><td>merkelapper</td><td>[[Array av referanseobjekter|Spesielle-datatyper-fellesklasser-og-regler#25-referanse]]</td><td>
 Referanse(r) til objekter (av typen [[merkelapp|type_merkelapp]]) som tilknytter opplæringsfaget en semantisk knagg/tag til markerings- og filtreringsformål. Se liste over mulige <a href="https://data.udir.no/kl06/v201906/merkelapper">merkelapper</a>.</td><td>0..*</td></tr>
 
-<!--
-<tr><td>refType</td><td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td><td>
-Referanse(r) til objekter (av typen [[refType|type_refType]]). Se liste over alle <a href="https://data.udir.no/kl06/v201906/TYPER">refTyper</a>.</td><td>0..*</td></tr>
--->
-
 <tr><td>programomraader-referanse</td><td>[[Array av referanseobjekter|Spesielle-datatyper-fellesklasser-og-regler#25-referanse]]</td>
 <td>Referanse til objekt(er) (av grep-typen [[programomraade|type_programomraade]] (se <a href="https://data.udir.no/kl06/v201906/programomraader">liste</a>)) som angir hvilke(n) programområde(r) opplæringsfaget tilhører</td><td>0..*</td></tr>
 
