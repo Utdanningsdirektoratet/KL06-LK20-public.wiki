@@ -1,8 +1,10 @@
+> For English, see [[Graphs of Grep|engGrafer-om-Grep]]
+
 > **– En liten cheat sheet om hvordan Grep henger sammen**<br>
 > I denne artikkelen presenterer vi en forenklet modell som beskriver innholdet i Grep, og du får lese litt om hvordan disse delene henger sammen, slik at det forhåpentligvis blir lettere å sette i gang med å bruke data fra Grep.
 
 <img align="left" src="https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/grep_som_grafer_s_trsp_4.png"><br>
-<SUP>_Se også [en variant av grafen som også tar med egneskapene som binder typene sammen](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/grep_som_grafer_s_trsp_4_med_detaljer.png)_</SUP>
+<SUP>_Se også [en variant av grafen som også tar med egenskapene som binder typene sammen](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/grep_som_grafer_s_trsp_4_med_detaljer.png)_</SUP>
 
 
 Om vi skulle lage en grafisk fremstilling av Grep, vil det være naturlig å dele dette inn i to grafer:
@@ -29,7 +31,7 @@ Her er en liste over de aller viktigste egenskapene som alle elementer i Grep ha
   - enten som objekter eller lister/array
     - her er referansen de faste identifikator-egenskapene til de refererte objektene (følg "url-data" for REST, og "uri" for RDF/SPARQL for å gå til de objektet det refereres til)
 
-Dette siste punktet er spesielt viktig å legge merke til i når du står på en av type-listene (f.eks https://data.udir.no/kl06/v201906/laereplaner-lk20/ som er liste over alle læreplaner av LK20-typen). Hvert objekt i dette store arrayet viser ikke hele læreplanen – de er bare referanser du må slå opp, enten via "url-data" eller "uri" (se også [[liste over alle typene i Grep]] for flere detaljer rundt dette.
+Dette siste punktet er spesielt viktig å legge merke til når du står på en av type-listene (f.eks https://data.udir.no/kl06/v201906/laereplaner-lk20/ som er liste over alle læreplaner av LK20-typen). Hvert objekt i dette store arrayet viser ikke hele læreplanen – de er bare referanser du må slå opp, enten via "url-data" eller "uri" (se også [[liste over alle typene i Grep]] for flere detaljer rundt dette).
 
 **Eksempel på en referanse:**<br>
 Nedenfor har vi et eksempel på en læreplan som er fastsatt på nordsamisk (derfor samisk tittel) og som har referanser til tilhørende kompetansemålsett:

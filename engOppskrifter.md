@@ -168,7 +168,7 @@ The response for `kompetansemaal-lk20/KM14176` has relations to other types. Exc
   "gjenbruk-av": { "kode": "KM12038", … }
 }
 ```
-You can thus go both ways: down from a curriculum to the aims, and up from an aim to the curriculum via `tilhoerer-laereplan`. What the relations mean is explained on the pages about [[bygger paa|property_bygger-paa]] and [[gjenbruk av|property_gjenbruk-av]] (both in Norwegian), and in [[Grafer om Grep]] (in Norwegian).
+You can thus go both ways: down from a curriculum to the aims, and up from an aim to the curriculum via `tilhoerer-laereplan`. What the relations mean is explained on the pages about [[bygger paa|property_bygger-paa]] and [[gjenbruk av|property_gjenbruk-av]] (both in Norwegian), and in [[Graphs of Grep|engGrafer-om-Grep]].
 
 ## 5. Get just one language with `?lang=`
 Many fields come in several languages, and the responses become large. Add `?lang=` with a language code (`nob`, `nno`, `eng`, `sme`) to get only that language:

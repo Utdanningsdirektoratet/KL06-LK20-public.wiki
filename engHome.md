@@ -33,14 +33,14 @@ The documentation is divided into two GitHub wikis: **this one** deals with the 
 You are also welcome to use [our open Slack channel](https://join.slack.com/t/data-udir-no-kl06/shared_invite/zt-4gyicqzjm-exGfMhF0R7P5gZg1zvn8wA) to follow notifications and ask questions. You can also write to [teknisk.grep@udir.no](mailto:teknisk.grep@udir.no).
 
 ## What does Grep contain?
-[<img align="left" width="300" src="https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/grep_som_grafer_l_trsp_eng.png">](../wiki/Grafer-om-Grep)
+[<img align="left" width="300" src="https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/grep_som_grafer_l_trsp_eng.png">](../wiki/engGrafer-om-Grep)
 Grep mainly consists of two main parts.
 
 1. The curriculum sphere<br>The first can be called the "curriculum sphere," i.e., everything related to the curricula in LK06 and LK20 and their content, such as competence aim sets and competence aims.
 
 2. The administrative sphere<br>The second part consists of administrative data, such as subject codes (including those typically related to assessment, diplomas, and other documentation), year levels, and the educational structure with education programmes and underlying programme areas.
 
-In the article [[Grafer om Grep]] (in Norwegian) you will see a slightly more detailed model describing the content of Grep and read about how these parts are connected, which will hopefully make it easier to start using data from Grep.
+In the article [[Graphs of Grep|engGrafer-om-Grep]] you will see a slightly more detailed model describing the content of Grep and read about how these parts are connected, which will hopefully make it easier to start using data from Grep.
 
 ## Current version of Grep: v201906
 <img align="left" width="100" src="https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/kontinuerlig_arbeid_hv_bg.png" /> We are continuously working on further development and improving Grep. The current version includes both the old curricula in LK06 and the new ones that came with LK20 (also called the curriculum renewal/fagfornyelsen), as well as other code lists for both LK06 and LK20.
@@ -53,7 +53,7 @@ Remember that versions of Grep must not be confused with versions of content ele
 
 ## Further reading
 - [[List of all types in Grep|engListe-over-alle-typene-i-Grep]]: all classes/types in the data model, with descriptions
-- [[Grafer om Grep]] (in Norwegian): how the parts fit together
+- [[Graphs of Grep|engGrafer-om-Grep]]: how the parts fit together
 - [[Ordliste]] (Norwegian and English side by side): the terms we use
 - [[Ofte stilte spørsmål]] (in Norwegian)
 - [[Mer i dybden]] (in Norwegian): selected topics

@@ -30,7 +30,7 @@ The data you get in the JSON objects in the array (per type) is only meant as re
 > _A classic mistake is to parse directly from the array per type, since these only contain a small amount of basic information. A good rule is to traverse (look up) each element using the reference in the property "url-data" and parse from there._
 
 - See [[Liste over alle typene i Grep|engListe-over-alle-typene-i-Grep]] to find all available types in Grep that you can list.
-- See [[Grafer om Grep]] (in Norwegian) for a simplified model showing how the most important types in Grep are related.
+- See [[Graphs of Grep|engGrafer-om-Grep]] for a simplified model showing how the most important types in Grep are related.
 
 
 ### A note on identifiers
