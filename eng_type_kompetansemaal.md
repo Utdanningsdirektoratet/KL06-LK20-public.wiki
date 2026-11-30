@@ -11,6 +11,8 @@ digital representation in Grep of a competence aim in a curriculum according to 
 
 **Note:** Technical edition in Grep of the superordinate concept [[udir:Kompetansemaal|eng_udir_Kompetansemaal]]. See [[Superordinate concepts in the Udir namespace|engOverbegrep-under-Udir-navnerommet]] for what the superordinate concepts are.
 
+Instances of this grep-type: see the <a href="https://data.udir.no/kl06/v201906/kompetansemaal">json array</a>.
+
 ###### Example
 ```
 curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/kompetansemaal/K18067

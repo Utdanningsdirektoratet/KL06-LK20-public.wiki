@@ -1,3 +1,5 @@
+> For English, see [[REST (json)|engREST-(json)]]
+
 > **Ferdige eksempler:** Se [[Oppskrifter]] for kall du kan kopiere (fagkode, gjeldende læreplan, kompetansemål, språk).
 >
 > **Tips om læreplaner:**

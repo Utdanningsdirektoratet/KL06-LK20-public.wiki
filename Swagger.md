@@ -1,14 +1,16 @@
 # Cheat sheet for Swagger-løsningen vår
 
+> For English, see [[Cheat sheet for our Swagger solution|engSwagger]]
+
 > Foreslå gjerne endringer og forbedringer
 
 Enkelte av GET-forespørslene i Greps Swagger-løsning er ikke like intuitive når det kommer til hvilke verdier kan legges inn i feltene {type}, {kode}, {format} osv. Derfor har vi nedenfor listet opp alle typer GET-forespørsler med et hint om hva som er forventet verdi for de enkelte. 
 
 Legg merke til forskjellen på forventet {type} i en URL-request, og "grep-type" som attributt i alle forekomster.
-- **NOR1211** forekommer i arrayet http://data.udir.no/kl06/v201906/fagkoder (plur.)
-- **NOR1211** er av "grep-type": "http://psi.udir.no/ontologi/kl06/fagkode" (sing.)
+- **NOR1260** forekommer i arrayet http://data.udir.no/kl06/v201906/fagkoder (plur.)
+- **NOR1260** er av "grep-type": "http://psi.udir.no/ontologi/kl06/fagkode" (sing.)
 
-Verdi for {type} i GET-requestene nedenfor, er grep-typen i plural form, f.eks "fagkoder". En forespørsel etter f.eks. /kl06/v201906/fagkoder, returnerer et array av alle fagkoder i Grep, men den samme forespørselen etterfulgt av f.eks. /NOR1211, gjør altså et oppslag på den gitte forekomsten av grep-typen "fagkode".
+Verdi for {type} i GET-requestene nedenfor, er grep-typen i plural form, f.eks "fagkoder". En forespørsel etter f.eks. /kl06/v201906/fagkoder, returnerer et array av alle fagkoder i Grep, men den samme forespørselen etterfulgt av f.eks. /NOR1260, gjør altså et oppslag på den gitte forekomsten av grep-typen "fagkode".
 
 Se også [[liste-over-alle-typene-i-Grep]]
 
@@ -35,7 +37,7 @@ Husk at anonyme REST-kall er begrenset (rate limiting); bruk en API-nøkkel, sen
 > - _Det som er skrevet i_ {krøllparanteser} _erstattes med en forekomst av det som nevnes der, inkludert krøllparantesen i seg selv._
 > - _{version} er versjonen du ønsker retur fra. Siste versjon er p.t. "201906"_
 > - _Det innskutte kulepunktet under hvert kulepunkt nevner vi forventet/lovlig verdi for {type}, f.eks "programomraade" eller "fagkode"._ 
-> - _{kode} er kode for en forekomst av typen som er lagt inn i {type}, f.eks. "NOR1211" hvis typen er "fagkode"_
+> - _{kode} er kode for en forekomst av typen som er lagt inn i {type}, f.eks. "NOR1260" hvis typen er "fagkode"_
 
 ### Liste over GET-requests:
 - /kl06/v{version}/{type}/{kode}

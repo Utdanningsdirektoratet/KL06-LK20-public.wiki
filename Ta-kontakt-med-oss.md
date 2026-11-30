@@ -1,3 +1,5 @@
+> For English, see [[Contact us|eng_Ta-kontakt-med-oss]]
+
 ## E-post til Grep-teamet
 - teknisk.grep@udir.no
 

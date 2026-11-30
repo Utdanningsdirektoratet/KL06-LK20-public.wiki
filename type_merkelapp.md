@@ -89,6 +89,11 @@ Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL
     <td>Lokalt unik identifikator for merkelappen</td>
     <td>1</td>
 </tr>
+<tr><td>uri</td>
+    <td>URI</td>
+    <td>Globalt unik URL-basert identifikator for merkelappen</td>
+    <td>1</td>
+</tr>
 <tr><td>url-data</td>
     <td>URI</td>
     <td>Unik URL-basert lenke til detaljert informasjon om merkelappen</td>

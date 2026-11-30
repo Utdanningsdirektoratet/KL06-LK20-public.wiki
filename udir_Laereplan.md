@@ -1,3 +1,5 @@
+> For English, see [[udir:Laereplan|eng_udir_Laereplan]]
+
 > Denne siden er en del av [[Overbegrep under Udir-navnerommet]]
 
 > **Greps forslag til definisjon.** Dette er et overbegrep under Udir-navnerommet `psi.udir.no/ontologi`. Begrepet er ikke implementert teknisk i Grep. Det er ment som veiledning til å forstå begrepene i Grep i lys av et overordnet begrepsrammeverk i Udir.

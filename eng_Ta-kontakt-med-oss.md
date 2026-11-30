@@ -1,3 +1,5 @@
+> For Norwegian, see [[Ta kontakt med oss]]
+
 # Contact us
 ## The Grep Team's Email Address
 - [teknisk.grep@udir.no](mailto:teknisk.grep@udir.no)

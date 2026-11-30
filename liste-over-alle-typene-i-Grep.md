@@ -1,3 +1,5 @@
+> For English, see [[List of all types in Grep|engListe-over-alle-typene-i-Grep]]
+
 > Se også [[liste over egenskaper for alle grep-typer|liste_properties]]
 # Liste over alle typene i Grep
 Nedenfor har vi listet opp alle typene (klassene) i Greps datamodell (se tabellen nedenfor). Når du slår opp en forekomst av en type, for eksempel https://data.udir.no/kl06v201906/laereplaner-lk20/NOR01-06, vil du se at den har en egenskap som heter "grep-type" med verdien  "http://psi.udir.no/ontologi/kl06/laereplan_lk20" (legg merke til at verdien her er en URI (identifikator) og ikke en URL (locator) foreløpig. Vi har en oppgave på at disse URIene skal kunne resolve, men vi har ingen dato for når vi kan levere dette).
@@ -42,19 +44,19 @@ Det som kan være praktisk med denne lista, er at den viser forskjellen på URIe
 <tr><td>[[dokumenttype|type_dokumenttype]] (ny 05.05.2023)</td>
     <td><a href="https://data.udir.no/kl06/v201906/dokumenttype">dokumenttype</a>
     </td>
-    <td></td>
+    <td>[[dokumenttype]]</td>
 <!-- Ny --> 
 <tr><td>[[eksamensform|type_eksamensform]]</td>
     <td><a href="https://data.udir.no/kl06/v201906/eksamensformer">eksamensformer</a>
     </td>
-    <td></td>
+    <td>[[eksamensform]]</td>
 </tr>
 <!-- Ny --> 
 </tr>
 <tr><td>[[eksamensordning|type_eksamensordning]] (ny 05.05.2023)</td>
     <td><a href="https://data.udir.no/kl06/v201906/eksamensordninger">eksamensordninger</a>
     </td>
-    <td></td>
+    <td>[[eksamensordning]]</td>
 </tr>
 <tr><td>[[fagkategori|type_fagkategori]]</td>
     <td><a href="https://data.udir.no/kl06/v201906/fagkategorier">fagkategorier</a>
@@ -145,12 +147,12 @@ Det som kan være praktisk med denne lista, er at den viser forskjellen på URIe
 <tr>
     <td>[[laereplanstruktur|type_laereplanstruktur]]</td>
     <td><a href="https://data.udir.no/kl06/v201906/laereplanstruktur">laereplanstruktur</a></td>
-    <td></td>
+    <td>[[laereplanstruktur]]</td>
 </tr>
 <tr>
     <td>[[loepstype|type_loepstype]] (ny 05.05.2023)</td>
     <td><a href="https://data.udir.no/kl06/v201906/loepstype">loepstype</a></td>
-    <td></td>
+    <td>[[løpstype]]</td>
 </tr>
 <tr>
     <td>[[merkelapp|type_merkelapp]]</td>
@@ -165,12 +167,12 @@ Det som kan være praktisk med denne lista, er at den viser forskjellen på URIe
 <tr>
     <td>[[merknadstype|type_merknadstype]] (ny 05.05.2023)</td>
     <td><a href="https://data.udir.no/kl06/v201906/merknadstype">merknadstype</a></td>
-    <td></td>
+    <td>[[merknadstype]]</td>
 </tr>
 <tr>
     <td>[[oppgave|type_oppgave]] (ny 05.05.2023)</td>
     <td><a href="https://data.udir.no/kl06/v201906/oppgave">oppgave</a></td>
-    <td></td>
+    <td>[[oppgave]]</td>
 </tr>
 <tr>
     <td>[[opplaeringsfag|type_opplaeringsfag]]</td>
@@ -187,7 +189,7 @@ Det som kan være praktisk med denne lista, er at den viser forskjellen på URIe
 <tr>
     <td>[[opplaeringssted|type_opplaeringssted]] (ny 05.05.2023)</td>
     <td><a href="https://data.udir.no/kl06/v201906/opplaeringssted">opplaeringssted</a></td>
-    <td></td>
+    <td>[[opplæringssted]]</td>
 </tr>
 <tr>
     <td>[[ordforklaring_lk20|type_ordforklaring_lk20]]</td>
@@ -207,7 +209,7 @@ Det som kan være praktisk med denne lista, er at den viser forskjellen på URIe
 <tr>
     <td>[[programomraadetype|type_programomraadetype]] (ny 05.05.2023)</td>
     <td><a href="https://data.udir.no/kl06/v201906/programomraadetype">programomraadetype</a></td>
-    <td></td>
+    <td>[[programområdetype]]</td>
 </tr>
 <tr>
     <td>[[semester|type_semester]]</td>
@@ -217,12 +219,12 @@ Det som kan være praktisk med denne lista, er at den viser forskjellen på URIe
 <tr>
     <td>[[sensur|type_sensur]] (ny 05.05.2023)</td>
     <td><a href="https://data.udir.no/kl06/v201906/sensur">sensur</a></td>
-    <td></td>
+    <td>[[sensur]]</td>
 </tr>
 <tr>
     <td>[[sluttkompetanse|type_sluttkompetanse]] (ny 05.05.2023)</td>
     <td><a href="https://data.udir.no/kl06/v201906/sluttkompetanse">sluttkompetanse</a></td>
-    <td></td>
+    <td>[[sluttkompetanse]]</td>
 </tr>
 <tr>
     <td>[[spraak|type_spraak]]</td>
@@ -233,7 +235,7 @@ Det som kan være praktisk med denne lista, er at den viser forskjellen på URIe
 <tr><td>[[spraaknivaa|type_spraaknivaa]] (ny 06.12.2022)</td>
     <td><a href="https://data.udir.no/kl06/v201906/spraaknivaa">spraaknivaa</a>
     </td>
-    <td></td>
+    <td>[[språknivå]]</td>
 </tr>
 <tr>
     <td>[[status|type_status]]</td>
@@ -249,7 +251,7 @@ Det som kan være praktisk med denne lista, er at den viser forskjellen på URIe
 <tr><td>[[trekkordning|type_trekkordning]] (ny 28.03.2023)</td>
     <td><a href="https://data.udir.no/kl06/v201906/trekkordninger">trekkordninger</a>
     </td>
-    <td></td>
+    <td>[[trekkordning]]</td>
 </tr>
 <tr>
     <td>[[tverrfaglig_tema_lk20|type_tverrfaglig_tema_lk20]]</td>
@@ -264,7 +266,7 @@ Det som kan være praktisk med denne lista, er at den viser forskjellen på URIe
 <tr>
     <td>[[utdanningsprogramtype|type_utdanningsprogramtype]] (ny 05.05.2023)</td>
     <td><a href="https://data.udir.no/kl06/v201906/utdanningsprogramtype">utdanningsprogramtype</a></td>
-    <td></td>
+    <td>[[utdanningsprogramtype]]</td>
 </tr>
 <tr>
     <td>[[verb_lk20|type_verb_lk20]]</td>
@@ -275,7 +277,7 @@ Det som kan være praktisk med denne lista, er at den viser forskjellen på URIe
 <tr><td>[[vurderingsuttrykk|type_vurderingsuttrykk]] (ny 28.03.2023)</td>
     <td><a href="https://data.udir.no/kl06/v201906/vurderingsuttrykk">vurderingsuttrykk</a>
     </td>
-    <td></td>
+    <td>[[vurderingsuttrykk]]</td>
 </tr>
 <tr>
     <td>[[aarstrinn|type_aarstrinn]]</td>

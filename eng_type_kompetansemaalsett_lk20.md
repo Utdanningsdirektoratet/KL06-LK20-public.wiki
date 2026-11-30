@@ -12,6 +12,8 @@ digital representation in Grep of a set of competence aims in a curriculum accor
 
 See also [[kompetansemaalsett|eng_type_kompetansemaalsett]] (LK06).
 
+Instances of this grep-type: see the <a href="https://data.udir.no/kl06/v201906/kompetansemaalsett-lk20">json array</a>.
+
 ###### Example
 ```
 curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/kompetansemaalsett-lk20/KV1109

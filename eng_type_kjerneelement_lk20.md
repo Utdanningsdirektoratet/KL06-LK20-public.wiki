@@ -13,6 +13,8 @@ part of a curriculum that, together with the others in the same curriculum, expr
 
 **Note:** Core elements can be areas of knowledge, methods, concepts, ways of thinking and forms of expression. The concept exists only in LK20.
 
+Instances of this grep-type: see the <a href="https://data.udir.no/kl06/v201906/kjerneelementer-lk20">json array</a>.
+
 ###### Example
 ```
 curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/kjerneelementer-lk20/KE259

@@ -207,7 +207,7 @@ See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQ
 <tr>
     <td>fagtype (subject-type<sup>@eng</sup>)</td>
     <td>Array</td>
-    <td>Indicates which subject type(s) the curriculum is. For curricula for continuous subjects (both primary and secondary school), two subject types are given: fagtype_grunnskolefag and fagtype_fellesfag.</td>
+    <td>Indicates which <a href="https://data.udir.no/kl06/v201906/fagtyper">subject type(s)</a> the curriculum is. For curricula for continuous subjects (both primary and secondary school), two subject types are given: fagtype_grunnskolefag and fagtype_fellesfag.</td>
     <td>1..*</td>
 </tr>
 <tr>
@@ -775,3 +775,7 @@ The examination and assessment schemes are under revision, and we will digitize 
 In RDF/SPARQL the content of the examination and assessment scheme is flattened into the properties vurderingsordning-standpunkt, vurderingsordning-eksamen-elev, vurderingsordning-eksamen-privatist, vurderingsordning-eksamen-deltaker, vurderingsordning-modulvurdering and vurderingsordning-sluttvurdering. In RDF/SPARQL and other data-centric use of Grep, prose is not as important since the meaning content of this section is better expressed via data from the administrative coding system (subject codes, teaching subjects and programme areas related to the curriculum).
 
 Read more about assessment at [Fagkoder](eng_type_fagkode).
+
+<a name="spesielledatatyperogregler"></a>
+## 2. Special data types, common classes and rules
+<a href="spesielle-datatyper-fellesklasser-og-regler">See the separate article on special data types, common classes and rules</a> (in Norwegian), which the tables above refer to among other things.
