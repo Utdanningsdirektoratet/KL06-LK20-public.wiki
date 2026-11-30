@@ -1,5 +1,5 @@
 > Denne siden er en del av [[videreutvikling]]<br>
-> For English, see [the English version below](#english)
+> For English, see [the English version below](#english)<br>
 
 ---
 Vår referanse: GREPF-2596, release-dato: ASAP (#fixmefirst)

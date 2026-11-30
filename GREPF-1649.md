@@ -1,5 +1,5 @@
 > Denne siden er del av siden [[Videreutvikling]]<br>
-> For English, see [the English version below](#english)
+> For English, see [the English version below](#english)<br>
 > **Sak:** Gjenbruksreferanse i kompetansemaal-lk20<br>
 > **Vår ref.:** GREPF-1649<br>
 > **Status:** Ferdigutviklet 04.10.2022<br>

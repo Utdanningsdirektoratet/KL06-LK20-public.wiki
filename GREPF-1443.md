@@ -1,5 +1,5 @@
 Denne siden er en del av [[Videreutvikling]]
-> For English, see [the English version below](#english)
+> For English, see [the English version below](#english)<br>
 > <strong>Vår referanse:</strong> GREPF-1443<br>
 > <strong>Status:</strong> Satt i produksjon 09.06.2022<br>
 

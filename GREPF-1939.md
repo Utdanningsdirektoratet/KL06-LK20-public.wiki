@@ -1,5 +1,5 @@
 > Denne siden er en del av [[videreutvikling]]<br>
-> For English, see [the English version below](#english)
+> For English, see [the English version below](#english)<br>
 > For SPARQL-versjon av denne saken, se [SPARQL-wikien vår](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/GREPF-1939)<br>
 
 ---

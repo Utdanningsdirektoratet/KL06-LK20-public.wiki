@@ -1,5 +1,5 @@
 > ⚠️⚠️⚠️ <b>Denne siden erstattes av [[GREPF‐2601B]]</b><br>
-> For English, see [the English version below](#english)
+> For English, see [the English version below](#english)<br>
 > Denne siden er en del av [[videreutvikling]]<br>
 
 ---

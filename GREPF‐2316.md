@@ -1,5 +1,5 @@
 > - Denne siden er en del av [[videreutvikling]]<br>
-> - For English, see [the English version below](#english)
+> - For English, see [the English version below](#english)<br>
 > - Saken handler om at vi planlegger å fase ut gamle API 26.08.2024 mellom 16:00 og 18:00. Vi varsler om dette nå, slik at dere som er brukere av Grep kan ha tid til å komme til oss med eventuelle problemstillinger og innsigelser. ~~⚠️ Slike tilbakemeldinger vil vi ha innen utgangen av mai 2024 til e-postadressen [teknisk.grep@udir.no](mailto:teknisk.grep@udir.no).~~ <sup>(fristen er utløpt)</sup>
 > 
 

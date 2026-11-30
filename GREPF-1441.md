@@ -1,5 +1,5 @@
 Denne siden er en del av [[Videreutvikling]]
-> For English, see [the English version below](#english)
+> For English, see [the English version below](#english)<br>
 > <strong>Vår referanse:</strong> GREPF-984<br>
 > <strong>Status:</strong> Satt i produksjon 2022-04-06<br>
 

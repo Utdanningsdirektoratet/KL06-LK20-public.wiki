@@ -1,5 +1,5 @@
 > Denne siden er en del av [[videreutvikling]]<br>
-> For English, see [the English version below](#english)
+> For English, see [the English version below](#english)<br>
 
 ---
 Vår referanse: GREPF-2475, release-dato: 2025.01.14

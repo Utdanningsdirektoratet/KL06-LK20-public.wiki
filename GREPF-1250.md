@@ -1,5 +1,5 @@
 Denne siden er en del av [[Videreutvikling]]
-> For English, see [the English version below](#english)
+> For English, see [the English version below](#english)<br>
 > <strong>Vår referanse:</strong> GREPF-1250<br>
 > <strong>Status:</strong> (Prodsatt 2021-10-06)
 

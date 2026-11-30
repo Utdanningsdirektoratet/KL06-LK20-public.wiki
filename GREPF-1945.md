@@ -1,5 +1,5 @@
 > Denne siden er en del av [[videreutvikling]]<br>
-> For English, see [the English version below](#english)
+> For English, see [the English version below](#english)<br>
 > 
 > [Se den samme saken, men tilpasset SPARQL-miljøet (RDF)](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/GraphDB-1.9.0)
 >

@@ -1,5 +1,5 @@
 > ⚠️⚠️⚠️ <b>Denne siden erstatter [[GREPF‐2601]]</b>⚠️⚠️⚠️<br>
-> For English, see [the English version below](#english)
+> For English, see [the English version below](#english)<br>
 > Høringen er avluttet, og her gjør vi rede for hva vi landet på for å kunne identifisere forberedende opplæring for voksne.<br><br>
 > Denne siden er en del av [[videreutvikling]]<br>
 

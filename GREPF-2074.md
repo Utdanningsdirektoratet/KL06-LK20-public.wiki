@@ -1,5 +1,5 @@
 > - Denne siden er en del av [[videreutvikling]]<br>
-> - For English, see [the English version below](#english)
+> - For English, see [the English version below](#english)<br>
 > - Det kan ta noe tid fra egenskapen 'tillatte-uttrykk' er synlig i json, til de får verdier (redaksjonelle krefter må legge inn data).<br>
 
 
