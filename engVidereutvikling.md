@@ -4,7 +4,7 @@
 
 We are continuously developing Grep. Much of what we do is not directly visible to data consumers and is about operations and efficiency, as well as the underlying systems for curriculum development and administration of the other code sets. We do not write much about that here. Below we list what is of more direct use to our data consumers.
 
-> See also the development of the [RDF/SPARQL interface](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Videreutvikling) (in Norwegian)
+> See also the development of the [RDF/SPARQL interface](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engVidereutvikling)
 >
 > Would you rather read about what is finished and new, written as short articles? See [[What's new in Grep?|engHva-er-nytt-i-Grep]].
 
@@ -13,7 +13,7 @@ We are continuously developing Grep. Much of what we do is not directly visible 
 - ✔️ [[API keys|engAPI-nøkler]] for our REST API: launched on 1 June 2026, and enforced from 1 October 2026 (anonymous calls are limited by rate limiting)
 - ✔️ Our SPARQL endpoints moved to Apache Jena Fuseki on 9 November 2026 (previously GraphDB). See the [RDF/SPARQL wiki](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHome)
 - ✔️ [[Module-structured curricula|Modulstrukturerte-læreplaner]] (in Norwegian; in cooperation with HK-dir)
-- 📅 Ontology/terminology with definitions (being tested, [see the article in our SPARQL wiki](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Ontologi-for-Grep), in Norwegian. We may also go for [SKOS](https://data.norge.no/specification/skos-ap-no-begrep/))
+- 📅 Ontology/terminology with definitions (being tested, [see the article in our SPARQL wiki](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engOntologi-for-Grep). We may also go for [SKOS](https://data.norge.no/specification/skos-ap-no-begrep/))
 
 ## Miscellaneous
 - 🧠 [[grepGPT]] (in Norwegian): We are testing a GPT of our own for Grep data

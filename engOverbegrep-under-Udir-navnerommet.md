@@ -36,7 +36,7 @@ Grep has its own ontology in the namespace `http://psi.udir.no/ontologi/kl06/` (
 
 ## Background: the ontology work
 The superordinate concepts come from the work on an ontology for Grep, described in the SPARQL wiki (in Norwegian):
-- [Ontologi for Grep](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Ontologi-for-Grep) collects the articles about the ontology.
+- [Ontologi for Grep](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engOntologi-for-Grep) collects the articles about the ontology.
 - [Eksperimentering med Ontologi, versjon 0.1](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Eksperimentering-med-Ontologi,-versjon-0.1) (2024) is the first draft where the superordinate concepts are listed: `udir:Laereplan`, `udir:Kompetansemaal` and `udir:Kompetansemaalsett`, with the types for LK06 and LK20 as subclasses. The article is marked as outdated, but shows the thinking behind them.
 - In the [Grep sandbox](https://sparql.mjolne.com/dokumentasjon?endepunkt=Sandkassen) the superordinate concepts are loaded together with the Grep data, so you can try them out with SPARQL, for example by asking for all instances of `udir:Laereplan` and getting curricula from both LK06 and LK20.
 

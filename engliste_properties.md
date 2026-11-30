@@ -20,7 +20,7 @@ Each property is described like this:
 The property pages below are shared by both languages: each property has a label and a definition in both Norwegian and English.
 
 ## An alternative to this overview: try SPARQL
-Grep's ontology (all classes and properties, with definitions) is not part of Udir's SPARQL service. The Grep team has an experimental proposal in the Grep sandbox, which is not an official Udir service. See the article in Grep's SPARQL wiki, [Ontologi for Grep](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Ontologi-for-Grep) (in Norwegian), for where to find it and how to use it. The classes and properties, with definitions, are also available as a Turtle file: [grep.ttl](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/ontologi/grep.ttl).
+Grep's ontology (all classes and properties, with definitions) is not part of Udir's SPARQL service. The Grep team has an experimental proposal in the Grep sandbox, which is not an official Udir service. See the article in Grep's SPARQL wiki, [Ontologi for Grep](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engOntologi-for-Grep), for where to find it and how to use it. The classes and properties, with definitions, are also available as a Turtle file: [grep.ttl](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/ontologi/grep.ttl).
 
 ## DataProperties
 * [A - K](DataProperties_A‐K)
