@@ -38,7 +38,7 @@ Grep mainly consists of two main parts.
 
 1. The curriculum sphere<br>The first can be called the "curriculum sphere," i.e., everything related to the curricula in LK06 and LK20 and their content, such as competence aim sets and competence aims.
 
-2. The administrative sphere<br>The second part consists of administrative data, such as subject codes (including those typically related to assessment, diplomas, and other documentation), grade levels, and the educational structure with education programs and underlying program areas.
+2. The administrative sphere<br>The second part consists of administrative data, such as subject codes (including those typically related to assessment, diplomas, and other documentation), year levels, and the educational structure with education programmes and underlying programme areas.
 
 In the article [[Grafer om Grep]] (in Norwegian) you will see a slightly more detailed model describing the content of Grep and read about how these parts are connected, which will hopefully make it easier to start using data from Grep.
 

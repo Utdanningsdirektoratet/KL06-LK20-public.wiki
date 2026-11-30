@@ -75,7 +75,7 @@ digital representation in Grep of a curriculum according to the Knowledge Promot
 <tr>
     <td><a href="programfag-kapittel">programfag-kapittel (programme-subject-chapter<sup>@eng</sup>)</a></td>
     <td>Object</td>
-    <td>Object holding the program subject chapter for curricula that have program subjects instead of main areas (ex.http://data.udir.no/kl06/v20906/laereplaner/BAT1-01, see also har-hovedomraade (has-main-area<sup>@eng</sup>) and har-programfag (has-programme-subject<sup>@eng</sup>))</td>
+    <td>Object holding the programme subject chapter for curricula that have programme subjects instead of main areas (ex.http://data.udir.no/kl06/v20906/laereplaner/BAT1-01, see also har-hovedomraade (has-main-area<sup>@eng</sup>) and har-programfag (has-programme-subject<sup>@eng</sup>))</td>
     <td>0..1</td>
 </tr>
 <tr>
@@ -185,7 +185,7 @@ digital representation in Grep of a curriculum according to the Knowledge Promot
 <a name="programfag-kapittel"></a>
 ## 1.1 programfag-kapittel (programme-subject-chapter<sup>@eng</sup>)
 ###### Description
-Object holding the program subject chapter for curricula that have program subjects instead of main areas (ex.http://data.udir.no/kl06/v20906/laereplaner/BAT1-01), see also har-hovedomraade (has-main-area<sup>@eng</sup>) and har-programfag (has-programme-subject<sup>@eng</sup>))
+Object holding the programme subject chapter for curricula that have programme subjects instead of main areas (ex.http://data.udir.no/kl06/v20906/laereplaner/BAT1-01), see also har-hovedomraade (has-main-area<sup>@eng</sup>) and har-programfag (has-programme-subject<sup>@eng</sup>))
 
 ###### Properties, programfag-kapittel
 <table>
