@@ -56,4 +56,4 @@ Remember that versions of Grep must not be confused with versions of content ele
 - [[Graphs of Grep|engGrafer-om-Grep]]: how the parts fit together
 - [[Ordliste]] (Norwegian and English side by side): the terms we use
 - [[Ofte stilte spørsmål]] (in Norwegian)
-- [[Mer i dybden]] (in Norwegian): selected topics
+- [[More in depth|engMer-i-dybden]]: selected topics

@@ -1,3 +1,5 @@
+> For English, see [[More in depth|engMer-i-dybden]]
+
 # Mer i dybden
 Utvalgte temaer som går dypere enn oversiktssidene.
 

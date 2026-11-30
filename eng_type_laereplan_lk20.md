@@ -1,5 +1,5 @@
 > - This page is part of
->    - [[Mer i dybden]]<sup>@nob</sup> (more in depth)
+>    - [[More in depth|engMer-i-dybden]]
 >    - [[List of all types / classes in Grep|engListe-over-alle-typene-i-Grep]]
 > - Norwegian version: [[laereplan_lk20|type_laereplan_lk20]]
 > - See also glossary lookup on [[læreplan]]<sup>@nob</sup>

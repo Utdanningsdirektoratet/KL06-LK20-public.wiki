@@ -1,5 +1,5 @@
 > - Denne siden er en del av 
->    - [[Mer i dybden]]
+>    - [[More in depth|engMer-i-dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - See also glossary lookup on [[fagtype]]<sup>@nob</sup>
 

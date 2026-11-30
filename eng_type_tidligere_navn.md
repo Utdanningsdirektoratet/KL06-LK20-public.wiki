@@ -1,5 +1,5 @@
 > - This page is part of
->    - [[Mer i dybden]]<sup>@nob</sup> (more in depth)
+>    - [[More in depth|engMer-i-dybden]]
 >    - [[List of all types / classes in Grep|engListe-over-alle-typene-i-Grep]]
 > - Omtalt i en av sakene under <a href="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Tidligere-navn-på-utdanningsprogram%2C-programområder-og-merknader-%28og-evt.-senere-utvidelser-anvendelser%29">"Videreutvikling"</a>
 

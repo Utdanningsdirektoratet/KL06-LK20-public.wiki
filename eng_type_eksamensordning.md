@@ -1,5 +1,5 @@
 > - This page is part of
->    - [[Mer i dybden]]<sup>@nob</sup> (more in depth)
+>    - [[More in depth|engMer-i-dybden]]
 >    - [[List of all types / classes in Grep|engListe-over-alle-typene-i-Grep]]
 > - Norwegian version: [[eksamensordning|type_eksamensordning]]
 > - See also glossary lookup on [[eksamensordning]]<sup>@nob</sup>
