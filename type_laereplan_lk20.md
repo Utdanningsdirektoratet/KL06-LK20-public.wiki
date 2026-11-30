@@ -47,7 +47,7 @@ Modellen for laereplan (LK06) var litt annerledes, og beskrives forenklet i illu
 ###### Beskrivelse
 digital representasjon i Grep av en læreplan etter Kunnskapsløftet (LK20)
 
-**Merknad:** Teknisk utgave i Grep av overbegrepet [[udir:Laereplan|udir_Laereplan]] (Greps forslag, ikke implementert teknisk). LK20 kalles også fagfornyelsen.
+**Merknad:** Teknisk utgave i Grep av overbegrepet [[udir:Laereplan|udir_Laereplan]]. Se [[Overbegrep under Udir-navnerommet]] for hva overbegrepene er. LK20 kalles også fagfornyelsen.
 
 Læreplaner for fag inneholder tre hoveddeler:
 

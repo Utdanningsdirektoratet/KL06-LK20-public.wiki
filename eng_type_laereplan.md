@@ -9,7 +9,7 @@
 ###### Description
 digital representation in Grep of a curriculum according to the Knowledge Promotion (LK06)
 
-**Note:** Technical edition in Grep of the superordinate concept [[udir:Laereplan|eng_udir_Laereplan]] (Grep's proposal, not technically implemented).
+**Note:** Technical edition in Grep of the superordinate concept [[udir:Laereplan|eng_udir_Laereplan]]. See [[Superordinate concepts in the Udir namespace|engOverbegrep-under-Udir-navnerommet]] for what the superordinate concepts are.
 
 ###### Example
 ```

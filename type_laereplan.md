@@ -12,7 +12,7 @@
 ###### Beskrivelse 
 digital representasjon i Grep av en læreplan etter Kunnskapsløftet (LK06)
 
-**Merknad:** Teknisk utgave i Grep av overbegrepet [[udir:Laereplan|udir_Laereplan]] (Greps forslag, ikke implementert teknisk).
+**Merknad:** Teknisk utgave i Grep av overbegrepet [[udir:Laereplan|udir_Laereplan]]. Se [[Overbegrep under Udir-navnerommet]] for hva overbegrepene er.
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/laereplaner">json-array</a>.
 

@@ -12,7 +12,7 @@
 ###### Beskrivelse 
 digital representasjon i Grep av et kompetansemålsett i en læreplan etter Kunnskapsløftet (LK06)
 
-**Merknad:** Teknisk utgave i Grep av overbegrepet [[udir:Kompetansemaalsett|udir_Kompetansemaalsett]] (Greps forslag, ikke implementert teknisk). I LK06 er kompetansemålene i et sett gruppert under hovedområder.
+**Merknad:** Teknisk utgave i Grep av overbegrepet [[udir:Kompetansemaalsett|udir_Kompetansemaalsett]]. Se [[Overbegrep under Udir-navnerommet]] for hva overbegrepene er. I LK06 er kompetansemålene i et sett gruppert under hovedområder.
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/kompetansemaalsett">json-array</a>.
 

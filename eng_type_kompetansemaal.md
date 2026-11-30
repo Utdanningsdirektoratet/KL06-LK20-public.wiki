@@ -9,7 +9,7 @@
 ###### Description 
 digital representation in Grep of a competence aim in a curriculum according to the Knowledge Promotion (LK06)
 
-**Note:** Technical edition in Grep of the superordinate concept [[udir:Kompetansemaal|eng_udir_Kompetansemaal]] (Grep's proposal, not technically implemented).
+**Note:** Technical edition in Grep of the superordinate concept [[udir:Kompetansemaal|eng_udir_Kompetansemaal]]. See [[Superordinate concepts in the Udir namespace|engOverbegrep-under-Udir-navnerommet]] for what the superordinate concepts are.
 
 ###### Example
 ```

@@ -12,7 +12,7 @@
 ###### Beskrivelse 
 digital representasjon i Grep av et kompetansemål i en læreplan etter Kunnskapsløftet (LK20)
 
-**Merknad:** Teknisk utgave i Grep av overbegrepet [[udir:Kompetansemaal|udir_Kompetansemaal]] (Greps forslag, ikke implementert teknisk).
+**Merknad:** Teknisk utgave i Grep av overbegrepet [[udir:Kompetansemaal|udir_Kompetansemaal]]. Se [[Overbegrep under Udir-navnerommet]] for hva overbegrepene er.
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/kompetansemaal-lk20">json-array</a>.
 

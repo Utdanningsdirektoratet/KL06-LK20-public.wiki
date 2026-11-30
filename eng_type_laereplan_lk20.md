@@ -49,7 +49,7 @@ The model for the curriculum (LK06) was quite different, and is described in sim
 ###### Description
 digital representation in Grep of a curriculum according to the Knowledge Promotion (LK20)
 
-**Note:** Technical edition in Grep of the superordinate concept [[udir:Laereplan|eng_udir_Laereplan]] (Grep's proposal, not technically implemented). LK20 is also called the curriculum renewal (fagfornyelsen).
+**Note:** Technical edition in Grep of the superordinate concept [[udir:Laereplan|eng_udir_Laereplan]]. See [[Superordinate concepts in the Udir namespace|engOverbegrep-under-Udir-navnerommet]] for what the superordinate concepts are. LK20 is also called the curriculum renewal (fagfornyelsen).
 
 Curricula for subjects contain three main parts:
 

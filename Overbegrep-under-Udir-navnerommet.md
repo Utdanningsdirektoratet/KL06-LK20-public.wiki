@@ -34,4 +34,10 @@ Grep har sin egen ontologi i navnerommet `http://psi.udir.no/ontologi/kl06/` (pr
 - [[Hovedområde]] (LK06) og [[kjerneelement]] (LK20) har en lignende plass i læreplanen, men regnes som ulike begreper. Det finnes ingen kobling mellom dem.
 - Begreper som allerede gjelder begge revisjonene (for eksempel [[fagkode]] og [[opplæringsfag]]) trenger ikke noe overbegrep.
 
+## Bakgrunn: ontologiarbeidet
+Overbegrepene kommer fra arbeidet med en ontologi for Grep, som er beskrevet i SPARQL-wikien:
+- [Ontologi for Grep](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Ontologi-for-Grep) samler artiklene om ontologien.
+- [Eksperimentering med Ontologi, versjon 0.1](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Eksperimentering-med-Ontologi,-versjon-0.1) (2024) er det første utkastet der overbegrepene er listet opp: `udir:Laereplan`, `udir:Kompetansemaal` og `udir:Kompetansemaalsett`, med typene for LK06 og LK20 som underklasser. Artikkelen er merket utgått, men viser tankegangen.
+- I [Grep-sandkassen](https://sparql.mjolne.com/dokumentasjon?endepunkt=Sandkassen) er overbegrepene lastet inn sammen med Grep-dataene, slik at du kan prøve dem ut med SPARQL, for eksempel ved å spørre etter alle forekomster av `udir:Laereplan` og få læreplaner fra både LK06 og LK20.
+
 Se også [[Ordliste]] og [[Liste over alle typene i Grep]].

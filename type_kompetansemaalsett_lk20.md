@@ -9,7 +9,7 @@
 ###### Beskrivelse 
 digital representasjon i Grep av et kompetansemålsett i en læreplan etter Kunnskapsløftet (LK20)
 
-**Merknad:** Teknisk utgave i Grep av overbegrepet [[udir:Kompetansemaalsett|udir_Kompetansemaalsett]] (Greps forslag, ikke implementert teknisk).
+**Merknad:** Teknisk utgave i Grep av overbegrepet [[udir:Kompetansemaalsett|udir_Kompetansemaalsett]]. Se [[Overbegrep under Udir-navnerommet]] for hva overbegrepene er.
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/kompetansemaalsett-lk20">json-array</a>.
 

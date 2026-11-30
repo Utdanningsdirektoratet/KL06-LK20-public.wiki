@@ -8,7 +8,7 @@
 ###### Description 
 digital representation in Grep of a set of competence aims in a curriculum according to the Knowledge Promotion (LK20)
 
-**Note:** Technical edition in Grep of the superordinate concept [[udir:Kompetansemaalsett|eng_udir_Kompetansemaalsett]] (Grep's proposal, not technically implemented).
+**Note:** Technical edition in Grep of the superordinate concept [[udir:Kompetansemaalsett|eng_udir_Kompetansemaalsett]]. See [[Superordinate concepts in the Udir namespace|engOverbegrep-under-Udir-navnerommet]] for what the superordinate concepts are.
 
 See also [[kompetansemaalsett|eng_type_kompetansemaalsett]] (LK06).
 
