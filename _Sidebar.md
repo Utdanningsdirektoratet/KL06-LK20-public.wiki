@@ -11,7 +11,7 @@
     - [[Swagger]] · [[en|engSwagger]]
   - [[Dump]] · [[en|engDump]]
   - [SPARQL-API](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#endepunkt-for-maskiner) (egen wiki / separate wiki)
-    - [Eksempel-queries](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Samling-av-SPARQL-spørringer)
+    - [Eksempel-queries](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Samling-av-SPARQL-spørringer) · [en](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engSamling-av-SPARQL-spørringer)
 - **Datamodellen / Data model**
   - [[Grafer om Grep]] · [[en|engGrafer-om-Grep]]
   - [[Liste over alle typene i Grep]] · [[en|engListe-over-alle-typene-i-Grep]]
