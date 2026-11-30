@@ -271,48 +271,81 @@ Denne egenskapen gjelder egenskapen standpunktvurdering i json-objektet vurderin
 
 
 
-### vurderingsordning-standpunktvurdering
-* **@no:** vurderingsordning, standpunktvurdering
+### [[vurderingsordning-standpunkt|http://psi.udir.no/ontologi/kl06/vurderingsordning-standpunkt]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordninger-kapittel](#vurderingsordninger-kapittel)
+* **@no:** vurderingsordning, standpunkt
 * **@en:** examination and assessments, overall achievement assessment
-* **Defininsjon@no:**<br>Egenskap for laereplan_lk20 for å angi den delen av vurderingsordningen som gjelder standpunktvurdering
-* **Definition@en:**<br>Attribute for "laereplan_lk20" (curriculum LK20) to specify the part of the examination and assessments that applies to the overall achievement assessment
+* **Defininsjon@no:**<br>del av vurderingsordningen i en læreplan (LK20) som gjelder standpunktvurdering
+* **Definition@en:**<br>part of the examination and assessment scheme in a curriculum (LK20) that concerns overall achievement assessment
 * **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** rdf:langString
 
 
-### vurderingsordning-eksemen-for-elever
-* **@no:** vurderingsordning, eksamen for elever
-* **@en:** examination and assessments, examination for pupils
-* **Defininsjon@no:**<br>Egenskap for laereplan_lk20 for å angi den delen av vurderingsordningen som handler om eksamen som gjelder for elever
-* **Definition@en:**<br>Property for laereplan_lk20 to specify the part of the examination and assessments that deals with the examination that applies to pupils
+### [[vurderingsordning-eksamen-deltaker|http://psi.udir.no/ontologi/kl06/vurderingsordning-eksamen-deltaker]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordninger-kapittel](#vurderingsordninger-kapittel)
+* **@no:** vurderingsordning, eksamen, deltaker
+* **@en:** examination and assessments, examination, participant
+* **Defininsjon@no:**<br>del av vurderingsordningen i en læreplan (LK20) som gjelder eksamen for deltakere i opplæring for voksne
+* **Definition@en:**<br>part of the examination and assessment scheme in a curriculum (LK20) that concerns examinations for participants in adult education
 * **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** rdf:langString
 
 
-### vurderingsordning-eksemen-for-privatister
-* **@no:** vurderingsordning, eksamens for privatister
-* **@en:** examination and assessments, examination, external candidates
-* **Defininsjon@no:**<br>Egenskap for laereplan_lk20 for å angi den delen av vurderingsordningen som handler om eksamen som gjelder for elever
-* **Definition@en:**<br>Property for laereplan_lk20 to specify the part of the examination and assessments that deals with the examination that applies to external candidates
+### [[vurderingsordning-eksamen-elev|http://psi.udir.no/ontologi/kl06/vurderingsordning-eksamen-elev]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordninger-kapittel](#vurderingsordninger-kapittel)
+* **@no:** vurderingsordning, eksamen, elev
+* **@en:** examination and assessments, examination, pupil
+* **Defininsjon@no:**<br>del av vurderingsordningen i en læreplan (LK20) som gjelder eksamen for elever
+* **Definition@en:**<br>part of the examination and assessment scheme in a curriculum (LK20) that concerns examinations for pupils
 * **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** rdf:langString
 
 
+### [[vurderingsordning-eksamen-privatist|http://psi.udir.no/ontologi/kl06/vurderingsordning-eksamen-privatist]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordninger-kapittel](#vurderingsordninger-kapittel)
+* **@no:** vurderingsordning, eksamen, privatist
+* **@en:** examination and assessments, examination, external candidate
+* **Defininsjon@no:**<br>del av vurderingsordningen i en læreplan (LK20) som gjelder eksamen for privatister
+* **Definition@en:**<br>part of the examination and assessment scheme in a curriculum (LK20) that concerns examinations for external candidates
+* **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
+* **Range:** rdf:langString
 
-### vurderingsordning-modulvurdering
+
+### [[vurderingsordning-modulvurdering|http://psi.udir.no/ontologi/kl06/vurderingsordning-modulvurdering]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordninger-kapittel](#vurderingsordninger-kapittel)
 * **@no:** vurderingsordning, modulvurdering
 * **@en:** examination and assessments, module assessment
-* **Defininsjon@no:**<br>Egenskap for laereplan_lk20 for å angi den delen av vurderingsordningen som handler om modulvurdering
-* **Definition@en:**<br>Property for laereplan_lk20 to specify the part of the examination and assessments that deals with module assessment
+* **Defininsjon@no:**<br>del av vurderingsordningen i en læreplan (LK20) som gjelder modulvurdering
+* **Definition@en:**<br>part of the examination and assessment scheme in a curriculum (LK20) that concerns module assessment
 * **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** rdf:langString
 
 
-### vurderingsordning-sluttvurdering
+### [[vurderingsordning-modulvurdering-elev|http://psi.udir.no/ontologi/kl06/vurderingsordning-modulvurdering-elev]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se egenskapen `modulvurdering` i json-objektet `vurderingsordning` for fagkoder ([[GREPF‐1983]])
+* **@no:** vurderingsordning, modulvurdering, elev
+* **@en:** examination and assessments, module assessment, pupil
+* **Defininsjon@no:**<br>angivelse av om eleven vurderes etter hver modul i en fagkode
+* **Definition@en:**<br>indication of whether the pupil is assessed after each module in a subject code
+* **Domain:** [[fagkode|type_fagkode]]
+* **Range:** xsd:boolean
+
+### [[vurderingsordning-modulvurdering-privatist|http://psi.udir.no/ontologi/kl06/vurderingsordning-modulvurdering-privatist]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se egenskapen `modulvurdering` i json-objektet `vurderingsordning` for fagkoder ([[GREPF‐1983]])
+* **@no:** vurderingsordning, modulvurdering, privatist
+* **@en:** examination and assessments, module assessment, external candidate
+* **Defininsjon@no:**<br>angivelse av om privatisten vurderes etter hver modul i en fagkode
+* **Definition@en:**<br>indication of whether the external candidate is assessed after each module in a subject code
+* **Domain:** [[fagkode|type_fagkode]]
+* **Range:** xsd:boolean
+
+
+### [[vurderingsordning-sluttvurdering|http://psi.udir.no/ontologi/kl06/vurderingsordning-sluttvurdering]]
+Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordninger-kapittel](#vurderingsordninger-kapittel)
 * **@no:** vurderingsordning, sluttvurdering
 * **@en:** examination and assessments, final assessment
-* **Defininsjon@no:**<br>Egenskap for laereplan_lk20 for å angi den delen av vurderingsordningen som handler om sluttvurdering
-* **Definition@en:**<br>Property for laereplan_lk20 to specify the part of the examination and assessments that deals with final assessment
+* **Defininsjon@no:**<br>del av vurderingsordningen i en læreplan (LK20) som gjelder sluttvurdering
+* **Definition@en:**<br>part of the examination and assessment scheme in a curriculum (LK20) that concerns final assessment
 * **Domain:** [[laereplan_lk20|type_laereplan_lk20]]
 * **Range:** rdf:langString
 
@@ -364,10 +397,10 @@ Denne egenskapen gjelder json-ld/RDF-SPARQL. For json, se [vurderingsordning/tre
 
 ### [[vurderingsordninger-kapittel|http://psi.udir.no/ontologi/kl06/vurderingsordninger-kapittel]]
 Gjelder kun REST. For RDF/SPARQL, se hhv
-- [vurderingsordning-standpunktvurdering](#vurderingsordning-standpunktvurdering)
-- [vurderingsordning-eksamen-for-elever](#vurderingsordning-eksemen-for-elever)
-- [vurderingsordning-eksamen-for-privatister](#vurderingsordning-eksemen-for-privatister)
-- vurderingsordning-eksamen-for-deltakere
+- [vurderingsordning-standpunkt](#vurderingsordning-standpunkt)
+- [vurderingsordning-eksamen-elev](#vurderingsordning-eksamen-elev)
+- [vurderingsordning-eksamen-privatist](#vurderingsordning-eksamen-privatist)
+- [vurderingsordning-eksamen-deltaker](#vurderingsordning-eksamen-deltaker)
 - [vurderingsordning-sluttvurdering](#vurderingsordning-sluttvurdering)
 - [vurderingsordning-modulvurdering](#vurderingsordning-modulvurdering)
 
