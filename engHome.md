@@ -48,7 +48,7 @@ In the article [[Graphs of Grep|engGrafer-om-Grep]] you will see a slightly more
 Remember that versions of Grep must not be confused with versions of content elements, e.g., versions of the various curricula.
 
 > See also (both in Norwegian):
-> * [[Versjoneringspolicy]] (with list of available versions)<br>
+> * [[Versioning policy|engVersjoneringspolicy]] (with list of available versions)<br>
 > * [[KL06, LK06 og LK20 – hva er greia???|KL06, LK06 og LK20 – hva er greia]]
 
 ## Further reading

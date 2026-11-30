@@ -1,5 +1,7 @@
 > For Norwegian, see [[Grafer om Grep]]
 
+# Graphs of Grep
+
 > **– A small cheat sheet on how Grep fits together**<br>
 > In this article we present a simplified model describing the content of Grep, and you can read a little about how these parts are connected, which will hopefully make it easier to start using data from Grep.
 

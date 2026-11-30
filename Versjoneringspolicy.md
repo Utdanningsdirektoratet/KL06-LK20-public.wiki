@@ -1,3 +1,5 @@
+> For English, see [[Versioning policy|engVersjoneringspolicy]]
+
 ## Hva trigger en ny versjon av Grep?
 Vi videreutvikler Grep kontinuerlig, men oppretter ny versjon kun når vi enten endrer eller fjerner allerede eksisterende struktur. Når vi legger til noe nytt (enten nye typer eller egenskaper for typer), oppretter vi ikke en ny versjon.
 
