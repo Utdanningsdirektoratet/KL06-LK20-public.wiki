@@ -32,6 +32,9 @@ Dokumentasjonen ligger i to GitHub-wikier: **denne** handler om det vanlige APIe
 
 Du er også velkommen til å bruke [den åpne Slack-kanalen vår](https://join.slack.com/t/data-udir-no-kl06/shared_invite/zt-4gyicqzjm-exGfMhF0R7P5gZg1zvn8wA) for å følge med på varslinger og stille spørsmål. Du kan også skrive til [teknisk.grep@udir.no](mailto:teknisk.grep@udir.no).
 
+## Lisens og vilkår
+Dataene i Grep er åpne og kan brukes fritt, også kommersielt, under [Norsk lisens for offentlige data (NLOD)](https://data.norge.no/nlod/no). Oppgi Utdanningsdirektoratet som kilde, for eksempel slik: «Inneholder data under NLOD, tilgjengeliggjort på data.udir.no». Se [vilkår for bruk](https://www.udir.no/om-udir/data/vilkar-for-bruk/) for detaljer, blant annet at Udirs logo ikke skal brukes uten særskilt avtale.
+
 ## Hva inneholder Grep?
 [<img align="left" width="300" src="https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/grep_som_grafer_l_trsp.png">](../wiki/Grafer-om-Grep)
 Grep består i hovedsak av to hoveddeler.

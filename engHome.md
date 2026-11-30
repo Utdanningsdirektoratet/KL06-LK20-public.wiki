@@ -32,6 +32,9 @@ The documentation is divided into two GitHub wikis: **this one** deals with the 
 
 You are also welcome to use [our open Slack channel](https://join.slack.com/t/data-udir-no-kl06/shared_invite/zt-4gyicqzjm-exGfMhF0R7P5gZg1zvn8wA) to follow notifications and ask questions. You can also write to [teknisk.grep@udir.no](mailto:teknisk.grep@udir.no).
 
+## Licence and terms of use
+The data in Grep is open and can be used freely, including commercially, under the [Norwegian Licence for Open Government Data (NLOD)](https://data.norge.no/nlod/en). State the Norwegian Directorate for Education and Training as the source, for example like this: "Contains data under NLOD, made available on data.udir.no". See the [terms of use](https://www.udir.no/om-udir/data/vilkar-for-bruk/#en) for details, including that Udir's logo must not be used without a specific agreement.
+
 ## What does Grep contain?
 [<img align="left" width="300" src="https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/grep_som_grafer_l_trsp_eng.png">](../wiki/engGrafer-om-Grep)
 Grep mainly consists of two main parts.
