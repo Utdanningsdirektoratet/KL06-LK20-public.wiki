@@ -20,4 +20,4 @@ Selected topics that go deeper than the overview pages. Pages marked "(in Norweg
 - [[On assessment schemes in REST and RDF|om-vurderingsordning-i-REST-og-RDF]] (in Norwegian)
 
 ## Background
-- [[The name Grep|Navnet-Grep]] (in Norwegian)
+- [[The name Grep|engNavnet-Grep]]
