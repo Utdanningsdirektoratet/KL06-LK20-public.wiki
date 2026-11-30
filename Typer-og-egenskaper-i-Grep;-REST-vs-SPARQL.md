@@ -1367,7 +1367,7 @@ Det motsatte skjer også: Noen egenskaper finnes bare i JSON-LD, fordi en nøste
 | fagtype.tittel | - |
 | fagtype.uri | fagtype |
 | fagtype.url-data | - |
-| fastsettelsesinformasjon.fastsatt-dato | - |
+| fastsettelsesinformasjon.fastsatt-dato | fastsatt-dato |
 | fastsettelsesinformasjon.fastsatt-dato-overskrift | - |
 | fastsettelsesinformasjon.fastsatt-dato-overskrift.spraak | [- *](#implicit) |
 | fastsettelsesinformasjon.fastsatt-dato-overskrift.verdi | - |
@@ -1378,17 +1378,17 @@ Det motsatte skjer også: Noen egenskaper finnes bare i JSON-LD, fordi en nøste
 | fastsettelsesinformasjon.fastsatt-spraak.kode | - |
 | fastsettelsesinformasjon.fastsatt-spraak.status | - |
 | fastsettelsesinformasjon.fastsatt-spraak.tittel | - |
-| fastsettelsesinformasjon.fastsatt-spraak.uri | fastsettelsesinformasjon.fastsatt-spraak |
+| fastsettelsesinformasjon.fastsatt-spraak.uri | fastsatt-spraak |
 | fastsettelsesinformasjon.fastsatt-spraak.url-data | - |
 | fastsettelsesinformasjon.fastsettelsestekst | - |
 | fastsettelsesinformasjon.fastsettelsestekst.spraak | [- *](#implicit) |
-| fastsettelsesinformasjon.fastsettelsestekst.verdi | - |
+| fastsettelsesinformasjon.fastsettelsestekst.verdi | fastsettelsestekst |
 | grep-type | grep-type |
-| gyldighetsperiode.gyldig-fra.dato | - |
+| gyldighetsperiode.gyldig-fra.dato | gyldig-fra |
 | gyldighetsperiode.gyldig-fra.overskrift | - |
 | gyldighetsperiode.gyldig-fra.overskrift.spraak | [- *](#implicit) |
 | gyldighetsperiode.gyldig-fra.overskrift.verdi | - |
-| gyldighetsperiode.gyldig-til.dato | - |
+| gyldighetsperiode.gyldig-til.dato | gyldig-til |
 | gyldighetsperiode.gyldig-til.overskrift | - |
 | gyldighetsperiode.gyldig-til.overskrift.spraak | [- *](#implicit) |
 | gyldighetsperiode.gyldig-til.overskrift.verdi | - |
@@ -1402,7 +1402,7 @@ Det motsatte skjer også: Noen egenskaper finnes bare i JSON-LD, fordi en nøste
 | kompetansemaal-kapittel.kompetansemaalsett.kode | - |
 | kompetansemaal-kapittel.kompetansemaalsett.status | - |
 | kompetansemaal-kapittel.kompetansemaalsett.tittel | - |
-| kompetansemaal-kapittel.kompetansemaalsett.uri | kompetansemaal-kapittel.kompetansemaalsett |
+| kompetansemaal-kapittel.kompetansemaalsett.uri | kompetansemaalsett |
 | kompetansemaal-kapittel.kompetansemaalsett.url-data | - |
 | kompetansemaal-kapittel.overskrift.forskrift | - |
 | kompetansemaal-kapittel.overskrift.tekst | - |
@@ -1422,7 +1422,7 @@ Det motsatte skjer også: Noen egenskaper finnes bare i JSON-LD, fordi en nøste
 | laereplanstruktur.url-data | - |
 | merkelapper | - |
 | merkelapper.grep-type | - |
-| merkelapper.gyldighet.gyldig-fra | [bNode](#bNode) |
+| merkelapper.gyldighet.gyldig-fra | - (finnes i REST for én plan, men kommer ikke med i JSON-LD/RDF) |
 | merkelapper.gyldighet.gyldig-til (IKKE BRUKT) | - |
 | merkelapper.id | - |
 | merkelapper.kode | - |
@@ -1433,7 +1433,7 @@ Det motsatte skjer også: Noen egenskaper finnes bare i JSON-LD, fordi en nøste
 | om-faget-kapittel.fagets-relevans-og-verdier.fagets-relevans.beskrivelse.forskrift | - |
 | om-faget-kapittel.fagets-relevans-og-verdier.fagets-relevans.beskrivelse.tekst | - |
 | om-faget-kapittel.fagets-relevans-og-verdier.fagets-relevans.beskrivelse.tekst.spraak | [- *](#implicit) |
-| om-faget-kapittel.fagets-relevans-og-verdier.fagets-relevans.beskrivelse.tekst.verdi | - |
+| om-faget-kapittel.fagets-relevans-og-verdier.fagets-relevans.beskrivelse.tekst.verdi | fagets-relevans |
 | om-faget-kapittel.fagets-relevans-og-verdier.fagets-relevans.forklaring | - |
 | om-faget-kapittel.fagets-relevans-og-verdier.fagets-relevans.forklaring.spraak | [- *](#implicit) |
 | om-faget-kapittel.fagets-relevans-og-verdier.fagets-relevans.forklaring.verdi | - |
@@ -1444,7 +1444,7 @@ Det motsatte skjer også: Noen egenskaper finnes bare i JSON-LD, fordi en nøste
 | om-faget-kapittel.fagets-relevans-og-verdier.verdier-og-prinsipper.beskrivelse.forskrift | - |
 | om-faget-kapittel.fagets-relevans-og-verdier.verdier-og-prinsipper.beskrivelse.tekst | - |
 | om-faget-kapittel.fagets-relevans-og-verdier.verdier-og-prinsipper.beskrivelse.tekst.spraak | [- *](#implicit) |
-| om-faget-kapittel.fagets-relevans-og-verdier.verdier-og-prinsipper.beskrivelse.tekst.verdi | - |
+| om-faget-kapittel.fagets-relevans-og-verdier.verdier-og-prinsipper.beskrivelse.tekst.verdi | verdier-og-prinsipper |
 | om-faget-kapittel.fagets-relevans-og-verdier.verdier-og-prinsipper.forklaring | - |
 | om-faget-kapittel.fagets-relevans-og-verdier.verdier-og-prinsipper.forklaring.spraak | [- *](#implicit) |
 | om-faget-kapittel.fagets-relevans-og-verdier.verdier-og-prinsipper.forklaring.verdi | - |
@@ -1452,7 +1452,12 @@ Det motsatte skjer også: Noen egenskaper finnes bare i JSON-LD, fordi en nøste
 | om-faget-kapittel.grunnleggende-ferdigheter-i-faget.grunnleggende-ferdigheter.beskrivelse.forskrift | - |
 | om-faget-kapittel.grunnleggende-ferdigheter-i-faget.grunnleggende-ferdigheter.beskrivelse.tekst | - |
 | om-faget-kapittel.grunnleggende-ferdigheter-i-faget.grunnleggende-ferdigheter.beskrivelse.tekst.spraak | [- *](#implicit) |
-| om-faget-kapittel.grunnleggende-ferdigheter-i-faget.grunnleggende-ferdigheter.beskrivelse.tekst.verdi | - |
+| om-faget-kapittel.grunnleggende-ferdigheter-i-faget.grunnleggende-ferdigheter.beskrivelse.tekst.verdi | - (se de fem neste) |
+| - | grunnleggende-ferdigheter-digitale |
+| - | grunnleggende-ferdigheter-lese |
+| - | grunnleggende-ferdigheter-muntlig |
+| - | grunnleggende-ferdigheter-regne |
+| - | grunnleggende-ferdigheter-skrive |
 | om-faget-kapittel.grunnleggende-ferdigheter-i-faget.grunnleggende-ferdigheter.forklaring | - |
 | om-faget-kapittel.grunnleggende-ferdigheter-i-faget.grunnleggende-ferdigheter.forklaring.spraak | [- *](#implicit) |
 | om-faget-kapittel.grunnleggende-ferdigheter-i-faget.grunnleggende-ferdigheter.forklaring.verdi | - |
@@ -1467,7 +1472,7 @@ Det motsatte skjer også: Noen egenskaper finnes bare i JSON-LD, fordi en nøste
 | om-faget-kapittel.grunnleggende-ferdigheter-i-faget.grunnleggende-ferdigheter.referanse.kode | - |
 | om-faget-kapittel.grunnleggende-ferdigheter-i-faget.grunnleggende-ferdigheter.referanse.status | - |
 | om-faget-kapittel.grunnleggende-ferdigheter-i-faget.grunnleggende-ferdigheter.referanse.tittel | - |
-| om-faget-kapittel.grunnleggende-ferdigheter-i-faget.grunnleggende-ferdigheter.referanse.uri | om-faget-kapittel.grunnleggende-ferdigheter-i-faget.grunnleggende-ferdigheter.referanse |
+| om-faget-kapittel.grunnleggende-ferdigheter-i-faget.grunnleggende-ferdigheter.referanse.uri | grunnleggende-ferdigheter |
 | om-faget-kapittel.grunnleggende-ferdigheter-i-faget.grunnleggende-ferdigheter.referanse.url-data | - |
 | om-faget-kapittel.grunnleggende-ferdigheter-i-faget.overskrift.forskrift | - |
 | om-faget-kapittel.grunnleggende-ferdigheter-i-faget.overskrift.tekst | - |
@@ -1481,7 +1486,7 @@ Det motsatte skjer også: Noen egenskaper finnes bare i JSON-LD, fordi en nøste
 | om-faget-kapittel.kjerneelementer-i-faget.kjerneelementer.kode | - |
 | om-faget-kapittel.kjerneelementer-i-faget.kjerneelementer.status | - |
 | om-faget-kapittel.kjerneelementer-i-faget.kjerneelementer.tittel | - |
-| om-faget-kapittel.kjerneelementer-i-faget.kjerneelementer.uri | om-faget-kapittel.kjerneelementer-i-faget.kjerneelementer |
+| om-faget-kapittel.kjerneelementer-i-faget.kjerneelementer.uri | kjerneelementer |
 | om-faget-kapittel.kjerneelementer-i-faget.kjerneelementer.url-data | - |
 | om-faget-kapittel.kjerneelementer-i-faget.overskrift.forskrift | - |
 | om-faget-kapittel.kjerneelementer-i-faget.overskrift.tekst | - |
@@ -1499,7 +1504,10 @@ Det motsatte skjer også: Noen egenskaper finnes bare i JSON-LD, fordi en nøste
 | om-faget-kapittel.tverrfaglige-temaer-i-faget.tverrfaglige-temaer.beskrivelse.forskrift | - |
 | om-faget-kapittel.tverrfaglige-temaer-i-faget.tverrfaglige-temaer.beskrivelse.tekst | - |
 | om-faget-kapittel.tverrfaglige-temaer-i-faget.tverrfaglige-temaer.beskrivelse.tekst.spraak | [- *](#implicit) |
-| om-faget-kapittel.tverrfaglige-temaer-i-faget.tverrfaglige-temaer.beskrivelse.tekst.verdi | - |
+| om-faget-kapittel.tverrfaglige-temaer-i-faget.tverrfaglige-temaer.beskrivelse.tekst.verdi | - (se de tre neste) |
+| - | tverrfaglige-temaer-baerekraftig-utvikling |
+| - | tverrfaglige-temaer-demokrati-og-medborgerskap |
+| - | tverrfaglige-temaer-folkehelse-og-livsmestring |
 | om-faget-kapittel.tverrfaglige-temaer-i-faget.tverrfaglige-temaer.forklaring | - |
 | om-faget-kapittel.tverrfaglige-temaer-i-faget.tverrfaglige-temaer.forklaring.spraak | [- *](#implicit) |
 | om-faget-kapittel.tverrfaglige-temaer-i-faget.tverrfaglige-temaer.forklaring.verdi | - |
@@ -1514,7 +1522,7 @@ Det motsatte skjer også: Noen egenskaper finnes bare i JSON-LD, fordi en nøste
 | om-faget-kapittel.tverrfaglige-temaer-i-faget.tverrfaglige-temaer.referanse.kode | - |
 | om-faget-kapittel.tverrfaglige-temaer-i-faget.tverrfaglige-temaer.referanse.status | - |
 | om-faget-kapittel.tverrfaglige-temaer-i-faget.tverrfaglige-temaer.referanse.tittel | - |
-| om-faget-kapittel.tverrfaglige-temaer-i-faget.tverrfaglige-temaer.referanse.uri | om-faget-kapittel.tverrfaglige-temaer-i-faget.tverrfaglige-temaer.referanse |
+| om-faget-kapittel.tverrfaglige-temaer-i-faget.tverrfaglige-temaer.referanse.uri | tverrfaglige-temaer |
 | om-faget-kapittel.tverrfaglige-temaer-i-faget.tverrfaglige-temaer.referanse.url-data | - |
 | opplaeringsnivaa | - |
 | opplaeringsnivaa.grep-type | - |
@@ -1563,18 +1571,10 @@ Det motsatte skjer også: Noen egenskaper finnes bare i JSON-LD, fordi en nøste
 | tittel.forskrift | - |
 | tittel.tekst | - |
 | tittel.tekst.spraak | [- *](#implicit) |
-| tittel.tekst.verdi | - |
+| tittel.tekst.verdi | tittel |
 | uri | uri |
 | url-data | url-data |
-| vurderingsordning-kapittel.beskrivelse.forskrift (IKKE BRUKT, alltid null) | - |
-| vurderingsordning-kapittel.beskrivelse.tekst (IKKE BRUKT, alltid null) | - |
-| vurderingsordning-kapittel.beskrivelse.tekst.spraak (IKKE BRUKT, alltid null) | [- *](#implicit) |
-| vurderingsordning-kapittel.beskrivelse.tekst.verdi (IKKE BRUKT, alltid null) | - |
-| vurderingsordning-kapittel.forklaring (IKKE BRUKT) | - |
-| vurderingsordning-kapittel.overskrift.forskrift (IKKE BRUKT, alltid null) | - |
-| vurderingsordning-kapittel.overskrift.tekst (IKKE BRUKT, alltid null) | - |
-| vurderingsordning-kapittel.overskrift.tekst.spraak (IKKE BRUKT, alltid null) | [- *](#implicit) |
-| vurderingsordning-kapittel.overskrift.tekst.verdi (IKKE BRUKT, alltid null) | - |
+| vurderingsordning-kapittel (IKKE BRUKT, alltid null) | - |
 | vurderingsordninger-kapittel.overskrift.forskrift | - |
 | vurderingsordninger-kapittel.overskrift.tekst | - |
 | vurderingsordninger-kapittel.overskrift.tekst.spraak | [- *](#implicit) |
