@@ -118,7 +118,7 @@ See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQ
 <tr>
     <td>tidligere-navn</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of reference objects</a></td>
-    <td>Reference(s) to object(s) (of type [[tidligere-navn|eng_type_tidligere_navn]]) to indicate a previous version of "tittel" (title)</td>
+    <td>Reference(s) to object(s) (of type [[tidligere-navn|eng_type_tidligere_navn]]) to indicate a previous version of "tittel" (title)<br><b>Note:</b> This field does not exist in REST or RDF today. Previous names of programme areas are found from the other side, via the type [[tidligere_navn|eng_type_tidligere_navn]] and the property <code>tidligere-navn-for</code>.</td>
     <td>0..*</td>
 </tr>
 <tr>

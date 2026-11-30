@@ -118,7 +118,7 @@ Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL
 <tr>
     <td>tidligere-navn</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
-    <td>Referanse(r) til objekt(er) (av typen [[tidligere-navn|type_tidligere_navn]]) for å angi tidligere versjon av "tittel"</td>
+    <td>Referanse(r) til objekt(er) (av typen [[tidligere-navn|type_tidligere_navn]]) for å angi tidligere versjon av "tittel"<br><b>Merk:</b> Feltet finnes ikke i REST eller RDF i dag. Tidligere navn for programområder finner du fra den andre siden, via typen [[tidligere_navn|type_tidligere_navn]] og egenskapen <code>tidligere-navn-for</code>.</td>
     <td>0..*</td>
 </tr>
 <tr>
