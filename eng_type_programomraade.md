@@ -14,6 +14,57 @@ adopted package of subjects with a given total number of annual hours, taken und
 
 Instances of this grep-type: see the <a href="https://data.udir.no/kl06/v201906/programomraader">json array</a>.
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/programomraader/BABAN3----
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "BABAN3----",
+  "uri": "http://psi.udir.no/kl06/BABAN3----",
+  "url-data": "https://data.udir.no/kl06/v201906/programomraader/BABAN3----",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Banemontørfaget"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/programomraade",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "utdanningsprogram-referanse": [
+    {
+      "kode": "BA",
+      "url-data": "https://data.udir.no/kl06/v201906/utdanningsprogram/BA",
+      "tittel": "Bygg- og anleggsteknikk"
+    }
+  ],
+  "kortform": [
+    {
+      "spraak": "default",
+      "verdi": "Banemontørfaget"
+    },
+    "…"
+  ],
+  "landslinje": false,
+  "landsdekkende-linje": false,
+  …
+}
+```
+
+###### In SPARQL
+The grep-type is `u:programomraade` (`http://psi.udir.no/ontologi/kl06/programomraade`). The first ten instances:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:programomraade ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, programomraade
 
 <table>

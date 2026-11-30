@@ -11,6 +11,48 @@ qualification a pupil, apprentice or practice candidate obtains after graduation
 
 Instances of this grep-type: see the <a href="https://data.udir.no/kl06/v201906/sluttkompetanse">json array</a>.
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/sluttkompetanse/sluttkompetanse_studiekompetanse
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "sluttkompetanse_studiekompetanse",
+  "uri": "http://psi.udir.no/kl06/sluttkompetanse_studiekompetanse",
+  "url-data": "https://data.udir.no/kl06/v201906/sluttkompetanse/sluttkompetanse_studiekompetanse",
+  "beskrivelse": [
+    {
+      "spraak": "default",
+      "verdi": "Studiekompetanse"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/sluttkompetanse",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "kortform": [
+    {
+      "spraak": "default",
+      "verdi": "Studiekompetanse"
+    },
+    "…"
+  ],
+  …
+}
+```
+
+###### In SPARQL
+The grep-type is `u:sluttkompetanse` (`http://psi.udir.no/ontologi/kl06/sluttkompetanse`). The first ten instances:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?beskrivelse WHERE {
+  ?x a u:sluttkompetanse ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:beskrivelse ?beskrivelse FILTER(lang(?beskrivelse) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, sluttkompetanse
 
 <table>

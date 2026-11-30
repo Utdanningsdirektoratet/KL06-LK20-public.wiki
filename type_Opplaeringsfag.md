@@ -16,6 +16,68 @@ fag på et gitt årstrinn som kobler læreplanens kompetansemålsett til fagkode
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/opplaeringsfag">json-array</a>.
 
+###### Eksempel
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/opplaeringsfag/AKT2Z05
+```
+Svaret (forkortet, «…» markerer utelatt innhold):
+```json
+{
+  "kode": "AKT2Z05",
+  "uri": "http://psi.udir.no/kl06/AKT2Z05",
+  "url-data": "https://data.udir.no/kl06/v201906/opplaeringsfag/AKT2Z05",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Administrasjon"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/opplaeringsfag",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "programomraader-referanse": [
+    {
+      "kode": "HSAKT2----",
+      "url-data": "https://data.udir.no/kl06/v201906/programomraader/HSAKT2----",
+      "tittel": "Aktivitør"
+    }
+  ],
+  "laereplan-referanse": [
+    {
+      "kode": "AKT02-04",
+      "url-data": "https://data.udir.no/kl06/v201906/laereplaner-lk20/AKT02-04",
+      "tittel": "Læreplan i vg2 aktivitør"
+    }
+  ],
+  "fagkode-referanser": [
+    {
+      "kode": "AKT2004",
+      "url-data": "https://data.udir.no/kl06/v201906/fagkoder/AKT2004",
+      "tittel": "Administrasjon"
+    },
+    "… 2 i alt"
+  ],
+  "fagtype": {
+    "kode": "fagtype_felles_programfag",
+    "url-data": "https://data.udir.no/kl06/v201906/fagtyper/fagtype_felles_programfag",
+    "tittel": "Felles programfag"
+  },
+  …
+}
+```
+
+###### I SPARQL
+Grep-typen er `u:opplaeringsfag` (`http://psi.udir.no/ontologi/kl06/opplaeringsfag`). De ti første forekomstene:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:opplaeringsfag ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) for hvordan du kjører spørringen.
+
 ###### Attributter, opplaeringsfag
 
 <table>

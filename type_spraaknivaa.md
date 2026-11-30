@@ -15,6 +15,49 @@ Se også [Common European Framework of Reference for Languages (CEFR), CEFR-leve
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/spraaknivaa">json-array</a>.
 
+###### Eksempel
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/spraaknivaa/spraaknivaa_i
+```
+Svaret (forkortet, «…» markerer utelatt innhold):
+```json
+{
+  "kode": "spraaknivaa_i",
+  "uri": "http://psi.udir.no/kl06/spraaknivaa_i",
+  "url-data": "https://data.udir.no/kl06/v201906/spraaknivaa/spraaknivaa_i",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Nivå I"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/spraaknivaa",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "cefr": "A1",
+  "kortform": [
+    {
+      "spraak": "default",
+      "verdi": "I"
+    },
+    "…"
+  ],
+  …
+}
+```
+
+###### I SPARQL
+Grep-typen er `u:spraaknivaa` (`http://psi.udir.no/ontologi/kl06/spraaknivaa`). De ti første forekomstene:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:spraaknivaa ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) for hvordan du kjører spørringen.
+
 ###### Attributter, spraaknivaa
 
 <table>

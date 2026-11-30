@@ -13,6 +13,41 @@ uttrykksform for vurdering i et fag: tallkarakter eller annet uttrykk
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/vurderingsuttrykk">json-array</a>.
 
+###### Eksempel
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/vurderingsuttrykk/vurderingsuttrykk_bestaatt_meget_godt_bestaatt_ikke_bestaatt
+```
+Svaret (forkortet, «…» markerer utelatt innhold):
+```json
+{
+  "kode": "vurderingsuttrykk_bestaatt_meget_godt_bestaatt_ikke_bestaatt",
+  "uri": "http://psi.udir.no/kl06/vurderingsuttrykk_bestaatt_meget_godt_bestaatt_ikke_bestaatt",
+  "url-data": "https://data.udir.no/kl06/v201906/vurderingsuttrykk/vurderingsuttrykk_bestaatt_meget_godt_bestaatt_ikke_bestaa…",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Bestått meget godt/Bestått/Ikke bestått"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/vurderingsuttrykk",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  …
+}
+```
+
+###### I SPARQL
+Grep-typen er `u:vurderingsuttrykk` (`http://psi.udir.no/ontologi/kl06/vurderingsuttrykk`). De ti første forekomstene:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:vurderingsuttrykk ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) for hvordan du kjører spørringen.
+
 ###### Attributter, vurderingsuttrykk
 
 <table>

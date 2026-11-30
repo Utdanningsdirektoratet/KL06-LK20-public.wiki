@@ -11,6 +11,48 @@ way in which a curriculum (LK20) is structured: by year level or subject (regula
 
 Instances of this grep-type: see the <a href="https://data.udir.no/kl06/v201906/laereplanstruktur">json array</a>.
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/semester/laereplanstruktur_1
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "laereplanstruktur_1",
+  "uri": "http://psi.udir.no/kl06/laereplanstruktur_1",
+  "url-data": "https://data.udir.no/kl06/v201906/semester/laereplanstruktur_1",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Vanlig"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/laereplanstruktur",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "kortform": [
+    {
+      "spraak": "default",
+      "verdi": "Vanlig"
+    },
+    "…"
+  ],
+  …
+}
+```
+
+###### In SPARQL
+The grep-type is `u:laereplanstruktur` (`http://psi.udir.no/ontologi/kl06/laereplanstruktur`). The first ten instances:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:laereplanstruktur ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, laereplanstruktur
 
 <table>

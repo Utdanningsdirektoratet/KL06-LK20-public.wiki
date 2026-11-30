@@ -18,6 +18,67 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/k
 
 Se også [[kompetansemaalsett_lk20|type_kompetansemaalsett_lk20]]
 
+###### Eksempel
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/kompetansemaalsett/KMS1000
+```
+Svaret (forkortet, «…» markerer utelatt innhold):
+```json
+{
+  "kode": "KMS1000",
+  "uri": "http://psi.udir.no/kl06/KMS1000",
+  "url-data": "https://data.udir.no/kl06/v201906/kompetansemaalsett/KMS1000",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Kompetansemål etter Vg2 - studieforberedende utdanningsprogram"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/kompetansemaalsett",
+  "etter-fag": [
+    {
+      "kode": "NOR3Z22",
+      "url-data": "https://data.udir.no/kl06/v201906/opplaeringsfag/NOR3Z22",
+      "tittel": "Norsk for elever med samisk som førstespråk vg2 studieforberedende utdanningsprogram"
+    }
+  ],
+  "hovedomraader-i-kontekst-av-kompetansemaalsett": [
+    {
+      "kode": "HO1485",
+      "url-data": "https://data.udir.no/kl06/v201906/hovedomraader/HO1485"
+    },
+    "… 3 i alt"
+  ],
+  "kompetansemaal": [
+    {
+      "kode": "K16325",
+      "url-data": "https://data.udir.no/kl06/v201906/kompetansemaal/K16325",
+      "tittel": "referere på norsk muntlige samiske tekster om dagligdagse situasjoner og saker som angår skolen"
+    },
+    "… 14 i alt"
+  ],
+  "tilhoerer-laereplan": {
+    "kode": "NOR3-03",
+    "url-data": "https://data.udir.no/kl06/v201906/laereplaner/NOR3-03",
+    "tittel": "Læreplan i norsk for elever med samisk som førstespråk"
+  },
+  …
+}
+```
+
+###### I SPARQL
+Grep-typen er `u:kompetansemaalsett` (`http://psi.udir.no/ontologi/kl06/kompetansemaalsett`). De ti første forekomstene:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:kompetansemaalsett ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) for hvordan du kjører spørringen.
+
 ###### Attributter, kompetansemaalsett
 
 <table>

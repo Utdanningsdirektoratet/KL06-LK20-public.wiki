@@ -13,6 +13,41 @@ category of note: subject note (fagmerknad) or diploma note (vitnemålsmerknad)
 
 Instances of this grep-type: see the <a href="https://data.udir.no/kl06/v201906/merknadstype">json array</a>.
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/merknadstype/merknadstype_fagmerknad
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "merknadstype_fagmerknad",
+  "uri": "http://psi.udir.no/kl06/merknadstype_fagmerknad",
+  "url-data": "https://data.udir.no/kl06/v201906/merknadstype/merknadstype_fagmerknad",
+  "beskrivelse": [
+    {
+      "spraak": "default",
+      "verdi": "Fagmerknad"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/merknadstype",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  …
+}
+```
+
+###### In SPARQL
+The grep-type is `u:merknadstype` (`http://psi.udir.no/ontologi/kl06/merknadstype`). The first ten instances:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?beskrivelse WHERE {
+  ?x a u:merknadstype ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:beskrivelse ?beskrivelse FILTER(lang(?beskrivelse) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, merknadstype
 
 <table>

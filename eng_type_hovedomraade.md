@@ -11,6 +11,46 @@ part of a curriculum (LK06) that divides the academic content into logical block
 
 Note that this type does not have the property 'status', since the status follows the status of the associated curriculum. In REST we also have no back-reference to the associated curriculum. Instead, start from the curriculum's reference to its main areas (this can easily be solved with SPARQL queries, e.g. as in <a href="https://sparql-data.udir.no/repositories/201906?query=PREFIX%20u%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fontologi%2Fkl06%2F%3E%0APREFIX%20d%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fkl06%2F%3E%0Aselect%20*%20where%20%7B%20%0A%09d%3AHO1520%20%5Eu%3Ahovedomraader-i-kontekst-av-kompetansemaalsett%2Fu%3Atilhoerer-laereplan%20%3Fcurriculum%0A%7D%20limit%20100%20%0A%23%20Explanation%3A%0A%23%20%5E%20%3D%20denotes%20the%20inverse%20path%2C%20i.e.%20from%20object%20to%20subject%2C%20thus%2C%20it's%20equivalent%20to%0A%23%20%2F%20%3D%20punctuation%20for%20for%20property%20path%0A%23%20d%3AHO1520%20%3D%20psi%20to%20a%20given%20main-subject%20area%20(you%20can%20replace%20this%20with%20a%20variable%20in%20your%20system%0A%23%20hovedomraader-i-kontekst-av-kompetansemaalsett%20%3D%20main-area-in-context-of-comtetence-aim-set%0A%23%20tilhoerer-laereplan%20%3D%20belongs-to-curriculum)">this query</a>)
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/hovedomraader/HO830
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "HO830",
+  "uri": "http://psi.udir.no/kl06/HO830",
+  "url-data": "https://data.udir.no/kl06/v201906/hovedomraader/HO830",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Produksjon"
+    },
+    "…"
+  ],
+  "beskrivelse": [
+    {
+      "spraak": "nno",
+      "verdi": "<p class=\"grep\">Hovudområdet handlar om overflatebehandling av ubehandla og behandla underlag, både utvendig og innvendig. Det omfattar også vurdering av eigenskapar, tilstand og bruksområde for underlaga. Val og bruk av verktøy og materiale inngår også i hovudområdet. Helse, miljø og tryggleik og kvalitetssikring står sentralt.   </p>"
+    }
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/hovedomraade",
+  …
+}
+```
+
+###### In SPARQL
+The grep-type is `u:hovedomraade` (`http://psi.udir.no/ontologi/kl06/hovedomraade`). The first ten instances:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:hovedomraade ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, hovedomraade
 
 <table>

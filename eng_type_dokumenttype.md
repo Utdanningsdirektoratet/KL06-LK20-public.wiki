@@ -13,6 +13,41 @@ document that documents completed education: diploma or certificate of competenc
 
 Instances of this grep-type: see the <a href="https://data.udir.no/kl06/v201906/dokumenttype">json array</a>.
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/dokumenttype/dokumenttype_kompetansebevis
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "dokumenttype_kompetansebevis",
+  "uri": "http://psi.udir.no/kl06/dokumenttype_kompetansebevis",
+  "url-data": "https://data.udir.no/kl06/v201906/dokumenttype/dokumenttype_kompetansebevis",
+  "beskrivelse": [
+    {
+      "spraak": "default",
+      "verdi": "Kompetansebevis"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/dokumenttype",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  …
+}
+```
+
+###### In SPARQL
+The grep-type is `u:dokumenttype` (`http://psi.udir.no/ontologi/kl06/dokumenttype`). The first ten instances:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?beskrivelse WHERE {
+  ?x a u:dokumenttype ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:beskrivelse ?beskrivelse FILTER(lang(?beskrivelse) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, dokumenttype
 
 <table>

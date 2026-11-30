@@ -11,6 +11,49 @@ individual expression within an expression of assessment that can be entered in 
 
 **Note:** Examples: "PASSED", "FIVE", "FAILED". The type is used by other systems, such as the authority register, and not by Grep itself.
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/karakterer/karakter_vo
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "karakter_vo",
+  "uri": "http://psi.udir.no/kl06/karakter_vo",
+  "url-data": "https://data.udir.no/kl06/v201906/karakterer/karakter_vo",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Vurdert etter individuell opplæringsplan"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/karakter",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "kortform": [
+    {
+      "spraak": "default",
+      "verdi": "VO"
+    },
+    "…"
+  ],
+  "gyldig-fra": "2024-04-09T00:00:00",
+  …
+}
+```
+
+###### In SPARQL
+The grep-type is `u:karakter` (`http://psi.udir.no/ontologi/kl06/karakter`). The first ten instances:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:karakter ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, karakter
 
 <table>

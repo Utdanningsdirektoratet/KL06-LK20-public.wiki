@@ -11,6 +11,48 @@ digital representation in Grep of a competence aim in a curriculum according to 
 
 **Note:** Technical edition in Grep of the superordinate concept [[udir:Kompetansemaal|eng_udir_Kompetansemaal]] (Grep's proposal, not technically implemented).
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/kompetansemaal/K18067
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "K18067",
+  "uri": "http://psi.udir.no/kl06/K18067",
+  "url-data": "https://data.udir.no/kl06/v201906/kompetansemaal/K18067",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "gjøre rede for hvordan datamaskiner og programmer fungerer, inkludert et utvalg utbredte programmeringsspråk o…"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/kompetansemaal",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "laereplan-referanser": [
+    {
+      "kode": "PRG1-01",
+      "url-data": "https://data.udir.no/kl06/v201906/laereplaner/PRG1-01",
+      "tittel": "Forsøkslæreplan i valgfag programmering"
+    }
+  ],
+  …
+}
+```
+
+###### In SPARQL
+The grep-type is `u:kompetansemaal` (`http://psi.udir.no/ontologi/kl06/kompetansemaal`). The first ten instances:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:kompetansemaal ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, kompetansemaal
 
 <table>

@@ -21,6 +21,53 @@ grouping of subjects according to the Udir-1 circular for a given year<br>
 **Note:** Source: Circular Udir-1.
 
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/fagtyper/fagtype_felles_programfag
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "fagtype_felles_programfag",
+  "uri": "http://psi.udir.no/kl06/fagtype_felles_programfag",
+  "url-data": "https://data.udir.no/kl06/v201906/fagtyper/fagtype_felles_programfag",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Felles programfag"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/fagtype",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "opplaeringsnivaa": {
+    "kode": "opplaeringsnivaa_videregaaende",
+    "url-data": "https://data.udir.no/kl06/v201906/opplaeringsnivaa/opplaeringsnivaa_videregaaende",
+    "tittel": "Videregående opplæring"
+  },
+  "kortform": [
+    {
+      "spraak": "default",
+      "verdi": "FP"
+    },
+    "…"
+  ],
+  …
+}
+```
+
+###### In SPARQL
+The grep-type is `u:fagtype` (`http://psi.udir.no/ontologi/kl06/fagtype`). The first ten instances:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:fagtype ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, fagtype
 
 <table>

@@ -14,6 +14,41 @@
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/dokumenttype">json-array</a>.
 
+###### Eksempel
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/dokumenttype/dokumenttype_kompetansebevis
+```
+Svaret (forkortet, «…» markerer utelatt innhold):
+```json
+{
+  "kode": "dokumenttype_kompetansebevis",
+  "uri": "http://psi.udir.no/kl06/dokumenttype_kompetansebevis",
+  "url-data": "https://data.udir.no/kl06/v201906/dokumenttype/dokumenttype_kompetansebevis",
+  "beskrivelse": [
+    {
+      "spraak": "default",
+      "verdi": "Kompetansebevis"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/dokumenttype",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  …
+}
+```
+
+###### I SPARQL
+Grep-typen er `u:dokumenttype` (`http://psi.udir.no/ontologi/kl06/dokumenttype`). De ti første forekomstene:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?beskrivelse WHERE {
+  ?x a u:dokumenttype ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:beskrivelse ?beskrivelse FILTER(lang(?beskrivelse) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) for hvordan du kjører spørringen.
+
 ###### Attributter, dokumenttype
 
 <table>

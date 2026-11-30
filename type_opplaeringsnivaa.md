@@ -15,6 +15,41 @@ nivå i opplæringen: grunnskole, videregående opplæring eller forberedende op
 - Grunnskole
 - Videregående opplæring
 
+###### Eksempel
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/opplaeringsnivaa/opplaeringsnivaa_grunnskole
+```
+Svaret (forkortet, «…» markerer utelatt innhold):
+```json
+{
+  "kode": "opplaeringsnivaa_grunnskole",
+  "uri": "http://psi.udir.no/kl06/opplaeringsnivaa_grunnskole",
+  "url-data": "https://data.udir.no/kl06/v201906/opplaeringsnivaa/opplaeringsnivaa_grunnskole",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Grunnskole"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/opplaeringsnivaa",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  …
+}
+```
+
+###### I SPARQL
+Grep-typen er `u:opplaeringsnivaa` (`http://psi.udir.no/ontologi/kl06/opplaeringsnivaa`). De ti første forekomstene:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:opplaeringsnivaa ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) for hvordan du kjører spørringen.
+
 ###### Attributter, opplaeringsnivaa
 
 <table>

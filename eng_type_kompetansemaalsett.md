@@ -13,6 +13,67 @@ digital representation in Grep of a set of competence aims in a curriculum accor
 
 See also [[kompetansemaalsett_lk20|eng_type_kompetansemaalsett_lk20]]
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/kompetansemaalsett/KMS1000
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "KMS1000",
+  "uri": "http://psi.udir.no/kl06/KMS1000",
+  "url-data": "https://data.udir.no/kl06/v201906/kompetansemaalsett/KMS1000",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Kompetansemål etter Vg2 - studieforberedende utdanningsprogram"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/kompetansemaalsett",
+  "etter-fag": [
+    {
+      "kode": "NOR3Z22",
+      "url-data": "https://data.udir.no/kl06/v201906/opplaeringsfag/NOR3Z22",
+      "tittel": "Norsk for elever med samisk som førstespråk vg2 studieforberedende utdanningsprogram"
+    }
+  ],
+  "hovedomraader-i-kontekst-av-kompetansemaalsett": [
+    {
+      "kode": "HO1485",
+      "url-data": "https://data.udir.no/kl06/v201906/hovedomraader/HO1485"
+    },
+    "… 3 in total"
+  ],
+  "kompetansemaal": [
+    {
+      "kode": "K16325",
+      "url-data": "https://data.udir.no/kl06/v201906/kompetansemaal/K16325",
+      "tittel": "referere på norsk muntlige samiske tekster om dagligdagse situasjoner og saker som angår skolen"
+    },
+    "… 14 in total"
+  ],
+  "tilhoerer-laereplan": {
+    "kode": "NOR3-03",
+    "url-data": "https://data.udir.no/kl06/v201906/laereplaner/NOR3-03",
+    "tittel": "Læreplan i norsk for elever med samisk som førstespråk"
+  },
+  …
+}
+```
+
+###### In SPARQL
+The grep-type is `u:kompetansemaalsett` (`http://psi.udir.no/ontologi/kl06/kompetansemaalsett`). The first ten instances:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:kompetansemaalsett ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, kompetansemaalsett
 
 <table>

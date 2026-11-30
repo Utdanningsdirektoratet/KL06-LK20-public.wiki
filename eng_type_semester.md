@@ -16,6 +16,48 @@ period of time that corresponds to a specific school term in a given school year
 
 Instances of this grep-type: see the <a href="https://data.udir.no/kl06/v201906/semester">json array</a>.
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/semester/semester_hoest_2006
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "semester_hoest_2006",
+  "uri": "http://psi.udir.no/kl06/semester_hoest_2006",
+  "url-data": "https://data.udir.no/kl06/v201906/semester/semester_hoest_2006",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Høst 2006"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/semester",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "kortform": [
+    {
+      "spraak": "default",
+      "verdi": "H06"
+    },
+    "…"
+  ],
+  …
+}
+```
+
+###### In SPARQL
+The grep-type is `u:semester` (`http://psi.udir.no/ontologi/kl06/semester`). The first ten instances:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:semester ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, semester
 
 <table>

@@ -12,6 +12,41 @@ digital representation in Grep of a language or written standard that a curricul
 
 Instances of this grep-type: <a href="https://data.udir.no/kl06/v201906/spraak">https://data.udir.no/kl06/v201906/spraak</a>.
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/spraak/nob
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "nob",
+  "uri": "http://psi.udir.no/kl06/nob",
+  "url-data": "https://data.udir.no/kl06/v201906/spraak/nob",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Bokmål"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/spraak",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  …
+}
+```
+
+###### In SPARQL
+The grep-type is `u:spraak` (`http://psi.udir.no/ontologi/kl06/spraak`). The first ten instances:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:spraak ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, spraak
 
 <table>

@@ -13,6 +13,41 @@ way in which an examination or a trade or journeyman test is taken
 
 Instances of this grep-type: see the <a href="https://data.udir.no/kl06/v201906/eksamensformer">json array</a>.
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/eksamensformer/eksamensform_6
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "eksamensform_6",
+  "uri": "http://psi.udir.no/kl06/eksamensform_6",
+  "url-data": "https://data.udir.no/kl06/v201906/eksamensformer/eksamensform_6",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Fagprøve"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/eksamensform",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  …
+}
+```
+
+###### In SPARQL
+The grep-type is `u:eksamensform` (`http://psi.udir.no/ontologi/kl06/eksamensform`). The first ten instances:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:eksamensform ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, eksamensform
 
 <table>

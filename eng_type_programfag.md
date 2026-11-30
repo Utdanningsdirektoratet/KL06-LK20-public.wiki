@@ -18,6 +18,47 @@ Note that a programme subject can have underlying main areas.
 
 Instances of this grep-type: see the <a href="https://data.udir.no/kl06/v201906/programfag">json array</a>.
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/programfag/PF66
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "PF66",
+  "uri": "http://psi.udir.no/kl06/PF66",
+  "url-data": "https://data.udir.no/kl06/v201906/programfag/PF66",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Mekanisk arbeid"
+    },
+    "…"
+  ],
+  "beskrivelse": [
+    {
+      "spraak": "default",
+      "verdi": "<p class=\"grep\">Programfaget omfatter planlegging av arbeidsoppgaver, valg av materialer, tilvirking og monter…"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/programfag",
+  …
+}
+```
+
+###### In SPARQL
+The grep-type is `u:programfag` (`http://psi.udir.no/ontologi/kl06/programfag`). The first ten instances:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:programfag ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, programfag
 
 <table>

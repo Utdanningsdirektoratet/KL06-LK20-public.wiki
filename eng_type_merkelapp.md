@@ -10,6 +10,59 @@ semantic tag that can be attached to subject codes, curricula, teaching subjects
 
 **Note:** Examples of instances: "Valgfag", "For voksenopplæring", "Særløp".
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/merkelapper/avviksfag
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "avviksfag",
+  "uri": "http://psi.udir.no/kl06/avviksfag",
+  "url-data": "https://data.udir.no/kl06/v201906/merkelapper/avviksfag",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Avviksfag"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/merkelapp",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "tilknyttede-fag": [
+    {
+      "kode": "DAT4001",
+      "url-data": "https://data.udir.no/kl06/v201906/fagkoder/DAT4001",
+      "tittel": "Dataelektronikerfaget"
+    },
+    "… 18 in total"
+  ],
+  "tilknyttede-laereplaner": [
+    {
+      "kode": "ELE3-02",
+      "url-data": "https://data.udir.no/kl06/v201906/laereplaner/ELE3-02",
+      "tittel": "Læreplan i elektrikerfaget Vg3 / opplæring i bedrift"
+    },
+    "… 3 in total"
+  ],
+  "kan-knyttes-til-fag": true,
+  "kan-knyttes-til-laereplan": true,
+  …
+}
+```
+
+###### In SPARQL
+The grep-type is `u:merkelapp` (`http://psi.udir.no/ontologi/kl06/merkelapp`). The first ten instances:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:merkelapp ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, merkelapp
 
 <table>

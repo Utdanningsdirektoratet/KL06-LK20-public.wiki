@@ -14,6 +14,49 @@ enkeltuttrykk innenfor et vurderingsuttrykk som kan føres i dokumentasjon av op
 
 **Merknad:** Kilde: opplæringsforskrifta § 9-3 («Det skal brukast heile talkarakterar på ein skala frå 1 til 6», der 6 er «framifrå kompetanse» og 1 «svært låg kompetanse»; læreplanen kan i stedet fastsette «bestått»/«ikkje bestått» eller «deltatt»/«ikkje deltatt»). Eksempler på instanser: tallkarakterene 1–6, bestått, bestått meget godt, godkjent, fritatt, ikke vurderingsgrunnlag. Typen brukes av andre systemer, som autoritetsregisteret, og ikke av Grep selv. Vurderingsuttrykk angir hvilken type uttrykk som brukes i et fag (egenskapen «tillatte-uttrykk» peker på karakterene).
 
+###### Eksempel
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/karakterer/karakter_vo
+```
+Svaret (forkortet, «…» markerer utelatt innhold):
+```json
+{
+  "kode": "karakter_vo",
+  "uri": "http://psi.udir.no/kl06/karakter_vo",
+  "url-data": "https://data.udir.no/kl06/v201906/karakterer/karakter_vo",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Vurdert etter individuell opplæringsplan"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/karakter",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "kortform": [
+    {
+      "spraak": "default",
+      "verdi": "VO"
+    },
+    "…"
+  ],
+  "gyldig-fra": "2024-04-09T00:00:00",
+  …
+}
+```
+
+###### I SPARQL
+Grep-typen er `u:karakter` (`http://psi.udir.no/ontologi/kl06/karakter`). De ti første forekomstene:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:karakter ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) for hvordan du kjører spørringen.
+
 ###### Attributter, karakter
 
 <table>

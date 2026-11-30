@@ -22,6 +22,53 @@ gruppering av fag etter rundskriv Udir-1 for et gitt år<br>
 **Merknad:** Kilde: Rundskriv Udir-1.
 
 
+###### Eksempel
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/fagtyper/fagtype_felles_programfag
+```
+Svaret (forkortet, «…» markerer utelatt innhold):
+```json
+{
+  "kode": "fagtype_felles_programfag",
+  "uri": "http://psi.udir.no/kl06/fagtype_felles_programfag",
+  "url-data": "https://data.udir.no/kl06/v201906/fagtyper/fagtype_felles_programfag",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Felles programfag"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/fagtype",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "opplaeringsnivaa": {
+    "kode": "opplaeringsnivaa_videregaaende",
+    "url-data": "https://data.udir.no/kl06/v201906/opplaeringsnivaa/opplaeringsnivaa_videregaaende",
+    "tittel": "Videregående opplæring"
+  },
+  "kortform": [
+    {
+      "spraak": "default",
+      "verdi": "FP"
+    },
+    "…"
+  ],
+  …
+}
+```
+
+###### I SPARQL
+Grep-typen er `u:fagtype` (`http://psi.udir.no/ontologi/kl06/fagtype`). De ti første forekomstene:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:fagtype ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) for hvordan du kjører spørringen.
+
 ###### Attributter, fagtype
 
 <table>

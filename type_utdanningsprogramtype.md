@@ -12,6 +12,48 @@
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/utdanningsprogramtype">json-array</a>.
 
+###### Eksempel
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/utdanningsprogramtype/utdanningsprogramtype_studieforberedende
+```
+Svaret (forkortet, «…» markerer utelatt innhold):
+```json
+{
+  "kode": "utdanningsprogramtype_studieforberedende",
+  "uri": "http://psi.udir.no/kl06/utdanningsprogramtype_studieforberedende",
+  "url-data": "https://data.udir.no/kl06/v201906/utdanningsprogramtype/utdanningsprogramtype_studieforberedende",
+  "beskrivelse": [
+    {
+      "spraak": "default",
+      "verdi": "Studieforberedende utdanningsprogram"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/utdanningsprogramtype",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "kortform": [
+    {
+      "spraak": "default",
+      "verdi": "ST"
+    },
+    "…"
+  ],
+  …
+}
+```
+
+###### I SPARQL
+Grep-typen er `u:utdanningsprogramtype` (`http://psi.udir.no/ontologi/kl06/utdanningsprogramtype`). De ti første forekomstene:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?beskrivelse WHERE {
+  ?x a u:utdanningsprogramtype ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:beskrivelse ?beskrivelse FILTER(lang(?beskrivelse) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) for hvordan du kjører spørringen.
+
 ###### Attributter, utdanningsprogramtype
 
 <table>

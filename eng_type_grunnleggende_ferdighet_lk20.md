@@ -13,6 +13,41 @@ part of the overall competence in a subject that consists of one of the five ski
 
 Instances of this grep-type: see the <a href="https://data.udir.no/kl06/v201906/grunnleggende-ferdigheter-lk20">json array</a>.
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/grunnleggende-ferdigheter-lk20/GF1
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "GF1",
+  "uri": "http://psi.udir.no/kl06/GF1",
+  "url-data": "https://data.udir.no/kl06/v201906/grunnleggende-ferdigheter-lk20/GF1",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Muntlige ferdigheter"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/grunnleggende_ferdighet_lk20",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  …
+}
+```
+
+###### In SPARQL
+The grep-type is `u:grunnleggende_ferdighet_lk20` (`http://psi.udir.no/ontologi/kl06/grunnleggende_ferdighet_lk20`). The first ten instances:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:grunnleggende_ferdighet_lk20 ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, grunnleggende_ferdighet_lk20
 
 <table>

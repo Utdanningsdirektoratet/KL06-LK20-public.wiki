@@ -13,6 +13,59 @@ part of a curriculum that, together with the others in the same curriculum, expr
 
 **Note:** Core elements can be areas of knowledge, methods, concepts, ways of thinking and forms of expression. The concept exists only in LK20.
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/kjerneelementer-lk20/KE259
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "KE259",
+  "uri": "http://psi.udir.no/kl06/KE259",
+  "url-data": "https://data.udir.no/kl06/v201906/kjerneelementer-lk20/KE259",
+  "tittel": {
+    "tekst": [
+      {
+        "spraak": "default",
+        "verdi": "Grunntrening"
+      },
+      "…"
+    ],
+    "forskrift": true
+  },
+  "beskrivelse": {
+    "tekst": [
+      {
+        "spraak": "default",
+        "verdi": "<p>Kjerneelementet grunntrening handler om å utforske egne bevegelsesmuligheter i ulike treningsformer. Grunnt…"
+      },
+      "…"
+    ],
+    "forskrift": true
+  },
+  "grep-type": "http://psi.udir.no/ontologi/kl06/kjerneelement_lk20",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "tilhoerer-laereplan": {
+    "kode": "MDD02-02",
+    "url-data": "https://data.udir.no/kl06/v201906/laereplaner-lk20/MDD02-02",
+    "tittel": "Læreplan i bevegelse"
+  },
+  …
+}
+```
+
+###### In SPARQL
+The grep-type is `u:kjerneelement_lk20` (`http://psi.udir.no/ontologi/kl06/kjerneelement_lk20`). The first ten instances:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:kjerneelement_lk20 ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, kjerneelement_lk20
 
 <table>

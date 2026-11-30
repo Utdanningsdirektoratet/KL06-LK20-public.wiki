@@ -14,6 +14,49 @@ bestanddel av læreplan som uttrykker anvendelse av kunnskaper og ferdigheter <a
 
 **Merknad:** I læreplanvisningen på udir.no vises verbene som ordforklaring til utvalgte verb i læreplanens kompetansemål. Begrepet finnes bare i LK20, og har derfor ikke noe felles overbegrep.
 
+###### Eksempel
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/verb-lk20/VERB20
+```
+Svaret (forkortet, «…» markerer utelatt innhold):
+```json
+{
+  "kode": "VERB20",
+  "uri": "http://psi.udir.no/kl06/VERB20",
+  "url-data": "https://data.udir.no/kl06/v201906/verb-lk20/VERB20",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Analysere"
+    },
+    "…"
+  ],
+  "beskrivelse": [
+    {
+      "spraak": "default",
+      "verdi": "<p>Å analysere er å undersøke en sak, en gjenstand eller et begrep for å få avdekket et budskap eller en menin…"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/verb_lk20",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "globalt-verb": true,
+  …
+}
+```
+
+###### I SPARQL
+Grep-typen er `u:verb_lk20` (`http://psi.udir.no/ontologi/kl06/verb_lk20`). De ti første forekomstene:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:verb_lk20 ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) for hvordan du kjører spørringen.
+
 ###### Attributter, verb_lk20
 
 <table>

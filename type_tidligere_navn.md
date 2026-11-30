@@ -14,6 +14,46 @@ opplysning om tidligere tittel, navn eller ordlyd på et utdanningsprogram, et p
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/tidligere-navn">json-array</a>.
 
+###### Eksempel
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/tidligere-navn/tidligere_navn_1
+```
+Svaret (forkortet, «…» markerer utelatt innhold):
+```json
+{
+  "kode": "tidligere_navn_1",
+  "uri": "http://psi.udir.no/kl06/tidligere_navn_1",
+  "url-data": "https://data.udir.no/kl06/v201906/tidligere-navn/tidligere_navn_1",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Helse- og sosialfag"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/tidligere_navn",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "tidligere-navn-for": {
+    "kode": "HS",
+    "url-data": "https://data.udir.no/kl06/v201906/utdanningsprogram/HS",
+    "tittel": "Helse- og oppvekstfag"
+  },
+  …
+}
+```
+
+###### I SPARQL
+Grep-typen er `u:tidligere_navn` (`http://psi.udir.no/ontologi/kl06/tidligere_navn`). De ti første forekomstene:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:tidligere_navn ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) for hvordan du kjører spørringen.
+
 ###### Attributter, tidligere_navn
 
 <table>

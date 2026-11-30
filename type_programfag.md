@@ -18,6 +18,47 @@ Merk at programfag kan ha underliggende hovedområder.
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/programfag">json-array</a>.
 
+###### Eksempel
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/programfag/PF66
+```
+Svaret (forkortet, «…» markerer utelatt innhold):
+```json
+{
+  "kode": "PF66",
+  "uri": "http://psi.udir.no/kl06/PF66",
+  "url-data": "https://data.udir.no/kl06/v201906/programfag/PF66",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Mekanisk arbeid"
+    },
+    "…"
+  ],
+  "beskrivelse": [
+    {
+      "spraak": "default",
+      "verdi": "<p class=\"grep\">Programfaget omfatter planlegging av arbeidsoppgaver, valg av materialer, tilvirking og monter…"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/programfag",
+  …
+}
+```
+
+###### I SPARQL
+Grep-typen er `u:programfag` (`http://psi.udir.no/ontologi/kl06/programfag`). De ti første forekomstene:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:programfag ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) for hvordan du kjører spørringen.
+
 ###### Attributter, programfag
 
 <table>

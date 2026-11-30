@@ -14,6 +14,49 @@ part of a curriculum that expresses the application of knowledge and skills <a h
 
 **Note:** In the curriculum presentation on udir.no the verbs are shown as a glossary for selected verbs in the competence aims of the curriculum. The concept exists only in LK20, and therefore has no common superordinate concept.
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/verb-lk20/VERB20
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "VERB20",
+  "uri": "http://psi.udir.no/kl06/VERB20",
+  "url-data": "https://data.udir.no/kl06/v201906/verb-lk20/VERB20",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Analysere"
+    },
+    "…"
+  ],
+  "beskrivelse": [
+    {
+      "spraak": "default",
+      "verdi": "<p>Å analysere er å undersøke en sak, en gjenstand eller et begrep for å få avdekket et budskap eller en menin…"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/verb_lk20",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "globalt-verb": true,
+  …
+}
+```
+
+###### In SPARQL
+The grep-type is `u:verb_lk20` (`http://psi.udir.no/ontologi/kl06/verb_lk20`). The first ten instances:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:verb_lk20 ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, verb_lk20
 
 <table>

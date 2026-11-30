@@ -17,6 +17,53 @@ Merk at dette er en ny type som ble innført til Kunnskapsløftet LK20, fagforny
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/ordforklaringer-lk20">json-array</a>.
 
+###### Eksempel
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/ordforklaringer-lk20/OF9
+```
+Svaret (forkortet, «…» markerer utelatt innhold):
+```json
+{
+  "kode": "OF9",
+  "uri": "http://psi.udir.no/kl06/OF9",
+  "url-data": "https://data.udir.no/kl06/v201906/ordforklaringer-lk20/OF9",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Kroppslig læring"
+    },
+    "…"
+  ],
+  "beskrivelse": [
+    {
+      "spraak": "default",
+      "verdi": "<p>Kroppslig læring betyr at læringen skjer i hele kroppen, i hele mennesket og mellom mennesker sosialt og ro…"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/ordforklaring_lk20",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "tilhoerer-laereplan": {
+    "kode": "MDD02-02",
+    "url-data": "https://data.udir.no/kl06/v201906/laereplaner-lk20/MDD02-02",
+    "tittel": "Læreplan i bevegelse"
+  },
+  …
+}
+```
+
+###### I SPARQL
+Grep-typen er `u:ordforklaring_lk20` (`http://psi.udir.no/ontologi/kl06/ordforklaring_lk20`). De ti første forekomstene:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:ordforklaring_lk20 ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) for hvordan du kjører spørringen.
+
 ###### Attributter, ordforklaring_lk20
 
 <table>

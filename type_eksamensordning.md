@@ -13,6 +13,41 @@ ordning som i læreplanen for et fag fastsetter hvilken eksamensform eller hvilk
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/eksamensordninger">json-array</a>.
 
+###### Eksempel
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/eksamensordninger/eksamensordning_20
+```
+Svaret (forkortet, «…» markerer utelatt innhold):
+```json
+{
+  "kode": "eksamensordning_20",
+  "uri": "http://psi.udir.no/kl06/eksamensordning_20",
+  "url-data": "https://data.udir.no/kl06/v201906/eksamensordninger/eksamensordning_20",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Skriftlig og muntlig-praktisk"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/eksamensordning",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  …
+}
+```
+
+###### I SPARQL
+Grep-typen er `u:eksamensordning` (`http://psi.udir.no/ontologi/kl06/eksamensordning`). De ti første forekomstene:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:eksamensordning ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) for hvordan du kjører spørringen.
+
 ###### Attributter, eksamensordning
 
 <table>

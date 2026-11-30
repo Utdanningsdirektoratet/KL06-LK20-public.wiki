@@ -14,6 +14,48 @@
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/loepstype">json-array</a>.
 
+###### Eksempel
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/loepstype/loepstype_kryssloep
+```
+Svaret (forkortet, «…» markerer utelatt innhold):
+```json
+{
+  "kode": "loepstype_kryssloep",
+  "uri": "http://psi.udir.no/kl06/loepstype_kryssloep",
+  "url-data": "https://data.udir.no/kl06/v201906/loepstype/loepstype_kryssloep",
+  "beskrivelse": [
+    {
+      "spraak": "default",
+      "verdi": "Kryssløp"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/loepstype",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "kortform": [
+    {
+      "spraak": "nno",
+      "verdi": "KLOP"
+    },
+    "…"
+  ],
+  …
+}
+```
+
+###### I SPARQL
+Grep-typen er `u:loepstype` (`http://psi.udir.no/ontologi/kl06/loepstype`). De ti første forekomstene:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?beskrivelse WHERE {
+  ?x a u:loepstype ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:beskrivelse ?beskrivelse FILTER(lang(?beskrivelse) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) for hvordan du kjører spørringen.
+
 ###### Attributter, loepstype
 
 <table>

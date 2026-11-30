@@ -10,6 +10,41 @@ topic prioritised across subjects: public health and life skills, democracy and 
 
 **Note:** The topics occur in the curricula where they are relevant for the subject, and then have their own subject-specific description. The concept exists only in LK20.
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/tverrfaglige-temaer-lk20/TT1
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "TT1",
+  "uri": "http://psi.udir.no/kl06/TT1",
+  "url-data": "https://data.udir.no/kl06/v201906/tverrfaglige-temaer-lk20/TT1",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Folkehelse og livsmestring"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/tverrfaglig_tema_lk20",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  …
+}
+```
+
+###### In SPARQL
+The grep-type is `u:tverrfaglig_tema_lk20` (`http://psi.udir.no/ontologi/kl06/tverrfaglig_tema_lk20`). The first ten instances:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:tverrfaglig_tema_lk20 ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, tverrfaglig_tema_lk20
 
 <table>

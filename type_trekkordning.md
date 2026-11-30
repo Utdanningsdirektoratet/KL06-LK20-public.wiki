@@ -13,6 +13,41 @@ ordning som i læreplanen for et fag fastsetter om bare noen elever trekkes ut t
 
 Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/trekkordninger">json-array</a>.
 
+###### Eksempel
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/trekkordninger/trekkordning_1
+```
+Svaret (forkortet, «…» markerer utelatt innhold):
+```json
+{
+  "kode": "trekkordning_1",
+  "uri": "http://psi.udir.no/kl06/trekkordning_1",
+  "url-data": "https://data.udir.no/kl06/v201906/trekkordninger/trekkordning_1",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Ingen eksamen"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/trekkordning",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  …
+}
+```
+
+###### I SPARQL
+Grep-typen er `u:trekkordning` (`http://psi.udir.no/ontologi/kl06/trekkordning`). De ti første forekomstene:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:trekkordning ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) for hvordan du kjører spørringen.
+
 ###### Attributter, trekkordning
 
 <table>

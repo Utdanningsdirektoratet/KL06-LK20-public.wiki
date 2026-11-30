@@ -14,6 +14,41 @@ tema som er prioritert på tvers av fag: folkehelse og livsmestring, demokrati o
 
 **Merknad:** Temaene forekommer i de læreplanene der de er aktuelle for faget, og har da en egen fagspesifikk beskrivelse. Begrepet finnes bare i LK20, og har derfor ikke noe felles overbegrep.
 
+###### Eksempel
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/tverrfaglige-temaer-lk20/TT1
+```
+Svaret (forkortet, «…» markerer utelatt innhold):
+```json
+{
+  "kode": "TT1",
+  "uri": "http://psi.udir.no/kl06/TT1",
+  "url-data": "https://data.udir.no/kl06/v201906/tverrfaglige-temaer-lk20/TT1",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Folkehelse og livsmestring"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/tverrfaglig_tema_lk20",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  …
+}
+```
+
+###### I SPARQL
+Grep-typen er `u:tverrfaglig_tema_lk20` (`http://psi.udir.no/ontologi/kl06/tverrfaglig_tema_lk20`). De ti første forekomstene:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:tverrfaglig_tema_lk20 ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) for hvordan du kjører spørringen.
+
 ###### Attributter, tverrfaglig_tema_lk20
 
 <table>

@@ -14,6 +14,41 @@ level of education: primary and lower secondary, upper secondary or preparatory 
 - Grunnskole (primary and lower secondary school)
 - Videregående opplæring (upper secondary education and training)
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/opplaeringsnivaa/opplaeringsnivaa_grunnskole
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "opplaeringsnivaa_grunnskole",
+  "uri": "http://psi.udir.no/kl06/opplaeringsnivaa_grunnskole",
+  "url-data": "https://data.udir.no/kl06/v201906/opplaeringsnivaa/opplaeringsnivaa_grunnskole",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Grunnskole"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/opplaeringsnivaa",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  …
+}
+```
+
+###### In SPARQL
+The grep-type is `u:opplaeringsnivaa` (`http://psi.udir.no/ontologi/kl06/opplaeringsnivaa`). The first ten instances:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:opplaeringsnivaa ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, opplaeringsnivaa
 
 <table>

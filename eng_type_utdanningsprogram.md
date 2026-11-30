@@ -16,6 +16,54 @@ educational pathway in upper secondary education leading to qualification for hi
 
 Instances of this grep-type: see the <a href="https://data.udir.no/kl06/v201906/utdanningsprogram">json array</a>.
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/utdanningsprogram/BA
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "BA",
+  "uri": "http://psi.udir.no/kl06/BA",
+  "url-data": "https://data.udir.no/kl06/v201906/utdanningsprogram/BA",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Bygg- og anleggsteknikk"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/utdanningsprogram",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "kortform": [
+    {
+      "spraak": "default",
+      "verdi": "Bygg- og anleggsteknikk"
+    },
+    "…"
+  ],
+  "type-utdanningsprogram": {
+    "url-data": "https://data.udir.no/kl06/v201906/utdanningsprogramtype/utdanningsprogramtype_yrkesfaglig"
+  },
+  "foerste-semester": {
+    "url-data": "https://data.udir.no/kl06/v201906/semester/semester_hoest_2006"
+  },
+  …
+}
+```
+
+###### In SPARQL
+The grep-type is `u:utdanningsprogram` (`http://psi.udir.no/ontologi/kl06/utdanningsprogram`). The first ten instances:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:utdanningsprogram ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, utdanningsprogram
 
 <table>

@@ -18,6 +18,117 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/l
 
 Se også: [laereplan_lk20](type_laereplan_lk20)
 
+###### Eksempel
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/laereplaner/ADI2-01
+```
+Svaret (forkortet, «…» markerer utelatt innhold): Alle læreplanene i LK06 er utgått, så eksempelet har `status_utgaatt`.
+```json
+{
+  "kode": "ADI2-01",
+  "uri": "http://psi.udir.no/kl06/ADI2-01",
+  "url-data": "https://data.udir.no/kl06/v201906/laereplaner/ADI2-01",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Programområde for anleggsgartner- og idrettsanleggsfag - Læreplan i felles programfag Vg2"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/laereplan",
+  "status": "https://data.udir.no/kl06/v201906/status/status_utgaatt",
+  "programfag-kapittel": {
+    "overskrift": [
+      {
+        "spraak": "default",
+        "verdi": "Beskrivelse av programfagene"
+      },
+      "…"
+    ],
+    "programfag": [
+      {
+        "kode": "PF54",
+        "url-data": "https://data.udir.no/kl06/v201906/programfag/PF54",
+        "tittel": [
+          {
+            "spraak": "default",
+            "verdi": "Nyanlegg"
+          },
+          "…"
+        ]
+      },
+      "… 2 i alt"
+    ]
+  },
+  "kompetansemaal-kapittel": {
+    "overskrift": [
+      {
+        "spraak": "default",
+        "verdi": "Kompetansemål"
+      },
+      "…"
+    ],
+    "innledning": [],
+    "kompetansemaalsett": [
+      {
+        "kode": "KMS354",
+        "url-data": "https://data.udir.no/kl06/v201906/kompetansemaalsett/KMS354",
+        "tittel": [
+          {
+            "spraak": "default",
+            "verdi": "Nyanlegg"
+          },
+          "…"
+        ]
+      },
+      "… 2 i alt"
+    ]
+  },
+  "fastsettelsesinformasjon": {
+    "fastsatt-dato": "2006-12-15T00:00:00",
+    "fastsettelsestekst": [
+      {
+        "spraak": "default",
+        "verdi": "<p class=\"grep\">Fastsatt som forskrift av Utdanningsdirektoratet 15. desember 2006 etter delegasjon i brev 26.…"
+      },
+      "…"
+    ],
+    "fastsatt-spraak": {
+      "kode": "nob",
+      "url-data": "https://data.udir.no/kl06/v201906/spraak/nob",
+      "tittel": "Bokmål"
+    },
+    "fastsatt-dato-overskrift": [
+      {
+        "spraak": "default",
+        "verdi": "Fastsatt"
+      },
+      "…"
+    ]
+  },
+  "fagtype": [
+    {
+      "kode": "fagtype_felles_programfag",
+      "url-data": "https://data.udir.no/kl06/v201906/fagtyper/fagtype_felles_programfag",
+      "tittel": "Felles programfag"
+    }
+  ],
+  …
+}
+```
+
+###### I SPARQL
+Grep-typen er `u:laereplan` (`http://psi.udir.no/ontologi/kl06/laereplan`). De ti første forekomstene:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?x a u:laereplan ;
+     u:kode ?kode .
+  OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
+} ORDER BY ?kode LIMIT 10
+```
+Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) for hvordan du kjører spørringen.
+
 ###### Attributter, laereplan
 
 <table>
