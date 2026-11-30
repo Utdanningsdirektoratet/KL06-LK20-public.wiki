@@ -3,8 +3,8 @@
 > **– A small cheat sheet on how Grep fits together**<br>
 > In this article we present a simplified model describing the content of Grep, and you can read a little about how these parts are connected, which will hopefully make it easier to start using data from Grep.
 
-<img align="left" src="https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/grep_som_grafer_s_trsp_4.png"><br>
-<SUP>_The illustration is in Norwegian. See also [a variant of the graph that also includes the properties that connect the types](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/grep_som_grafer_s_trsp_4_med_detaljer.png)_</SUP>
+<img align="left" src="https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/grep_som_grafer_s_trsp_4_eng.png"><br>
+<SUP>_See also [a variant of the graph that also includes the properties that connect the types (in Norwegian)](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/grep_som_grafer_s_trsp_4_med_detaljer.png)_</SUP>
 
 
 If we were to make a graphical representation of Grep, it would be natural to divide it into two graphs:
