@@ -1,6 +1,5 @@
 > For English, see [[What's new in Grep?|engHva-er-nytt-i-Grep]]
 
-# Hva er nytt i Grep?
 Her forteller vi om det som er nytt i Grep og som er ferdig, med den nyeste endringen først. Det vi jobber med framover finner du under [[Videreutvikling]], og detaljene for hver sak ligger på sidene som er lenket under.
 
 **Vil du følge med på endringer i selve dataene** (nye eller endrede fagkoder, læreplaner osv.)? Se oppskriften [Følg med på endringer i dataene](Oppskrifter#7-følg-med-på-endringer-i-dataene). Varsler om tekniske endringer sendes også i Slack-kanalen `#varslinger` ([[Ta kontakt med oss]]).
@@ -47,9 +46,9 @@ Se også [[Modulstrukturerte læreplaner]] og [[Modulstrukturerte læreplaner fo
 ## 2022
 **Gjenbruk av kompetansemål ved revisjon.** `gjenbruk-av` på kompetansemål i en revidert LK20-plan peker til kompetansemålet i forrige revisjon, siden kodene ikke lenger gjenbrukes (oktober 2022). Se [[GREPF-1649]] og [[property_gjenbruk-av]].
 
-**URI-oppslag** (våren 2022). `uri` på alle elementer kan nå slås opp: en nettleser får en side om elementet, og legger du til `.json` (eller sender `Accept: application/json`) får du JSON. Se [[URI-oppslag]] og [[API for URI-oppslag|API-for-URI-oppslag]].
+**URI-oppslag** (våren 2022). `uri` på alle elementer kan nå slås opp: en nettleser får en side om elementet, og legger du til `.json` får du JSON. Se [[URI-oppslag]] og [[API for URI-oppslag|API-for-URI-oppslag]].
 
-**Tidligere navn** (januar 2022). Du kan slå opp tidligere navn på utdanningsprogram, programområder og merknader som har endret navn, men beholdt koden. Se [[GREPF-1403]] og [[Tidligere navn på utdanningsprogram, programområder og merknader|Tidligere-navn-på-utdanningsprogram,-programområder-og-merknader-(og-evt.-senere-utvidelser]].
+**Tidligere navn** (januar 2022). Du kan slå opp tidligere navn på utdanningsprogram, programområder og merknader som har endret navn, men beholdt koden. Se typen [[tidligere_navn|type_tidligere_navn]] og [[GREPF-1403]].
 
 ## 2021
 **Dump av hele Grep** (oktober 2021). Hele datasettet kan lastes ned som zip, i JSON eller JSON-LD. Se [[Dump]] og [[GREPF-1250]].

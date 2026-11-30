@@ -1,5 +1,7 @@
 > For Norwegian, see [[API]]
 
+# API
+
 In autumn 2026 we introduced API keys for the REST API, and enforcement has started. See [[API keys|engAPI-nøkler]] for details on what you, as a consumer of Grep's REST API, need to do.
 
 

@@ -1,5 +1,7 @@
 > For Norwegian, see [[Hvordan traversere fra fagkode til kompetansemål, og omvendt i REST?|Hvordan-traversere-fra-fagkode-til-kompetansemål,-og-omvendt-i-REST]]
 
+# How do I traverse from subject code to competence aim, and vice versa, in REST?
+
 > This page is part of [[Frequently asked questions|engOfte-stilte-spørsmål]]
 
 ## Question:

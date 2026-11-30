@@ -1,11 +1,13 @@
 > For English, see [[Are competence aims unique, or will some competence aims recur?|engEr-kompetansemål-unike-eller-vil-noen-kompetansemål-gå-igjen]]
 
+# Er kompetansemål unike, eller vil noen kompetansemål gå igjen?
+
 > Denne siden er en del av [[Ofte stilte spørsmål]]
 
-# Spørsmål:
+## Spørsmål:
 > Er kompetansemål unike eller vil noen kompetansemål gå igjen? Dvs. kan et kompetansemål i norsk på 2. trinn også gå igjen i f.eks. norsk på 4. trinn, eller eksisterer bare hvert kompetansemål ett enkelt sted? Kan de opptre på tvers av fag?
 
-#Svar:
+## Svar:
 _NB: Dette svaret gjelder LK-20-innhold. I LK06-planer er det "gjenbruk" av kompetansemål._
 
 Ja, hvert kompetansemål er unikt, og vil ha sin egen kode. Det er altså en av endringene fra forrige versjon – nemlig at vi ikke lenger "gjenbruker" kompetansemål. Når det er sagt, vil du finne flere likelydende kompetansemål, både innenfor samme læreplan (men da fordelt på ulike kompetansemålsett) og på tvers av læreplaner, men da har de som sagt egne koder.

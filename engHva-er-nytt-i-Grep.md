@@ -47,9 +47,9 @@ See also [[Modulstrukturerte læreplaner]] and [[Modulstrukturerte læreplaner f
 ## 2022
 **Reuse of competence aims on revision.** `gjenbruk-av` on competence aims in a revised LK20 curriculum points to the competence aim in the previous revision, since the codes are no longer reused (October 2022). See [GREPF-1649](GREPF-1649#english) and [[property_gjenbruk-av]] (in Norwegian).
 
-**URI lookup** (spring 2022). `uri` on all elements can now be looked up: a browser gets a page about the element, and if you add `.json` (or send `Accept: application/json`) you get JSON. See [[URI-oppslag]] and [[API for URI-oppslag|API-for-URI-oppslag]] (both in Norwegian).
+**URI lookup** (spring 2022). `uri` on all elements can now be looked up: a browser gets a page about the element, and if you add `.json` you get JSON. See [[URI-oppslag]] and [[API for URI-oppslag|API-for-URI-oppslag]] (both in Norwegian).
 
-**Previous names** (January 2022). You can look up previous names of education programmes, programme areas and notes that have changed their name but kept their code. See [GREPF-1403](GREPF-1403#english) and [[Tidligere navn på utdanningsprogram, programområder og merknader|Tidligere-navn-på-utdanningsprogram,-programområder-og-merknader-(og-evt.-senere-utvidelser]] (in Norwegian).
+**Previous names** (January 2022). You can look up previous names of education programmes, programme areas and notes that have changed their name but kept their code. See the type [[tidligere_navn|eng_type_tidligere_navn]] and [GREPF-1403](GREPF-1403#english).
 
 ## 2021
 **Dump of all of Grep** (October 2021). The whole dataset can be downloaded as a zip, in JSON or JSON-LD. See [[Dump|engDump]] and [GREPF-1250](GREPF-1250#english).

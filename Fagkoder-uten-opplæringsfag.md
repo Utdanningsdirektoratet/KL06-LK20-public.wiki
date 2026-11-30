@@ -1,4 +1,3 @@
-# Fagkoder uten opplæringsfag
 
 De fleste fagkoder i Grep er koblet til ett eller flere **opplæringsfag**, og opplæringsfaget peker videre til en **læreplan**. Det er denne kjeden man følger for å finne læreplanen til en fagkode:
 

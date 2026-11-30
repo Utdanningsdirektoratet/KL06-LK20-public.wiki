@@ -1,5 +1,7 @@
 > For English, see [[Why is the core element "Matematiske kunnskapsområder" not linked to any competence aims?|engHvorfor-er-ikke-kjerneelementet-'Matematiske-kunnskapsområder'-koblet-til-noen-kompetansemål]]
 
+# Hvorfor er ikke kjerneelementet "Matematiske kunnskapsområder" koblet til noen kompetansemål?
+
 > Denne siden er en del av [[Ofte stilte spørsmål]]
 
 ## Spørsmål:

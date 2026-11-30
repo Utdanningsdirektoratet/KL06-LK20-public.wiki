@@ -1,5 +1,7 @@
 > For Norwegian, see [[Ofte stilte spørsmål]]
 
+# Frequently asked questions
+
 Here we collect answers to frequently asked questions.
 
 - [[KL06, LK06 and LK20 – what is going on???|engKL06,-LK06-og-LK20-–-hva-er-greia]]

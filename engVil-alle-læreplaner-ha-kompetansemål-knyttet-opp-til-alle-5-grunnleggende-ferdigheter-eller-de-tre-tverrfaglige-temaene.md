@@ -1,5 +1,7 @@
 > For Norwegian, see [[Vil alle læreplaner ha kompetansemål knyttet opp til alle 5 grunnleggende ferdigheter eller de tre tverrfaglige temaene?|Vil-alle-læreplaner-ha-kompetansemål-knyttet-opp-til-alle-5-grunnleggende-ferdigheter-eller-de-tre-tverrfaglige-temaene]]
 
+# Will all curricula have competence aims linked to all 5 basic skills or all three interdisciplinary topics?
+
 > This page is part of [[Frequently asked questions|engOfte-stilte-spørsmål]]
 
 ## Question:

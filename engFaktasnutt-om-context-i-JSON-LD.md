@@ -1,5 +1,7 @@
 > For Norwegian, see [[Faktasnutt om context i JSON‐LD|Faktasnutt-om-context-i-JSON‐LD]]
 
+# Fact snippet about context in JSON-LD
+
 > This is a fact snippet for the article [[Types and properties in Grep; REST vs SPARQL|engTyper-og-egenskaper-i-Grep;-REST-vs-SPARQL]]
 
 

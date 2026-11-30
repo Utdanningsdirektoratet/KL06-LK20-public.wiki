@@ -1,5 +1,7 @@
 > For Norwegian, see [[Typer og egenskaper i Grep; REST vs SPARQL|Typer-og-egenskaper-i-Grep;-REST-vs-SPARQL]]
 
+# Types and properties in Grep; REST vs SPARQL
+
 ## Two ways to get data from Grep
 In Grep, the data is available both through a REST API and through SPARQL queries. Both methods give access to the same data, but the structure and the way you access it differ considerably. The choice between REST and SPARQL should therefore be based on what best suits your purpose and what kind of data processing you need.
 

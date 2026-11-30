@@ -1,5 +1,7 @@
 > For English, see [[Are core elements unique within each subject, or can different subjects share similar core elements?|engEr-kjerneelementer-unike-innenfor-hvert-fag-eller-kan-ulike-fag-ha-felles-tilsvarende-kjerneelementer]]
 
+# Er kjerneelementer unike innenfor hvert fag, eller kan ulike fag ha felles/tilsvarende kjerneelementer?
+
 > Denne siden er en del av [[Ofte stilte spørsmål]]
 
 ## Spørsmål:

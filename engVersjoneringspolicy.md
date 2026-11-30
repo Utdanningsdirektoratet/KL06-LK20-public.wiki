@@ -1,5 +1,7 @@
 > For Norwegian, see [[Versjoneringspolicy]]
 
+# Versioning policy
+
 ## What triggers a new version of Grep?
 We develop Grep continuously, but we only create a new version when we change or remove an existing structure. When we add something new (new types or new properties for types), we do not create a new version.
 

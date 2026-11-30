@@ -1,5 +1,7 @@
 > For Norwegian, see [[REST (json)|REST-(json)]]
 
+# REST (json)
+
 > **Tips about curricula:**
 > Start from
 > - https://data.udir.no/kl06/v201906/laereplaner-lk20 for the new curricula (valid from 1 August 2020), and

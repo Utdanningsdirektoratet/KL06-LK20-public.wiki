@@ -1,11 +1,13 @@
 > For Norwegian, see [[Er kompetansemål unike eller vil noen kompetansemål gå igjen?|Er-kompetansemål-unike-eller-vil-noen-kompetansemål-gå-igjen]]
 
+# Are competence aims unique, or will some competence aims recur?
+
 > This page is part of [[Frequently asked questions|engOfte-stilte-spørsmål]]
 
-# Question:
+## Question:
 > Are competence aims unique, or will some competence aims recur? That is, can a competence aim in Norwegian in year 2 also recur in, say, Norwegian in year 4, or does each competence aim exist in only one place? Can they occur across subjects?
 
-# Answer:
+## Answer:
 _Note: This answer applies to LK20 content. In LK06 curricula, competence aims are "reused"._
 
 Yes, every competence aim is unique and has its own code. This is one of the changes from the previous version – we no longer "reuse" competence aims. That said, you will find many similar-sounding competence aims, both within the same curriculum (but then spread across different competence aim sets) and across curricula, but as stated they have their own codes.
