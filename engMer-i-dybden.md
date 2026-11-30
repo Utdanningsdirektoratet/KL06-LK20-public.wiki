@@ -22,7 +22,7 @@ Selected topics that go deeper than the overview pages. Pages marked "(in Norweg
 - [[About languages in Grep|engOm-språk-i-Grep]]
 
 ## Examination and assessment
-- [[vurderingsordninger-kapittel]] (in Norwegian): the properties "vurderingsordning-kapittel" (REST) / "vurderingsordning" (SPARQL) and "vurderingsordninger-kapittel" (both)
+- [[The examination and assessment chapter|engvurderingsordninger-kapittel]]: "vurderingsordninger-kapittel" in REST and the flattened properties `vurderingsordning-*` in SPARQL (the old "vurderingsordning-kapittel" is always empty)
 - [[On assessment schemes in REST and RDF|om-vurderingsordning-i-REST-og-RDF]] (in Norwegian)
 
 ## Background

@@ -226,7 +226,10 @@
 * **Range:** rdf:langString
 
 ### [[vurderingsordning|http://psi.udir.no/ontologi/kl06/vurderingsordning]]
-Gjelder RDF/SPARQL og viser "vurderingsordning-kapittel/beskrivelse/tekst" i REST.
+> **Ikke i bruk.** Egenskapen var ment som RDF/SPARQL-utgaven av det gamle kapittelet `vurderingsordning-kapittel` i REST. REST-feltet finnes fortsatt på LK20-læreplaner (av hensyn til API-kontrakten for v201906), men er alltid `null`. I RDF/SPARQL finnes `u:vurderingsordning` verken i ontologien eller i dataene.
+>
+> Bruk heller `vurderingsordninger-kapittel` i REST. I RDF/SPARQL er det kapittelet flatet ut til egne egenskaper direkte på læreplanen: [vurderingsordning-standpunkt](#vurderingsordning-standpunkt), [-eksamen-elev](#vurderingsordning-eksamen-elev), [-eksamen-privatist](#vurderingsordning-eksamen-privatist), [-eksamen-deltaker](#vurderingsordning-eksamen-deltaker), [-sluttvurdering](#vurderingsordning-sluttvurdering) og [-modulvurdering](#vurderingsordning-modulvurdering). Se også [[vurderingsordninger-kapittel]].
+
 * **@no:** vurderingsordning
 * **@en:** assessment-chapter
 * **Defininsjon@no:**<br>Egenskap for læreplan (LK20) for å holde på vurderingskapittelet i læreplanen

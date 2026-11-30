@@ -115,6 +115,8 @@ curl -H "Accept:application/json" https://sparql-beta-data.udir.no/repositories/
 Spørringen (etter "?query=") er URL-enkodet, og curl-kommandoen sier at Curl skal returnere resultatet som json. Test gjerne selv og kjør denne koden i kommandovinduet eller Terminal, så ser du hvordan resultatet ser ut.
 
 Resten av siden er ganske lang, men den er ment som en referansetabell for de 44 typene (Classes) i Grep, og viser konkret det som kommer fram i eksemplene ovenfor. Når det f.eks. står "tittel.spraak" eller "tittel.verdi", så reflekterer det den hierarkiske dokumentstrukturen i json. I slike tilfeller ser vi at JSON-LD i den høyre kolonnen ikke har noe data her ("-"), den har bare data på "tittel". Det gjør at vi i SPARQL bare skriver "u:tittel". Alle egenskaper er URIer, ref prefiksen øverst i spørringen. "u:tittel" forstås av SPARQL-motoren som "http\:\/\/psi.udir.no/ontologi/kl06/tittel".
+
+Det motsatte skjer også: Noen egenskaper finnes bare i JSON-LD, fordi en nøstet struktur i JSON blir flatet ut til egne egenskaper. Da står det "-" i den venstre kolonnen (REST). Et eksempel er kapittelet om vurderingsordninger i LK20-læreplaner: i JSON er det ett objekt, `vurderingsordninger-kapittel`, med en liste av deler, mens det i JSON-LD blir egne egenskaper direkte på læreplanen, som `u:vurderingsordning-standpunkt` og `u:vurderingsordning-eksamen-elev`. En tom celle betyr altså ikke at noe mangler, men at strukturen er ulik i de to formatene.
 <br><br><br><br>
 
 
@@ -1564,15 +1566,15 @@ Resten av siden er ganske lang, men den er ment som en referansetabell for de 44
 | tittel.tekst.verdi | - |
 | uri | uri |
 | url-data | url-data |
-| vurderingsordning-kapittel.beskrivelse.forskrift | - |
-| vurderingsordning-kapittel.beskrivelse.tekst | - |
-| vurderingsordning-kapittel.beskrivelse.tekst.spraak | [- *](#implicit) |
-| vurderingsordning-kapittel.beskrivelse.tekst.verdi | - |
+| vurderingsordning-kapittel.beskrivelse.forskrift (IKKE BRUKT, alltid null) | - |
+| vurderingsordning-kapittel.beskrivelse.tekst (IKKE BRUKT, alltid null) | - |
+| vurderingsordning-kapittel.beskrivelse.tekst.spraak (IKKE BRUKT, alltid null) | [- *](#implicit) |
+| vurderingsordning-kapittel.beskrivelse.tekst.verdi (IKKE BRUKT, alltid null) | - |
 | vurderingsordning-kapittel.forklaring (IKKE BRUKT) | - |
-| vurderingsordning-kapittel.overskrift.forskrift | - |
-| vurderingsordning-kapittel.overskrift.tekst | - |
-| vurderingsordning-kapittel.overskrift.tekst.spraak | [- *](#implicit) |
-| vurderingsordning-kapittel.overskrift.tekst.verdi | - |
+| vurderingsordning-kapittel.overskrift.forskrift (IKKE BRUKT, alltid null) | - |
+| vurderingsordning-kapittel.overskrift.tekst (IKKE BRUKT, alltid null) | - |
+| vurderingsordning-kapittel.overskrift.tekst.spraak (IKKE BRUKT, alltid null) | [- *](#implicit) |
+| vurderingsordning-kapittel.overskrift.tekst.verdi (IKKE BRUKT, alltid null) | - |
 | vurderingsordninger-kapittel.overskrift.forskrift | - |
 | vurderingsordninger-kapittel.overskrift.tekst | - |
 | vurderingsordninger-kapittel.overskrift.tekst.spraak | [- *](#implicit) |
@@ -1581,9 +1583,13 @@ Resten av siden er ganske lang, men den er ment som en referansetabell for de 44
 | vurderingsordninger-kapittel.vurderingsordninger.beskrivelse.forskrift | - |
 | vurderingsordninger-kapittel.vurderingsordninger.beskrivelse.tekst | - |
 | vurderingsordninger-kapittel.vurderingsordninger.beskrivelse.tekst.spraak | [- *](#implicit) |
-| vurderingsordninger-kapittel.vurderingsordninger.beskrivelse.tekst.verdi | - (se de to neste) |
+| vurderingsordninger-kapittel.vurderingsordninger.beskrivelse.tekst.verdi | - (se de seks neste) |
+| - | vurderingsordning-eksamen-deltaker |
 | - | vurderingsordning-eksamen-elev |
 | - | vurderingsordning-eksamen-privatist |
+| - | vurderingsordning-modulvurdering |
+| - | vurderingsordning-sluttvurdering |
+| - | vurderingsordning-standpunkt |
 | vurderingsordninger-kapittel.vurderingsordninger.forklaring (IKKE BRUKT) | - |
 | vurderingsordninger-kapittel.vurderingsordninger.overskrift.forskrift | - |
 | vurderingsordninger-kapittel.vurderingsordninger.overskrift.tekst | - |

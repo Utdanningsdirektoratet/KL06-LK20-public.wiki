@@ -21,7 +21,7 @@ Utvalgte temaer som går dypere enn oversiktssidene.
 - [[Om språk i Grep]]
 
 ## Vurderingsordninger
-- [[vurderingsordninger-kapittel]]: egenskapene «vurderingsordning-kapittel» (REST) / «vurderingsordning» (SPARQL) og «vurderingsordninger-kapittel» (begge)
+- [[vurderingsordninger-kapittel]]: «vurderingsordninger-kapittel» i REST og de utflatede egenskapene `vurderingsordning-*` i SPARQL (det gamle «vurderingsordning-kapittel» er alltid tomt)
 - [[Om vurderingsordning i REST og RDF|om-vurderingsordning-i-REST-og-RDF]]
 
 ## Bakgrunn

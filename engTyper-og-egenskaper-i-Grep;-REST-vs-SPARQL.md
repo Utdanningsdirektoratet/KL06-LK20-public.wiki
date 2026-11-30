@@ -117,6 +117,8 @@ curl -H "Accept:application/json" https://sparql-beta-data.udir.no/repositories/
 The query (after "?query=") is URL-encoded, and the curl command tells Curl to return the result as json. Feel free to try it yourself by running this code in the command window or Terminal, and you will see what the result looks like.
 
 The rest of the page is quite long, but it is meant as a reference table for the 44 types (Classes) in Grep, and shows concretely what appears in the examples above. When it says e.g. "tittel.spraak" or "tittel.verdi", this reflects the hierarchical document structure in json. In such cases we see that the JSON-LD in the right-hand column has no data here ("-"); it only has data on "tittel". This means that in SPARQL we simply write "u:tittel". All properties are URIs, see the prefix at the top of the query. "u:tittel" is understood by the SPARQL engine as "http\:\/\/psi.udir.no/ontologi/kl06/tittel".
+
+The opposite also happens: some properties exist only in JSON-LD, because a nested structure in JSON is flattened into separate properties. Then there is a "-" in the left-hand column (REST). An example is the chapter on assessment schemes in LK20 curricula: in JSON it is one object, `vurderingsordninger-kapittel`, with a list of parts, while in JSON-LD it becomes separate properties directly on the curriculum, such as `u:vurderingsordning-standpunkt` and `u:vurderingsordning-eksamen-elev`. An empty cell therefore does not mean that something is missing, but that the structure differs between the two formats.
 <br><br><br><br>
 
 
@@ -1566,15 +1568,15 @@ The rest of the page is quite long, but it is meant as a reference table for the
 | tittel.tekst.verdi | - |
 | uri | uri |
 | url-data | url-data |
-| vurderingsordning-kapittel.beskrivelse.forskrift | - |
-| vurderingsordning-kapittel.beskrivelse.tekst | - |
-| vurderingsordning-kapittel.beskrivelse.tekst.spraak | [- *](#implicit) |
-| vurderingsordning-kapittel.beskrivelse.tekst.verdi | - |
+| vurderingsordning-kapittel.beskrivelse.forskrift (NOT USED, always null) | - |
+| vurderingsordning-kapittel.beskrivelse.tekst (NOT USED, always null) | - |
+| vurderingsordning-kapittel.beskrivelse.tekst.spraak (NOT USED, always null) | [- *](#implicit) |
+| vurderingsordning-kapittel.beskrivelse.tekst.verdi (NOT USED, always null) | - |
 | vurderingsordning-kapittel.forklaring (NOT USED) | - |
-| vurderingsordning-kapittel.overskrift.forskrift | - |
-| vurderingsordning-kapittel.overskrift.tekst | - |
-| vurderingsordning-kapittel.overskrift.tekst.spraak | [- *](#implicit) |
-| vurderingsordning-kapittel.overskrift.tekst.verdi | - |
+| vurderingsordning-kapittel.overskrift.forskrift (NOT USED, always null) | - |
+| vurderingsordning-kapittel.overskrift.tekst (NOT USED, always null) | - |
+| vurderingsordning-kapittel.overskrift.tekst.spraak (NOT USED, always null) | [- *](#implicit) |
+| vurderingsordning-kapittel.overskrift.tekst.verdi (NOT USED, always null) | - |
 | vurderingsordninger-kapittel.overskrift.forskrift | - |
 | vurderingsordninger-kapittel.overskrift.tekst | - |
 | vurderingsordninger-kapittel.overskrift.tekst.spraak | [- *](#implicit) |
@@ -1583,9 +1585,13 @@ The rest of the page is quite long, but it is meant as a reference table for the
 | vurderingsordninger-kapittel.vurderingsordninger.beskrivelse.forskrift | - |
 | vurderingsordninger-kapittel.vurderingsordninger.beskrivelse.tekst | - |
 | vurderingsordninger-kapittel.vurderingsordninger.beskrivelse.tekst.spraak | [- *](#implicit) |
-| vurderingsordninger-kapittel.vurderingsordninger.beskrivelse.tekst.verdi | - (se de to neste) |
+| vurderingsordninger-kapittel.vurderingsordninger.beskrivelse.tekst.verdi | - (see the next six) |
+| - | vurderingsordning-eksamen-deltaker |
 | - | vurderingsordning-eksamen-elev |
 | - | vurderingsordning-eksamen-privatist |
+| - | vurderingsordning-modulvurdering |
+| - | vurderingsordning-sluttvurdering |
+| - | vurderingsordning-standpunkt |
 | vurderingsordninger-kapittel.vurderingsordninger.forklaring (NOT USED) | - |
 | vurderingsordninger-kapittel.vurderingsordninger.overskrift.forskrift | - |
 | vurderingsordninger-kapittel.vurderingsordninger.overskrift.tekst | - |
