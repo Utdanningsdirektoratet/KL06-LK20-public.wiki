@@ -6,7 +6,7 @@
 <a name="opplaeringsnivaa"></a>
 # 1. opplaeringsnivaa | teaching-level<sup>@eng</sup>
 ###### Description
-level of education: primary and lower secondary, upper secondary or preparatory adult education
+level of education: primary and lower secondary, upper secondary or preparatory education for adults
 
 **Note:** Used on curricula, subject types and notes.
 

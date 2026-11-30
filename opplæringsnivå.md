@@ -2,7 +2,7 @@
 
 ## Definisjon | Definition
 - @nob: "opplaeringsnivaa": _nivå i opplæringen: grunnskole, videregående opplæring eller forberedende opplæring for voksne_
-- @eng: "teaching-level": _level of education: primary and lower secondary, upper secondary or preparatory adult education_
+- @eng: "teaching-level": _level of education: primary and lower secondary, upper secondary or preparatory education for adults_
 
 
 **Merknad:** Brukes på læreplaner, fagtyper og merknader.

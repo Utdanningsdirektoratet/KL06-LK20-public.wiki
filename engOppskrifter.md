@@ -289,7 +289,7 @@ Make sure `type` is not the same as the list name in the URL. `type=fagkode` giv
 You can also see the changes in the browser, with the same parameters:
 [https://data.udir.no/kl06/v201906/endringer.html?type=fagkode&antall=50](https://data.udir.no/kl06/v201906/endringer.html?type=fagkode&antall=50)
 
-If you need a full copy of the data, the [[Dump|engDump]] is a better choice. Notices about larger changes in the API are also sent in the Slack channel `#varslinger`, see [[Contact us|eng_Ta-kontakt-med-oss]]. An overview of new features can be found in [[Hva er nytt i Grep]] (in Norwegian).
+If you need a full copy of the data, the [[Dump|engDump]] is a better choice. Notices about larger changes in the API are also sent in the Slack channel `#varslinger`, see [[Contact us|eng_Ta-kontakt-med-oss]]. An overview of new features can be found in [[What's new in Grep?|engHva-er-nytt-i-Grep]].
 
 ---
 

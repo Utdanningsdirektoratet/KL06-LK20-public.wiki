@@ -1,3 +1,5 @@
+> For English, see [[What's new in Grep?|engHva-er-nytt-i-Grep]]
+
 # Hva er nytt i Grep?
 Her forteller vi om det som er nytt i Grep og som er ferdig, med den nyeste endringen først. Det vi jobber med framover finner du under [[Videreutvikling]], og detaljene for hver sak ligger på sidene som er lenket under.
 
