@@ -12,6 +12,74 @@ digital representation in Grep of a set of competence aims in a curriculum accor
 
 See also [[kompetansemaalsett|eng_type_kompetansemaalsett]] (LK06).
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/kompetansemaalsett-lk20/KV1109
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "KV1109",
+  "uri": "http://psi.udir.no/kl06/KV1109",
+  "url-data": "https://data.udir.no/kl06/v201906/kompetansemaalsett-lk20/KV1109",
+  "tittel": {
+    "tekst": [
+      {
+        "spraak": "default",
+        "verdi": "Kompetansemål og vurdering 7. trinn"
+      },
+      "…"
+    ],
+    "forskrift": true
+  },
+  "grep-type": "http://psi.udir.no/ontologi/kl06/kompetansemaalsett_lk20",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "kompetansemaal": [
+    {
+      "kode": "KM14176",
+      "url-data": "https://data.udir.no/kl06/v201906/kompetansemaal-lk20/KM14176",
+      "tittel": "lese lyrikk, noveller, fagtekster og annen skjønnlitteratur og sakprosa på bokmål og nynorsk, svensk og dansk og samtale om formål, form og innhold"
+    },
+    "… 17 in total"
+  ],
+  "etter-aarstrinn": [
+    {
+      "kode": "aarstrinn7",
+      "url-data": "https://data.udir.no/kl06/v201906/aarstrinn/aarstrinn7",
+      "tittel": "Syvende årstrinn"
+    }
+  ],
+  "etter-fag": [
+    {
+      "kode": "NOR1Z51",
+      "url-data": "https://data.udir.no/kl06/v201906/opplaeringsfag/NOR1Z51",
+      "tittel": "Norsk 5. årstrinn"
+    },
+    "… 3 in total"
+  ],
+  "tilhoerer-laereplan": {
+    "kode": "NOR01-08",
+    "url-data": "https://data.udir.no/kl06/v201906/laereplaner-lk20/NOR01-08",
+    "tittel": "Læreplan i norsk"
+  }
+}
+```
+
+###### In SPARQL
+The grep-type is `u:kompetansemaalsett_lk20` (`http://psi.udir.no/ontologi/kl06/kompetansemaalsett_lk20`). The competence aim sets in the curriculum NOR01-08, with year level:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel ?aarstrinn WHERE {
+  ?ks a u:kompetansemaalsett_lk20 ;
+      u:tilhoerer-laereplan <http://psi.udir.no/kl06/NOR01-08> ;
+      u:kode ?kode ;
+      u:tittel ?tittel ;
+      u:etter-aarstrinn/u:kode ?aarstrinn .
+  FILTER(lang(?tittel) = "default")
+} ORDER BY ?kode
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, kompetansemaalsett_lk20
 <table>
 <tr>

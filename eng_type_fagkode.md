@@ -10,6 +10,82 @@ identifier for a subject or part of a subject, used to specify training, examina
 
 **Note:** Example: MAT0011 "Mathematics 10th year level, oral".
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/fagkoder/NOR1260
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "NOR1260",
+  "uri": "http://psi.udir.no/kl06/NOR1260",
+  "url-data": "https://data.udir.no/kl06/v201906/fagkoder/NOR1260",
+  "tittel": [
+    {
+      "spraak": "default",
+      "verdi": "Norsk, vg1 studieforberedende utdanningsprogram, skriftlig"
+    },
+    "…"
+  ],
+  "grep-type": "http://psi.udir.no/ontologi/kl06/fagkode",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "fagtype": {
+    "kode": "fagtype_fellesfag",
+    "url-data": "https://data.udir.no/kl06/v201906/fagtyper/fagtype_fellesfag",
+    "tittel": "Fellesfag"
+  },
+  "opplaeringsnivaa": {
+    "kode": "opplaeringsnivaa_videregaaende",
+    "url-data": "https://data.udir.no/kl06/v201906/opplaeringsnivaa/opplaeringsnivaa_videregaaende",
+    "tittel": "Videregående opplæring"
+  },
+  "opplaeringsfag": [
+    {
+      "kode": "NOR1Z63",
+      "url-data": "https://data.udir.no/kl06/v201906/opplaeringsfag/NOR1Z63",
+      "tittel": "Norsk vg1 studieforberedende utdanningsprogram"
+    }
+  ],
+  "vurderingsordning": [
+    {
+      "trekkordning": {
+        "kode": "trekkordning_1",
+        "url-data": "https://data.udir.no/kl06/v201906/trekkordninger/trekkordning_1",
+        "tittel": "Ingen eksamen"
+      },
+      "type-eksamensordning": {
+        "kode": "eksamensordning_1",
+        "url-data": "https://data.udir.no/kl06/v201906/eksamensordninger/eksamensordning_1",
+        "tittel": "Ingen eksamen"
+      },
+      "vurderingsuttrykk": {
+        "kode": "vurderingsuttrykk_tall",
+        "url-data": "https://data.udir.no/kl06/v201906/vurderingsuttrykk/vurderingsuttrykk_tall",
+        "tittel": "Tall"
+      },
+      "elevtype": "http://psi.udir.no/ontologi/eksamen_vurdering_elev",
+      "standpunktvurdering": false
+    },
+    "…"
+  ]
+}
+```
+
+###### In SPARQL
+The grep-type is `u:fagkode` (`http://psi.udir.no/ontologi/kl06/fagkode`). Current subject codes of the subject type fellesfag (common core subject):
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?fk a u:fagkode ;
+      u:kode ?kode ;
+      u:tittel ?tittel ;
+      u:fagtype <http://psi.udir.no/kl06/fagtype_fellesfag> ;
+      u:status <https://data.udir.no/kl06/v201906/status/status_publisert> .
+  FILTER(lang(?tittel) = "default")
+} ORDER BY ?kode
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, fagkode
 
 <table>

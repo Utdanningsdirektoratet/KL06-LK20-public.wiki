@@ -13,7 +13,7 @@
 1. **Get an API key.** Register in the [API management portal](https://grep-apikeys.udir.no/), select the product "Ubegrenset tilgang" ("Unlimited access") and create a subscription. Subscriptions are approved manually by the Grep team, so please expect it to take some time, especially outside office hours. See [[API keys|engAPI-nøkler]] for the procedure.
 2. **Make a first call.** Send the key in the `x-api-key` header:
    ```
-   curl -H "x-api-key: <your key>" https://data.udir.no/kl06/v201906/fagkoder/NOR1204
+   curl -H "x-api-key: <your key>" https://data.udir.no/kl06/v201906/fagkoder/NOR1260
    ```
 3. **Find out what you got.** The response is a JSON object. See [[List of all types in Grep|engListe-over-alle-typene-i-Grep]] to read what the fields mean, and [[REST (json)|engREST-(json)]] for how to list and look up instances. Feel free to try the calls in [[Swagger|engSwagger]]. See also [[Recipes for the REST API|engOppskrifter]] for ready-made examples (subject code, current curriculum, competence aims, language).
 

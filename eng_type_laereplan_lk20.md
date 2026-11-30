@@ -57,6 +57,84 @@ Curricula for subjects contain three main parts:
 * <a href="#lpkompetansemaalkapittel">competence aims</a>
 * <a href="#lpvurderingkapittel">assessment</a>
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/laereplaner-lk20/NOR01-08
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "NOR01-08",
+  "uri": "http://psi.udir.no/kl06/NOR01-08",
+  "url-data": "https://data.udir.no/kl06/v201906/laereplaner-lk20/NOR01-08",
+  "tittel": {
+    "tekst": [
+      {
+        "spraak": "default",
+        "verdi": "Læreplan i norsk"
+      },
+      "…"
+    ],
+    "forskrift": true
+  },
+  "grep-type": "http://psi.udir.no/ontologi/kl06/laereplan_lk20",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "laereplanstruktur": {
+    "kode": "laereplanstruktur_1",
+    "url-data": "https://data.udir.no/kl06/v201906/laereplanstruktur/laereplanstruktur_1",
+    "tittel": "Vanlig"
+  },
+  "fastsettelsesinformasjon": {
+    "fastsatt-spraak": {
+      "kode": "nob",
+      "url-data": "https://data.udir.no/kl06/v201906/spraak/nob",
+      "tittel": "Bokmål"
+    },
+    …
+  },
+  "tilgjengelige-spraak": [
+    {
+      "kode": "eng",
+      "url-data": "https://data.udir.no/kl06/v201906/spraak/eng",
+      "tittel": "Engelsk"
+    },
+    "… 3 in total"
+  ],
+  "erstatter": [
+    {
+      "kode": "NOR01-07",
+      "url-data": "https://data.udir.no/kl06/v201906/laereplaner-lk20/NOR01-07",
+      "tittel": "Læreplan i norsk"
+    }
+  ],
+  "kompetansemaal-kapittel": {
+    "kompetansemaalsett": [
+      {
+        "kode": "KV1107",
+        "url-data": "https://data.udir.no/kl06/v201906/kompetansemaalsett-lk20/KV1107",
+        "tittel": "Kompetansemål og vurdering 2. trinn"
+      },
+      "… 9 in total"
+    ],
+    …
+  }
+}
+```
+
+###### In SPARQL
+The grep-type is `u:laereplan_lk20` (`http://psi.udir.no/ontologi/kl06/laereplan_lk20`). Current LK20 curricula with title:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?lp a u:laereplan_lk20 ;
+      u:kode ?kode ;
+      u:tittel ?tittel ;
+      u:status <https://data.udir.no/kl06/v201906/status/status_publisert> .
+  FILTER(lang(?tittel) = "default")
+} ORDER BY ?kode
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, laereplan_lk20
 
 <table>

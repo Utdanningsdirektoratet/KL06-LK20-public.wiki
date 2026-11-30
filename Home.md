@@ -13,7 +13,7 @@
 1. **Skaff API-nøkkel.** Registrer deg i [portalen for API-håndtering](https://grep-apikeys.udir.no/), velg produktet «Ubegrenset tilgang» og opprett et abonnement. Abonnementet godkjennes manuelt av Grep-teamet, så du må regne med at det kan ta litt tid, særlig utenfor kontortid. Se [[API-nøkler]] for fremgangsmåte.
 2. **Gjør et første kall.** Send nøkkelen i headeren `x-api-key`:
    ```
-   curl -H "x-api-key: <din nøkkel>" https://data.udir.no/kl06/v201906/fagkoder/NOR1204
+   curl -H "x-api-key: <din nøkkel>" https://data.udir.no/kl06/v201906/fagkoder/NOR1260
    ```
 3. **Finn ut hva du fikk.** Svaret er et JSON-objekt. Se [[Liste over alle typene i Grep]] for å lese hva feltene betyr, og [[REST (json)]] for hvordan du lister og slår opp forekomster. Prøv gjerne kallene i [[Swagger]]. Se også [[Oppskrifter]] for ferdige eksempler (fagkode, gjeldende læreplan, kompetansemål, språk).
 

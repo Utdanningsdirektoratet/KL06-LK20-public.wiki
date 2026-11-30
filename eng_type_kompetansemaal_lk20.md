@@ -11,6 +11,65 @@ digital representation in Grep of a competence aim in a curriculum according to 
 
 **Note:** Technical edition in Grep of the superordinate concept [[udir:Kompetansemaal|eng_udir_Kompetansemaal]] (Grep's proposal, not technically implemented).
 
+###### Example
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/kompetansemaal-lk20/KM14176
+```
+The response (abbreviated, "…" marks omitted content):
+```json
+{
+  "kode": "KM14176",
+  "uri": "http://psi.udir.no/kl06/KM14176",
+  "url-data": "https://data.udir.no/kl06/v201906/kompetansemaal-lk20/KM14176",
+  "tittel": {
+    "tekst": [
+      {
+        "spraak": "default",
+        "verdi": "lese lyrikk, noveller, fagtekster og annen skjønnlitteratur og sakprosa på bokmål og nynorsk, svensk og dansk og samtale om formål, form og innhold"
+      },
+      "…"
+    ],
+    "forskrift": true
+  },
+  "grep-type": "http://psi.udir.no/ontologi/kl06/kompetansemaal_lk20",
+  "status": "https://data.udir.no/kl06/v201906/status/status_publisert",
+  "tilhoerer-kompetansemaalsett": {
+    "kode": "KV1109",
+    "url-data": "https://data.udir.no/kl06/v201906/kompetansemaalsett-lk20/KV1109",
+    "tittel": "Kompetansemål og vurdering 7. trinn"
+  },
+  "tilhoerer-laereplan": {
+    "kode": "NOR01-08",
+    "url-data": "https://data.udir.no/kl06/v201906/laereplaner-lk20/NOR01-08",
+    "tittel": "Læreplan i norsk"
+  },
+  "tilknyttede-kjerneelementer": [
+    {
+      "referanse": {
+        "kode": "KE1812",
+        "url-data": "https://data.udir.no/kl06/v201906/kjerneelementer-lk20/KE1812",
+        "tittel": "Tekst i kontekst"
+      },
+      "forklaring": "[…]"
+    }
+  ]
+}
+```
+
+###### In SPARQL
+The grep-type is `u:kompetansemaal_lk20` (`http://psi.udir.no/ontologi/kl06/kompetansemaal_lk20`). The competence aims in the competence aim set KV1109:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+SELECT ?kode ?tittel WHERE {
+  ?km a u:kompetansemaal_lk20 ;
+      u:tilhoerer-kompetansemaalsett <http://psi.udir.no/kl06/KV1109> ;
+      u:kode ?kode ;
+      u:tittel ?tittel .
+  FILTER(lang(?tittel) = "default")
+} ORDER BY ?kode
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
 ###### Properties, kompetansemaal
 
 <table>
