@@ -2,6 +2,7 @@
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[opplæringsnivå]]
+> - English version: [[opplaeringsnivaa|eng_type_opplaeringsnivaa]]
 
 <a name="opplaeringsnivaa"></a>
 # 1. opplaeringsnivaa
@@ -21,7 +22,7 @@ nivå i opplæringen: grunnskole, videregående opplæring eller forberedende op
     <th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 <tr>
     <td>id</td>

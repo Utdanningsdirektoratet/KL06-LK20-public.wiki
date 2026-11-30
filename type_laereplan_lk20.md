@@ -1,3 +1,9 @@
+> - Denne siden er en del av 
+>    - [[Mer i dybden]]
+>    - [[Liste over alle typene i Grep]]
+> - Se også ordliste-oppslag på [[læreplan]]
+> - English version: [[laereplan_lk20|eng_type_laereplan_lk20]]
+
 <a name="laereplan_lk20"></a>
 # Læreplan (LK20), attributter og tilhørende typer (og deres egenskaper) 
 

@@ -2,6 +2,7 @@
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[merknad]]
+> - English version: [[merknad|eng_type_merknad]]
 <!-- 
 -->
 <!-- <br>&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
@@ -24,7 +25,7 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/m
     <th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 <tr><td>id</td>
     <td>UUID</td>
@@ -145,7 +146,7 @@ Egenskap for merknad for å angi om merknaden enten gjelder "Kompetansebevis" el
     <th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 <tr>
     <td>beskrivelse</td>
@@ -184,7 +185,7 @@ Egenskap for merknad for å angi når den er gyldig.
     <th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 <tr>
     <td><a href="#gyldig-fra">gyldig-fra</a></td>
@@ -211,7 +212,7 @@ Fra når merknaden er gyldig.
     <th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 <tr>
     <td>overskrift</td>
@@ -239,7 +240,7 @@ Til når merknaden er gyldig.
     <th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 <tr>
     <td>overskrift</td>

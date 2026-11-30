@@ -2,6 +2,7 @@
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[programfag]]
+> - English version: [[programfag|eng_type_programfag]]
 
 <!-- <br>&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
 -->
@@ -23,7 +24,7 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/p
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 <tr>
     <td>id</td>
@@ -85,7 +86,7 @@ Referanse(r) til hovedområdene som ligger under programfaget.
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 <tr>
     <td>rekkefoelge</td>
@@ -154,7 +155,7 @@ Egenskap for referansen til hovedområdet for å angi når den er gyldig.
     <th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 <tr>
     <td><a href="gyldig-fra">gyldig-fra</a></td>

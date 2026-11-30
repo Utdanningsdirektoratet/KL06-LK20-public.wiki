@@ -2,6 +2,7 @@
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[utdanningsprogramtype]]
+> - English version: [[utdanningsprogramtype|eng_type_utdanningsprogramtype]]
 
 <a name="utdanningsprogramtype"></a>
 # 1. utdanningsprogramtype
@@ -17,7 +18,7 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/u
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 
 <tr><td>id</td>

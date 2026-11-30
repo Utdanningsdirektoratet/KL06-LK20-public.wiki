@@ -2,6 +2,7 @@
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[grunnleggende ferdighet]]
+> - English version: [[grunnleggende_ferdighet_lk20|eng_type_grunnleggende_ferdighet_lk20]]
 
 <a name="grunnleggende_ferdighet_lk20"></a>
 # 1. grunnleggende_ferdighet_lk20
@@ -18,7 +19,7 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/g
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 <tr>
     <td>lenke-til-beskrivelse</td>

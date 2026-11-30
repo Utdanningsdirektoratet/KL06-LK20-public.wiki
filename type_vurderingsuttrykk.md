@@ -2,6 +2,7 @@
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[vurderingsuttrykk]]
+> - English version: [[vurderingsuttrykk|eng_type_vurderingsuttrykk]]
 
 <a name="vurderingsuttrykk"></a>
 # 1. vurderingsuttrykk
@@ -18,7 +19,7 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/v
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 
 <tr><td>id</td>

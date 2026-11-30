@@ -1,7 +1,8 @@
 > - Denne siden er en del av 
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
-> - Omtalt i en av sakene under <a href="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Tidligere-navn-på-utdanningsprogram%2C-programområder-og-merknader-%28og-evt.-senere-utvidelser-anvendelser%29">"Videreutvikling"</a>
+> - Se også [[GREPF-1403]] (datert historikk)
+> - English version: [[tidligere_navn|eng_type_tidligere_navn]]
 
 <!-- <br>&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
 -->
@@ -19,7 +20,7 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/t
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 <tr>
     <td>id</td>

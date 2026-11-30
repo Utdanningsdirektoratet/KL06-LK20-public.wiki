@@ -2,6 +2,7 @@
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[hovedområde]]
+> - English version: [[hovedomraade|eng_type_hovedomraade]]
 
 <!-- <br>&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
 -->
@@ -9,7 +10,7 @@
 <a name="hovedomraade"></a>
 # 1. hovedomraade
 ###### Beskrivelse 
-del av en læreplan (LK06) som deler det faglige innholdet inn i logiske blokker
+del av en læreplan (LK06) som deler det faglige innholdet inn i logiske blokker <a href="https://data.udir.no/kl06/v201906/hovedomraader">Se liste over forekomster av hovedområder</a>.
 
 Legg merke til at denne typen ikke har egenskapen 'status', siden statusen følger tilhørende læreplans status. Vi har i REST heller ikke baklengs-referanse til tilhørende læreplan. Ta heller utgangspunkt i læreplanens referanse til de ulike hovedområdene (dette kan løses enklelt gjennom SPARQL-spørringer, f.eks som i <a href="https://sparql-data.udir.no/repositories/201906?query=PREFIX%20u%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fontologi%2Fkl06%2F%3E%0APREFIX%20d%3A%20%3Chttp%3A%2F%2Fpsi.udir.no%2Fkl06%2F%3E%0Aselect%20*%20where%20%7B%20%0A%09d%3AHO1520%20%5Eu%3Ahovedomraader-i-kontekst-av-kompetansemaalsett%2Fu%3Atilhoerer-laereplan%20%3Flp%0A%7D%20limit%20100%20%0A%23%20Forklaring%3A%0A%23%20%5E%20%3D%20reversert%20referanse%0A%23%20%2F%20%3D%20skilletegn%20for%20property%20path%0A%23%20d%3AHO1520%20%3D%20psi%20til%20et%20gitt%20hovedomr%C3%A5de%20(du%20kan%20bytte%20ut%20denne%20til%20en%20variabel%20i%20ditt%20system)">denne spørringen</a>)
 
@@ -19,7 +20,7 @@ Legg merke til at denne typen ikke har egenskapen 'status', siden statusen følg
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th></tr>
+    <th>Multiplisitet</th></tr>
 
 <tr>
     <td>id</td>

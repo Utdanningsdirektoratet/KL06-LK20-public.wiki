@@ -2,11 +2,12 @@
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[fagkode]]
+> - English version: [[fagkode|eng_type_fagkode]]
 
 <a name="fagkode"></a>
 # 1. fagkode
 ###### Beskrivelse 
-identifikator for et fag eller en del av et fag, brukt til å angi opplæring, eksamensgjennomføring, vurdering og dokumentasjon
+identifikator for et fag eller en del av et fag, brukt til å angi opplæring, eksamensgjennomføring, vurdering og dokumentasjon <a href="https://data.udir.no/kl06/v201906/fagkoder">Se liste over forekomster av fagkoder</a>.
 
 **Merknad:** Eksempel: MAT0011 «Matematikk 10. årstrinn, muntlig».
 

@@ -2,6 +2,7 @@
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[løpstype]]
+> - English version: [[loepstype|eng_type_loepstype]]
 
 <a name="loepstype"></a>
 # 1. loepstype
@@ -19,7 +20,7 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/l
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 
 <tr><td>id</td>

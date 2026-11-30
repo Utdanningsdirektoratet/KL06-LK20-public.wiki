@@ -2,6 +2,7 @@
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[tverrfaglig tema]]
+> - English version: [[tverrfaglig_tema_lk20|eng_type_tverrfaglig_tema_lk20]]
 
 <!-- <br>&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
 -->
@@ -20,7 +21,7 @@ tema som er prioritert på tvers av fag: folkehelse og livsmestring, demokrati o
 <th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 <tr>
     <td>lenke-til-beskrivelse</td>

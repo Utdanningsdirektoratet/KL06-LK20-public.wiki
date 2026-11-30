@@ -2,6 +2,7 @@
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[merkelapp]]
+> - English version: [[merkelapp|eng_type_merkelapp]]
 
 
 <!-- <br>&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
@@ -22,7 +23,7 @@ semantisk knagg som kan festes til fagkoder, læreplaner, opplæringsfag og prog
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 
 <tr><td>id</td>

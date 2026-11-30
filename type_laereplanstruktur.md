@@ -2,6 +2,7 @@
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[laereplanstruktur]]
+> - English version: [[laereplanstruktur|eng_type_laereplanstruktur]]
 
 <a name="laereplanstruktur"></a>
 # Læreplanstruktur
@@ -17,7 +18,7 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/l
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 
 <tr><td>id</td>

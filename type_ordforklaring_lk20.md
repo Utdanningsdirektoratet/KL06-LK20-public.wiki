@@ -2,6 +2,7 @@
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[ordforklaring]]
+> - English version: [[ordforklaring_lk20|eng_type_ordforklaring_lk20]]
 
 <!-- <br>&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
 -->
@@ -22,7 +23,7 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/o
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 <tr>
     <td>beskrivelse</td>

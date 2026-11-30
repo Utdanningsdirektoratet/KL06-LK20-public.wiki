@@ -2,6 +2,7 @@
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[karakter]]
+> - English version: [[karakter|eng_type_karakter]]
 
 <!-- <br>&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
 -->
@@ -9,7 +10,7 @@
 <a name="karakter"></a>
 # 1. karakter
 ###### Beskrivelse 
-enkeltuttrykk innenfor et vurderingsuttrykk som kan føres i dokumentasjon av opplæringen
+enkeltuttrykk innenfor et vurderingsuttrykk som kan føres i dokumentasjon av opplæringen <a href="https://data.udir.no/kl06/v201906/karakterer">Se liste over forekomster av karakterer</a>.
 
 **Merknad:** Kilde: opplæringsforskrifta § 9-3 («Det skal brukast heile talkarakterar på ein skala frå 1 til 6», der 6 er «framifrå kompetanse» og 1 «svært låg kompetanse»; læreplanen kan i stedet fastsette «bestått»/«ikkje bestått» eller «deltatt»/«ikkje deltatt»). Eksempler på instanser: tallkarakterene 1–6, bestått, bestått meget godt, godkjent, fritatt, ikke vurderingsgrunnlag. Typen brukes av andre systemer, som autoritetsregisteret, og ikke av Grep selv. Vurderingsuttrykk angir hvilken type uttrykk som brukes i et fag (egenskapen «tillatte-uttrykk» peker på karakterene).
 
@@ -19,7 +20,7 @@ enkeltuttrykk innenfor et vurderingsuttrykk som kan føres i dokumentasjon av op
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 <tr>
     <td>id</td>

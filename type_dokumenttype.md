@@ -2,6 +2,7 @@
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[dokumenttype]]
+> - English version: [[dokumenttype|eng_type_dokumenttype]]
 
 <a name="dokumenttype"></a>
 # 1. dokumenttype
@@ -19,7 +20,7 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/d
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 
 <tr><td>id</td>

@@ -7,7 +7,7 @@
 <a name="karakter"></a>
 # 1. karakter (grade-expression<sup>@eng</sup>)
 ###### Description
-individual expression within an expression of assessment that can be entered in the documentation of education
+individual expression within an expression of assessment that can be entered in the documentation of education <a href="https://data.udir.no/kl06/v201906/karakterer">See list of instances of grades</a>.
 
 **Note:** Examples: "PASSED", "FIVE", "FAILED". The type is used by other systems, such as the authority register, and not by Grep itself.
 

@@ -1,7 +1,7 @@
 > - This page is part of
 >    - [[More in depth|engMer-i-dybden]]
 >    - [[List of all types / classes in Grep|engListe-over-alle-typene-i-Grep]]
-> - Omtalt i en av sakene under <a href="https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/Tidligere-navn-på-utdanningsprogram%2C-programområder-og-merknader-%28og-evt.-senere-utvidelser-anvendelser%29">"Videreutvikling"</a>
+> - See also [GREPF-1403](GREPF-1403#english) (dated history)
 
 <!-- <br>&#128679; &#128679; &#128679; This page is not finished...  &#128679; &#128679; &#128679;
 -->

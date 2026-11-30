@@ -2,6 +2,7 @@
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[eksamensform]]
+> - English version: [[eksamensform|eng_type_eksamensform]]
 
 <a name="eksamensform"></a>
 # 1. eksamensform
@@ -19,7 +20,7 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/e
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 
 <tr><td>id</td>

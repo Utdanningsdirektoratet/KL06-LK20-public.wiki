@@ -2,6 +2,7 @@
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[merknadstype]]
+> - English version: [[merknadstype|eng_type_merknadstype]]
 
 <a name="merknadstype"></a>
 # 1. merknadstype
@@ -19,7 +20,7 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/m
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 
 <tr><td>id</td>

@@ -2,6 +2,7 @@
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[kompetansemålsett]]
+> - English version: [[kompetansemaalsett_lk20|eng_type_kompetansemaalsett_lk20]]
 
 <a name="kompetansemaalsett_lk20"></a>
 # 1. kompetansemaalsett_lk20

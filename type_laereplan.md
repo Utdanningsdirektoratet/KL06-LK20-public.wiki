@@ -2,6 +2,7 @@
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[læreplan]]
+> - English version: [[laereplan|eng_type_laereplan]]
 
 <!-- <br>&#128679; &#128679; &#128679; Denne siden er ikke ferdig...  &#128679; &#128679; &#128679;
 -->
@@ -23,7 +24,7 @@ Se også: [laereplan_lk20](type_laereplan_lk20)
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 <tr>
     <td>id</td>
@@ -197,7 +198,7 @@ Objekt som holder på programfag-kapittelet for læreplaner som har programfag i
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 <tr>
     <td>overskrift</td>
@@ -224,7 +225,7 @@ Objekt som holder på hovedomraade-kapittelet for læreplaner som har hovedomraa
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 
 <tr>
@@ -295,7 +296,7 @@ Objekt som holder på hovedomraade-kapittelet for læreplaner som har hovedomraa
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 <tr>
     <td>overskrift</td>
@@ -339,7 +340,7 @@ Referanse(r) til objekt(er) (av grep-typen [[hovedomraade|type_hovedomraade]]) f
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 
 <tr>

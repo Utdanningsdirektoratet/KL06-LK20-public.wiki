@@ -6,7 +6,7 @@
 <a name="fagkode"></a>
 # 1. fagkode (subject-code<sup>@eng</sup>)
 ###### Description
-identifier for a subject or part of a subject, used to specify training, examination, assessment and documentation
+identifier for a subject or part of a subject, used to specify training, examination, assessment and documentation <a href="https://data.udir.no/kl06/v201906/fagkoder">See list of instances of subject codes</a>.
 
 **Note:** Example: MAT0011 "Mathematics 10th year level, oral".
 

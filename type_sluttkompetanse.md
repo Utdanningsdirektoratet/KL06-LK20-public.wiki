@@ -2,6 +2,7 @@
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[sluttkompetanse]]
+> - English version: [[sluttkompetanse|eng_type_sluttkompetanse]]
 
 <a name="sluttkompetanse"></a>
 # 1. sluttkompetanse
@@ -17,7 +18,7 @@ Forekomster av denne grep-typen: Se <a href="https://data.udir.no/kl06/v201906/s
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 
 <tr><td>id</td>

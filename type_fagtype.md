@@ -2,6 +2,7 @@
 >    - [[Mer i dybden]]
 >    - [[Liste over alle typene i Grep]]
 > - Se også ordliste-oppslag på [[fagtype]]
+> - English version: [[fagtype|eng_type_fagtype]]
 
 <a name="fagtype"></a>
 # 1. Fagtype
@@ -27,7 +28,7 @@ gruppering av fag etter rundskriv Udir-1 for et gitt år<br>
 <tr><th>Attributt</th>
     <th>Type</th>
     <th>Beskrivelse</th>
-    <th>Multiplisistet</th>
+    <th>Multiplisitet</th>
 </tr>
 
 <tr><td>id</td>
