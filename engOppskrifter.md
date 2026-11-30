@@ -139,12 +139,12 @@ The response (shortened) has `kompetansemaal` as a list of references, and also 
   "tilhoerer-laereplan": { "kode": "NOR01-08", … }
 }
 ```
-You look up a single competence aim like this:
+The references to competence aims, year levels and curriculum in the response above only have basic information (code, title, status). To get the full content, look up the individual resource through `url-data` in the reference. You look up a single competence aim like this:
 ```
 curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/kompetansemaal-lk20/KM14176
 ```
 
-> As explained in [[REST (json)|engREST-(json)]]: the references in the lists only have basic information (code, title, status). Always look up `url-data` to get the full content.
+> See [[REST (json)|engREST-(json)]] for more on the difference between references in lists and the full content in `url-data`.
 
 ## 4. See what a competence aim is connected to
 The response for `kompetansemaal-lk20/KM14176` has relations to other types. Excerpt (shortened):

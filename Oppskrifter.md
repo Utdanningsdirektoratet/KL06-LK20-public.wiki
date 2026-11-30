@@ -139,12 +139,12 @@ Svaret (forkortet) har `kompetansemaal` som en liste av referanser, og gir deg d
   "tilhoerer-laereplan": { "kode": "NOR01-08", … }
 }
 ```
-Et enkelt kompetansemål slår du opp slik:
+Referansene til kompetansemål, årstrinn og læreplan i svaret over har bare grunnleggende informasjon (kode, tittel, status). For å få hele innholdet slår du opp enkeltressursen via `url-data` i referansen. Et enkelt kompetansemål slår du opp slik:
 ```
 curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/kompetansemaal-lk20/KM14176
 ```
 
-> Som forklart i [[REST (json)]]: referansene i listene har bare grunnleggende informasjon (kode, tittel, status). Slå alltid opp `url-data` for å få med hele innholdet.
+> Se [[REST (json)]] for mer om forskjellen på referanser i lister og fullt innhold i `url-data`.
 
 ## 4. Se hva et kompetansemål henger sammen med
 Svaret for `kompetansemaal-lk20/KM14176` har relasjoner til andre typer. Utdrag (forkortet):
