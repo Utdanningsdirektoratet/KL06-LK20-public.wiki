@@ -18,6 +18,7 @@
 - [[fagområde / subject area|fagområde]] ([[c|type_fagomraade]])
 - [[fagtype / subject type|fagtype]] ([[c|type_fagtype]])
 - fellesfag | common core subjects (se / see [[fagtype]])
+- forberedende opplæring for voksne (FOV) | preparatory education for adults (FOV) (se / see [[fagtype]], [[opplæringsnivå]])
 - [[forskrift / regulation|forskrift]] (p)
 - [[grunnleggende ferdighet / basic skill|grunnleggende ferdighet]] ([[c|type_grunnleggende_ferdighet_lk20]])
 - [[hovedområde / main subject area|hovedområde]] ([[c|type_hovedomraade]])

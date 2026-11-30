@@ -1,12 +1,9 @@
-Omtrent halvparten av alle litteraler i Grep har angitt to eller flere språk. Hvorfor ikke "ett eller flere"? I Grep har vi nemlig "funnet opp" et spesialspråk kalt "default", som refererer til det språket et element er fastsatt på. Det aller meste (om ikke alle) av elementer i sfæren rundt fagkoder, tilbudsstrukturen (utdanningsprogram og programområder) og øvrig kodeverk er fastsatt på bokmål ("nob").
+> For English, see [[About languages in Grep|engOm-språk-i-Grep]]
 
-For læreplaner er dette bildet litt annerledes – de kan være fastsatt på følgende målformer/sapråk:
-- Bokmål, "nob"
-- Nynorsk, "nno"
 Omtrent halvparten av alle litteraler i Grep har verdier i to eller flere språk (for samme egenskap og ressurs). Hvorfor ikke "ett eller flere"?<br>
 I Grep har vi nemlig "funnet opp" et spesialspråk kalt "default", som refererer til det språket et element er fastsatt på. Det aller meste (om ikke alle) av elementer i sfæren rundt fagkoder, tilbudsstrukturen (utdanningsprogram og programområder) og øvrig kodeverk er fastsatt på bokmål ("nob").
 
-For læreplaner er dette bildet litt annerledes – de kan være fastsatt på følgende målformer/sapråk, enten
+For læreplaner er dette bildet litt annerledes – de kan være fastsatt på følgende målformer/språk, enten
 - Bokmål, "nob"
 - Nynorsk, "nno" eller
 - Nordsamisk, "sme"
@@ -19,8 +16,8 @@ I tillegg kan du bruke læreplanens egenskap 'tilgjengelige-spraak' for å se hv
 Hvis du vil ha læreplanen på det språket læreplanen er fastsatt uansett hva det er, så slipper du å først finne 'fastsatt-spraak', og så bruke det som nøkkel – du kan gå rett til det språket vi har diktet opp, og bruke det som et fallback-språk, nemlig språket "default". Så hvis du ber om "default", vil du få verdier på det språket som er fastsatt for læreplanen, om det så er "nob", "nno" eller "sme".
 
 ### Læreplan-innhold som arver språket til læreplanen
-De elementene som angis som en innholdsdel av læreplanen og som eksisterer som egne typer, vil "arve" det språket til selve læreplanen, slik som (og vi konsenterer oss her om LK20)
-- kompetansemaasett_lk20
+De elementene som angis som en innholdsdel av læreplanen og som eksisterer som egne typer, vil "arve" det språket til selve læreplanen, slik som (og vi konsentrerer oss her om LK20)
+- kompetansemaalsett_lk20
   - kompetansemaal_lk20
 - verb_lk20 (eventuelle "lokale" verb)
 - ordforklaring_lk20 
@@ -28,10 +25,10 @@ De elementene som angis som en innholdsdel av læreplanen og som eksisterer som 
 Men vær obs på at læreplanen også er relatert til andre typer elementer, slik som 
 - grunnleggende_ferdighet_lk20
 - kjerneelement_lk20
-- tverrfaglig_tema
+- tverrfaglig_tema_lk20
 - verb_lk20 (som er "globale")
 
-Disse er ikke en direkte del av læreplanene, men brukes av dem. I slike tilfeller kan det være smart å hente disse ressursene på det språket/målformen læreplanen er fastsatt på. Her er det lett å bli litt lurt, for i selve læreplanen som objekt, finnes også slike ting som grunnelggende ferdigheter, kjerneelementer og tverrfaglige temaer, men da som tekstfelt der det beskrives hvordan disse elementene skal forstås i kontekst av DENNE læreplanen.
+Disse er ikke en direkte del av læreplanene, men brukes av dem. I slike tilfeller kan det være smart å hente disse ressursene på det språket/målformen læreplanen er fastsatt på. Her er det lett å bli litt lurt, for i selve læreplanen som objekt, finnes også slike ting som grunnleggende ferdigheter, kjerneelementer og tverrfaglige temaer, men da som tekstfelt der det beskrives hvordan disse elementene skal forstås i kontekst av DENNE læreplanen.
 
 I nesten alle eksempler vi skriver, og som involverer språkversjonert tekst i både denne og [SPARQL-wikien](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/), bruker vi konsekvent "default"-språket.
 
@@ -50,7 +47,7 @@ Men det er verdt å merke seg at:
 📌 Derfor: Selv om @default er tilgjengelig i alle typer, gir det mest mening i konteksten av læreplanrelatert innhold. Likevel pleier vi å bruke @default i SPARQL-spørringer generelt – det forenkler språkbehandlingen og fungerer konsistent
 
 ## Språket til språkfag
-Fagkoder i Grep som som vi kan kalle "språkfag", har en egenskap 'iso-639-2-kode', som angir hvilket språk den er språkfag for. Det er ikke så mye mer å si enn det enn at vi her refererer til URIen til språkkoden i ISO 639-2-rammeverket, f.eks http\:\/\/psi.oasis-open.org/iso/639/#sqi, Albansk.
+Fagkoder i Grep som vi kan kalle "språkfag", har en egenskap 'iso-639-2-kode', som angir hvilket språk den er språkfag for. Det er ikke så mye mer å si enn at vi her refererer til URIen til språkkoden i ISO 639-2-rammeverket, f.eks http\:\/\/psi.oasis-open.org/iso/639/#sqi, Albansk.
 
 
 

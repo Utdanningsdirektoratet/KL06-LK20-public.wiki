@@ -208,7 +208,7 @@ You then get the title in the established language (here Nynorsk). Note that the
 ```
 You may come across North Sami when you ask for `default`. A small handful of curricula are established in North Sami (`sme`), for example `SFS01-06` (Sami as a first language), `SHS01-03` (Sami history and society) and the Sami duodji curricula. You then get title and text in North Sami, and not in Norwegian. For all of these curricula, `nob` is always included in `tilgjengelige-spraak`, so you can fall back to Bokmål if you need to. This applies only to the North Sami curricula. Curricula established in Nynorsk do not always have `nob` in the list (some exist only in Nynorsk).
 
-Without `?lang=` you get all the languages, and then `default` sits alongside the others (as a copy of the established language). Read more about the background at [[Om språk i Grep]] (in Norwegian) and on the page about [[fastsatt-spraak|property_fastsatt-spraak]] (in Norwegian).
+Without `?lang=` you get all the languages, and then `default` sits alongside the others (as a copy of the established language). Read more about the background at [[About languages in Grep|engOm-språk-i-Grep]] and on the page about [[fastsatt-spraak|property_fastsatt-spraak]] (in Norwegian).
 
 ## 6. The same traversal in Python
 The example below does steps 2 and 3 in one go: it finds the current Norwegian curriculum, follows `url-data` to the first competence aim set and prints the first three aims. It uses only the standard library.
