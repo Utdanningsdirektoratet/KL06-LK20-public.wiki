@@ -142,6 +142,12 @@ Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL
     <td>0..*</td>
 </tr>
 <tr>
+    <td>kompetansemaal</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array av referanseobjekter</a></td>
+    <td>Referanse(r) til objekter (av typen [[kompetansemaal|type_kompetansemaal]]) som angir hvilke kompetansemål som hører til kompetansemålsettet. Hver referanse har i tillegg <code>rekkefoelge</code> (kompetansemålets plass i settet) og <code>tilhoerer-hovedomraade</code> (referanse til hovedområdet kompetansemålet står under)</td>
+    <td>1..*</td>
+</tr>
+<tr>
     <td>tilhoerer-laereplan</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Referanseobjekt</a></td>
     <td>Referanse til objekt (av typen [[laereplan|type_laereplan]]) som angir hvilken læreplan det tilhører</td>

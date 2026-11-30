@@ -136,6 +136,12 @@ See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQ
     <td>0..*</td>
 </tr>
 <tr>
+    <td>kompetansemaal (competence-aims<sup>@eng</sup>)</td>
+    <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Array of reference objects</a></td>
+    <td>Reference(s) to objects (of the type [[kompetansemaal|eng_type_kompetansemaal]]) which indicate which competence aims belong to the competence aim set. Each reference also has <code>rekkefoelge</code> (the position of the competence aim in the set) and <code>tilhoerer-hovedomraade</code> (reference to the main area the competence aim is listed under)</td>
+    <td>1..*</td>
+</tr>
+<tr>
     <td>tilhoerer-laereplan(belongs-to-curriculum<sup>@eng</sup>)</td>
     <td><a href="../wiki/Spesielle-datatyper-fellesklasser-og-regler#25-referanse">Reference object</a></td>
     <td>Reference to an object (of type [[laereplan|eng_type_laereplan]])  to indicate which curriculum the competence aim set belongs to</td>
