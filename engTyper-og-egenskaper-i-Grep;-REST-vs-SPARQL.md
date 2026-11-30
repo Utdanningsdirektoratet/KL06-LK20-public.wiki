@@ -140,6 +140,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | ------------ | ----------------- |
 | grep-type | grep-type |
 | gyldig-fra | gyldig-fra |
+| gyldig-til (NOT USED) | - |
 | id | id |
 | kode | kode |
 | kortform | - |
@@ -163,7 +164,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | REST (JSON) | JSON-LD (SPARQL) |
 | ------------ | ----------------- |
 | beskrivelse | - |
-| beskrivelse.spraak | [<sup>- *](#implicit)</sup> |
+| beskrivelse.spraak | [- *](#implicit) |
 | beskrivelse.verdi | beskrivelse |
 | grep-type | grep-type |
 | gyldig-fra (NOT USED) | - |
@@ -185,6 +186,8 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | REST (JSON) | JSON-LD (SPARQL) |
 | ------------ | ----------------- |
 | grep-type | grep-type |
+| gyldig-fra (NOT USED) | - |
+| gyldig-til (NOT USED) | - |
 | id | id |
 | kode | kode |
 | kortform | - |
@@ -207,6 +210,8 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | REST (JSON) | JSON-LD (SPARQL) |
 | ------------ | ----------------- |
 | grep-type | grep-type |
+| gyldig-fra (NOT USED) | - |
+| gyldig-til (NOT USED) | - |
 | id | id |
 | kode | kode |
 | rekkefoelge | rekkefoelge |
@@ -316,28 +321,28 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | naar-gis-det-undervisning.foerste-semester.beskrivelse.spraak | [- *](#implicit) |
 | naar-gis-det-undervisning.foerste-semester.beskrivelse.verdi | - |
 | naar-gis-det-undervisning.foerste-semester.grep-type | - |
-| naar-gis-det-undervisning.foerste-semester.uri | naar-gis-det-undervisning.foerste-semester |
+| naar-gis-det-undervisning.foerste-semester.uri | naar-gis-det-undervisning-foerste-semester |
 | naar-gis-det-undervisning.foerste-semester.url-data | - |
 | naar-gis-det-undervisning.siste-semester | - |
 | naar-gis-det-undervisning.siste-semester.beskrivelse | - |
 | naar-gis-det-undervisning.siste-semester.beskrivelse.spraak | [- *](#implicit) |
 | naar-gis-det-undervisning.siste-semester.beskrivelse.verdi | - |
 | naar-gis-det-undervisning.siste-semester.grep-type | - |
-| naar-gis-det-undervisning.siste-semester.uri | naar-gis-det-undervisning.siste-semester |
+| naar-gis-det-undervisning.siste-semester.uri | naar-gis-det-undervisning-siste-semester |
 | naar-gis-det-undervisning.siste-semester.url-data | - |
 | naar-kan-man-ta-eksamen.foerste-semester | - |
 | naar-kan-man-ta-eksamen.foerste-semester.beskrivelse | - |
 | naar-kan-man-ta-eksamen.foerste-semester.beskrivelse.spraak | [- *](#implicit) |
 | naar-kan-man-ta-eksamen.foerste-semester.beskrivelse.verdi | - |
 | naar-kan-man-ta-eksamen.foerste-semester.grep-type | - |
-| naar-kan-man-ta-eksamen.foerste-semester.uri | naar-kan-man-ta-eksamen.foerste-semester |
+| naar-kan-man-ta-eksamen.foerste-semester.uri | naar-kan-man-ta-eksamen-foerste-semester |
 | naar-kan-man-ta-eksamen.foerste-semester.url-data | - |
 | naar-kan-man-ta-eksamen.siste-semester | - |
 | naar-kan-man-ta-eksamen.siste-semester.beskrivelse | - |
 | naar-kan-man-ta-eksamen.siste-semester.beskrivelse.spraak | [- *](#implicit) |
 | naar-kan-man-ta-eksamen.siste-semester.beskrivelse.verdi | - |
 | naar-kan-man-ta-eksamen.siste-semester.grep-type | - |
-| naar-kan-man-ta-eksamen.siste-semester.uri | naar-kan-man-ta-eksamen.siste-semester |
+| naar-kan-man-ta-eksamen.siste-semester.uri | naar-kan-man-ta-eksamen-siste-semester |
 | naar-kan-man-ta-eksamen.siste-semester.url-data | - |
 | omfang-til-naa | omfang-til-naa |
 | omfang-totalt | omfang-totalt |
@@ -379,6 +384,8 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | spraaknivaa | - |
 | spraaknivaa.cefr | - |
 | spraaknivaa.grep-type | - |
+| spraaknivaa.gyldig-fra (NOT USED) | - |
+| spraaknivaa.gyldig-til (NOT USED) | - |
 | spraaknivaa.id | - |
 | spraaknivaa.kode | - |
 | spraaknivaa.kortform | - |
@@ -429,8 +436,8 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | - | vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-elev |
 | - | vurderingsordning-halvaarsvurdering-2-benyttes-ved-inntak-til-hoeyere-trinn-VIGO-privatist |
 | vurderingsordning.hoeyeste-nivaa | - |
-| - | vurderingsordning-hoeyeste-nivaa.elev |
-| - | vurderingsordning-hoeyeste-nivaa.privatist |
+| - | vurderingsordning-hoeyeste-nivaa-elev |
+| - | vurderingsordning-hoeyeste-nivaa-privatist |
 | vurderingsordning.modulvurdering | - |
 | - | vurderingsordning-modulvurdering-elev |
 | - | vurderingsordning-modulvurdering-privatist |
@@ -511,6 +518,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | ------------ | ----------------- |
 | grep-type | grep-type |
 | gyldig-fra | gyldig-fra |
+| gyldig-til (NOT USED) | - |
 | id | id |
 | kode | kode |
 | kortform | - |
@@ -593,6 +601,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | ------------ | ----------------- |
 | grep-type | grep-type |
 | gyldig-fra | gyldig-fra |
+| gyldig-til (NOT USED) | - |
 | id | id |
 | kode | kode |
 | kortform | - |
@@ -617,7 +626,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | beskrivelse.forskrift | - |
 | beskrivelse.tekst | - |
 | beskrivelse.tekst.spraak | [- *](#implicit) |
-| beskrivelse.tekst.verdi | - |
+| beskrivelse.tekst.verdi | beskrivelse |
 | forklaring | forklaring |
 | forklaring.spraak | [- *](#implicit) |
 | forklaring.verdi | - |
@@ -639,7 +648,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | tittel.forskrift | - |
 | tittel.tekst | - |
 | tittel.tekst.spraak | [- *](#implicit) |
-| tittel.tekst.verdi | - |
+| tittel.tekst.verdi | tittel |
 | uri | uri |
 | url-data | url-data |
 
@@ -668,10 +677,10 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | laereplan-referanser.tilhoerende-kompetansemaalsett.kode | - |
 | laereplan-referanser.tilhoerende-kompetansemaalsett.status | - |
 | laereplan-referanser.tilhoerende-kompetansemaalsett.tittel | - |
-| laereplan-referanser.tilhoerende-kompetansemaalsett.uri | laereplan-referanser.tilhoerende-kompetansemaalsett |
+| laereplan-referanser.tilhoerende-kompetansemaalsett.uri | tilhoerer-kompetansemaalsett |
 | laereplan-referanser.tilhoerende-kompetansemaalsett.url-data | - |
 | laereplan-referanser.tittel | - |
-| laereplan-referanser.uri | laereplan-referanser |
+| laereplan-referanser.uri | tilhoerer-laereplan |
 | laereplan-referanser.url-data | - |
 | sist-endret | sist-endret |
 | status | status |
@@ -699,7 +708,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | bygger-paa.referanse.kode | - |
 | bygger-paa.referanse.status | - |
 | bygger-paa.referanse.tittel | - |
-| bygger-paa.referanse.uri | bygger-paa.referanse |
+| bygger-paa.referanse.uri | bygger-paa |
 | bygger-paa.referanse.url-data | - |
 | forklaring | forklaring |
 | forklaring.spraak | [- *](#implicit) |
@@ -760,7 +769,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | tilknyttede-grunnleggende-ferdigheter.referanse.kode | - |
 | tilknyttede-grunnleggende-ferdigheter.referanse.status | - |
 | tilknyttede-grunnleggende-ferdigheter.referanse.tittel | - |
-| tilknyttede-grunnleggende-ferdigheter.referanse.uri | tilknyttede-grunnleggende-ferdigheter.referanse |
+| tilknyttede-grunnleggende-ferdigheter.referanse.uri | tilknyttede-grunnleggende-ferdigheter |
 | tilknyttede-grunnleggende-ferdigheter.referanse.url-data | - |
 | tilknyttede-kjerneelementer | tilknyttede-kjerneelementer |
 | tilknyttede-kjerneelementer.forklaring | - |
@@ -773,7 +782,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | tilknyttede-kjerneelementer.referanse.kode | - |
 | tilknyttede-kjerneelementer.referanse.status | - |
 | tilknyttede-kjerneelementer.referanse.tittel | - |
-| tilknyttede-kjerneelementer.referanse.uri | tilknyttede-kjerneelementer.referanse |
+| tilknyttede-kjerneelementer.referanse.uri | tilknyttede-kjerneelementer |
 | tilknyttede-kjerneelementer.referanse.url-data | - |
 | tilknyttede-tverrfaglige-temaer | tilknyttede-tverrfaglige-temaer |
 | tilknyttede-tverrfaglige-temaer.forklaring | - |
@@ -786,7 +795,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | tilknyttede-tverrfaglige-temaer.referanse.kode | - |
 | tilknyttede-tverrfaglige-temaer.referanse.status | - |
 | tilknyttede-tverrfaglige-temaer.referanse.tittel | - |
-| tilknyttede-tverrfaglige-temaer.referanse.uri | tilknyttede-tverrfaglige-temaer.referanse |
+| tilknyttede-tverrfaglige-temaer.referanse.uri | tilknyttede-tverrfaglige-temaer |
 | tilknyttede-tverrfaglige-temaer.referanse.url-data | - |
 | tilknyttede-verb | - |
 | tilknyttede-verb.kode | - |
@@ -796,7 +805,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | tittel.forskrift | - |
 | tittel.tekst | - |
 | tittel.tekst.spraak | [- *](#implicit) |
-| tittel.tekst.verdi | - |
+| tittel.tekst.verdi | tittel |
 | uri | uri |
 | url-data | url-data |
 
@@ -867,7 +876,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | kompetansemaal.tilhoerer-hovedomraade.kode | - |
 | kompetansemaal.tilhoerer-hovedomraade.status | - |
 | kompetansemaal.tilhoerer-hovedomraade.tittel | - |
-| kompetansemaal.tilhoerer-hovedomraade.uri | kompetansemaal.tilhoerer-hovedomraade |
+| kompetansemaal.tilhoerer-hovedomraade.uri | hovedomraader-i-kontekst-av-kompetansemaalsett |
 | kompetansemaal.tilhoerer-hovedomraade.url-data | - |
 | kompetansemaal.tittel | - |
 | kompetansemaal.uri | kompetansemaal |
@@ -968,7 +977,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | standpunktvurdering.beskrivelse.forskrift | - |
 | standpunktvurdering.beskrivelse.tekst | - |
 | standpunktvurdering.beskrivelse.tekst.spraak | [- *](#implicit) |
-| standpunktvurdering.beskrivelse.tekst.verdi | - |
+| standpunktvurdering.beskrivelse.tekst.verdi | standpunktvurdering |
 | standpunktvurdering.forklaring (NOT USED) | - |
 | standpunktvurdering.overskrift | - |
 | standpunktvurdering.overskrift.forskrift | - |
@@ -988,11 +997,11 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | tittel.forskrift | - |
 | tittel.tekst | - |
 | tittel.tekst.spraak | [- *](#implicit) |
-| tittel.tekst.verdi | - |
+| tittel.tekst.verdi | tittel |
 | underveisvurdering.beskrivelse.forskrift | - |
 | underveisvurdering.beskrivelse.tekst | - |
 | underveisvurdering.beskrivelse.tekst.spraak | [- *](#implicit) |
-| underveisvurdering.beskrivelse.tekst.verdi | - |
+| underveisvurdering.beskrivelse.tekst.verdi | underveisvurdering |
 | underveisvurdering.forklaring | - |
 | underveisvurdering.forklaring.spraak | [- *](#implicit) |
 | underveisvurdering.forklaring.verdi | - |
@@ -1040,7 +1049,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | fagtype.tittel | - |
 | fagtype.uri | fagtype |
 | fagtype.url-data | - |
-| fastsettelsesinformasjon.fastsatt-dato | - |
+| fastsettelsesinformasjon.fastsatt-dato | fastsatt-dato |
 | fastsettelsesinformasjon.fastsatt-dato-overskrift | - |
 | fastsettelsesinformasjon.fastsatt-dato-overskrift.spraak | [- *](#implicit) |
 | fastsettelsesinformasjon.fastsatt-dato-overskrift.verdi | - |
@@ -1051,42 +1060,42 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | fastsettelsesinformasjon.fastsatt-spraak.kode | - |
 | fastsettelsesinformasjon.fastsatt-spraak.status | - |
 | fastsettelsesinformasjon.fastsatt-spraak.tittel | - |
-| fastsettelsesinformasjon.fastsatt-spraak.uri | fastsettelsesinformasjon.fastsatt-spraak |
+| fastsettelsesinformasjon.fastsatt-spraak.uri | fastsatt-spraak |
 | fastsettelsesinformasjon.fastsatt-spraak.url-data | - |
 | fastsettelsesinformasjon.fastsettelsestekst | - |
 | fastsettelsesinformasjon.fastsettelsestekst.spraak | [- *](#implicit) |
-| fastsettelsesinformasjon.fastsettelsestekst.verdi | - |
+| fastsettelsesinformasjon.fastsettelsestekst.verdi | fastsettelsestekst |
 | formaal-kapittel.overskrift | - |
 | formaal-kapittel.overskrift.spraak | [- *](#implicit) |
 | formaal-kapittel.overskrift.verdi | - |
 | formaal-kapittel.tekst | - |
 | formaal-kapittel.tekst.spraak | [- *](#implicit) |
-| formaal-kapittel.tekst.verdi | - |
+| formaal-kapittel.tekst.verdi | formaal |
 | grep-type | grep-type |
 | grunnleggende-ferdigheter-kapittel.digitale.overskrift | - |
 | grunnleggende-ferdigheter-kapittel.digitale.overskrift.spraak | [- *](#implicit) |
 | grunnleggende-ferdigheter-kapittel.digitale.overskrift.verdi | - |
 | grunnleggende-ferdigheter-kapittel.digitale.tekst | - |
 | grunnleggende-ferdigheter-kapittel.digitale.tekst.spraak | [- *](#implicit) |
-| grunnleggende-ferdigheter-kapittel.digitale.tekst.verdi | - |
+| grunnleggende-ferdigheter-kapittel.digitale.tekst.verdi | grunnleggende-ferdigheter-digitale |
 | grunnleggende-ferdigheter-kapittel.fritekst | - |
 | grunnleggende-ferdigheter-kapittel.fritekst.spraak | [- *](#implicit) |
-| grunnleggende-ferdigheter-kapittel.fritekst.verdi | - |
+| grunnleggende-ferdigheter-kapittel.fritekst.verdi | grunnleggende-ferdigheter-fritekst |
 | grunnleggende-ferdigheter-kapittel.innledning | - |
 | grunnleggende-ferdigheter-kapittel.innledning.spraak | [- *](#implicit) |
-| grunnleggende-ferdigheter-kapittel.innledning.verdi | - |
+| grunnleggende-ferdigheter-kapittel.innledning.verdi | grunnleggende-ferdigheter-innledning |
 | grunnleggende-ferdigheter-kapittel.lese.overskrift | - |
 | grunnleggende-ferdigheter-kapittel.lese.overskrift.spraak | [- *](#implicit) |
 | grunnleggende-ferdigheter-kapittel.lese.overskrift.verdi | - |
 | grunnleggende-ferdigheter-kapittel.lese.tekst | - |
 | grunnleggende-ferdigheter-kapittel.lese.tekst.spraak | [- *](#implicit) |
-| grunnleggende-ferdigheter-kapittel.lese.tekst.verdi | - |
+| grunnleggende-ferdigheter-kapittel.lese.tekst.verdi | grunnleggende-ferdigheter-lese |
 | grunnleggende-ferdigheter-kapittel.muntlig.overskrift | - |
 | grunnleggende-ferdigheter-kapittel.muntlig.overskrift.spraak | [- *](#implicit) |
 | grunnleggende-ferdigheter-kapittel.muntlig.overskrift.verdi | - |
 | grunnleggende-ferdigheter-kapittel.muntlig.tekst | - |
 | grunnleggende-ferdigheter-kapittel.muntlig.tekst.spraak | [- *](#implicit) |
-| grunnleggende-ferdigheter-kapittel.muntlig.tekst.verdi | - |
+| grunnleggende-ferdigheter-kapittel.muntlig.tekst.verdi | grunnleggende-ferdigheter-muntlig |
 | grunnleggende-ferdigheter-kapittel.overskrift | - |
 | grunnleggende-ferdigheter-kapittel.overskrift.spraak | [- *](#implicit) |
 | grunnleggende-ferdigheter-kapittel.overskrift.verdi | - |
@@ -1095,25 +1104,25 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | grunnleggende-ferdigheter-kapittel.regne.overskrift.verdi | - |
 | grunnleggende-ferdigheter-kapittel.regne.tekst | - |
 | grunnleggende-ferdigheter-kapittel.regne.tekst.spraak | [- *](#implicit) |
-| grunnleggende-ferdigheter-kapittel.regne.tekst.verdi | - |
+| grunnleggende-ferdigheter-kapittel.regne.tekst.verdi | grunnleggende-ferdigheter-regne |
 | grunnleggende-ferdigheter-kapittel.skriftlig.overskrift | - |
 | grunnleggende-ferdigheter-kapittel.skriftlig.overskrift.spraak | [- *](#implicit) |
 | grunnleggende-ferdigheter-kapittel.skriftlig.overskrift.verdi | - |
 | grunnleggende-ferdigheter-kapittel.skriftlig.tekst | - |
 | grunnleggende-ferdigheter-kapittel.skriftlig.tekst.spraak | [- *](#implicit) |
-| grunnleggende-ferdigheter-kapittel.skriftlig.tekst.verdi | - |
-| gyldighetsperiode.gyldig-fra.dato | - |
+| grunnleggende-ferdigheter-kapittel.skriftlig.tekst.verdi | grunnleggende-ferdigheter-skriftlig |
+| gyldighetsperiode.gyldig-fra.dato | gyldig-fra |
 | gyldighetsperiode.gyldig-fra.overskrift | - |
 | gyldighetsperiode.gyldig-fra.overskrift.spraak | [- *](#implicit) |
 | gyldighetsperiode.gyldig-fra.overskrift.verdi | - |
-| gyldighetsperiode.gyldig-til.dato | - |
+| gyldighetsperiode.gyldig-til.dato | gyldig-til |
 | gyldighetsperiode.gyldig-til.overskrift | - |
 | gyldighetsperiode.gyldig-til.overskrift.spraak | [- *](#implicit) |
 | gyldighetsperiode.gyldig-til.overskrift.verdi | - |
 | hovedomraade-kapittel | - |
 | hovedomraade-kapittel.fritekst | - |
 | hovedomraade-kapittel.fritekst.spraak | [- *](#implicit) |
-| hovedomraade-kapittel.fritekst.verdi | - |
+| hovedomraade-kapittel.fritekst.verdi | hovedomraade-fritekst |
 | hovedomraade-kapittel.hovedomraader | - |
 | hovedomraade-kapittel.hovedomraader.beskrivelse | - |
 | hovedomraade-kapittel.hovedomraader.beskrivelse.spraak | [- *](#implicit) |
@@ -1137,13 +1146,13 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | hovedomraade-kapittel.hovedomraader.underliggende-hovedomraader.tittel.spraak | [- *](#implicit) |
 | hovedomraade-kapittel.hovedomraader.underliggende-hovedomraader.tittel.verdi | - |
 | hovedomraade-kapittel.hovedomraader.underliggende-hovedomraader.underliggende-hovedomraader (NOT USED) | - |
-| hovedomraade-kapittel.hovedomraader.underliggende-hovedomraader.uri | hovedomraade-kapittel.hovedomraader.underliggende-hovedomraader |
+| hovedomraade-kapittel.hovedomraader.underliggende-hovedomraader.uri | - |
 | hovedomraade-kapittel.hovedomraader.underliggende-hovedomraader.url-data | - |
-| hovedomraade-kapittel.hovedomraader.uri | hovedomraade-kapittel.hovedomraader |
+| hovedomraade-kapittel.hovedomraader.uri | hovedomraader |
 | hovedomraade-kapittel.hovedomraader.url-data | - |
 | hovedomraade-kapittel.innledning | - |
 | hovedomraade-kapittel.innledning.spraak | [- *](#implicit) |
-| hovedomraade-kapittel.innledning.verdi | - |
+| hovedomraade-kapittel.innledning.verdi | hovedomraade-innledning |
 | hovedomraade-kapittel.overskrift | - |
 | hovedomraade-kapittel.overskrift.spraak | [- *](#implicit) |
 | hovedomraade-kapittel.overskrift.verdi | - |
@@ -1151,7 +1160,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | kode | kode |
 | kompetansemaal-kapittel.innledning | - |
 | kompetansemaal-kapittel.innledning.spraak | [- *](#implicit) |
-| kompetansemaal-kapittel.innledning.verdi | - |
+| kompetansemaal-kapittel.innledning.verdi | kompetansemaal-innledning |
 | kompetansemaal-kapittel.kompetansemaalsett | - |
 | kompetansemaal-kapittel.kompetansemaalsett.benyttes-paa-aarstrinn | - |
 | kompetansemaal-kapittel.kompetansemaalsett.benyttes-paa-aarstrinn.grep-type | - |
@@ -1161,7 +1170,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | kompetansemaal-kapittel.kompetansemaalsett.benyttes-paa-aarstrinn.kode | - |
 | kompetansemaal-kapittel.kompetansemaalsett.benyttes-paa-aarstrinn.status | - |
 | kompetansemaal-kapittel.kompetansemaalsett.benyttes-paa-aarstrinn.tittel | - |
-| kompetansemaal-kapittel.kompetansemaalsett.benyttes-paa-aarstrinn.uri | kompetansemaal-kapittel.kompetansemaalsett.benyttes-paa-aarstrinn |
+| kompetansemaal-kapittel.kompetansemaalsett.benyttes-paa-aarstrinn.uri | - |
 | kompetansemaal-kapittel.kompetansemaalsett.benyttes-paa-aarstrinn.url-data | - |
 | kompetansemaal-kapittel.kompetansemaalsett.etter-aarstrinn | - |
 | kompetansemaal-kapittel.kompetansemaalsett.etter-aarstrinn.grep-type | - |
@@ -1171,7 +1180,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | kompetansemaal-kapittel.kompetansemaalsett.etter-aarstrinn.kode | - |
 | kompetansemaal-kapittel.kompetansemaalsett.etter-aarstrinn.status | - |
 | kompetansemaal-kapittel.kompetansemaalsett.etter-aarstrinn.tittel | - |
-| kompetansemaal-kapittel.kompetansemaalsett.etter-aarstrinn.uri | kompetansemaal-kapittel.kompetansemaalsett.etter-aarstrinn |
+| kompetansemaal-kapittel.kompetansemaalsett.etter-aarstrinn.uri | - |
 | kompetansemaal-kapittel.kompetansemaalsett.etter-aarstrinn.url-data | - |
 | kompetansemaal-kapittel.kompetansemaalsett.etter-fag | - |
 | kompetansemaal-kapittel.kompetansemaalsett.etter-fag.grep-type | - |
@@ -1181,7 +1190,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | kompetansemaal-kapittel.kompetansemaalsett.etter-fag.kode | - |
 | kompetansemaal-kapittel.kompetansemaalsett.etter-fag.status | - |
 | kompetansemaal-kapittel.kompetansemaalsett.etter-fag.tittel | - |
-| kompetansemaal-kapittel.kompetansemaalsett.etter-fag.uri | kompetansemaal-kapittel.kompetansemaalsett.etter-fag |
+| kompetansemaal-kapittel.kompetansemaalsett.etter-fag.uri | - |
 | kompetansemaal-kapittel.kompetansemaalsett.etter-fag.url-data | - |
 | kompetansemaal-kapittel.kompetansemaalsett.grep-type | - |
 | kompetansemaal-kapittel.kompetansemaalsett.hovedomraader-i-kontekst-av-kompetansemaalsett | - |
@@ -1193,7 +1202,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | kompetansemaal-kapittel.kompetansemaalsett.hovedomraader-i-kontekst-av-kompetansemaalsett.hovedomraadeverdier-under-kompetansemaalsett.tittel.verdi | - |
 | kompetansemaal-kapittel.kompetansemaalsett.hovedomraader-i-kontekst-av-kompetansemaalsett.kode | - |
 | kompetansemaal-kapittel.kompetansemaalsett.hovedomraader-i-kontekst-av-kompetansemaalsett.rekkefoelge | - |
-| kompetansemaal-kapittel.kompetansemaalsett.hovedomraader-i-kontekst-av-kompetansemaalsett.uri | kompetansemaal-kapittel.kompetansemaalsett.hovedomraader-i-kontekst-av-kompetansemaalsett |
+| kompetansemaal-kapittel.kompetansemaalsett.hovedomraader-i-kontekst-av-kompetansemaalsett.uri | - |
 | kompetansemaal-kapittel.kompetansemaalsett.hovedomraader-i-kontekst-av-kompetansemaalsett.url-data | - |
 | kompetansemaal-kapittel.kompetansemaalsett.id | - |
 | kompetansemaal-kapittel.kompetansemaalsett.kode | - |
@@ -1213,10 +1222,10 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | kompetansemaal-kapittel.kompetansemaalsett.kompetansemaal.tilhoerer-hovedomraade.kode | - |
 | kompetansemaal-kapittel.kompetansemaalsett.kompetansemaal.tilhoerer-hovedomraade.status | - |
 | kompetansemaal-kapittel.kompetansemaalsett.kompetansemaal.tilhoerer-hovedomraade.tittel | - |
-| kompetansemaal-kapittel.kompetansemaalsett.kompetansemaal.tilhoerer-hovedomraade.uri | kompetansemaal-kapittel.kompetansemaalsett.kompetansemaal.tilhoerer-hovedomraade |
+| kompetansemaal-kapittel.kompetansemaalsett.kompetansemaal.tilhoerer-hovedomraade.uri | - |
 | kompetansemaal-kapittel.kompetansemaalsett.kompetansemaal.tilhoerer-hovedomraade.url-data | - |
 | kompetansemaal-kapittel.kompetansemaalsett.kompetansemaal.tittel | - |
-| kompetansemaal-kapittel.kompetansemaalsett.kompetansemaal.uri | kompetansemaal-kapittel.kompetansemaalsett.kompetansemaal |
+| kompetansemaal-kapittel.kompetansemaalsett.kompetansemaal.uri | - |
 | kompetansemaal-kapittel.kompetansemaalsett.kompetansemaal.url-data | - |
 | kompetansemaal-kapittel.kompetansemaalsett.maal-for-kompetansemaalene-overskrift | - |
 | kompetansemaal-kapittel.kompetansemaalsett.maal-for-kompetansemaalene-overskrift.spraak | [- *](#implicit) |
@@ -1229,13 +1238,13 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | kompetansemaal-kapittel.kompetansemaalsett.programfag.kode | - |
 | kompetansemaal-kapittel.kompetansemaalsett.programfag.status | - |
 | kompetansemaal-kapittel.kompetansemaalsett.programfag.tittel | - |
-| kompetansemaal-kapittel.kompetansemaalsett.programfag.uri | kompetansemaal-kapittel.kompetansemaalsett.programfag |
+| kompetansemaal-kapittel.kompetansemaalsett.programfag.uri | - |
 | kompetansemaal-kapittel.kompetansemaalsett.programfag.url-data | - |
 | kompetansemaal-kapittel.kompetansemaalsett.rekkefoelge | - |
 | kompetansemaal-kapittel.kompetansemaalsett.tittel | - |
 | kompetansemaal-kapittel.kompetansemaalsett.tittel.spraak | [- *](#implicit) |
 | kompetansemaal-kapittel.kompetansemaalsett.tittel.verdi | - |
-| kompetansemaal-kapittel.kompetansemaalsett.uri | kompetansemaal-kapittel.kompetansemaalsett |
+| kompetansemaal-kapittel.kompetansemaalsett.uri | kompetansemaalsett |
 | kompetansemaal-kapittel.kompetansemaalsett.url-data | - |
 | kompetansemaal-kapittel.overskrift | - |
 | kompetansemaal-kapittel.overskrift.spraak | [- *](#implicit) |
@@ -1287,9 +1296,9 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | programfag-kapittel.programfag.underliggende-hovedomraader.tittel.spraak | [- *](#implicit) |
 | programfag-kapittel.programfag.underliggende-hovedomraader.tittel.verdi | - |
 | programfag-kapittel.programfag.underliggende-hovedomraader.underliggende-hovedomraader (NOT USED) | - |
-| programfag-kapittel.programfag.underliggende-hovedomraader.uri | programfag-kapittel.programfag.underliggende-hovedomraader |
+| programfag-kapittel.programfag.underliggende-hovedomraader.uri | - |
 | programfag-kapittel.programfag.underliggende-hovedomraader.url-data | - |
-| programfag-kapittel.programfag.uri | programfag-kapittel.programfag |
+| programfag-kapittel.programfag.uri | programfag |
 | programfag-kapittel.programfag.url-data | - |
 | sist-endret | sist-endret |
 | siste-eksamen | siste-eksamen |
@@ -1301,7 +1310,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | struktur-kapittel.overskrift.verdi | - |
 | struktur-kapittel.tekst | - |
 | struktur-kapittel.tekst.spraak | [- *](#implicit) |
-| struktur-kapittel.tekst.verdi | - |
+| struktur-kapittel.tekst.verdi | struktur |
 | tilgjengelige-spraak | - |
 | tilgjengelige-spraak.grep-type | - |
 | tilgjengelige-spraak.gyldighet.gyldig-fra (NOT USED) | - |
@@ -1319,7 +1328,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | timetall-kapittel.overskrift.verdi | - |
 | timetall-kapittel.tekst | - |
 | timetall-kapittel.tekst.spraak | [- *](#implicit) |
-| timetall-kapittel.tekst.verdi | - |
+| timetall-kapittel.tekst.verdi | timetall |
 | tittel | - |
 | tittel.spraak | [- *](#implicit) |
 | tittel.verdi | tittel |
@@ -1330,7 +1339,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | vurdering-kapittel.overskrift.verdi | - |
 | vurdering-kapittel.tekst | - |
 | vurdering-kapittel.tekst.spraak | [- *](#implicit) |
-| vurdering-kapittel.tekst.verdi | - |
+| vurdering-kapittel.tekst.verdi | vurdering |
 
 [Back to the list of types](#typer)
 
@@ -1606,6 +1615,8 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | REST (JSON) | JSON-LD (SPARQL) |
 | ------------ | ----------------- |
 | grep-type | grep-type |
+| gyldig-fra (NOT USED) | - |
+| gyldig-til (NOT USED) | - |
 | id | id |
 | kode | kode |
 | kortform | - |
@@ -1653,6 +1664,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | ------------ | ----------------- |
 | grep-type | grep-type |
 | gyldig-fra | gyldig-fra |
+| gyldig-til (NOT USED) | - |
 | id | id |
 | kan-knyttes-til-fag | kan-knyttes-til-fag |
 | kan-knyttes-til-laereplan | kan-knyttes-til-laereplan |
@@ -1715,11 +1727,11 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | dokumenttype.uri | dokumenttype |
 | dokumenttype.url-data | - |
 | grep-type | grep-type |
-| gyldighetsperiode.gyldig-fra.dato | - |
+| gyldighetsperiode.gyldig-fra.dato | gyldig-fra |
 | gyldighetsperiode.gyldig-fra.overskrift | - |
 | gyldighetsperiode.gyldig-fra.overskrift.spraak | [- *](#implicit) |
 | gyldighetsperiode.gyldig-fra.overskrift.verdi | - |
-| gyldighetsperiode.gyldig-til.dato | - |
+| gyldighetsperiode.gyldig-til.dato | gyldig-til |
 | gyldighetsperiode.gyldig-til.overskrift | - |
 | gyldighetsperiode.gyldig-til.overskrift.spraak | [- *](#implicit) |
 | gyldighetsperiode.gyldig-til.overskrift.verdi | - |
@@ -1925,7 +1937,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | laereplan-referanse.tilhoerende-kompetansemaalsett.kode | - |
 | laereplan-referanse.tilhoerende-kompetansemaalsett.status | - |
 | laereplan-referanse.tilhoerende-kompetansemaalsett.tittel | - |
-| laereplan-referanse.tilhoerende-kompetansemaalsett.uri | laereplan-referanse.tilhoerende-kompetansemaalsett |
+| laereplan-referanse.tilhoerende-kompetansemaalsett.uri | tilhoerende-kompetansemaalsett |
 | laereplan-referanse.tilhoerende-kompetansemaalsett.url-data | - |
 | laereplan-referanse.tittel | - |
 | laereplan-referanse.uri | laereplan-referanse |
@@ -1978,6 +1990,8 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | REST (JSON) | JSON-LD (SPARQL) |
 | ------------ | ----------------- |
 | grep-type | grep-type |
+| gyldig-fra (NOT USED) | - |
+| gyldig-til (NOT USED) | - |
 | id | id |
 | kode | kode |
 | rekkefoelge | rekkefoelge |
@@ -2105,7 +2119,7 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | bygger-paa-programomraade.loepstype.beskrivelse.spraak | [- *](#implicit) |
 | bygger-paa-programomraade.loepstype.beskrivelse.verdi | - |
 | bygger-paa-programomraade.loepstype.grep-type | - |
-| bygger-paa-programomraade.loepstype.uri | bygger-paa-programomraade.loepstype |
+| bygger-paa-programomraade.loepstype.uri | loepstype-kryssloep |
 | bygger-paa-programomraade.loepstype.url-data | - |
 | bygger-paa-programomraade.status | - |
 | bygger-paa-programomraade.tittel | - |
@@ -2238,6 +2252,8 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | REST (JSON) | JSON-LD (SPARQL) |
 | ------------ | ----------------- |
 | grep-type | grep-type |
+| gyldig-fra (NOT USED) | - |
+| gyldig-til (NOT USED) | - |
 | id | id |
 | kode | kode |
 | kortform | - |
@@ -2306,6 +2322,8 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | REST (JSON) | JSON-LD (SPARQL) |
 | ------------ | ----------------- |
 | grep-type | grep-type |
+| gyldig-fra (NOT USED) | - |
+| gyldig-til (NOT USED) | - |
 | id | id |
 | kode | kode |
 | rekkefoelge | rekkefoelge |
@@ -2326,6 +2344,8 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | ------------ | ----------------- |
 | cefr | cefr |
 | grep-type | grep-type |
+| gyldig-fra (NOT USED) | - |
+| gyldig-til (NOT USED) | - |
 | id | id |
 | kode | kode |
 | kortform | - |
@@ -2348,6 +2368,8 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | REST (JSON) | JSON-LD (SPARQL) |
 | ------------ | ----------------- |
 | grep-type | grep-type |
+| gyldig-fra (NOT USED) | - |
+| gyldig-til (NOT USED) | - |
 | id | id |
 | kode | kode |
 | rekkefoelge | rekkefoelge |
@@ -2394,6 +2416,8 @@ The opposite also happens: some properties exist only in JSON-LD, because a nest
 | REST (JSON) | JSON-LD (SPARQL) |
 | ------------ | ----------------- |
 | grep-type | grep-type |
+| gyldig-fra (NOT USED) | - |
+| gyldig-til (NOT USED) | - |
 | id | id |
 | kode | kode |
 | rekkefoelge | rekkefoelge |
