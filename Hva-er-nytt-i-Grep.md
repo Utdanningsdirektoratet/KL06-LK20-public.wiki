@@ -46,7 +46,7 @@ Se også [[Modulstrukturerte læreplaner]] og [[Modulstrukturerte læreplaner fo
 ## 2022
 **Gjenbruk av kompetansemål ved revisjon.** `gjenbruk-av` på kompetansemål i en revidert LK20-plan peker til kompetansemålet i forrige revisjon, siden kodene ikke lenger gjenbrukes (oktober 2022). Se [[GREPF-1649]] og [[property_gjenbruk-av]].
 
-**URI-oppslag** (våren 2022). `uri` på alle elementer kan nå slås opp: en nettleser får en side om elementet, og legger du til `.json` får du JSON. Se [[URI-oppslag]] og [[API for URI-oppslag|API-for-URI-oppslag]].
+**URI-oppslag** (våren 2022). `uri` på alle elementer kan nå slås opp: en nettleser får en side om elementet, og legger du til `.json` får du JSON. Se [[URI-oppslag]].
 
 **Tidligere navn** (januar 2022). Du kan slå opp tidligere navn på utdanningsprogram, programområder og merknader som har endret navn, men beholdt koden. Se typen [[tidligere_navn|type_tidligere_navn]] og [[GREPF-1403]].
 

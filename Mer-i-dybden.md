@@ -9,6 +9,7 @@ Utvalgte temaer som går dypere enn oversiktssidene.
 - [["Fag" finnes ikke i Grep|'Fag'-finnes-ikke-i-Grep]]
 - [[Fagkoder uten opplæringsfag]]
 - [[Om bruken av vg4 som årstrinn]] (og at vg1, vg2, vg3 og vg4 skrives med liten forbokstav, [se årstrinn](https://github.com/Utdanningsdirektoratet/KL06-LK20-public/wiki/årstrinn#verdt-å-merke-seg))
+- [[URI-oppslag]] (slå opp `uri` som nettside eller JSON)
 - [[Tidligere navn på utdanningsprogram, programområder og merknader|type_tidligere_navn]] (typen `tidligere_navn`)
 - [Referanse fra merknad og programområde tilbake til deres tidligere navn](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Referanse-fra-merknad-og-programomr%C3%A5de-tilbake-til-deres-tidligere-navn) (SPARQL-wikien)
 
