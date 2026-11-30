@@ -31,7 +31,7 @@ But be aware that the curriculum is also related to other types of elements, suc
 
 These are not a direct part of the curricula, but are used by them. In such cases it can be smart to fetch these resources in the language or written form the curriculum is established in. It is easy to be misled here, because the curriculum object itself also contains things like basic skills, core elements and interdisciplinary topics, but there as text fields describing how these elements are to be understood in the context of THIS curriculum.
 
-In almost all the examples we write that involve language-versioned text, in both this wiki and the [SPARQL wiki](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/), we consistently use the "default" language.
+In almost all the examples we write that involve language-versioned text, in both this wiki and the [SPARQL wiki](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHome), we consistently use the "default" language.
 
 Example from SPARQL:
 ```SPARQL

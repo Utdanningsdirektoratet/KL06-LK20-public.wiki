@@ -8,4 +8,4 @@ In autumn 2026 we introduced API keys for the REST API, and enforcement has star
 Go directly to:
 - **[[REST (json)|engREST-(json)]]**
 - **[[Swagger|engSwagger]]**
-- _[SPARQL API](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#endepunkt-for-maskiner) (in the separate SPARQL wiki, in Norwegian)_
+- _[SPARQL API](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHvordan-bruke-Greps-SPARQL-tjeneste#endpoint-for-machines) (in the separate SPARQL wiki)_

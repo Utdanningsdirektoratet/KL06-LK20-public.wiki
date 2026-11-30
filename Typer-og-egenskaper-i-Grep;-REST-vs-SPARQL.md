@@ -100,7 +100,7 @@ select * where {
     FILTER (LANG(?tittel)="nob")
 }
 ```
-Denne spørringen kan du kjøre på https://sparql-beta-data.udir.no/sparql eller https://sparql-data.udir.no/sparql. Se også [Hvordan bruke Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste).
+Denne spørringen kan du kjøre på https://sparql-beta-data.udir.no/#/dataset/repositories/query eller https://sparql-data.udir.no/#/dataset/repositories/query. Se også [Hvordan bruke Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste).
 
 <a name="implicit"></a>
 Resultat:<br>

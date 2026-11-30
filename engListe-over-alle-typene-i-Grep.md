@@ -26,7 +26,7 @@ Note that these array links shows only some of the properties of each type – n
 - gyldig-fra (valid from<sup>@eng</sup>) and
 - gyldig-til (valid until (date)<sup>@eng</sup>)
 
-To get all the data of an instance, you have to follow / look up / traverse the URL of the value of the 'url-data' property if you use the standard REST API. For those who use [RDF/SPARQL](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki) (in Norwegian), use 'uri' for the same purpose.
+To get all the data of an instance, you have to follow / look up / traverse the URL of the value of the 'url-data' property if you use the standard REST API. For those who use [RDF/SPARQL](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHome) (in Norwegian), use 'uri' for the same purpose.
 
 
 ## List of lists (LOL 😉)

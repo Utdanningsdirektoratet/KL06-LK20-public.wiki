@@ -55,4 +55,4 @@ Here is a table showing the relationship between the field names in the data, th
 You do not need to understand the whole `@context` object in order to use the data – but it is useful to know that it exists, and what it does.
 
 
-> [Read more about our SPARQL solution in its own wiki](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/)
+> [Read more about our SPARQL solution in its own wiki](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHome)

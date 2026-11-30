@@ -9,4 +9,4 @@ The endpoints:
 
 The endpoints return the latest dump, tied to the nightly data load. From experience the load is finished around 00:30 every night, but if you fetch the file after about 01:00, you can be reasonably sure of getting the latest version.
 <br><br><br>
-> _We use jsonld.zip ourselves every night when we update our SPARQL endpoint ([see separate wiki](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/)). The routine is that we delete the entire graph database and import the fresh zip file every night._
+> _We use jsonld.zip ourselves every night when we update our SPARQL endpoint ([see separate wiki](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHome)). The routine is that we delete the entire graph database and import the fresh zip file every night._

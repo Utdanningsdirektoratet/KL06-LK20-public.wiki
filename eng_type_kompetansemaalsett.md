@@ -74,7 +74,7 @@ SELECT ?kode ?tittel WHERE {
   OPTIONAL { ?x u:tittel ?tittel FILTER(lang(?tittel) = "default") }
 } ORDER BY ?kode LIMIT 10
 ```
-See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHvordan-bruke-Greps-SPARQL-tjeneste) for how to run the query.
 
 ###### Properties, kompetansemaalsett
 

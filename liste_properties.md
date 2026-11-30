@@ -18,7 +18,7 @@ Hver egenskap er beskrevet slik:
 * Se også/See also: _Lenke til mer informasjon eller til motsvarende type/klasse i noen tilfeller_
 
 ## Et alternativ til denne oversikten - prøv SPARQL
-I SPARQL-endepunktet vårt, har vi nå laget et repo i Beta-miljøet vårt med et utkast til ontologi for Grep. Her finner du blant annet oversikt over alle klasser og egenskaper, samt beskrivelse/definisjon av disse. [Se hvordan du får denne oversikten via SPARQL](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Ontologi-for-Grep#spørring-som-gir-full-oversikt-over-alle-owlobjectproperty-eller-owldatatypeproperty) (lenke til SPARQL-wikien).
+Greps ontologi (alle klasser og egenskaper, med definisjoner) er ikke en del av Udirs SPARQL-tjeneste. Grep-teamet har et eksperimentelt forslag i Grep-sandkassen, som ikke er en offisiell Udir-tjeneste. Se Greps SPARQL-wiki-artikkel [Ontologi for Grep](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Ontologi-for-Grep) for hvor du finner den og hvordan du kan bruke den. Klassene og egenskapene, med definisjoner, finnes også som Turtle-fil: [grep.ttl](https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/ontologi/grep.ttl).
 
 
 

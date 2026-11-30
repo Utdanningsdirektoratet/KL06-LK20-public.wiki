@@ -84,7 +84,7 @@ SELECT ?kode ?tittel WHERE {
   FILTER(lang(?tittel) = "default")
 } ORDER BY ?kode
 ```
-See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHvordan-bruke-Greps-SPARQL-tjeneste) for how to run the query.
 
 ###### Properties, fagkode
 

@@ -8,7 +8,7 @@ Here we describe what is new in Grep and has been completed, with the most recen
 ## 2026
 **API keys for the REST API.** Keys were launched on 1 June 2026, and from 1 October 2026 they are enforced: anonymous calls are limited by rate limiting. See [[API keys|engAPI-nøkler]] and [[Troubleshooting|engFeilsøking]].
 
-**The SPARQL endpoints have moved to Apache Jena Fuseki** (9 November 2026, previously GraphDB). See the [SPARQL wiki](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki).
+**The SPARQL endpoints have moved to Apache Jena Fuseki** (9 November 2026, previously GraphDB). See the [SPARQL wiki](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHome).
 
 ## 2025
 **Preparatory education for adults (FOV) can now be identified directly** (June 2025). There are new values for subject type (`fagtype_fov`, short form "FV") and teaching level (`opplaeringsnivaa_fov`). Previously you had to combine the subject type `fagtype_grunnskolefag` with the tag `for_voksenopplaering`. The tags have been kept. See [GREPF-2601B](GREPF‐2601B#english).

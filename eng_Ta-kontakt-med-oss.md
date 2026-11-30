@@ -1,10 +1,18 @@
 > For Norwegian, see [[Ta kontakt med oss]]
 
 # Contact us
-## The Grep Team's Email Address
-- [teknisk.grep@udir.no](mailto:teknisk.grep@udir.no)
-## Slack
-In the autumn of 2018, we invited our data consumers to a meeting where we informed about the changes in our API in connection with "The curriculum renewal" (LK20). We announced this via our Twitter channel, since we do not keep a directory of our users. In this meeting (which was held on 30.11.2018) we agreed that we should create a Slack channel where we could keep in touch along the way. The purpose is that we can publish current information, and answer questions from our users. In this way, questions and answers can be of mutual benefit. The channel also has its own section [#varslinger](https://data-udir-no-kl06.slack.com/archives/CEK0XT708) (alerts<sup>@eng</sup>) where we draw attention to changes and incidents.
+## Email to the Grep team
+- teknisk.grep@udir.no
 
-There you will also find a [#uptime-log](https://data-udir-no-kl06.slack.com/archives/C02852EPSUA); automatic alerts from the uptime-monitor service. See  https://stats.uptimerobot.com/z4vzJuRljR. This is also equipped with a [RSS-feed](https://rss.uptimerobot.com/u1371728-8282044d949b2ac417c1f8517e5ca3df) which is linked from the title ("Grep") on the monitor side.
-- [Slack](https://join.slack.com/t/data-udir-no-kl06/shared_invite/zt-6i746mfa-9UZ66SuquKrFYEvWvK~0Eg) (invitation link to our Slack)
+## Slack
+We have a dedicated Slack workspace for data consumers and developers who integrate with Grep and KL06, which contains both LK06 and LK20 data. Here you can ask subject-related and technical questions directly to the Grep team, and find earlier answers and discussions that are of shared benefit to several consumers.
+
+The workspace also contains the important channel `#varslinger` (notifications), where we actively announce technical changes, new features and any operational incidents.
+
+**How to get access**
+To keep the workspace safe and free of automated bots, all new users must be approved by an administrator before they are let in:
+1. Follow the invitation link below and create a user (feel free to use the same email address as you use in APIM, our developer portal).
+2. Your request is sent to the Grep team for manual approval.
+3. You will receive a confirmation by email as soon as we have let you in.
+
+- [Join our Slack workspace (invitation link)](https://join.slack.com/t/data-udir-no-kl06/shared_invite/zt-4gyicqzjm-exGfMhF0R7P5gZg1zvn8wA)

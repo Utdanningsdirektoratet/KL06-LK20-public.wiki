@@ -46,7 +46,7 @@ Take for example the subject code https://data.udir.no/kl06/v201906/fagkoder/NOR
 
 In a REST context we recommend the property "url-data". That way it is easier to get hold of the content behind the reference, and it can also be used as an identifier. Be aware, however, that "url-data" is version-sensitive (see /v201906/ in the path). If you want a permanent URL, use "uri" instead, but then it is a longer way to look up the data (look up the "uri" and then follow the "url-data" value of the URI lookup).
 
-|`i` | For users of [our SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki), it is "uri" that is the key for further traversal/querying, not "url-data"|
+|`i` | For users of [our SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHome), it is "uri" that is the key for further traversal/querying, not "url-data"|
 |-|:-|
 
 <a name="NS4180"></a>

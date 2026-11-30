@@ -326,7 +326,7 @@ BAANG2----,ANG2Z01,ANG2001,Rammebetingelser for anleggsgartnerarbeid
 BAANG2----,ANG2Z02,ANG2002,Anleggsgartnerarbeid
 …
 ```
-See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHvordan-bruke-Greps-SPARQL-tjeneste) for how to run the query.
 
 **With REST** the first step is easy: the list of programme areas has a reference to the education programme, so you can filter on it:
 ```
@@ -346,7 +346,7 @@ Note that the field is called `tilhoerer_utdanningsprogram` (with an underscore)
 
 The next step is heavier: the list of training subjects only has basic fields, not `programomraader-referanse`. You therefore have to look up each training subject (more than 2,300) to see which programme areas it belongs to. If you want to do this in REST, it is easier to download the [[Dump|engDump]] and go through the training subjects there.
 
-This is perhaps an example of why SPARQL can be an advantage in some cases. You can choose to receive the result of the SPARQL query as JSON, so that you can continue working with it from there (see [Endepunkt for maskiner](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#endepunkt-for-maskiner), in Norwegian).
+This is perhaps an example of why SPARQL can be an advantage in some cases. You can choose to receive the result of the SPARQL query as JSON, so that you can continue working with it from there (see [Endpoint for machines](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHvordan-bruke-Greps-SPARQL-tjeneste#endpoint-for-machines)).
 
 ---
 

@@ -54,7 +54,7 @@ https://psi.udir.no/ontologi/kl06/grep-type
 URI
 
 ##### Verdt å merke seg om "grep-type"
-I vår <a href="https://sparql-beta-data.udir.no/sparql">RDF/SPARQL-løsning</a> er grep-type den delmengden av rdf:type (<http://www.w3.org/1999/02/22-rdf-syntax-ns#>) som gjelder "lokalt" i Greps navnerom ("<http://psi.udir.no/ontologi/kl06/>"). Med andre ord – alle grep-typer er også av rdf:type.
+I vår <a href="https://sparql-beta-data.udir.no/#/dataset/repositories/query">RDF/SPARQL-løsning</a> er grep-type den delmengden av rdf:type (<http://www.w3.org/1999/02/22-rdf-syntax-ns#>) som gjelder "lokalt" i Greps navnerom ("<http://psi.udir.no/ontologi/kl06/>"). Med andre ord – alle grep-typer er også av rdf:type.
 
 Denne sparql-spørringen gir alle typer av rdf:type i Grep:
 ```sparql

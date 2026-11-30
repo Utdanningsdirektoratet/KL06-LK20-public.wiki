@@ -2,7 +2,7 @@
 > For Norwegian, see [[Home]]
 
 > <img align="left" width="150" src="https://raw.githubusercontent.com/wiki/Utdanningsdirektoratet/KL06-LK20-public/bilder/udir-logo_med_undertekst_w150.png">
-> This wiki is about Grep in general, and Grep's REST API in particular. See also <a href="https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki">Grep's SPARQL service</a>.
+> This wiki is about Grep in general, and Grep's REST API in particular. See also <a href="https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHome">Grep's SPARQL service</a>.
 >
 > _Grep is the national database for subjects, curricula, and educational offerings in primary and secondary education. All established curricula in the Knowledge Promotion (Kunnskapsløftet) are entered into Grep. Additionally, it contains code lists ("kodeverk") and information about subjects in primary and secondary education (vgo), including assessment schemes, as well as subject and diploma remarks used in the documentation of the education._
 >
@@ -26,9 +26,9 @@ All the ways give the same data. Choose according to what you want to do:
 |---|---|---|
 | build a web service or app that fetches curricula and code lists | **REST (json)** | [[REST (json)\|engREST-(json)]] |
 | load the whole dataset into your own database | **Dump** (zip, updated every night) | [[Dump\|engDump]] |
-| ask questions across the data and find connections (semantic graph search) | **RDF/SPARQL** | [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) |
+| ask questions across the data and find connections (semantic graph search) | **RDF/SPARQL** | [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHvordan-bruke-Greps-SPARQL-tjeneste) |
 
-The documentation is divided into two GitHub wikis: **this one** deals with the regular API (REST), and the **[SPARQL wiki](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki)** deals with the same data as RDF. If you come from the SPARQL wiki and want to see what a property is called in JSON, you will find it in [[Types and properties in Grep; REST vs SPARQL|engTyper-og-egenskaper-i-Grep;-REST-vs-SPARQL]].
+The documentation is divided into two GitHub wikis: **this one** deals with the regular API (REST), and the **[SPARQL wiki](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/engHome)** deals with the same data as RDF. If you come from the SPARQL wiki and want to see what a property is called in JSON, you will find it in [[Types and properties in Grep; REST vs SPARQL|engTyper-og-egenskaper-i-Grep;-REST-vs-SPARQL]].
 
 You are also welcome to use [our open Slack channel](https://join.slack.com/t/data-udir-no-kl06/shared_invite/zt-4gyicqzjm-exGfMhF0R7P5gZg1zvn8wA) to follow notifications and ask questions. You can also write to [teknisk.grep@udir.no](mailto:teknisk.grep@udir.no).
 
