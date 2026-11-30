@@ -13,8 +13,9 @@ You need an API key, see [[API keys|engAPI-nøkler]]. The examples use `$GREP_AP
 5. [Get just one language with `?lang=`](#5-get-just-one-language-with-lang)
 6. [The same traversal in Python](#6-the-same-traversal-in-python)
 7. [Follow changes in the data](#7-follow-changes-in-the-data)
-8. [Find the right list address](#find-the-right-list-address)
-9. [Pitfalls](#pitfalls)
+8. [Find all subjects in an education programme](#8-find-all-subjects-in-an-education-programme)
+9. [Find the right list address](#find-the-right-list-address)
+10. [Pitfalls](#pitfalls)
 
 ---
 
@@ -292,6 +293,60 @@ You can also see the changes in the browser, with the same parameters:
 [https://data.udir.no/kl06/v201906/endringer.html?type=fagkode&antall=50](https://data.udir.no/kl06/v201906/endringer.html?type=fagkode&antall=50)
 
 If you need a full copy of the data, the [[Dump|engDump]] is a better choice. Notices about larger changes in the API are also sent in the Slack channel `#varslinger`, see [[Contact us|eng_Ta-kontakt-med-oss]]. An overview of new features can be found in [[What's new in Grep?|engHva-er-nytt-i-Grep]].
+
+## 8. Find all subjects in an education programme
+An education programme has no link down to its subjects. The links go the other way, so you have to go backwards:
+
+education programme ← programme area (`utdanningsprogram-referanse`) ← training subject (`programomraader-referanse`) → subject code (`fagkode-referanser`)
+
+**With SPARQL** (recommended) you get everything in one query. Here for Building and construction (`BA`), only what is published:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+PREFIX st: <https://data.udir.no/kl06/v201906/status/status_>
+SELECT DISTINCT ?programomraade ?opplaeringsfag ?fagkode ?fagtittel WHERE {
+  ?po u:utdanningsprogram-referanse <http://psi.udir.no/kl06/BA> ;
+      u:kode ?programomraade ;
+      u:status st:publisert .
+  ?of u:programomraader-referanse ?po ;
+      u:kode ?opplaeringsfag ;
+      u:status st:publisert ;
+      u:fagkode-referanser ?fk .
+  ?fk u:kode ?fagkode ;
+      u:tittel ?fagtittel ;
+      u:status st:publisert .
+  FILTER(lang(?fagtittel) = "default")
+} ORDER BY ?programomraade ?fagkode
+```
+The response (excerpt; for BA 38 programme areas and 271 subject codes in total):
+```
+programomraade,opplaeringsfag,fagkode,fagtittel
+BAAMF3----,AMF3Z02,AMF3004,Anleggsmaskinførerfaget
+BAAMF3----,AMF3Z02,AMF3103,"Anleggsmaskinførerfaget, skriftlig"
+BAANG2----,ANG2Z01,ANG2001,Rammebetingelser for anleggsgartnerarbeid
+BAANG2----,ANG2Z02,ANG2002,Anleggsgartnerarbeid
+…
+```
+See [Grep's SPARQL service](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) (in Norwegian) for how to run the query.
+
+**With REST** the first step is easy: the list of programme areas has a reference to the education programme, so you can filter on it:
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/programomraader
+```
+```json
+{
+  "kode": "BABAN3----",
+  "url-data": "https://data.udir.no/kl06/v201906/programomraader/BABAN3----",
+  "tilhoerer_utdanningsprogram": [
+    { "kode": "BA", "url-data": "https://data.udir.no/kl06/v201906/utdanningsprogram/BA", … }
+  ],
+  …
+}
+```
+Note that the field is called `tilhoerer_utdanningsprogram` (with an underscore) in the list, but `utdanningsprogram-referanse` when you look up a single programme area (see [[Troubleshooting|engFeilsøking]]). The list also includes expired programme areas, so check `status`.
+
+The next step is heavier: the list of training subjects only has basic fields, not `programomraader-referanse`. You therefore have to look up each training subject (more than 2,300) to see which programme areas it belongs to. If you want to do this in REST, it is easier to download the [[Dump|engDump]] and go through the training subjects there.
+
+This is perhaps an example of why SPARQL can be an advantage in some cases. You can choose to receive the result of the SPARQL query as JSON, so that you can continue working with it from there (see [Endepunkt for maskiner](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#endepunkt-for-maskiner), in Norwegian).
 
 ---
 

@@ -13,8 +13,9 @@ Du trenger en API-nøkkel, se [[API-nøkler]]. Eksemplene bruker `$GREP_API_KEY`
 5. [Hent bare ett språk med `?lang=`](#5-hent-bare-ett-språk-med-lang)
 6. [Samme traversering i Python](#6-samme-traversering-i-python)
 7. [Følg med på endringer i dataene](#7-følg-med-på-endringer-i-dataene)
-8. [Finn riktig listeadresse](#finn-riktig-listeadresse)
-9. [Fallgruver](#fallgruver)
+8. [Finn alle fag i et utdanningsprogram](#8-finn-alle-fag-i-et-utdanningsprogram)
+9. [Finn riktig listeadresse](#finn-riktig-listeadresse)
+10. [Fallgruver](#fallgruver)
 
 ---
 
@@ -292,6 +293,60 @@ Du kan også se endringene i nettleseren, med de samme parameterne:
 [https://data.udir.no/kl06/v201906/endringer.html?type=fagkode&antall=50](https://data.udir.no/kl06/v201906/endringer.html?type=fagkode&antall=50)
 
 Skal du ha en full kopi av dataene, er [[Dump]] et bedre valg. Varsler om større endringer i APIet sendes også i Slack-kanalen `#varslinger`, se [[Ta kontakt med oss]]. En oversikt over nye funksjoner finner du i [[Hva er nytt i Grep]].
+
+## 8. Finn alle fag i et utdanningsprogram
+Et utdanningsprogram har ingen lenke ned til fagene sine. Koblingene går den andre veien, så du må gå baklengs:
+
+utdanningsprogram ← programområde (`utdanningsprogram-referanse`) ← opplæringsfag (`programomraader-referanse`) → fagkode (`fagkode-referanser`)
+
+**Med SPARQL** (anbefalt) får du alt i én spørring. Her for Bygg- og anleggsteknikk (`BA`), bare det som er publisert:
+```sparql
+PREFIX u: <http://psi.udir.no/ontologi/kl06/>
+PREFIX st: <https://data.udir.no/kl06/v201906/status/status_>
+SELECT DISTINCT ?programomraade ?opplaeringsfag ?fagkode ?fagtittel WHERE {
+  ?po u:utdanningsprogram-referanse <http://psi.udir.no/kl06/BA> ;
+      u:kode ?programomraade ;
+      u:status st:publisert .
+  ?of u:programomraader-referanse ?po ;
+      u:kode ?opplaeringsfag ;
+      u:status st:publisert ;
+      u:fagkode-referanser ?fk .
+  ?fk u:kode ?fagkode ;
+      u:tittel ?fagtittel ;
+      u:status st:publisert .
+  FILTER(lang(?fagtittel) = "default")
+} ORDER BY ?programomraade ?fagkode
+```
+Svaret (utdrag; for BA i alt 38 programområder og 271 fagkoder):
+```
+programomraade,opplaeringsfag,fagkode,fagtittel
+BAAMF3----,AMF3Z02,AMF3004,Anleggsmaskinførerfaget
+BAAMF3----,AMF3Z02,AMF3103,"Anleggsmaskinførerfaget, skriftlig"
+BAANG2----,ANG2Z01,ANG2001,Rammebetingelser for anleggsgartnerarbeid
+BAANG2----,ANG2Z02,ANG2002,Anleggsgartnerarbeid
+…
+```
+Se [Greps SPARQL-tjeneste](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste) for hvordan du kjører spørringen.
+
+**Med REST** går første steg greit: listen over programområder har en referanse til utdanningsprogrammet, så du kan filtrere på den:
+```
+curl -H "x-api-key: $GREP_API_KEY" https://data.udir.no/kl06/v201906/programomraader
+```
+```json
+{
+  "kode": "BABAN3----",
+  "url-data": "https://data.udir.no/kl06/v201906/programomraader/BABAN3----",
+  "tilhoerer_utdanningsprogram": [
+    { "kode": "BA", "url-data": "https://data.udir.no/kl06/v201906/utdanningsprogram/BA", … }
+  ],
+  …
+}
+```
+Merk at feltet heter `tilhoerer_utdanningsprogram` (med understrek) i listen, men `utdanningsprogram-referanse` når du slår opp ett programområde (se [[Feilsøking]]). Listen tar også med utgåtte programområder, så sjekk `status`.
+
+Neste steg er tyngre: listen over opplæringsfag har bare grunnleggende felt, ikke `programomraader-referanse`. Du må derfor slå opp hvert opplæringsfag (over 2 300) for å se hvilke programområder det hører til. Skal du gjøre dette i REST, er det enklere å laste ned [[Dump]] og gå gjennom opplæringsfagene der.
+
+Dette er kanskje et eksempel på hvorfor SPARQL i noen tilfeller kan ha en fordel. Resultatet av SPARQL-spørringen kan du velge å motta som JSON, slik at du kan jobbe videre med det derfra (se [Endepunkt for maskiner](https://github.com/Utdanningsdirektoratet/Grep_SPARQL/wiki/Hvordan-bruke-Greps-SPARQL-tjeneste#endepunkt-for-maskiner)).
 
 ---
 
